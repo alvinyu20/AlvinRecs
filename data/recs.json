@@ -1815,7 +1815,7 @@
 "y": 2019,
 "tag": "Taiwan · family drama",
 "adj": 0,
-"why": "Chung Mong-hong's Golden Horse-winning family tragedy, It won Best Feature Film at the 2019 Golden Horse Awards.",
+"why": "Chung Mong-hong's family tragedy. It won Best Feature Film at the 2019 Golden Horse Awards.",
 "risk": "Long (2h36m).",
 "pred": 7.8,
 "lo": 6.7,
@@ -2848,7 +2848,7 @@
 "board": [
 {
 "t": "Sleeping Gods: Distant Skies",
-"y": null,
+"y": 2023,
 "tag": "Weight 3.0 · storybook co-op",
 "adj": 0,
 "why": "A standalone sequel to Sleeping Gods (9), in the same exploration-book genre as Vantage (10).",
@@ -3372,7 +3372,7 @@
 "bga": [
 {
 "t": "Welcome to the Moon",
-"y": 2023,
+"y": 2021,
 "tag": "BGA · flip-and-write campaign",
 "adj": 0,
 "why": "Eight different sheets based on Welcome To (9). Simultaneous turns make async painless.",
@@ -3599,7 +3599,7 @@
 },
 {
 "t": "Sherlock 13",
-"y": 2012,
+"y": 2013,
 "tag": "BGA · quick deduction",
 "adj": -1.0,
 "why": "Ten-minute pure deduction, and very async-friendly.",

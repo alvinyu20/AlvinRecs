@@ -1,0 +1,104 @@
+import json, math, re, unicodedata
+import ratings, candidates as C
+
+R = ratings.parse()
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"^the ", "", s)
+    return re.sub(r"[^a-z0-9]", "", s)
+
+def lookup(name, cat, extra=None):
+    c = (extra or {}).get(name, cat)
+    if name not in R[c]:
+        raise KeyError(f"comp '{name}' not found in {c}")
+    return R[c][name], c
+
+SHRINK = 0.65
+
+def predict(item, cat):
+    if "fixed" in item:
+        return dict(pred=item["fixed"], lo=item["fixed"]-1, hi=item["fixed"]+1, comps=[])
+    cc = item.get("comp_cat", cat)
+    comps, tw, s = [], 0, 0
+    for name, w in item["comps"]:
+        if w <= 0: continue
+        sc, used = lookup(name, cc, item.get("comp_extra"))
+        comps.append(dict(t=name, s=sc, w=w, cat=used))
+        tw += w; s += w * sc
+    mean = s / tw
+    var = sum(c["w"] * (c["s"] - mean) ** 2 for c in comps) / tw
+    base = sum(R[cc].values()) / len(R[cc]) if cc in R else 7
+    shrunk = base + SHRINK * (mean - base)
+    pred = max(1, min(10, shrunk + item.get("adj", 0)))
+    unc = 0.5 + 0.45 * math.sqrt(var) + (0.35 if len(comps) < 3 else 0) + 0.15 * abs(item.get("adj", 0))
+    return dict(pred=round(pred, 1), lo=round(max(1, pred - unc), 1), hi=round(min(10, pred + unc), 1), comps=comps)
+
+def already_rated(title, cat):
+    pools = {"games": ["games"], "movies": ["movies"], "tv": ["tv"], "board": ["board"]}[cat]
+    n = norm(title)
+    hits = []
+    for p in pools:
+        for k in R[p]:
+            nk = norm(k)
+            if nk == n or (len(nk) > 5 and (nk in n or n in nk)):
+                hits.append(k)
+    return hits
+
+out = {}
+def run(items, cat, key):
+    rows = []
+    for it in items:
+        p = predict(it, cat)
+        hits = already_rated(it["t"], cat)
+        rows.append({**{k: v for k, v in it.items() if k not in ("comps", "comp_extra", "comp_cat")}, **p, "dupe": hits})
+    rows.sort(key=lambda r: (-r["pred"], -(r["hi"] - r["lo"]) * -1))
+    out[key] = rows
+    return rows
+
+games = run(C.GAMES, "games", "games_all")
+out["switch"] = [g for g in games if g["plat"] == "switch"]
+out["ios"] = [g for g in games if g["plat"] == "ios"]
+out["other"] = [g for g in games if g["plat"] == "other"]
+del out["games_all"]
+run(C.MOVIES, "movies", "movies")
+run(C.TV, "tv", "tv")
+run(C.BOARD, "board", "board")
+run(C.BGA, "board", "bga")
+out["skip"] = dict(
+    games=[{**s, **predict(s, "games")} for s in C.PROBABLY_SKIP_GAMES],
+    movies=[{**s, **predict(s, "movies")} for s in C.PROBABLY_SKIP_MOVIES],
+    tv=[{**s, **predict(s, "tv")} for s in C.PROBABLY_SKIP_TV],
+)
+for k in ("games", "movies", "tv"):
+    for s in out["skip"][k]:
+        s.pop("comp_extra", None)
+
+# travel: weighted criteria score -> 10-pt scale -> predicted tier
+keys = list(C.TRAVEL_WEIGHTS)
+W = {k: round(1.1 ** (-i) * (2 if k == "food" else 1), 3) for i, k in enumerate(keys)}  # food doubled per Alvin; Spearman 0.88 on 23 visited cities
+def tscore(sub):
+    return sum(W[k] * v for k, v in zip(keys, sub)) / sum(W.values())
+def tier(s):
+    return "S" if s >= 7.7 else "A" if s >= 7.0 else "B" if s >= 6.4 else "C" if s >= 5.7 else "D" if s >= 4.5 else "F"
+trav = []
+for name, country, lat, lon, sub, months, comp, why in C.TRAVEL:
+    s = round(tscore(sub), 2)
+    trav.append(dict(t=name, country=country, lat=lat, lon=lon, sub=dict(zip(keys, sub)), score=s, tier=tier(s), months=months, comp=comp, why=why))
+trav.sort(key=lambda x: -x["score"])
+out["travel"] = trav
+out["skip"]["travel"] = [dict(t=n, country=c, score=round(tscore(s), 2), tier=tier(tscore(s)), why=w) for n, c, s, w in C.PROBABLY_SKIP_TRAVEL]
+out["weights"] = W
+
+# sanity
+problems = []
+for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
+    for r in out[k]:
+        if r["dupe"]:
+            problems.append((k, r["t"], r["dupe"]))
+print("possible dupes:", problems)
+for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
+    print(k, [(r["t"], r["pred"]) for r in out[k]])
+print([(t["t"], t["score"], t["tier"]) for t in trav])
+json.dump(out, open("../data/recs.json", "w"), ensure_ascii=False, indent=0)
+json.dump(R, open("../data/ratings.json", "w"), ensure_ascii=False)

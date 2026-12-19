@@ -1,0 +1,4529 @@
+{
+"switch": [
+{
+"t": "Blue Prince",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch 2 · also PC, PS5, Xbox · deduction puzzle roguelite",
+"adj": 0.2,
+"why": "Hits your top three game criteria at once: run-based (Slay the Spire 10), notebook deduction (Obra Dinn 10) and a knowledge-gated world like Outer Wilds 10.",
+"risk": "Draft RNG can stall a day's run; the late puzzles get very obscure.",
+"pred": 8.8,
+"lo": 8.0,
+"hi": 9.7,
+"comps": [
+{
+"t": "Outer Wilds",
+"s": 10,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Slay the Spire",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Animal Well",
+"s": 8,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Metroid Dread",
+"y": 2021,
+"plat": "switch",
+"tag": "Switch · metroidvania",
+"adj": 0,
+"why": "The tightest-controlling Nintendo metroidvania, and it's the biggest metroidvania gap in your ratings.",
+"risk": "The EMMI chase sections are tense rather than fun for some players.",
+"pred": 8.3,
+"lo": 7.2,
+"hi": 9.3,
+"comps": [
+{
+"t": "Hollow Knight",
+"s": 10,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Hollow Knight: Silksong",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Ori and the Will of the Wisps",
+"s": 8,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Metroid Prime Remastered",
+"s": 7,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Mewgenics",
+"y": 2026,
+"plat": "switch",
+"tag": "Switch 2 · also PC, PS5, Xbox · tactics roguelike",
+"adj": -0.3,
+"why": "From the Isaac designer (10 for you): grid tactics like Into the Breach with huge build variety. It was among the best-reviewed games of 2026.",
+"risk": "Turn-based and long. The gross-out humour is very Isaac.",
+"pred": 8.2,
+"lo": 7.2,
+"hi": 9.1,
+"comps": [
+{
+"t": "Binding of Isaac: Rebirth",
+"s": 10,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Into the Breach",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Slay the Spire",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Inscryption",
+"s": 9,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Fez",
+"y": 2012,
+"plat": "switch",
+"tag": "Switch · also iOS, PC · cipher puzzle platformer",
+"adj": 0,
+"why": "A big inspiration behind the secret-language puzzles in Tunic and Animal Well.",
+"risk": "Its final secrets lean on outside note-taking (some love that).",
+"pred": 8.1,
+"lo": 7.3,
+"hi": 8.9,
+"comps": [
+{
+"t": "Tunic",
+"s": 9,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Animal Well",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Outer Wilds",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "MIO: Memories in Orbit",
+"y": 2026,
+"plat": "switch",
+"tag": "Switch · metroidvania",
+"adj": 0,
+"why": "One of 2026's best-reviewed metroidvanias, with a gorgeous watercolour look and precise movement.",
+"risk": "Critics knock its slow pacing and weaker combat.",
+"pred": 8.0,
+"lo": 6.8,
+"hi": 9.3,
+"comps": [
+{
+"t": "Hollow Knight",
+"s": 10,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Ori and the Blind Forest",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Gris",
+"s": 5,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Monster Train 2",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch · deckbuilder roguelike",
+"badges": [
+"wishlist"
+],
+"adj": 0,
+"why": "A sequel to your Monster Train 8, with more clans and spells. It's on your wishlist.",
+"risk": "If the first one felt 'done', the sequel is more of the same.",
+"pred": 7.9,
+"lo": 7.1,
+"hi": 8.8,
+"comps": [
+{
+"t": "Monster Train",
+"s": 8,
+"w": 2.5,
+"cat": "games"
+},
+{
+"t": "Slay the Spire",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Balatro",
+"s": 8,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": [
+"Monster Train"
+]
+},
+{
+"t": "Patrick's Parabox",
+"y": 2022,
+"plat": "switch",
+"tag": "Switch · also PC, PS5 · recursive puzzle",
+"adj": 0.3,
+"why": "Boxes inside boxes inside themselves. Its 'aha' density is as high as Baba Is You's.",
+"risk": "Late levels are brutal.",
+"pred": 7.9,
+"lo": 7.0,
+"hi": 8.8,
+"comps": [
+{
+"t": "Baba Is You",
+"s": 8,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "The Talos Principle",
+"s": 8,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Nine Sols",
+"y": 2024,
+"plat": "switch",
+"tag": "Switch · parry metroidvania",
+"badges": [
+"wishlist"
+],
+"adj": 0,
+"why": "Hollow Knight's structure with Sekiro-style parrying, and a strong story. Already on your wishlist.",
+"risk": "Your Dark Souls 4 drags this down. Bosses are punishing.",
+"pred": 7.9,
+"lo": 6.3,
+"hi": 9.4,
+"comps": [
+{
+"t": "Hollow Knight",
+"s": 10,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Hollow Knight: Silksong",
+"s": 10,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Death's Door",
+"s": 7,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Dark Souls Remastered",
+"s": 4,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Rift of the NecroDancer",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch · rhythm",
+"adj": 0,
+"why": "Both NecroDancer games got 8s from you. This one is a pure rhythm game with more polish.",
+"risk": "It's rhythm-first; there's no dungeon-crawling layer.",
+"pred": 7.8,
+"lo": 7.1,
+"hi": 8.5,
+"comps": [
+{
+"t": "Crypt of the NecroDancer",
+"s": 8,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Cadence of Hyrule",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Neon White",
+"s": 9,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Prince of Persia: The Lost Crown",
+"y": 2024,
+"plat": "switch",
+"tag": "Switch · metroidvania",
+"adj": 0,
+"why": "Excellent map tools and combat. It's the genre's hidden gem of the last few years.",
+"risk": "The story is pretty forgettable.",
+"pred": 7.8,
+"lo": 6.6,
+"hi": 9.0,
+"comps": [
+{
+"t": "Hollow Knight",
+"s": 10,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Ori and the Will of the Wisps",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Dead Cells",
+"s": 6,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Ghost Trick: Phantom Detective",
+"y": 2010,
+"plat": "switch",
+"tag": "Switch · puzzle mystery",
+"adj": 0,
+"why": "A twisty, tightly plotted mystery from the Ace Attorney creator, built on time-rewind puzzles.",
+"risk": "There's a lot of dialogue, which works against your reading-heavy penalty.",
+"pred": 7.8,
+"lo": 6.5,
+"hi": 9.2,
+"comps": [
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Disco Elysium",
+"s": 5,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Donkey Kong Bananza",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch 2 · 3D platformer",
+"adj": 0,
+"why": "The Odyssey team's follow-up, built around destroying the terrain. It's the Switch 2's best 3D platformer.",
+"risk": "Your Wonder 5 shows that new Nintendo isn't an automatic win for you.",
+"pred": 7.6,
+"lo": 6.6,
+"hi": 8.5,
+"comps": [
+{
+"t": "Super Mario Odyssey",
+"s": 8,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Super Mario 64",
+"s": 9,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Super Mario Galaxy",
+"s": 8,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Super Mario Bros. Wonder",
+"s": 5,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "The Legend of Zelda: Echoes of Wisdom",
+"y": 2024,
+"plat": "switch",
+"tag": "Switch · puzzle adventure",
+"adj": 0,
+"why": "A top-down Zelda where you solve puzzles with copied objects, which plays to your puzzle weighting.",
+"risk": "Your Link's Awakening remake 7 is its closest comp.",
+"pred": 7.5,
+"lo": 6.6,
+"hi": 8.3,
+"comps": [
+{
+"t": "Zelda: Link's Awakening",
+"s": 7,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Zelda: Wind Waker",
+"s": 9,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "TotK",
+"s": 8,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Split Fiction",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch 2 · co-op adventure",
+"adj": 0,
+"why": "A two-player-only co-op game that constantly changes its mechanics. One of 2025's best-reviewed games.",
+"risk": "It needs a partner. The story is the weak part.",
+"pred": 7.5,
+"lo": 6.6,
+"hi": 8.3,
+"comps": [
+{
+"t": "Portal 2",
+"s": 7,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Overcooked 2",
+"s": 7,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "A Hat in Time",
+"s": 9,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Cuphead",
+"s": 8,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Pokémon Pokopia",
+"y": 2026,
+"plat": "switch",
+"tag": "Switch 2 · life sim",
+"adj": 0,
+"why": "Reviewers widely call it Animal Crossing with more to do, and you rated New Horizons a 9.",
+"risk": "Stardew 5 shows that farming chores can bore you.",
+"pred": 7.5,
+"lo": 6.3,
+"hi": 8.7,
+"comps": [
+{
+"t": "Animal Crossing: New Horizons",
+"s": 9,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Animal Crossing",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Stardew Valley",
+"s": 5,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Mina the Hollower",
+"y": 2026,
+"plat": "switch",
+"tag": "Switch · Zelda-like action",
+"badges": [
+"wishlist"
+],
+"adj": 0,
+"why": "Yacht Club's Game Boy-style Zelda-like, one of 2026's top-rated games. It's on your wishlist.",
+"risk": "The Souls-ish stamina combat is the same thing that sank Dark Souls for you.",
+"pred": 7.4,
+"lo": 6.1,
+"hi": 8.6,
+"comps": [
+{
+"t": "Zelda: Link's Awakening",
+"s": 7,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Death's Door",
+"s": 7,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Tunic",
+"s": 9,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Hollow Knight",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Dark Souls Remastered",
+"s": 4,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Strange Antiquities",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch · deduction",
+"badges": [
+"wishlist"
+],
+"adj": 0,
+"why": "A sequel to Strange Horticulture with better identification puzzles. It's on your wishlist.",
+"risk": "Your 7 for the first game sets a lower ceiling.",
+"pred": 7.4,
+"lo": 6.1,
+"hi": 8.7,
+"comps": [
+{
+"t": "Strange Horticulture",
+"s": 7,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+}
+],
+"ios": [
+{
+"t": "The Roottrees Are Dead",
+"y": 2025,
+"plat": "ios",
+"tag": "iOS (since Nov 2026) · also PC · deduction",
+"adj": 0,
+"why": "An Obra Dinn-style deduction game where you rebuild a family tree. It's on iOS now (since November 2026).",
+"risk": "Era-appropriate web searching can feel fiddly.",
+"pred": 8.6,
+"lo": 7.8,
+"hi": 9.3,
+"comps": [
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Her Story",
+"y": 2015,
+"plat": "ios",
+"tag": "iOS · FMV deduction",
+"adj": -0.6,
+"why": "Solve a case by searching a database of police interview clips. Pure deduction in about three hours.",
+"risk": "You watch rather than play, and there are no mechanics beyond search.",
+"pred": 7.9,
+"lo": 7.1,
+"hi": 8.7,
+"comps": [
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Knotwords",
+"y": 2022,
+"plat": "ios",
+"tag": "iOS · word logic puzzle",
+"adj": 0,
+"why": "Zach Gage's crossword-sudoku hybrid. You gave Boggle a 9, and this is daily deduction with words.",
+"risk": "It's a daily-habit game, not a big one.",
+"pred": 7.7,
+"lo": 6.4,
+"hi": 8.9,
+"comps": [
+{
+"t": "Boggle",
+"s": 9,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Bananagrams",
+"s": 7,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Card Crawl Adventure",
+"y": 2023,
+"plat": "ios",
+"tag": "iOS · solitaire roguelite",
+"adj": 0,
+"why": "A one-thumb dungeon solitaire with real decisions in five-minute runs, ideal for your session-fit weighting.",
+"risk": "It's small in scope.",
+"pred": 7.6,
+"lo": 6.4,
+"hi": 8.8,
+"comps": [
+{
+"t": "Slay the Spire",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Balatro",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Dicey Dungeons",
+"s": 6,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Mini Motorways",
+"y": 2019,
+"plat": "ios",
+"tag": "iOS · traffic puzzle",
+"adj": 1.0,
+"why": "Elegant 10-minute logistics puzzles with real pressure, unlike Dorfromantik's chill.",
+"risk": "It's samey after 20 runs.",
+"pred": 7.3,
+"lo": 5.7,
+"hi": 9.0,
+"comps": [
+{
+"t": "Dorfromantik",
+"s": 5,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Into the Breach",
+"s": 8,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Peglin",
+"y": null,
+"plat": "ios",
+"tag": "iOS · pachinko roguelike",
+"adj": -0.3,
+"why": "A Slay the Spire map with pachinko balls instead of cards. You liked Ball x Pit and Balatro.",
+"risk": "Luck plays a big part in each shot.",
+"pred": 7.2,
+"lo": 6.2,
+"hi": 8.2,
+"comps": [
+{
+"t": "Balatro",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Ball x Pit",
+"s": 7,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Slay the Spire",
+"s": 10,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "The Witness",
+"y": 2016,
+"plat": "ios",
+"tag": "iOS · also PC, PlayStation, Xbox · puzzle island",
+"adj": 0,
+"why": "The purest 'learn the language' puzzle game, the sibling of Tunic and Outer Wilds.",
+"risk": "Your Cocoon 4 suggests that austere puzzle worlds can leave you cold.",
+"pred": 7.1,
+"lo": 5.7,
+"hi": 8.5,
+"comps": [
+{
+"t": "The Talos Principle",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Outer Wilds",
+"s": 10,
+"w": 0.5,
+"cat": "games"
+},
+{
+"t": "Cocoon",
+"s": 4,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "The Battle of Polytopia",
+"y": 2016,
+"plat": "ios",
+"tag": "iOS · micro 4X",
+"adj": -2.0,
+"why": "Civ distilled into 20-minute games. Through the Ages got a 10 from you, and this scratches that itch on a phone.",
+"risk": "It's shallow next to a real 4X, so the adjustment is large.",
+"pred": 6.8,
+"lo": 5.7,
+"hi": 8.0,
+"comps": [
+{
+"t": "Through the Ages",
+"s": 10,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Florence",
+"y": 2018,
+"plat": "ios",
+"tag": "iOS · interactive love story",
+"adj": 0,
+"why": "A 40-minute relationship story told through little puzzles. Emotional impact per minute is very high.",
+"risk": "Your Gris and Unpacking 5s are a warning.",
+"pred": 6.8,
+"lo": 5.4,
+"hi": 8.2,
+"comps": [
+{
+"t": "Spiritfarer",
+"s": 9,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Gris",
+"s": 5,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Unpacking",
+"s": 5,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Monument Valley 2",
+"y": 2017,
+"plat": "ios",
+"tag": "iOS · perspective puzzle",
+"adj": 0.5,
+"why": "Gorgeous impossible-geometry puzzles with an emotional mother-and-daughter thread.",
+"risk": "It's easy. Superliminal 4 and Cocoon 4 show that art-puzzlers can miss for you.",
+"pred": 6.7,
+"lo": 5.4,
+"hi": 8.0,
+"comps": [
+{
+"t": "Gorogoa",
+"s": 7,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"w": 0.5,
+"cat": "games"
+},
+{
+"t": "Superliminal",
+"s": 4,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Cocoon",
+"s": 4,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+}
+],
+"other": [
+{
+"t": "Slay the Spire 2",
+"y": 2026,
+"plat": "other",
+"tag": "PC only · Early Access · deckbuilder",
+"adj": 0,
+"why": "A sequel to your 10, with five characters already in Early Access (since March 2026) and co-op.",
+"risk": "It's Early Access until 2027 or later, and some call it a remake more than a sequel.",
+"pred": 8.4,
+"lo": 7.5,
+"hi": 9.3,
+"comps": [
+{
+"t": "Slay the Spire",
+"s": 10,
+"w": 3,
+"cat": "games"
+},
+{
+"t": "Monster Train",
+"s": 8,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Balatro",
+"s": 8,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": [
+"Slay the Spire"
+]
+},
+{
+"t": "Void Stranger",
+"y": 2023,
+"plat": "other",
+"tag": "PC only · secrets puzzle",
+"adj": 0,
+"why": "A grid puzzler hiding Undertale-level meta secrets.",
+"risk": "It's obtuse on purpose, so many players use a guide.",
+"pred": 8.1,
+"lo": 7.2,
+"hi": 9.0,
+"comps": [
+{
+"t": "Baba Is You",
+"s": 8,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Animal Well",
+"s": 8,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Tunic",
+"s": 9,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Undertale",
+"s": 10,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Astro Bot",
+"y": 2024,
+"plat": "other",
+"tag": "PS5 only · 3D platformer",
+"adj": 0,
+"why": "The Game Awards 2024 Game of the Year. It's the closest non-Nintendo thing to Odyssey.",
+"risk": "Needs a PS5. It's lighter on challenge.",
+"pred": 8.0,
+"lo": 7.3,
+"hi": 8.7,
+"comps": [
+{
+"t": "Super Mario Odyssey",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "A Hat in Time",
+"s": 9,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Super Mario 64",
+"s": 9,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Hermit and Pig",
+"y": 2026,
+"plat": "other",
+"tag": "PC · Switch version announced · timing-based RPG",
+"adj": 0,
+"why": "An Earthbound and Paper Mario-style action RPG from 2026, praised for its writing and heart.",
+"risk": "It's turn-based. Bug Fables 6 is the cautionary comp.",
+"pred": 7.8,
+"lo": 6.6,
+"hi": 8.9,
+"comps": [
+{
+"t": "Super Paper Mario",
+"s": 9,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Paper Mario: TTYD",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Undertale",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Bug Fables",
+"s": 6,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Tactical Breach Wizards",
+"y": 2024,
+"plat": "other",
+"tag": "PC only · tactics",
+"adj": 0,
+"why": "Into the Breach-style perfect-information tactics with genuinely funny writing.",
+"risk": "It's a turn-based campaign, not a roguelike.",
+"pred": 7.7,
+"lo": 7.1,
+"hi": 8.4,
+"comps": [
+{
+"t": "Into the Breach",
+"s": 8,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Inscryption",
+"s": 9,
+"w": 0.5,
+"cat": "games"
+},
+{
+"t": "West of Loathing",
+"s": 8,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Clair Obscur: Expedition 33",
+"y": 2025,
+"plat": "other",
+"tag": "PC, PS5, Xbox · no Switch 2 version yet · turn-based RPG",
+"badges": [
+"stretch"
+],
+"adj": 0.8,
+"why": "You only allow turn-based RPGs if they're best-of-the-best, and this won Game of the Year at The Game Awards 2025. Its parry and dodge combat plays like action.",
+"risk": "It's a 40-hour RPG, and your Persona 6 and Divinity 3 are real warnings.",
+"pred": 7.6,
+"lo": 5.8,
+"hi": 9.3,
+"comps": [
+{
+"t": "Undertale",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Paper Mario: TTYD",
+"s": 8,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Persona 5 Royal",
+"s": 6,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Divinity: Original Sin II",
+"s": 3,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+}
+],
+"movies": [
+{
+"t": "Incendies",
+"y": 2010,
+"tag": "Canada · drama mystery",
+"adj": 0.2,
+"why": "Villeneuve's devastating mystery, built like a puzzle box with a reveal that floors people.",
+"risk": "Heavy subject matter (civil war).",
+"pred": 8.6,
+"lo": 7.6,
+"hi": 9.7,
+"comps": [
+{
+"t": "The Father",
+"s": 10,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "The Prestige",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Schindler's List",
+"s": 9,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "A Separation",
+"s": 7,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Oldboy",
+"y": 2003,
+"tag": "Korea · thriller",
+"adj": -0.4,
+"why": "The other Park Chan-wook masterpiece. Its twist structure is in the same league as Memento and The Handmaiden.",
+"risk": "Brutal violence, and one infamous scene.",
+"pred": 8.5,
+"lo": 7.8,
+"hi": 9.2,
+"comps": [
+{
+"t": "The Handmaiden",
+"s": 10,
+"w": 2,
+"cat": "movies"
+},
+{
+"t": "Memories of Murder",
+"s": 10,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Parasite",
+"s": 9,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Good Will Hunting",
+"y": 1997,
+"tag": "US · drama",
+"adj": 0,
+"why": "Top-tier emotional impact and acting, and it isn't on your list.",
+"risk": "Some '90s sentimentality.",
+"pred": 8.5,
+"lo": 7.8,
+"hi": 9.3,
+"comps": [
+{
+"t": "The Shawshank Redemption",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "The Perks of Being a Wallflower",
+"s": 9,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Lady Bird",
+"s": 9,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Dead Poets Society",
+"y": 1989,
+"tag": "US · coming-of-age",
+"adj": 0,
+"why": "A classic coming-of-age tearjerker, squarely the kind you rate 9 and up.",
+"risk": "Earnest to the point of cliché for some.",
+"pred": 8.5,
+"lo": 7.8,
+"hi": 9.3,
+"comps": [
+{
+"t": "The Perks of Being a Wallflower",
+"s": 9,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "The Shawshank Redemption",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Me and Earl and the Dying Girl",
+"s": 9,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Knives Out",
+"y": 2019,
+"tag": "US · whodunit",
+"adj": 0.4,
+"why": "A fair-play whodunit for a deduction-game lover. Its sequels Glass Onion and Wake Up Dead Man follow.",
+"risk": "It's lighter fare.",
+"pred": 8.5,
+"lo": 7.5,
+"hi": 9.4,
+"comps": [
+{
+"t": "The Prestige",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "The Grand Budapest Hotel",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "The Menu",
+"s": 8,
+"w": 1.5,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Confessions",
+"y": 2010,
+"tag": "Japan · revenge thriller",
+"adj": 0,
+"why": "A teacher's calm revenge plan unfolds through shifting narrators, a structure you consistently reward.",
+"risk": "Stylized, cold tone.",
+"pred": 8.4,
+"lo": 7.4,
+"hi": 9.3,
+"comps": [
+{
+"t": "The Handmaiden",
+"s": 10,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Mother",
+"s": 8,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Shutter Island",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "One Cut of the Dead",
+"y": 2017,
+"tag": "Japan · comedy",
+"adj": 0.4,
+"why": "Maximum originality: a no-budget zombie film whose second half turns into the funniest movie about making movies.",
+"risk": "You have to sit through the first 37 minutes, which are deliberately rough.",
+"pred": 8.3,
+"lo": 7.5,
+"hi": 9.1,
+"comps": [
+{
+"t": "The Disaster Artist",
+"s": 8,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "The Real Bros of Simi Valley: The Movie",
+"s": 9,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Superbad",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Prisoners",
+"y": 2013,
+"tag": "US · thriller",
+"adj": 0,
+"why": "The closest Hollywood film to Memories of Murder: a missing-child case with a deduction-rewarding plot.",
+"risk": "Long and grim.",
+"pred": 8.2,
+"lo": 7.1,
+"hi": 9.3,
+"comps": [
+{
+"t": "Memories of Murder",
+"s": 10,
+"w": 2,
+"cat": "movies"
+},
+{
+"t": "Shutter Island",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Gone Girl",
+"s": 7,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Seven",
+"y": 1995,
+"tag": "US · thriller",
+"adj": 0,
+"why": "Fincher's serial-killer procedural with a famous ending. Fight Club 10 is the same director.",
+"risk": "Your Silence of the Lambs 6 is the warning sign.",
+"pred": 8.2,
+"lo": 7.0,
+"hi": 9.5,
+"comps": [
+{
+"t": "Memories of Murder",
+"s": 10,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Fight Club",
+"s": 10,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "The Silence of the Lambs",
+"s": 6,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Shutter Island",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": [
+"The Edge of Seventeen"
+]
+},
+{
+"t": "The Farewell",
+"y": 2019,
+"tag": "US/China · family drama",
+"adj": 0,
+"why": "The diaspora family drama sitting between Past Lives 9 and Dìdi 9.",
+"risk": "It's quiet, so it relies on its emotional payoff.",
+"pred": 8.1,
+"lo": 7.3,
+"hi": 9.0,
+"comps": [
+{
+"t": "Past Lives",
+"s": 9,
+"w": 2,
+"cat": "movies"
+},
+{
+"t": "Dìdi",
+"s": 9,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "American Girl",
+"s": 9,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Minari",
+"s": 7,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": [
+"Farewell My Concubine"
+]
+},
+{
+"t": "A Silent Voice",
+"y": 2016,
+"tag": "Japan · anime",
+"adj": 0,
+"why": "A redemption story about bullying and deafness, the most emotional modern anime outside Ghibli.",
+"risk": "Long (2h10m).",
+"pred": 8.1,
+"lo": 7.0,
+"hi": 9.1,
+"comps": [
+{
+"t": "Your Name",
+"s": 8,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "The Perks of Being a Wallflower",
+"s": 9,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Weathering with You",
+"s": 6,
+"w": 0.5,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Coherence",
+"y": 2013,
+"tag": "US · puzzle sci-fi",
+"adj": -0.6,
+"why": "A dinner party plus a comet equals a puzzle you can solve as you watch. Made for an Outer Wilds brain.",
+"risk": "It's microbudget and improvised.",
+"pred": 8.0,
+"lo": 7.0,
+"hi": 9.0,
+"comps": [
+{
+"t": "Memento",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "The Prestige",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Shutter Island",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "The Truman Show",
+"y": 1998,
+"tag": "US · drama",
+"adj": 0.3,
+"why": "Original premise, real emotion and a perfect ending.",
+"risk": "Eternal Sunshine 6 shows high-concept doesn't always land for you.",
+"pred": 8.0,
+"lo": 6.7,
+"hi": 9.3,
+"comps": [
+{
+"t": "Forrest Gump",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "The Shawshank Redemption",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Eternal Sunshine",
+"s": 6,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "The Last Dance",
+"y": 2024,
+"tag": "Hong Kong · drama",
+"adj": 0,
+"why": "A Hong Kong funeral-business drama. It set Hong Kong's box-office record for a Chinese-language film in 2024. It's the Grandma Dies kind of crying.",
+"risk": "Cantonese funeral ritual detail can feel slow.",
+"pred": 7.9,
+"lo": 7.2,
+"hi": 8.6,
+"comps": [
+{
+"t": "How to Make Millions Before Grandma Dies",
+"s": 8,
+"w": 2,
+"cat": "movies"
+},
+{
+"t": "Soulmate",
+"s": 9,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Rental Family",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Sentimental Value",
+"y": 2025,
+"tag": "Norway · drama",
+"adj": 0,
+"why": "Joachim Trier and Renate Reinsve again, after Worst Person in the World (8 for you).",
+"risk": "It's a talky family drama.",
+"pred": 7.9,
+"lo": 7.1,
+"hi": 8.7,
+"comps": [
+{
+"t": "The Worst Person in the World",
+"s": 8,
+"w": 2,
+"cat": "movies"
+},
+{
+"t": "Marriage Story",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "The Father",
+"s": 10,
+"w": 0.5,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "The Holdovers",
+"y": 2023,
+"tag": "US · dramedy",
+"adj": 0,
+"why": "Warm, funny and sad. It's a modern Dead Poets in a snowbound boarding school.",
+"risk": "Low-key.",
+"pred": 7.9,
+"lo": 7.0,
+"hi": 8.9,
+"comps": [
+{
+"t": "The Perks of Being a Wallflower",
+"s": 9,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Lady Bird",
+"s": 9,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Licorice Pizza",
+"s": 7,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Look Back",
+"y": 2024,
+"tag": "Japan · anime · 58 min",
+"adj": 0,
+"why": "An hour-long anime about two girls who draw manga. It's one of the most moving films of the decade, per minute.",
+"risk": "It's short, so watch it for impact, not scope.",
+"pred": 7.9,
+"lo": 6.9,
+"hi": 8.9,
+"comps": [
+{
+"t": "Your Name",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Whiplash",
+"s": 7,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Spirited Away",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Your Name Engraved Herein",
+"y": 2020,
+"tag": "Taiwan · coming-of-age",
+"adj": 0,
+"why": "A Taiwanese first-love story set in 1987 at the end of martial law, in the vein of your Soulmate and Us and Them picks.",
+"risk": "It's a slow burn early on.",
+"pred": 7.8,
+"lo": 7.0,
+"hi": 8.6,
+"comps": [
+{
+"t": "Soulmate",
+"s": 9,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Us and Them",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Love Simon",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Call Me by Your Name",
+"s": 7,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": [
+"Your Name"
+]
+},
+{
+"t": "A Sun",
+"y": 2019,
+"tag": "Taiwan · family drama",
+"adj": 0,
+"why": "Chung Mong-hong's Golden Horse-winning family tragedy, It won Best Feature Film at the 2019 Golden Horse Awards.",
+"risk": "Long (2h36m).",
+"pred": 7.8,
+"lo": 6.7,
+"hi": 8.8,
+"comps": [
+{
+"t": "American Girl",
+"s": 9,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Dìdi",
+"s": 9,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Better Days",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Shoplifters",
+"s": 6,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Anatomy of a Fall",
+"y": 2023,
+"tag": "France · courtroom",
+"adj": 0,
+"why": "A trial where you can never be sure, as gripping as A Separation.",
+"risk": "It's ambiguous by design.",
+"pred": 7.8,
+"lo": 6.7,
+"hi": 8.9,
+"comps": [
+{
+"t": "The Father",
+"s": 10,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "A Separation",
+"s": 7,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Marriage Story",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Departures",
+"y": 2008,
+"tag": "Japan · drama",
+"adj": 0,
+"why": "A cellist becomes an undertaker. Gentle, funny and devastating, and it won the Oscar for foreign film.",
+"risk": "It's sentimental.",
+"pred": 7.7,
+"lo": 7.2,
+"hi": 8.2,
+"comps": [
+{
+"t": "Monster",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Rental Family",
+"s": 8,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "Life Is Beautiful",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Taare Zameen Par",
+"y": 2007,
+"tag": "India · drama",
+"adj": 0,
+"why": "Aamir Khan's dyslexia drama, the emotional cousin of 3 Idiots.",
+"risk": "Bollywood songs and earnestness.",
+"pred": 7.7,
+"lo": 7.2,
+"hi": 8.2,
+"comps": [
+{
+"t": "3 Idiots",
+"s": 8,
+"w": 2,
+"cat": "movies"
+},
+{
+"t": "Lion",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Life Is Beautiful",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Searching",
+"y": 2018,
+"tag": "US · thriller",
+"adj": 0,
+"why": "John Cho hunts for his missing daughter entirely through screens. It plays fair with its clues.",
+"risk": "The gimmick format.",
+"pred": 7.7,
+"lo": 6.7,
+"hi": 8.7,
+"comps": [
+{
+"t": "Gone Girl",
+"s": 7,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Get Out",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"w": 0.5,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Comrades: Almost a Love Story",
+"y": 1996,
+"tag": "Hong Kong · romance",
+"adj": 0,
+"why": "The classic Hong Kong romance that Soulmate and Us and Them echo.",
+"risk": "It has a '90s melodrama edge.",
+"pred": 7.7,
+"lo": 6.7,
+"hi": 8.8,
+"comps": [
+{
+"t": "Soulmate",
+"s": 9,
+"w": 2,
+"cat": "movies"
+},
+{
+"t": "Us and Them",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "In the Mood for Love",
+"s": 6,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Inside Out",
+"y": 2015,
+"tag": "US · Pixar",
+"adj": 0.2,
+"why": "The Pixar film with the most original premise, and it isn't in your ratings.",
+"risk": "Your Pixar ratings cap around 8.",
+"pred": 7.6,
+"lo": 6.8,
+"hi": 8.3,
+"comps": [
+{
+"t": "Coco",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Up",
+"s": 7,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Soul",
+"s": 7,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Finding Nemo",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Wolf Children",
+"y": 2012,
+"tag": "Japan · anime",
+"adj": 0,
+"why": "Hosoda's single-mother fable, and one of anime's biggest tearjerkers.",
+"risk": "Gentle pacing.",
+"pred": 7.5,
+"lo": 6.5,
+"hi": 8.6,
+"comps": [
+{
+"t": "My Neighbor Totoro",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Your Name",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"w": 0.5,
+"cat": "movies"
+},
+{
+"t": "Weathering with You",
+"s": 6,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Dying to Survive",
+"y": 2018,
+"tag": "China · dramedy",
+"adj": 0,
+"why": "A true story about smuggling cancer drugs. It's funny, then wrecks you.",
+"risk": "Dallas Buyers Club 6 is a close cousin.",
+"pred": 7.4,
+"lo": 6.5,
+"hi": 8.3,
+"comps": [
+{
+"t": "Us and Them",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Better Days",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "How to Make Millions Before Grandma Dies",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Dallas Buyers Club",
+"s": 6,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+}
+],
+"tv": [
+{
+"t": "How To with John Wilson",
+"y": 2020,
+"tag": "HBO · docu-comedy",
+"adj": 0.2,
+"why": "Nathan Fielder produced it. Your two 10s in this exact lane make it the single safest pick on this list.",
+"risk": "It's essays more than gags.",
+"pred": 9.3,
+"lo": 8.5,
+"hi": 10,
+"comps": [
+{
+"t": "Nathan for You",
+"s": 10,
+"w": 2,
+"cat": "tv"
+},
+{
+"t": "The Rehearsal",
+"s": 10,
+"w": 2,
+"cat": "tv"
+},
+{
+"t": "Jury Duty",
+"s": 8,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Signal",
+"y": 2016,
+"tag": "Korea · time-loop crime",
+"adj": -0.3,
+"why": "Detectives in two decades talk over a radio and solve real Korean cold cases, including the Hwaseong murders behind Memories of Murder.",
+"risk": "It has some K-drama melodrama.",
+"pred": 9.1,
+"lo": 8.6,
+"hi": 9.6,
+"comps": [
+{
+"t": "Dark",
+"s": 10,
+"w": 1.5,
+"cat": "tv"
+},
+{
+"t": "1899",
+"s": 10,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Memories of Murder",
+"s": 10,
+"w": 1.5,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "The Good Place",
+"y": 2016,
+"tag": "NBC · comedy",
+"adj": 0.3,
+"why": "Highly original, with a huge twist and a finale that makes people cry.",
+"risk": "Sitcom gloss.",
+"pred": 9.1,
+"lo": 8.1,
+"hi": 10.0,
+"comps": [
+{
+"t": "BoJack Horseman",
+"s": 10,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Parks and Rec",
+"s": 8,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "The Office",
+"s": 9,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Inside No. 9",
+"y": 2014,
+"tag": "UK · anthology",
+"adj": -0.2,
+"why": "Thirty-minute standalone twist stories, the closest thing to Black Mirror's hit rate.",
+"risk": "Some episodes are comedy-horror.",
+"pred": 9.0,
+"lo": 8.3,
+"hi": 9.8,
+"comps": [
+{
+"t": "Black Mirror",
+"s": 10,
+"w": 2,
+"cat": "tv"
+},
+{
+"t": "The End of the F***ing World",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Severance",
+"s": 10,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Reservation Dogs",
+"y": 2021,
+"tag": "FX · dramedy",
+"adj": -0.2,
+"why": "Atlanta's mix of absurdism and grief, applied to Native teens in Oklahoma.",
+"risk": "Its loose plot structure.",
+"pred": 9.0,
+"lo": 8.3,
+"hi": 9.8,
+"comps": [
+{
+"t": "Atlanta",
+"s": 10,
+"w": 2,
+"cat": "tv"
+},
+{
+"t": "Ramy",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Freaks and Geeks",
+"s": 10,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Erased",
+"y": 2016,
+"tag": "Anime · time-travel mystery",
+"adj": 0,
+"why": "A man is sent back to fifth grade to stop a kidnapping. Twelve tight episodes.",
+"risk": "The last two episodes are divisive.",
+"pred": 9.0,
+"lo": 8.0,
+"hi": 9.9,
+"comps": [
+{
+"t": "Dark",
+"s": 10,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Your Name",
+"s": 8,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "1899",
+"s": 10,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Someday or One Day",
+"y": 2019,
+"tag": "Taiwan · time-slip mystery",
+"adj": 0,
+"why": "One of Taiwan's biggest dramas: a time-slip romance that's also a genuine mystery box.",
+"risk": "Romance comes first.",
+"pred": 8.9,
+"lo": 8.2,
+"hi": 9.6,
+"comps": [
+{
+"t": "More Than Blue: The Series",
+"s": 9,
+"w": 1.5,
+"cat": "tv"
+},
+{
+"t": "At the Moment",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Dark",
+"s": 10,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": [
+"One Day"
+]
+},
+{
+"t": "Friday Night Lights",
+"y": 2006,
+"tag": "NBC · drama",
+"adj": 0,
+"why": "The show Ted Lasso fans graduate to, a masterclass in earned emotion.",
+"risk": "Season 2 wobbles.",
+"pred": 8.9,
+"lo": 7.8,
+"hi": 10.0,
+"comps": [
+{
+"t": "Ted Lasso",
+"s": 10,
+"w": 2,
+"cat": "tv"
+},
+{
+"t": "Freaks and Geeks",
+"s": 10,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "This Is Us",
+"s": 7,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Pantheon",
+"y": 2022,
+"tag": "Animated · sci-fi",
+"adj": -0.6,
+"why": "Uploaded intelligence in Black Mirror's register, but serialized and emotional.",
+"risk": "Plain animation.",
+"pred": 8.8,
+"lo": 7.9,
+"hi": 9.7,
+"comps": [
+{
+"t": "Black Mirror",
+"s": 10,
+"w": 1.5,
+"cat": "tv"
+},
+{
+"t": "Severance",
+"s": 10,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Russian Doll",
+"y": 2019,
+"tag": "Netflix · loop puzzle",
+"adj": 0,
+"why": "A time-loop puzzle that turns out to be about grief. Season 1 is great.",
+"risk": "Season 2 is weaker.",
+"pred": 8.8,
+"lo": 7.5,
+"hi": 10,
+"comps": [
+{
+"t": "Severance",
+"s": 10,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Dark",
+"s": 10,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "BoJack Horseman",
+"s": 10,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Fleabag",
+"s": 6,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Odd Taxi",
+"y": 2021,
+"tag": "Anime · mystery",
+"adj": -0.5,
+"why": "An animal-cast noir where every overheard conversation becomes a clue.",
+"risk": "Its cartoon look.",
+"pred": 8.7,
+"lo": 7.9,
+"hi": 9.5,
+"comps": [
+{
+"t": "BoJack Horseman",
+"s": 10,
+"w": 1.5,
+"cat": "tv"
+},
+{
+"t": "Severance",
+"s": 10,
+"w": 0.5,
+"cat": "tv"
+},
+{
+"t": "Beef",
+"s": 9,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Pluribus",
+"y": 2025,
+"tag": "Apple · sci-fi",
+"adj": -0.3,
+"why": "Vince Gilligan's acclaimed original sci-fi, the obvious companion to Severance.",
+"risk": "Reviewers flag its slow pace.",
+"pred": 8.7,
+"lo": 7.8,
+"hi": 9.7,
+"comps": [
+{
+"t": "Severance",
+"s": 10,
+"w": 1.5,
+"cat": "tv"
+},
+{
+"t": "Breaking Bad",
+"s": 8,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Black Mirror",
+"s": 10,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Pen15",
+"y": 2019,
+"tag": "Hulu · cringe comedy",
+"adj": 0,
+"why": "Two adults play themselves at 13. It's Freaks and Geeks for the AIM era.",
+"risk": "Extreme cringe.",
+"pred": 8.7,
+"lo": 7.6,
+"hi": 9.7,
+"comps": [
+{
+"t": "Freaks and Geeks",
+"s": 10,
+"w": 1.5,
+"cat": "tv"
+},
+{
+"t": "Broad City",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Eighth Grade",
+"s": 7,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Move to Heaven",
+"y": 2021,
+"tag": "Korea · drama · 10 eps",
+"adj": 0,
+"why": "A young man with Asperger's cleans up after people who died alone. Each case breaks your heart.",
+"risk": "It's sad by design.",
+"pred": 8.6,
+"lo": 7.9,
+"hi": 9.3,
+"comps": [
+{
+"t": "My Mister",
+"s": 8,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "When Life Gives You Tangerines",
+"s": 9,
+"w": 1.5,
+"cat": "tv"
+},
+{
+"t": "Crash Landing on You",
+"s": 9,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Adolescence",
+"y": 2025,
+"tag": "Netflix · limited",
+"adj": 0.3,
+"why": "Four one-shot episodes about a 13-year-old murder suspect. The craft and emotional impact are both off the charts.",
+"risk": "Very heavy.",
+"pred": 8.6,
+"lo": 7.9,
+"hi": 9.4,
+"comps": [
+{
+"t": "Chernobyl",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "It's a Sin",
+"s": 8,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Unorthodox",
+"s": 8,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Detectorists",
+"y": 2014,
+"tag": "BBC · comedy",
+"adj": -0.6,
+"why": "Gentle, perfectly written British comedy, with Lovesick's warmth.",
+"risk": "Very low stakes.",
+"pred": 8.6,
+"lo": 7.8,
+"hi": 9.4,
+"comps": [
+{
+"t": "Lovesick",
+"s": 10,
+"w": 1.5,
+"cat": "tv"
+},
+{
+"t": "Ted Lasso",
+"s": 10,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "The Office",
+"s": 9,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Parts Unknown",
+"y": 2013,
+"tag": "CNN · food & travel",
+"adj": 0.4,
+"why": "Bourdain's better, later show, and it doubles as your travel list.",
+"risk": "None really.",
+"pred": 8.5,
+"lo": 7.6,
+"hi": 9.4,
+"comps": [
+{
+"t": "Anthony Bourdain: No Reservations",
+"s": 8,
+"w": 2,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Normal People",
+"y": 2020,
+"tag": "Hulu · limited",
+"adj": 0,
+"why": "Sally Rooney's intimate first-love story, with the same ache as One Day.",
+"risk": "It's quiet and slow.",
+"pred": 8.5,
+"lo": 7.5,
+"hi": 9.4,
+"comps": [
+{
+"t": "One Day",
+"s": 9,
+"w": 2,
+"cat": "tv"
+},
+{
+"t": "Skam",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Fleabag",
+"s": 6,
+"w": 0.5,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "The Genius",
+"y": 2013,
+"tag": "Korea · strategy reality",
+"adj": 0.3,
+"why": "The original series from The Devil's Plan's creator, with sharper games and alliances.",
+"risk": "Subtitle availability varies by season.",
+"pred": 8.4,
+"lo": 7.9,
+"hi": 8.9,
+"comps": [
+{
+"t": "The Devil's Plan",
+"s": 8,
+"w": 2,
+"cat": "tv"
+},
+{
+"t": "Squid Game",
+"s": 8,
+"w": 0.5,
+"cat": "tv"
+},
+{
+"t": "The Amazing Race",
+"s": 8,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Sex Education",
+"y": 2019,
+"tag": "Netflix · teen dramedy",
+"adj": 0,
+"why": "Funny, frank and warm, in the vein of your Skins, Skam and On My Block run.",
+"risk": "The final season sags.",
+"pred": 8.4,
+"lo": 7.7,
+"hi": 9.2,
+"comps": [
+{
+"t": "Skins",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Atypical",
+"s": 8,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "On My Block",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Derry Girls",
+"s": 8,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Better Call Saul",
+"y": 2015,
+"tag": "AMC · drama",
+"adj": 0.3,
+"why": "Many people rate it above Breaking Bad (8 for you) for its writing and acting.",
+"risk": "A very slow first season.",
+"pred": 8.4,
+"lo": 7.5,
+"hi": 9.3,
+"comps": [
+{
+"t": "Breaking Bad",
+"s": 8,
+"w": 2,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "The Inbetweeners",
+"y": 2008,
+"tag": "E4 · comedy",
+"adj": 0,
+"why": "British Superbad: the definitive cringe-teen sitcom.",
+"risk": "Crude.",
+"pred": 8.3,
+"lo": 7.6,
+"hi": 9.0,
+"comps": [
+{
+"t": "Skins",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Derry Girls",
+"s": 8,
+"w": 1.5,
+"cat": "tv"
+},
+{
+"t": "Superbad",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"dupe": []
+},
+{
+"t": "Extraordinary Attorney Woo",
+"y": 2022,
+"tag": "Korea · legal",
+"adj": 0,
+"why": "Case-of-the-week legal puzzles plus a lovable autistic lead.",
+"risk": "Very sweet.",
+"pred": 8.3,
+"lo": 7.6,
+"hi": 9.0,
+"comps": [
+{
+"t": "Atypical",
+"s": 8,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Crash Landing on You",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "My Mister",
+"s": 8,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+}
+],
+"board": [
+{
+"t": "Sleeping Gods: Distant Skies",
+"y": null,
+"tag": "Weight 3.0 · storybook co-op",
+"adj": 0,
+"why": "A standalone sequel to Sleeping Gods (9), in the same exploration-book genre as Vantage (10).",
+"risk": "Reading-heavy (fine on a board for you).",
+"pred": 8.5,
+"lo": 7.8,
+"hi": 9.3,
+"comps": [
+{
+"t": "Sleeping Gods",
+"s": 9,
+"w": 2,
+"cat": "board"
+},
+{
+"t": "Vantage",
+"s": 10,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Agemonia",
+"s": 10,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": [
+"Sleeping Gods"
+]
+},
+{
+"t": "Oathsworn: Into the Deepwood",
+"y": 2022,
+"tag": "Weight 3.6 · campaign",
+"adj": 0,
+"why": "A boss-battle campaign with a storybook. It's one of the highest-rated campaign games on BoardGameGeek.",
+"risk": "Expensive and long.",
+"pred": 8.4,
+"lo": 7.6,
+"hi": 9.3,
+"comps": [
+{
+"t": "Gloomhaven",
+"s": 10,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Agemonia",
+"s": 10,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Sleeping Gods",
+"s": 9,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Nemesis",
+"s": 8,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Frosthaven",
+"y": 2022,
+"tag": "Weight 3.8 · campaign",
+"adj": -0.2,
+"why": "The sequel to your 10, with an outpost-building layer and better scenario design.",
+"risk": "Huge box, long setup.",
+"pred": 8.4,
+"lo": 7.5,
+"hi": 9.3,
+"comps": [
+{
+"t": "Gloomhaven",
+"s": 10,
+"w": 3,
+"cat": "board"
+},
+{
+"t": "Agemonia",
+"s": 10,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Too Many Bones",
+"s": 8,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Clank! Catacombs",
+"y": 2022,
+"tag": "Weight 2.3 · deckbuilder",
+"adj": 0,
+"why": "Clank (9) with a tile-laid dungeon. It's the best standalone Clank.",
+"risk": "Very similar to what you have.",
+"pred": 8.4,
+"lo": 7.3,
+"hi": 9.5,
+"comps": [
+{
+"t": "Clank!",
+"s": 9,
+"w": 2,
+"cat": "board"
+},
+{
+"t": "Clank! Legacy Acquisitions Inc",
+"s": 10,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Earthborne Rangers",
+"y": 2023,
+"tag": "Weight 3.0 · co-op campaign",
+"adj": 0,
+"why": "A peaceful, wilderness version of the Arkham LCG with a persistent world.",
+"risk": "A card game, so less spectacle.",
+"pred": 8.3,
+"lo": 7.4,
+"hi": 9.1,
+"comps": [
+{
+"t": "Vantage",
+"s": 10,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Sleeping Gods",
+"s": 9,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Arkham Horror LCG",
+"s": 8,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Radlands",
+"y": 2021,
+"tag": "Weight 2.3 · 2-player",
+"adj": 0,
+"why": "A tight, highly interactive duel. Zenith got a 10.",
+"risk": "Mean, take-that play.",
+"pred": 8.3,
+"lo": 7.5,
+"hi": 9.2,
+"comps": [
+{
+"t": "Zenith",
+"s": 10,
+"w": 2,
+"cat": "board"
+},
+{
+"t": "7 Wonders Duel",
+"s": 8,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Tash-Kalar",
+"s": 9,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Betrayal Legacy",
+"y": 2018,
+"tag": "Weight 2.6 · legacy",
+"adj": 0,
+"why": "Combines two things you love: Betrayal (9) and legacy campaigns.",
+"risk": "Haunts can still be swingy.",
+"pred": 8.2,
+"lo": 7.4,
+"hi": 9.0,
+"comps": [
+{
+"t": "Betrayal at House on the Hill",
+"s": 9,
+"w": 2,
+"cat": "board"
+},
+{
+"t": "Betrayal: Widow's Walk",
+"s": 8,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Pandemic Legacy S1",
+"s": 10,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "So Clover!",
+"y": 2021,
+"tag": "Weight 1.1 · co-op word",
+"adj": -0.3,
+"why": "A clue-giving co-op that clicks for Codenames (10) groups.",
+"risk": "It's light.",
+"pred": 8.2,
+"lo": 7.4,
+"hi": 9.0,
+"comps": [
+{
+"t": "Codenames",
+"s": 10,
+"w": 2,
+"cat": "board"
+},
+{
+"t": "Decrypto",
+"s": 9,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Monikers",
+"s": 9,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Pandemic Legacy: Season 2",
+"y": 2017,
+"tag": "Weight 3.3 · legacy",
+"adj": -0.3,
+"why": "Three of your four legacy campaigns got 10s (My City got a 5). Season 2 is the obvious next one.",
+"risk": "It's widely seen as a notch below S1.",
+"pred": 8.2,
+"lo": 7.2,
+"hi": 9.3,
+"comps": [
+{
+"t": "Pandemic Legacy S1",
+"s": 10,
+"w": 2,
+"cat": "board"
+},
+{
+"t": "Clank! Legacy Acquisitions Inc",
+"s": 10,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Pandemic",
+"s": 7,
+"w": 0.5,
+"cat": "board"
+}
+],
+"dupe": [
+"Pandemic"
+]
+},
+{
+"t": "Wavelength",
+"y": 2019,
+"tag": "Weight 1.1 · party",
+"adj": -0.3,
+"why": "A dial-and-clue party game that's all interaction and laughter.",
+"risk": "Party games are table-dependent.",
+"pred": 8.1,
+"lo": 7.4,
+"hi": 8.9,
+"comps": [
+{
+"t": "Codenames",
+"s": 10,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Monikers",
+"s": 9,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Decrypto",
+"s": 9,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "SETI: Search for Extraterrestrial Intelligence",
+"y": 2024,
+"tag": "Weight 3.8 · euro",
+"adj": 0,
+"why": "The heavy euro that won BoardGameGeek's 2024 Golden Geek for best thematic game. It's rich in theme for a euro.",
+"risk": "Playing time stretches with analysis paralysis.",
+"pred": 8.0,
+"lo": 7.3,
+"hi": 8.7,
+"comps": [
+{
+"t": "Ark Nova",
+"s": 9,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Terraforming Mars",
+"s": 9,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Darwin's Journey",
+"s": 9,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Gaia Project",
+"s": 8,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Rebirth",
+"y": 2024,
+"tag": "Weight 2.2 · Knizia tiles",
+"adj": 0,
+"why": "Kennerspiel des Jahres 2026 winner, a Knizia placement game. Your Tigris (9) taste fits.",
+"risk": "Abstract-ish.",
+"pred": 8.0,
+"lo": 7.3,
+"hi": 8.7,
+"comps": [
+{
+"t": "Tigris & Euphrates",
+"s": 9,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Akropolis",
+"s": 8,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Cascadia",
+"s": 9,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Imperial Struggle",
+"y": 2020,
+"tag": "Weight 3.6 · 2-player",
+"adj": 0,
+"why": "From Twilight Struggle's designers, with deeper economics. You liked Watergate (9) too.",
+"risk": "A long two-player game.",
+"pred": 8.0,
+"lo": 7.2,
+"hi": 8.8,
+"comps": [
+{
+"t": "Twilight Struggle",
+"s": 8,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Watergate",
+"s": 9,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Pax Pamir 2e",
+"s": 10,
+"w": 0.5,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "The King's Dilemma",
+"y": 2019,
+"tag": "Weight 2.6 · legacy negotiation",
+"adj": -0.4,
+"why": "A legacy campaign of votes and backroom deals. It scores maximum on interaction and immersion.",
+"risk": "Polarising: it lives or dies on the group.",
+"pred": 8.0,
+"lo": 7.2,
+"hi": 8.8,
+"comps": [
+{
+"t": "Pandemic Legacy S1",
+"s": 10,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Watergate",
+"s": 9,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Betrayal at House on the Hill",
+"s": 9,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Hansa Teutonica",
+"y": 2009,
+"tag": "Weight 3.0 · network euro",
+"adj": -0.2,
+"why": "A brutally interactive network-building game with Brass-like tension in 90 minutes.",
+"risk": "Bland look.",
+"pred": 8.0,
+"lo": 7.1,
+"hi": 8.9,
+"comps": [
+{
+"t": "Brass: Birmingham",
+"s": 10,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Concordia",
+"s": 8,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Tigris & Euphrates",
+"s": 9,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Mind MGMT",
+"y": 2021,
+"tag": "Weight 2.3 · hidden movement",
+"adj": 0,
+"why": "Hidden movement plus deduction: you rated Whitehall and Fury of Dracula 9s. It's also on BGA.",
+"risk": "One-vs-many balance.",
+"pred": 7.9,
+"lo": 7.0,
+"hi": 8.8,
+"comps": [
+{
+"t": "Whitehall Mystery",
+"s": 9,
+"w": 2,
+"cat": "board"
+},
+{
+"t": "Fury of Dracula",
+"s": 9,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Mr. Jack",
+"s": 7,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+}
+],
+"bga": [
+{
+"t": "Welcome to the Moon",
+"y": 2023,
+"tag": "BGA · flip-and-write campaign",
+"adj": 0,
+"why": "Eight different sheets based on Welcome To (9). Simultaneous turns make async painless.",
+"risk": "Some sheets are weaker.",
+"pred": 8.2,
+"lo": 7.3,
+"hi": 9.0,
+"comps": [
+{
+"t": "Welcome To",
+"s": 9,
+"w": 3,
+"cat": "board"
+},
+{
+"t": "That's Pretty Clever",
+"s": 9,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": [
+"Welcome To"
+]
+},
+{
+"t": "The Crew: Mission Deep Sea",
+"y": 2021,
+"tag": "BGA · co-op trick-taking",
+"adj": 0.1,
+"why": "The sequel to your 9, with a better mission system. Async play works well since each trick is one move.",
+"risk": "None.",
+"pred": 8.2,
+"lo": 7.2,
+"hi": 9.2,
+"comps": [
+{
+"t": "The Crew: Planet Nine",
+"s": 9,
+"w": 3,
+"cat": "board"
+},
+{
+"t": "Hanabi",
+"s": 8,
+"w": 0.5,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Mind MGMT",
+"y": 2021,
+"tag": "BGA · hidden movement",
+"adj": -0.2,
+"why": "Hidden-movement deduction, and BGA handles the secret-map bookkeeping for you.",
+"risk": "Better live than async.",
+"pred": 8.0,
+"lo": 7.1,
+"hi": 8.9,
+"comps": [
+{
+"t": "Whitehall Mystery",
+"s": 9,
+"w": 2,
+"cat": "board"
+},
+{
+"t": "Fury of Dracula",
+"s": 9,
+"w": 1.5,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Tichu",
+"y": 1991,
+"tag": "BGA · partnership climbing",
+"adj": 0.6,
+"why": "The deep partnership climbing game. Dalmuti (8) is its light cousin.",
+"risk": "Learning curve.",
+"pred": 7.9,
+"lo": 6.7,
+"hi": 9.0,
+"comps": [
+{
+"t": "The Great Dalmuti",
+"s": 8,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Haggis",
+"s": 7,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Hegemony: Lead Your Class to Victory",
+"y": 2023,
+"tag": "BGA · asymmetric heavy",
+"adj": -0.3,
+"badges": [
+"stretch"
+],
+"why": "Asymmetric political economy. Interaction and decision depth are maxed out.",
+"risk": "A huge rules load, and async games run long.",
+"pred": 7.7,
+"lo": 6.7,
+"hi": 8.6,
+"comps": [
+{
+"t": "John Company 2e",
+"s": 8,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Pax Renaissance 2e",
+"s": 10,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Twilight Imperium 4",
+"s": 8,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Faraway",
+"y": 2023,
+"tag": "BGA · reverse-scoring cards",
+"adj": 0.3,
+"why": "A clever 20-minute game where you score your cards in reverse order. Its interface is excellent.",
+"risk": "Light.",
+"pred": 7.6,
+"lo": 6.9,
+"hi": 8.4,
+"comps": [
+{
+"t": "Sea Salt & Paper",
+"s": 8,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Nova Luna",
+"s": 8,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Cartographers",
+"s": 7,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Just One",
+"y": 2018,
+"tag": "BGA · co-op word",
+"adj": -1.0,
+"why": "Quick co-op clue game. It's fine async but best live with friends.",
+"risk": "Very light.",
+"pred": 7.6,
+"lo": 6.3,
+"hi": 8.8,
+"comps": [
+{
+"t": "Codenames",
+"s": 10,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "Decrypto",
+"s": 9,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Age of Innovation",
+"y": 2023,
+"tag": "BGA · heavy euro",
+"adj": 0,
+"why": "The refined Terra Mystica successor; your Gaia (8) is the closer comp. BGA does the bookkeeping.",
+"risk": "Long async.",
+"pred": 7.3,
+"lo": 6.2,
+"hi": 8.4,
+"comps": [
+{
+"t": "Gaia Project",
+"s": 8,
+"w": 2,
+"cat": "board"
+},
+{
+"t": "Terra Mystica",
+"s": 7,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": [
+"Innovation"
+]
+},
+{
+"t": "Sherlock 13",
+"y": 2012,
+"tag": "BGA · quick deduction",
+"adj": -1.0,
+"why": "Ten-minute pure deduction, and very async-friendly.",
+"risk": "Shallow next to Cryptid.",
+"pred": 7.2,
+"lo": 6.2,
+"hi": 8.2,
+"comps": [
+{
+"t": "Cryptid",
+"s": 9,
+"w": 1.5,
+"cat": "board"
+},
+{
+"t": "The Search for Planet X",
+"s": 9,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "The Gang",
+"y": 2024,
+"tag": "BGA · co-op poker",
+"adj": 0,
+"why": "Co-op hold'em where you signal your hand strength. It's a hit on BGA.",
+"risk": "Your Poker 5 drags it.",
+"pred": 7.1,
+"lo": 5.8,
+"hi": 8.4,
+"comps": [
+{
+"t": "Hanabi",
+"s": 8,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "The Crew: Planet Nine",
+"s": 9,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Poker",
+"s": 5,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+},
+{
+"t": "Arboretum",
+"y": 2015,
+"tag": "BGA · 2–4p cards",
+"adj": 0,
+"why": "A tiny box with agonizing choices about what to keep and what to give away.",
+"risk": "Mean, puzzly scoring.",
+"pred": 6.9,
+"lo": 6.0,
+"hi": 7.7,
+"comps": [
+{
+"t": "Schotten Totten",
+"s": 8,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Hanamikoji",
+"s": 7,
+"w": 1,
+"cat": "board"
+},
+{
+"t": "Lost Cities",
+"s": 6,
+"w": 1,
+"cat": "board"
+}
+],
+"dupe": []
+}
+],
+"skip": {
+"games": [
+{
+"t": "Baldur's Gate 3",
+"comps": [
+{
+"t": "Divinity: Original Sin II",
+"s": 3,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Disco Elysium",
+"s": 5,
+"w": 1,
+"cat": "games"
+}
+],
+"adj": 0,
+"why": "Same studio as Divinity (3), and reading-heavy.",
+"pred": 4.8,
+"lo": 3.5,
+"hi": 6.1
+},
+{
+"t": "Elden Ring",
+"comps": [
+{
+"t": "Dark Souls Remastered",
+"s": 4,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "The Witcher 3",
+"s": 4,
+"w": 1,
+"cat": "games"
+}
+],
+"adj": 0,
+"why": "Soulslike plus open-world bloat, your two weakest patterns.",
+"pred": 5.0,
+"lo": 4.2,
+"hi": 5.9
+},
+{
+"t": "Mixtape",
+"comps": [
+{
+"t": "What Remains of Edith Finch",
+"s": 6,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Night in the Woods",
+"s": 6,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Gris",
+"s": 5,
+"w": 1,
+"cat": "games"
+}
+],
+"adj": 0,
+"why": "A 2026 critics' darling, but it's a walking-sim narrative game.",
+"pred": 6.1,
+"lo": 5.4,
+"hi": 6.8
+}
+],
+"movies": [
+{
+"t": "Perfect Days",
+"comps": [
+{
+"t": "Drive My Car",
+"s": 5,
+"w": 1.5,
+"cat": "movies"
+},
+{
+"t": "In the Mood for Love",
+"s": 6,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Nomadland",
+"s": 6,
+"w": 1,
+"cat": "movies"
+}
+],
+"adj": 0,
+"why": "A meditative slow-cinema film; your pattern punishes this.",
+"pred": 6.1,
+"lo": 5.4,
+"hi": 6.9
+},
+{
+"t": "All of a Sudden (2026)",
+"comps": [
+{
+"t": "Drive My Car",
+"s": 5,
+"w": 2,
+"cat": "movies"
+}
+],
+"adj": 0,
+"why": "A 2026 critics' favourite, but it's Hamaguchi, and Drive My Car got a 5.",
+"pred": 5.8,
+"lo": 4.9,
+"hi": 6.6
+},
+{
+"t": "Burning",
+"comps": [
+{
+"t": "Drive My Car",
+"s": 5,
+"w": 1,
+"cat": "movies"
+},
+{
+"t": "Mother",
+"s": 8,
+"w": 1,
+"cat": "movies"
+}
+],
+"adj": -0.5,
+"why": "An acclaimed, deliberately unresolved slow burn.",
+"pred": 6.2,
+"lo": 4.6,
+"hi": 7.8
+}
+],
+"tv": [
+{
+"t": "A Knight of the Seven Kingdoms",
+"comps": [],
+"fixed": 5.5,
+"why": "A Game of Thrones spinoff. Lighter, but you bounced off the parent show.",
+"pred": 5.5,
+"lo": 4.5,
+"hi": 6.5
+},
+{
+"t": "Reply 1997",
+"comps": [],
+"fixed": 5.0,
+"why": "Same creators and style as Reply 1988, which felt over the top to you.",
+"pred": 5.0,
+"lo": 4.0,
+"hi": 6.0
+},
+{
+"t": "The Crown",
+"comps": [],
+"fixed": 5.0,
+"why": "A slow historical prestige drama, the Shōgun problem.",
+"pred": 5.0,
+"lo": 4.0,
+"hi": 6.0
+}
+],
+"travel": [
+{
+"t": "Florence",
+"country": "Italy",
+"score": 5.74,
+"tier": "C",
+"why": "You deprioritized Italy outright, and your Italy average on Beli is 5.9."
+},
+{
+"t": "Copenhagen",
+"country": "Denmark",
+"score": 5.51,
+"tier": "D",
+"why": "Scandinavian food is predicted low, and Stockholm got a D."
+},
+{
+"t": "Santorini",
+"country": "Greece",
+"score": 5.19,
+"tier": "D",
+"why": "Pretty, but touristed, Western food and little culture."
+}
+]
+},
+"travel": [
+{
+"t": "Lahore",
+"country": "Pakistan",
+"lat": 31.55,
+"lon": 74.34,
+"sub": {
+"food": 10,
+"culture": 9,
+"untouched": 10,
+"pretty": 6,
+"activities": 6,
+"nature": 3,
+"arch": 9,
+"history": 6
+},
+"score": 8.02,
+"tier": "S",
+"months": "Nov–Mar",
+"comp": "Istanbul",
+"why": "The food city of South Asia: nihari, paye and Food Street, with Mughal monuments and essentially no American tourists."
+},
+{
+"t": "Isfahan",
+"country": "Iran",
+"lat": 32.65,
+"lon": 51.67,
+"sub": {
+"food": 8,
+"culture": 10,
+"untouched": 10,
+"pretty": 9,
+"activities": 5,
+"nature": 4,
+"arch": 10,
+"history": 6
+},
+"score": 7.97,
+"tier": "S",
+"months": "Mar–May, Oct–Nov",
+"comp": "Istanbul",
+"why": "Some of the world's most beautiful squares and mosques, and almost no American tourists."
+},
+{
+"t": "Tbilisi",
+"country": "Georgia",
+"lat": 41.72,
+"lon": 44.79,
+"sub": {
+"food": 9,
+"culture": 8,
+"untouched": 7,
+"pretty": 9,
+"activities": 7,
+"nature": 7,
+"arch": 7,
+"history": 7
+},
+"score": 7.93,
+"tier": "S",
+"months": "May–Jun, Sep–Oct",
+"comp": "Budapest",
+"why": "Khachapuri, khinkali and a gorgeous hilly old town, the Budapest (A) vibe with better food."
+},
+{
+"t": "Tainan",
+"country": "Taiwan",
+"lat": 22.99,
+"lon": 120.21,
+"sub": {
+"food": 10,
+"culture": 9,
+"untouched": 7,
+"pretty": 7,
+"activities": 6,
+"nature": 4,
+"arch": 8,
+"history": 6
+},
+"score": 7.78,
+"tier": "S",
+"months": "Nov–Mar",
+"comp": "Taipei",
+"why": "Taiwan's old capital and snack capital. Your Taiwan average on Beli is 8.7, and Taipei got an A."
+},
+{
+"t": "Beijing",
+"country": "China",
+"lat": 39.9,
+"lon": 116.4,
+"sub": {
+"food": 8,
+"culture": 10,
+"untouched": 5,
+"pretty": 7,
+"activities": 8,
+"nature": 6,
+"arch": 10,
+"history": 8
+},
+"score": 7.78,
+"tier": "S",
+"months": "Apr–May, Sep–Oct",
+"comp": "Chengdu",
+"why": "You haven't been. The Forbidden City and Great Wall are world-tier ancient sites, plus Peking duck and hutong food."
+},
+{
+"t": "Cusco & Sacred Valley",
+"country": "Peru",
+"lat": -13.53,
+"lon": -71.97,
+"sub": {
+"food": 7,
+"culture": 10,
+"untouched": 4,
+"pretty": 9,
+"activities": 9,
+"nature": 10,
+"arch": 9,
+"history": 5
+},
+"score": 7.74,
+"tier": "S",
+"months": "May–Sep",
+"comp": "Oaxaca",
+"why": "Inca stonework is Indigenous Americas ancient history, which counts. Plus Andes scenery and Oaxaca-like markets."
+},
+{
+"t": "Dali & Yunnan",
+"country": "China",
+"lat": 25.61,
+"lon": 100.27,
+"sub": {
+"food": 8,
+"culture": 9,
+"untouched": 7,
+"pretty": 9,
+"activities": 7,
+"nature": 9,
+"arch": 7,
+"history": 4
+},
+"score": 7.73,
+"tier": "S",
+"months": "Mar–May, Sep–Nov",
+"comp": "Guilin",
+"why": "Lakes, mountains and Bai culture, with Yunnan's mushroom-and-rice-noodle food. The Guilin (S) pattern."
+},
+{
+"t": "Penang (George Town)",
+"country": "Malaysia",
+"lat": 5.41,
+"lon": 100.33,
+"sub": {
+"food": 10,
+"culture": 8,
+"untouched": 6,
+"pretty": 8,
+"activities": 6,
+"nature": 5,
+"arch": 8,
+"history": 6
+},
+"score": 7.72,
+"tier": "S",
+"months": "Dec–Mar",
+"comp": "Singapore",
+"why": "Hokkien-Peranakan street food is the best hawker density outside Singapore (S), in a UNESCO shophouse town."
+},
+{
+"t": "Xi'an",
+"country": "China",
+"lat": 34.34,
+"lon": 108.94,
+"sub": {
+"food": 9,
+"culture": 10,
+"untouched": 6,
+"pretty": 7,
+"activities": 7,
+"nature": 4,
+"arch": 9,
+"history": 6
+},
+"score": 7.68,
+"tier": "A",
+"months": "Apr–May, Sep–Oct",
+"comp": "Chengdu",
+"why": "Muslim Quarter noodles and lamb, plus the Terracotta Army. That's non-European ancient history, which counts for you."
+},
+{
+"t": "Hue & Hoi An",
+"country": "Vietnam",
+"lat": 16.46,
+"lon": 107.59,
+"sub": {
+"food": 9,
+"culture": 8,
+"untouched": 5,
+"pretty": 9,
+"activities": 7,
+"nature": 6,
+"arch": 8,
+"history": 7
+},
+"score": 7.68,
+"tier": "A",
+"months": "Feb–Apr",
+"comp": "Hanoi",
+"why": "Central Vietnamese food (bun bo Hue, cao lau) plus the imperial citadel and lantern old town. Hanoi got an A."
+},
+{
+"t": "Addis Ababa & Lalibela",
+"country": "Ethiopia",
+"lat": 9.03,
+"lon": 38.74,
+"sub": {
+"food": 9,
+"culture": 9,
+"untouched": 10,
+"pretty": 5,
+"activities": 5,
+"nature": 6,
+"arch": 8,
+"history": 5
+},
+"score": 7.63,
+"tier": "A",
+"months": "Oct–Feb",
+"comp": "Fes",
+"why": "Ethiopian food (injera, kitfo) and coffee culture. The rock-hewn churches are Christian, but they're African ancient history."
+},
+{
+"t": "Kanazawa",
+"country": "Japan",
+"lat": 36.56,
+"lon": 136.66,
+"sub": {
+"food": 9,
+"culture": 8,
+"untouched": 7,
+"pretty": 9,
+"activities": 6,
+"nature": 6,
+"arch": 8,
+"history": 4
+},
+"score": 7.6,
+"tier": "A",
+"months": "Mar–May, Oct–Nov",
+"comp": "Kyoto",
+"why": "Kyoto (A) beauty without Kyoto crowds, and Omicho market's seafood."
+},
+{
+"t": "Kandy & Colombo",
+"country": "Sri Lanka",
+"lat": 7.29,
+"lon": 80.63,
+"sub": {
+"food": 9,
+"culture": 8,
+"untouched": 7,
+"pretty": 7,
+"activities": 7,
+"nature": 8,
+"arch": 6,
+"history": 5
+},
+"score": 7.57,
+"tier": "A",
+"months": "Dec–Apr",
+"comp": "Mandalay",
+"why": "Sri Lankan curries are predicted high for you. Add Sigiriya and tea country."
+},
+{
+"t": "Beirut",
+"country": "Lebanon",
+"lat": 33.89,
+"lon": 35.5,
+"sub": {
+"food": 10,
+"culture": 8,
+"untouched": 8,
+"pretty": 6,
+"activities": 6,
+"nature": 5,
+"arch": 5,
+"history": 7
+},
+"score": 7.57,
+"tier": "A",
+"months": "Apr–Jun, Sep–Nov",
+"comp": "Istanbul",
+"why": "Lebanese food is an exploratory slot you named, at its best here."
+},
+{
+"t": "Chaozhou & Shantou",
+"country": "China",
+"lat": 23.66,
+"lon": 116.62,
+"sub": {
+"food": 10,
+"culture": 8,
+"untouched": 9,
+"pretty": 6,
+"activities": 5,
+"nature": 4,
+"arch": 7,
+"history": 4
+},
+"score": 7.44,
+"tier": "A",
+"months": "Oct–Apr",
+"comp": "Chengdu",
+"why": "Teochew beef hotpot and marinated goose, and almost no Western tourists."
+},
+{
+"t": "Yogyakarta",
+"country": "Indonesia",
+"lat": -7.8,
+"lon": 110.36,
+"sub": {
+"food": 8,
+"culture": 9,
+"untouched": 7,
+"pretty": 6,
+"activities": 7,
+"nature": 7,
+"arch": 8,
+"history": 5
+},
+"score": 7.38,
+"tier": "A",
+"months": "May–Sep",
+"comp": "Bagan",
+"why": "Borobudur and Prambanan at dawn, Bagan-level temples. Javanese food is predicted high."
+},
+{
+"t": "Puebla",
+"country": "Mexico",
+"lat": 19.04,
+"lon": -98.21,
+"sub": {
+"food": 9,
+"culture": 8,
+"untouched": 7,
+"pretty": 8,
+"activities": 5,
+"nature": 5,
+"arch": 8,
+"history": 5
+},
+"score": 7.38,
+"tier": "A",
+"months": "Oct–Apr",
+"comp": "Oaxaca",
+"why": "Mole poblano and chiles en nogada, plus a tiled colonial core. Your Oaxaca A is the comp."
+},
+{
+"t": "Samarkand & Bukhara",
+"country": "Uzbekistan",
+"lat": 39.65,
+"lon": 66.96,
+"sub": {
+"food": 7,
+"culture": 9,
+"untouched": 9,
+"pretty": 9,
+"activities": 5,
+"nature": 4,
+"arch": 10,
+"history": 5
+},
+"score": 7.35,
+"tier": "A",
+"months": "Apr–May, Sep–Oct",
+"comp": "Fes",
+"why": "Silk Road tilework that out-does Fes (A). Plov is the food highlight."
+},
+{
+"t": "Granada & Seville",
+"country": "Spain",
+"lat": 37.18,
+"lon": -3.6,
+"sub": {
+"food": 8,
+"culture": 9,
+"untouched": 3,
+"pretty": 10,
+"activities": 7,
+"nature": 5,
+"arch": 10,
+"history": 5
+},
+"score": 7.32,
+"tier": "A",
+"months": "Mar–May, Oct–Nov",
+"comp": "Barcelona",
+"why": "The Alhambra and Moorish Andalusia. Your Spain average on Beli is 7.5 and Barcelona is an S."
+},
+{
+"t": "Kuching",
+"country": "Malaysia",
+"lat": 1.55,
+"lon": 110.34,
+"sub": {
+"food": 9,
+"culture": 7,
+"untouched": 8,
+"pretty": 6,
+"activities": 7,
+"nature": 8,
+"arch": 5,
+"history": 4
+},
+"score": 7.3,
+"tier": "A",
+"months": "Mar–Sep",
+"comp": "Singapore",
+"why": "Sarawak laksa and kolo mee, plus jungle and orangutans nearby, with few tourists."
+},
+{
+"t": "Kashgar",
+"country": "China",
+"lat": 39.47,
+"lon": 75.99,
+"sub": {
+"food": 8,
+"culture": 9,
+"untouched": 9,
+"pretty": 6,
+"activities": 5,
+"nature": 6,
+"arch": 6,
+"history": 5
+},
+"score": 7.17,
+"tier": "A",
+"months": "May–Jun, Sep–Oct",
+"comp": "Fes",
+"why": "Uyghur bazaar food and the old city. Your Fes A suggests markets like this land. Access is tightly controlled."
+},
+{
+"t": "Lima",
+"country": "Peru",
+"lat": -12.05,
+"lon": -77.04,
+"sub": {
+"food": 10,
+"culture": 7,
+"untouched": 7,
+"pretty": 5,
+"activities": 6,
+"nature": 5,
+"arch": 6,
+"history": 5
+},
+"score": 7.14,
+"tier": "A",
+"months": "Dec–Apr",
+"comp": "Mexico City",
+"why": "Ceviche and Nikkei food, among the world's best food scenes. An exploratory slot you said to keep."
+},
+{
+"t": "Mokpo & Jeolla",
+"country": "South Korea",
+"lat": 34.81,
+"lon": 126.39,
+"sub": {
+"food": 10,
+"culture": 7,
+"untouched": 9,
+"pretty": 5,
+"activities": 5,
+"nature": 6,
+"arch": 4,
+"history": 4
+},
+"score": 7.14,
+"tier": "A",
+"months": "Apr–Jun, Sep–Nov",
+"comp": "Jeonju",
+"why": "Jeolla is Korea's food province, and Jeonju got an A. Its raw seafood culture is even deeper here."
+},
+{
+"t": "Inle Lake",
+"country": "Myanmar",
+"lat": 20.55,
+"lon": 96.92,
+"sub": {
+"food": 7,
+"culture": 8,
+"untouched": 8,
+"pretty": 9,
+"activities": 6,
+"nature": 9,
+"arch": 5,
+"history": 3
+},
+"score": 7.09,
+"tier": "A",
+"months": "Nov–Feb",
+"comp": "Mandalay",
+"why": "Your Myanmar record (Bagan S, Mandalay A) makes the lake villages a strong bet. Access depends on the conflict."
+},
+{
+"t": "Guangzhou & Shunde",
+"country": "China",
+"lat": 23.13,
+"lon": 113.26,
+"sub": {
+"food": 10,
+"culture": 7,
+"untouched": 8,
+"pretty": 5,
+"activities": 6,
+"nature": 3,
+"arch": 6,
+"history": 5
+},
+"score": 7.08,
+"tier": "A",
+"months": "Nov–Apr",
+"comp": "Hong Kong",
+"why": "Shunde is a UNESCO gastronomy city. It's Cantonese food at the source, cheaper and deeper than Hong Kong."
+},
+{
+"t": "Siem Reap (Angkor)",
+"country": "Cambodia",
+"lat": 13.36,
+"lon": 103.86,
+"sub": {
+"food": 6,
+"culture": 10,
+"untouched": 5,
+"pretty": 8,
+"activities": 8,
+"nature": 6,
+"arch": 10,
+"history": 5
+},
+"score": 7.08,
+"tier": "A",
+"months": "Nov–Feb",
+"comp": "Bagan",
+"why": "Angkor rivals Bagan (S) as an ancient temple site. Phnom Penh's D shouldn't scare you off this."
+},
+{
+"t": "Mérida & Yucatán",
+"country": "Mexico",
+"lat": 20.97,
+"lon": -89.62,
+"sub": {
+"food": 8,
+"culture": 8,
+"untouched": 6,
+"pretty": 7,
+"activities": 7,
+"nature": 7,
+"arch": 7,
+"history": 4
+},
+"score": 7.08,
+"tier": "A",
+"months": "Nov–Mar",
+"comp": "Oaxaca",
+"why": "Cochinita pibil country, with Maya ruins (Uxmal, Chichén Itzá) and cenotes."
+},
+{
+"t": "Gyeongju",
+"country": "South Korea",
+"lat": 35.86,
+"lon": 129.22,
+"sub": {
+"food": 7,
+"culture": 9,
+"untouched": 7,
+"pretty": 8,
+"activities": 6,
+"nature": 6,
+"arch": 8,
+"history": 4
+},
+"score": 7.04,
+"tier": "A",
+"months": "Apr, Oct–Nov",
+"comp": "Kyoto",
+"why": "The Silla kingdom's capital, Korea's Kyoto, with burial mounds and temples."
+},
+{
+"t": "Gaziantep",
+"country": "Türkiye",
+"lat": 37.07,
+"lon": 37.38,
+"sub": {
+"food": 10,
+"culture": 7,
+"untouched": 8,
+"pretty": 5,
+"activities": 5,
+"nature": 3,
+"arch": 6,
+"history": 5
+},
+"score": 6.98,
+"tier": "B",
+"months": "Apr–May, Sep–Oct",
+"comp": "Istanbul",
+"why": "A UNESCO gastronomy city: kebab and baklava at their source. Istanbul got an A."
+},
+{
+"t": "Macau",
+"country": "China (SAR)",
+"lat": 22.2,
+"lon": 113.55,
+"sub": {
+"food": 9,
+"culture": 7,
+"untouched": 4,
+"pretty": 7,
+"activities": 5,
+"nature": 3,
+"arch": 7,
+"history": 5
+},
+"score": 6.51,
+"tier": "B",
+"months": "Oct–Dec",
+"comp": "Hong Kong",
+"why": "Macanese fusion food and Portuguese-Chinese streets. An easy add-on to Hong Kong."
+}
+],
+"weights": {
+"food": 2.0,
+"culture": 0.909,
+"untouched": 0.826,
+"pretty": 0.751,
+"activities": 0.683,
+"nature": 0.621,
+"arch": 0.564,
+"history": 0.513
+}
+}

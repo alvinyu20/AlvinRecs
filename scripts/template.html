@@ -174,7 +174,7 @@ details.method ol,details.method ul{padding-left:18px}
 <p><b>Your taste notes:</b> <span id="taste"></span></p>
 </details>
 </div>
-<dialog id="dlg" aria-label="Details"><div class="md" id="md"></div></dialog>
+<dialog id="dlg" aria-label="Details" tabindex="-1"><div class="md" id="md"></div></dialog>
 <div class="toast" id="toast" role="status"></div>
 <script>
 const DATA = /*DATA*/null;
@@ -429,7 +429,7 @@ function modalHTML(p){
 async function openPick(i){
  const p=(st.cat==='travel'?DATA.travel:DATA[st.cat])[i];if(!p)return;p._rank=i;cur=p;
  $('#md').innerHTML=modalHTML(p);$('#md').scrollTop=0;
- const d=$('#dlg');if(!d.open)d.showModal();
+ const d=$('#dlg');if(!d.open){d.showModal();document.activeElement&&document.activeElement.blur();}$('#md').scrollTop=0;
  if(p.wiki){
   if(!Array.isArray(p.wiki)&&!cache[p.wiki]){await loadCategory(st.cat);if(cur===p)$('#md').innerHTML=modalHTML(p)}
   const got=await loadImages(p);if(!cache['img:'+[].concat(p.wiki).join('|')])cache['img:'+[].concat(p.wiki).join('|')+':tmp']=got;

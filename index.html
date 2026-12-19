@@ -128,6 +128,7 @@ dialog::backdrop{background:rgba(15,19,24,.55)}
 .aw{border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);background:var(--goldbg);border-radius:14px;padding:10px 12px;margin:12px 0}
 .aw h4{margin:0 0 8px;color:var(--gold);font-size:13px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;display:flex;gap:8px;align-items:center}
 .aw ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.aw li[hidden]{display:none}
 .aw li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;align-items:start;font-size:14px;font-weight:700}
 .aw li em{font-style:normal;font-weight:900;font-size:10.5px;letter-spacing:.05em;text-align:center;border-radius:6px;padding:2px 0;text-transform:uppercase}
 .aw .W{background:var(--gold);color:#fff}.aw .N,.aw .R{border:1.5px solid var(--gold);color:var(--gold)}
@@ -215,7 +216,7 @@ const WD='https://www.wikidata.org/w/api.php?origin=*&format=json&';
 const MAJ=/Academy Award|Golden Globe|BAFTA|British Academy|The Game Awards|Game Developers Choice|Independent Games Festival|D\.I\.C\.E|Golden Joystick|Emmy|Peabody|Palme d|Cannes|Golden Horse|Hong Kong Film Award|Japan Academy|Annecy|César Award|Golden Lion|Golden Bear|Critics' Choice|Independent Spirit|Japan Media Arts|Blue Dragon|Baeksang|Filmfare|National Film Award|Hugo Award|Nebula|Writers Guild|Screen Actors Guild|Producers Guild|Directors Guild|Canadian Screen|Genie Award|European Film Award|Apple Design|Amanda Award|Mainichi Film|Crunchyroll Anime|Asian Film Award|Golden Rooster|Hundred Flowers|Gotham|Royal Television Society|TCA Award|Nordic Council|Indie Game Award|New York Film Critics|Los Angeles Film Critics|National Board of Review|Satellite Award|Annie Award/i;
 const RANKW=[/Academy Award|The Game Awards . Game of the Year|Palme d|Golden Lion|Golden Bear/i,/Golden Globe|BAFTA|British Academy|Emmy|The Game Awards|D\.I\.C\.E|Game Developers Choice|Golden Horse|Japan Academy|Blue Dragon|Baeksang|Peabody/i];
 const prio=a=>{for(let i=0;i<RANKW.length;i++)if(RANKW[i].test(a))return i;return 2};
-const cache={};const LS='alvin-wiki-v1';
+const cache={};const LS='alvin-wiki-v2';
 try{Object.assign(cache,JSON.parse(localStorage.getItem(LS)||'{}'))}catch(e){}
 const persist=()=>{try{localStorage.setItem(LS,JSON.stringify(cache))}catch(e){}};
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
@@ -241,7 +242,9 @@ async function loadCategory(cat){ // page info + awards for every pick in a cate
   for(let i=0;i<L.length;i+=45){const j=await getJSON(WD+'action=wbgetentities&props=labels&languages=en&ids='+L.slice(i,i+45).join('|'));for(const [k,v] of Object.entries(j.entities))lab[k]=v.labels&&v.labels.en&&v.labels.en.value}
   for(const [t,m] of Object.entries(map)){
    const seen=new Set();
-   m.aw=(raw[t]||[]).map(([k,a,y])=>[y,lab[a]||'',k]).filter(([y,a])=>a&&MAJ.test(a)).filter(x=>{const key=x.join('|');if(seen.has(key))return false;seen.add(key);return true})
+   const all=(raw[t]||[]).map(([k,a,y])=>[y,lab[a]||'',k]).filter(([y,a])=>a&&MAJ.test(a));
+   const won=new Set(all.filter(x=>x[2]==='W').map(x=>x[0]+'|'+x[1]));
+   m.aw=all.filter(x=>!(x[2]==='N'&&won.has(x[0]+'|'+x[1]))).filter(x=>{const key=x.join('|');if(seen.has(key))return false;seen.add(key);return true})
     .sort((a,b)=>(a[2]==='W'?0:1)-(b[2]==='W'?0:1)||prio(a[1])-prio(b[1])||(b[0]||'').localeCompare(a[0]||''));
    m.t=Date.now();cache[t]=m;
   }

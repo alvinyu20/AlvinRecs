@@ -6,7 +6,7 @@ My personal recommendations site, a replacement for Muse. Every pick is scored f
 
 ## Categories
 
-Travel (top 30 places I haven't been, best-month filter, map, my tier list), Switch, iOS, PC & other, Board, BGA, Movies and TV. Each category has picks and a "My ratings" view.
+Travel (top 50 places I haven't been, best-month filter, map, my tier list), Switch, iOS, PC & other, Board, BGA, Movies and TV. Each category has picks and a "My ratings" view.
 
 ## How picks are scored
 

@@ -366,3 +366,12 @@ PROBABLY_SKIP_TRAVEL = [
  ("Copenhagen","Denmark",(5,6,4,8,6,4,7,5),"Scandinavian food is predicted low, and Stockholm got a D."),
  ("Santorini","Greece",(5,4,2,10,6,7,6,2),"Pretty, but touristed, Western food and little culture."),
 ]
+
+# ---- extra candidates for the top-50 lists (ranked by score; only the top 50 per category are kept) ----
+import more_games, more_media, more_travel
+GAMES += more_games.GAMES
+MOVIES += more_media.MOVIES
+TV += more_media.TV
+BOARD += more_media.BOARD
+BGA += more_media.BGA
+TRAVEL += more_travel.TRAVEL

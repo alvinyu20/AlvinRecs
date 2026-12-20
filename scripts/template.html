@@ -319,7 +319,7 @@ function travelRows(){
 function monthFilter(n){return `<div class="filter"><label for="month">Best time to go</label><select id="month"><option value="">All months (${DATA.travel.length})</option>${MON.map((m,i)=>`<option value="${i}" ${String(i)===st.month?'selected':''}>${m} (${DATA.travel.filter(p=>monthsOf(p.months).has(i)).length})</option>`).join('')}</select></div>`}
 function travel(){
  const rows=travelRows();
- return header('Travel Recs · Top 30','none visited yet',cat().views)+monthFilter()+(rows.length?`<div class="grid">${rows.map(travelCard).join('')}</div>`:'<p class="empty">No picks match.</p>')+(st.q||st.month!==''?'':skipBlock('travel'));
+ return header('Travel Recs · Top 50','none visited yet',cat().views)+monthFilter()+(rows.length?`<div class="grid">${rows.map(travelCard).join('')}</div>`:'<p class="empty">No picks match.</p>')+(st.q||st.month!==''?'':skipBlock('travel'));
 }
 function map(){
  const W=1000,H=430,top=84,bot=-58;const P=(lon,lat)=>[(lon+180)/360*W,(top-lat)/(top-bot)*H];

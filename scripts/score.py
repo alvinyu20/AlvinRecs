@@ -11,7 +11,10 @@ def norm(s):
 def lookup(name, cat, extra=None):
     c = (extra or {}).get(name, cat)
     if name not in R[c]:
-        raise KeyError(f"comp '{name}' not found in {c}")
+        found = [k for k in R if name in R[k]]
+        if len(found) != 1:
+            raise KeyError(f"comp '{name}' not found in {c}")
+        c = found[0]
     return R[c][name], c
 
 SHRINK = 0.65
@@ -105,6 +108,15 @@ for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
         if r["dupe"]:
             problems.append((k, r["t"], r["dupe"]))
 print("possible dupes:", problems)
+TOP = 50
+for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
+    names = [r["t"] for r in out[k]]
+    assert len(names) == len(set(names)), f"duplicate title in {k}"
+    print(k, "candidates:", len(out[k]))
+    out[k] = out[k][:TOP]
+print("travel candidates:", len(out["travel"]))
+out["travel"] = out["travel"][:TOP]
+trav = out["travel"]
 for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
     print(k, [(r["t"], r["pred"]) for r in out[k]])
 print([(t["t"], t["score"], t["tier"]) for t in trav])

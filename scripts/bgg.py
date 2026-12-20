@@ -30,3 +30,5 @@ BGG = {
  "Arboretum": (140934, [(2015, GG+" Best Card Game", "N"), (2015, GG+" Best Artwork & Presentation", "N")]),
 }
 YEAR_FIX = {"Welcome to the Moon": 2021, "Sherlock 13": 2013, "Sleeping Gods: Distant Skies": 2023}
+import more_meta
+BGG.update(more_meta.BGG)

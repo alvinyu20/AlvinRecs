@@ -157,3 +157,7 @@ WIKI_TRAVEL = {
  "Gaziantep": ["Gaziantep"],
  "Macau": ["Macau"],
 }
+import more_travel
+WIKI_TRAVEL.update(more_travel.WIKI_TRAVEL)
+import more_meta
+WIKI.update(more_meta.WIKI)

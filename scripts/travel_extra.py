@@ -31,3 +31,5 @@ EXTRA = {
  "Gaziantep": ("UNESCO gastronomy city · baklava & kebab", "Baklava, beyran soup, lahmacun, ali nazik, pistachio everything"),
  "Macau": ("Portuguese-Cantonese fusion · old town", "Pork chop bun, egg tarts, African chicken, minchi, serradura"),
 }
+import more_travel
+EXTRA.update(more_travel.EXTRA)

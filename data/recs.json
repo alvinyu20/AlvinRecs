@@ -2127,7 +2127,7 @@
 {
 "t": "How To with John Wilson",
 "y": 2020,
-"tag": "HBO · docu-comedy",
+"tag": "HBO · docu-comedy · 3 seasons",
 "adj": 0.2,
 "why": "Nathan Fielder produced it. Your two 10s in this exact lane make it the single safest pick on this list.",
 "risk": "It's essays more than gags.",
@@ -2159,7 +2159,7 @@
 {
 "t": "Signal",
 "y": 2016,
-"tag": "Korea · time-loop crime",
+"tag": "Korea · time-loop crime · 2 seasons · season 2 airing now",
 "adj": -0.3,
 "why": "Detectives in two decades talk over a radio and solve real Korean cold cases, including the Hwaseong murders behind Memories of Murder.",
 "risk": "It has some K-drama melodrama.",
@@ -2189,31 +2189,31 @@
 "dupe": []
 },
 {
-"t": "The Good Place",
-"y": 2016,
-"tag": "NBC · comedy",
-"adj": 0.3,
-"why": "Highly original, with a huge twist and a finale that makes people cry.",
-"risk": "Sitcom gloss.",
-"pred": 9.1,
-"lo": 8.1,
-"hi": 10.0,
+"t": "Counterpart",
+"y": 2017,
+"tag": "Starz · sci-fi spy · 2 seasons",
+"adj": -0.4,
+"why": "J.K. Simmons plays two versions of the same man in a Cold War thriller about a parallel world. It has the paranoia and puzzle structure of Severance and Dark.",
+"risk": "The first few episodes are slow, and it was cancelled after season 2 (on a decent ending).",
+"pred": 9.0,
+"lo": 8.4,
+"hi": 9.6,
 "comps": [
 {
-"t": "BoJack Horseman",
+"t": "Severance",
+"s": 10,
+"w": 1.5,
+"cat": "tv"
+},
+{
+"t": "Dark",
 "s": 10,
 "w": 1,
 "cat": "tv"
 },
 {
-"t": "Parks and Rec",
-"s": 8,
-"w": 1,
-"cat": "tv"
-},
-{
-"t": "The Office",
-"s": 9,
+"t": "1899",
+"s": 10,
 "w": 1,
 "cat": "tv"
 }
@@ -2221,31 +2221,31 @@
 "dupe": []
 },
 {
-"t": "Inside No. 9",
-"y": 2014,
-"tag": "UK · anthology",
-"adj": -0.2,
-"why": "Thirty-minute standalone twist stories, the closest thing to Black Mirror's hit rate.",
-"risk": "Some episodes are comedy-horror.",
+"t": "Dave",
+"y": 2020,
+"tag": "FXX · comedy · 3 seasons",
+"adj": 0,
+"why": "Lil Dicky's semi-autobiographical show, close to Atlanta and Ramy but sillier. It finished at three seasons.",
+"risk": "Crude humor up front, and the heart comes later.",
 "pred": 9.0,
 "lo": 8.3,
 "hi": 9.8,
 "comps": [
 {
-"t": "Black Mirror",
+"t": "Atlanta",
 "s": 10,
-"w": 2,
+"w": 1.5,
 "cat": "tv"
 },
 {
-"t": "The End of the F***ing World",
+"t": "Ramy",
 "s": 9,
 "w": 1,
 "cat": "tv"
 },
 {
-"t": "Severance",
-"s": 10,
+"t": "Master of None",
+"s": 9,
 "w": 1,
 "cat": "tv"
 }
@@ -2255,7 +2255,7 @@
 {
 "t": "Reservation Dogs",
 "y": 2021,
-"tag": "FX · dramedy",
+"tag": "FX · dramedy · 3 seasons",
 "adj": -0.2,
 "why": "Atlanta's mix of absurdism and grief, applied to Native teens in Oklahoma.",
 "risk": "Its loose plot structure.",
@@ -2287,7 +2287,7 @@
 {
 "t": "Erased",
 "y": 2016,
-"tag": "Anime · time-travel mystery",
+"tag": "Anime · time-travel mystery · 1 season",
 "adj": 0,
 "why": "A man is sent back to fifth grade to stop a kidnapping. Twelve tight episodes.",
 "risk": "The last two episodes are divisive.",
@@ -2317,9 +2317,46 @@
 "dupe": []
 },
 {
+"t": "Mo",
+"y": 2022,
+"tag": "Netflix · dramedy · 2 seasons",
+"adj": 0,
+"why": "A Palestinian refugee in Houston, made by Mo Amer with Ramy Youssef. It's the closest thing to Ramy (9), and it ended after two short seasons.",
+"risk": "Quieter than the shows it's compared to.",
+"pred": 8.9,
+"lo": 8.2,
+"hi": 9.6,
+"comps": [
+{
+"t": "Ramy",
+"s": 9,
+"w": 2,
+"cat": "tv"
+},
+{
+"t": "Atlanta",
+"s": 10,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "Master of None",
+"s": 9,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": [
+"At the Moment",
+"More Than Blue: The Series",
+"Rick and Morty",
+"BM: Demon 79"
+]
+},
+{
 "t": "Someday or One Day",
 "y": 2019,
-"tag": "Taiwan · time-slip mystery",
+"tag": "Taiwan · time-slip mystery · 1 season",
 "adj": 0,
 "why": "One of Taiwan's biggest dramas: a time-slip romance that's also a genuine mystery box.",
 "risk": "Romance comes first.",
@@ -2351,31 +2388,63 @@
 ]
 },
 {
-"t": "Friday Night Lights",
-"y": 2006,
-"tag": "NBC · drama",
+"t": "Young Royals",
+"y": 2021,
+"tag": "Netflix · Swedish teen drama · 3 seasons",
 "adj": 0,
-"why": "The show Ted Lasso fans graduate to, a masterclass in earned emotion.",
-"risk": "Season 2 wobbles.",
-"pred": 8.9,
-"lo": 7.8,
-"hi": 10.0,
+"why": "Swedish boarding-school drama in the Skam style (9): naturalistic, small-scale and emotional. It finished at three seasons.",
+"risk": "Slow-burn romance, so it's lighter on plot.",
+"pred": 8.8,
+"lo": 8.3,
+"hi": 9.3,
 "comps": [
 {
-"t": "Ted Lasso",
+"t": "Skam",
+"s": 9,
+"w": 2,
+"cat": "tv"
+},
+{
+"t": "Skins",
+"s": 9,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "On My Block",
+"s": 9,
+"w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "The Curse",
+"y": 2023,
+"tag": "Showtime · cringe satire · 1 season",
+"adj": -0.5,
+"why": "Nathan Fielder and Benny Safdie's scripted show, with the same awkward, can't-look-away energy as your two Fielder 10s.",
+"risk": "Deliberately uncomfortable and slow. Some people hate the ending.",
+"pred": 8.8,
+"lo": 8.0,
+"hi": 9.5,
+"comps": [
+{
+"t": "Nathan for You",
 "s": 10,
 "w": 2,
 "cat": "tv"
 },
 {
-"t": "Freaks and Geeks",
+"t": "The Rehearsal",
 "s": 10,
-"w": 1,
+"w": 2,
 "cat": "tv"
 },
 {
-"t": "This Is Us",
-"s": 7,
+"t": "Beef",
+"s": 9,
 "w": 1,
 "cat": "tv"
 }
@@ -2385,7 +2454,7 @@
 {
 "t": "Pantheon",
 "y": 2022,
-"tag": "Animated · sci-fi",
+"tag": "Animated · sci-fi · 2 seasons",
 "adj": -0.6,
 "why": "Uploaded intelligence in Black Mirror's register, but serialized and emotional.",
 "risk": "Plain animation.",
@@ -2409,9 +2478,41 @@
 "dupe": []
 },
 {
+"t": "Shrinking",
+"y": 2023,
+"tag": "Apple · dramedy · 3 seasons",
+"adj": 0,
+"why": "From the Ted Lasso team: a grieving therapist starts breaking the rules with his patients. Funny and warm, with real emotional payoff.",
+"risk": "Season 4 is due in 2027, so start soon if you want it to stay short.",
+"pred": 8.8,
+"lo": 7.7,
+"hi": 9.8,
+"comps": [
+{
+"t": "Ted Lasso",
+"s": 10,
+"w": 2,
+"cat": "tv"
+},
+{
+"t": "Parks and Rec",
+"s": 8,
+"w": 1,
+"cat": "tv"
+},
+{
+"t": "This Is Us",
+"s": 7,
+"w": 0.5,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
 "t": "Russian Doll",
 "y": 2019,
-"tag": "Netflix · loop puzzle",
+"tag": "Netflix · loop puzzle · 2 seasons",
 "adj": 0,
 "why": "A time-loop puzzle that turns out to be about grief. Season 1 is great.",
 "risk": "Season 2 is weaker.",
@@ -2449,7 +2550,7 @@
 {
 "t": "Odd Taxi",
 "y": 2021,
-"tag": "Anime · mystery",
+"tag": "Anime · mystery · 1 season",
 "adj": -0.5,
 "why": "An animal-cast noir where every overheard conversation becomes a clue.",
 "risk": "Its cartoon look.",
@@ -2481,7 +2582,7 @@
 {
 "t": "Pluribus",
 "y": 2025,
-"tag": "Apple · sci-fi",
+"tag": "Apple · sci-fi · 1 season",
 "adj": -0.3,
 "why": "Vince Gilligan's acclaimed original sci-fi, the obvious companion to Severance.",
 "risk": "Reviewers flag its slow pace.",
@@ -2513,7 +2614,7 @@
 {
 "t": "Pen15",
 "y": 2019,
-"tag": "Hulu · cringe comedy",
+"tag": "Hulu · cringe comedy · 2 seasons",
 "adj": 0,
 "why": "Two adults play themselves at 13. It's Freaks and Geeks for the AIM era.",
 "risk": "Extreme cringe.",
@@ -2545,7 +2646,7 @@
 {
 "t": "Move to Heaven",
 "y": 2021,
-"tag": "Korea · drama · 10 eps",
+"tag": "Korea · drama · 1 season",
 "adj": 0,
 "why": "A young man with Asperger's cleans up after people who died alone. Each case breaks your heart.",
 "risk": "It's sad by design.",
@@ -2577,7 +2678,7 @@
 {
 "t": "Adolescence",
 "y": 2025,
-"tag": "Netflix · limited",
+"tag": "Netflix · limited · 1 season",
 "adj": 0.3,
 "why": "Four one-shot episodes about a 13-year-old murder suspect. The craft and emotional impact are both off the charts.",
 "risk": "Very heavy.",
@@ -2609,7 +2710,7 @@
 {
 "t": "Detectorists",
 "y": 2014,
-"tag": "BBC · comedy",
+"tag": "BBC · comedy · 3 series",
 "adj": -0.6,
 "why": "Gentle, perfectly written British comedy, with Lovesick's warmth.",
 "risk": "Very low stakes.",
@@ -2639,29 +2740,9 @@
 "dupe": []
 },
 {
-"t": "Parts Unknown",
-"y": 2013,
-"tag": "CNN · food & travel",
-"adj": 0.4,
-"why": "Bourdain's better, later show, and it doubles as your travel list.",
-"risk": "None really.",
-"pred": 8.5,
-"lo": 7.6,
-"hi": 9.4,
-"comps": [
-{
-"t": "Anthony Bourdain: No Reservations",
-"s": 8,
-"w": 2,
-"cat": "tv"
-}
-],
-"dupe": []
-},
-{
 "t": "Normal People",
 "y": 2020,
-"tag": "Hulu · limited",
+"tag": "Hulu · limited · 1 season",
 "adj": 0,
 "why": "Sally Rooney's intimate first-love story, with the same ache as One Day.",
 "risk": "It's quiet and slow.",
@@ -2691,99 +2772,9 @@
 "dupe": []
 },
 {
-"t": "The Genius",
-"y": 2013,
-"tag": "Korea · strategy reality",
-"adj": 0.3,
-"why": "The original series from The Devil's Plan's creator, with sharper games and alliances.",
-"risk": "Subtitle availability varies by season.",
-"pred": 8.4,
-"lo": 7.9,
-"hi": 8.9,
-"comps": [
-{
-"t": "The Devil's Plan",
-"s": 8,
-"w": 2,
-"cat": "tv"
-},
-{
-"t": "Squid Game",
-"s": 8,
-"w": 0.5,
-"cat": "tv"
-},
-{
-"t": "The Amazing Race",
-"s": 8,
-"w": 1,
-"cat": "tv"
-}
-],
-"dupe": []
-},
-{
-"t": "Sex Education",
-"y": 2019,
-"tag": "Netflix · teen dramedy",
-"adj": 0,
-"why": "Funny, frank and warm, in the vein of your Skins, Skam and On My Block run.",
-"risk": "The final season sags.",
-"pred": 8.4,
-"lo": 7.7,
-"hi": 9.2,
-"comps": [
-{
-"t": "Skins",
-"s": 9,
-"w": 1,
-"cat": "tv"
-},
-{
-"t": "Atypical",
-"s": 8,
-"w": 1,
-"cat": "tv"
-},
-{
-"t": "On My Block",
-"s": 9,
-"w": 1,
-"cat": "tv"
-},
-{
-"t": "Derry Girls",
-"s": 8,
-"w": 1,
-"cat": "tv"
-}
-],
-"dupe": []
-},
-{
-"t": "Better Call Saul",
-"y": 2015,
-"tag": "AMC · drama",
-"adj": 0.3,
-"why": "Many people rate it above Breaking Bad (8 for you) for its writing and acting.",
-"risk": "A very slow first season.",
-"pred": 8.4,
-"lo": 7.5,
-"hi": 9.3,
-"comps": [
-{
-"t": "Breaking Bad",
-"s": 8,
-"w": 2,
-"cat": "tv"
-}
-],
-"dupe": []
-},
-{
 "t": "The Inbetweeners",
 "y": 2008,
-"tag": "E4 · comedy",
+"tag": "E4 · comedy · 3 series",
 "adj": 0,
 "why": "British Superbad: the definitive cringe-teen sitcom.",
 "risk": "Crude.",
@@ -2815,7 +2806,7 @@
 {
 "t": "Extraordinary Attorney Woo",
 "y": 2022,
-"tag": "Korea · legal",
+"tag": "Korea · legal · 1 season",
 "adj": 0,
 "why": "Case-of-the-week legal puzzles plus a lovable autistic lead.",
 "risk": "Very sweet.",
@@ -2839,6 +2830,26 @@
 "t": "My Mister",
 "s": 8,
 "w": 1,
+"cat": "tv"
+}
+],
+"dupe": []
+},
+{
+"t": "Street Food: Asia",
+"y": 2019,
+"tag": "Netflix · food docuseries · 1 season",
+"adj": 0.2,
+"why": "Each episode is a single Asian street-food city and a vendor's life story. Bourdain-adjacent and short.",
+"risk": "Thinner than Bourdain on politics and history.",
+"pred": 8.3,
+"lo": 7.4,
+"hi": 9.2,
+"comps": [
+{
+"t": "Anthony Bourdain: No Reservations",
+"s": 8,
+"w": 2,
 "cat": "tv"
 }
 ],
@@ -3846,15 +3857,6 @@
 "comps": [],
 "fixed": 5.0,
 "why": "Same creators and style as Reply 1988, which felt over the top to you.",
-"pred": 5.0,
-"lo": 4.0,
-"hi": 6.0
-},
-{
-"t": "The Crown",
-"comps": [],
-"fixed": 5.0,
-"why": "A slow historical prestige drama, the Shōgun problem.",
 "pred": 5.0,
 "lo": 4.0,
 "hi": 6.0

@@ -13,7 +13,7 @@ Travel (top 30 places I haven't been, best-month filter, map, my tier list), Swi
 - Each pick is compared with 2–5 things I've already rated. The weighted average of those ratings is pulled toward my overall average for that category, so one lucky comparison can't make a pick look too good.
 - Every pick shows a "likely" range. The range is wider when the comparisons disagree or there are fewer of them.
 - Travel scores 8 criteria in my order of importance (food, culture, untouched, pretty, activities, nature, architecture, history). Food counts double. The weights were checked against 23 cities I've visited.
-- Rules: no DLC or board game expansions (standalone sequels are fine), nothing I've already rated, and player count and streaming services don't affect picks.
+- Rules: no DLC or board game expansions (standalone sequels are fine), nothing I've already rated, no TV shows with more than 3 seasons released (the build checks this), and player count and streaming services don't affect picks.
 
 ## Updating
 

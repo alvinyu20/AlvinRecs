@@ -46,6 +46,13 @@ def already_rated(title, cat):
     return hits
 
 out = {}
+MAX_SEASONS = 3  # Alvin's rule: don't start shows with more than 3 seasons released
+def check_seasons():
+    import re
+    for d in C.TV:
+        m = re.search(r"(\d+) (?:seasons?|series)", d["tag"])
+        assert m, f"TV pick missing a season count: {d['t']}"
+        assert int(m.group(1)) <= MAX_SEASONS, f"{d['t']} has {m.group(1)} seasons"
 def run(items, cat, key):
     rows = []
     for it in items:
@@ -62,6 +69,7 @@ out["ios"] = [g for g in games if g["plat"] == "ios"]
 out["other"] = [g for g in games if g["plat"] == "other"]
 del out["games_all"]
 run(C.MOVIES, "movies", "movies")
+check_seasons()
 run(C.TV, "tv", "tv")
 run(C.BOARD, "board", "board")
 run(C.BGA, "board", "bga")

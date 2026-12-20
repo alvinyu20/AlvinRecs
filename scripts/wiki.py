@@ -89,6 +89,13 @@ WIKI = {
  "Better Call Saul": "Better Call Saul",
  "The Inbetweeners": "The Inbetweeners",
  "Extraordinary Attorney Woo": "Extraordinary Attorney Woo",
+ "The Curse": "The Curse (American TV series)",
+ "Shrinking": "Shrinking",
+ "Dave": "Dave (TV series)",
+ "Mo": "Mo (TV series)",
+ "Young Royals": "Young Royals",
+ "Counterpart": "Counterpart (TV series)",
+ "Street Food: Asia": "Street Food (TV series)",
  # Board / BGA
  "Sleeping Gods: Distant Skies": None,
  "Oathsworn: Into the Deepwood": None,

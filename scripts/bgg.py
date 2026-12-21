@@ -32,3 +32,5 @@ BGG = {
 YEAR_FIX = {"Welcome to the Moon": 2021, "Sherlock 13": 2013, "Sleeping Gods: Distant Skies": 2023}
 import more_meta
 BGG.update(more_meta.BGG)
+import wide_meta
+BGG.update({k: v for k, v in wide_meta.BGG.items() if k not in BGG})

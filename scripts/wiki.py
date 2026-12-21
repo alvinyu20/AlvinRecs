@@ -161,3 +161,6 @@ import more_travel
 WIKI_TRAVEL.update(more_travel.WIKI_TRAVEL)
 import more_meta
 WIKI.update(more_meta.WIKI)
+import wide_meta, wide_travel
+WIKI.update({k: v for k, v in wide_meta.WIKI.items() if k not in WIKI})
+WIKI_TRAVEL.update(wide_travel.WIKI_TRAVEL)

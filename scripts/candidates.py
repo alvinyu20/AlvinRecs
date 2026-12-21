@@ -375,3 +375,18 @@ TV += more_media.TV
 BOARD += more_media.BOARD
 BGA += more_media.BGA
 TRAVEL += more_travel.TRAVEL
+
+# ---- picks from the wide candidate pool (see pool/README.md) ----
+import wide_games, wide_media, wide_travel
+_have = {k: {x["t"] for x in L} for k, L in dict(g=GAMES, m=MOVIES, t=TV, b=BOARD, a=BGA).items()}
+GAMES += [x for x in wide_games.GAMES if x["t"] not in _have["g"]]
+MOVIES += [x for x in wide_media.MOVIES if x["t"] not in _have["m"]]
+TV += [x for x in wide_media.TV if x["t"] not in _have["t"]]
+BOARD += [x for x in wide_media.BOARD if x["t"] not in _have["b"]]
+BGA += [x for x in wide_media.BGA if x["t"] not in _have["a"]]
+# tuning after reading the ranked lists: comparisons flattered these
+_WADJ = {"Light Shop": -0.4, "Watchmen": -0.4, "Dark Matter": -0.2, "Cunk on Earth": -0.2, "Overcompensating": -0.3, "Paul T. Goldman": -0.3,
+         "Takopi's Original Sin": -0.2, "Tearaway Unfolded": -0.4, "Deathloop": -0.1, "Deliverance": -0.4, "Bus": -0.2}
+for _x in wide_games.GAMES + wide_media.TV + wide_media.BGA: _x["adj"] += _WADJ.get(_x["t"], 0)
+TRAVEL += wide_travel.TRAVEL
+TRAVEL = [(*x[:7], x[7] + " Check current travel advisories first.") if x[0] in wide_travel.ADVISORY else x for x in TRAVEL]

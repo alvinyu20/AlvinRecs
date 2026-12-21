@@ -154,7 +154,7 @@ details.method ol,details.method ul{padding-left:18px}
 </head>
 <body>
 <div class="wrap">
-<header><h1>Claude Recs for Alvin</h1><span class="date">Dec 19, 2026</span><span class="sp"></span><button class="btn" id="theme" aria-label="Toggle dark mode"></button></header>
+<header><h1>Claude Recs for Alvin</h1><span class="date">Dec 21, 2026</span><span class="sp"></span><button class="btn" id="theme" aria-label="Toggle dark mode"></button></header>
 <div class="tools"><label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search picks & places" aria-label="Search"></label><select id="sort" aria-label="Sort"></select></div>
 <nav class="cats" id="cats" aria-label="Category"></nav>
 <main id="out"></main>
@@ -164,13 +164,16 @@ details.method ol,details.method ul{padding-left:18px}
 <li><b>Comparables.</b> Each pick is matched to 2–5 things you've rated that share what drives your taste. The popup shows them under "Because you rated".</li>
 <li><b>Pulled toward your average.</b> The weighted average of those ratings is pulled 35% back toward your category average (games 6.9, movies 7.2, TV 8.3, board 6.6), so a single close match can't inflate a pick.</li>
 <li><b>Your stated rules.</b> Small adjustments apply your notes: penalties for reading-heavy, horror, soulslike and slow pacing; boosts for deduction, originality and puzzle density.</li>
+<li><b>A second opinion from data.</b> For board games and movies, a model trained on all your ratings also scores each pick. It counts for half of a board score, 35% on BGA and 30% for movies. In tests on your own ratings it did well for board games (0.59 rank correlation, where 1 is perfect) and modestly for movies (about 0.35). It was too weak for TV and video games, so those don't use it.</li>
 <li><b>Uncertainty.</b> The "likely" range widens when your comparable ratings disagree or there are few of them.</li>
 <li><b>Exclusions.</b> DLC and board game expansions are never eligible (standalone sequels are). Nothing you've already rated appears. TV shows with more than three seasons already out are excluded, and every TV pick shows its season count. Player count and streaming services don't affect picks.</li>
 </ol>
+<h3>Where the candidates come from</h3>
+<p>The December 2026 search covered about 31,600 board games, Board Game Arena's 1,493-game catalog, 8,900 movies, 21,500 TV shows, 7,700 video games and 1,600 cities. A quick screen drops anything that breaks your rules or is very likely to score low, and only what's left gets a full write-up. The screen isn't perfect: cutting the bottom 40% of board games would have lost 5 of your 58 games rated 9 or 10.</p>
 <h3>Travel</h3>
 <p>Eight criteria in your order of importance, with food counted double. The weights were checked against 23 cities you've visited and reproduce your tiers with a rank correlation of 0.88. A city has to be strong across the board to reach S.</p>
 <h3>Sources</h3>
-<p>Awards come live from Wikidata for games, films and TV, and from BoardGameGeek for board games (pulled Dec 19, 2026). Photos and summaries come from Wikipedia. Only major awards are shown, and anything Wikidata doesn't record isn't shown. Platforms were checked against store listings.</p>
+<p>Awards come live from Wikidata for games, films and TV, and from BoardGameGeek for board games (pulled Dec 19–21, 2026). Photos and summaries come from Wikipedia. Only major awards are shown, and anything Wikidata doesn't record isn't shown. Platforms were checked against store listings.</p>
 <p><b>Your taste notes:</b> <span id="taste"></span></p>
 </details>
 </div>
@@ -413,6 +416,7 @@ function modalHTML(p){
   h+=`<div class="msub">${p.y?p.y+' · ':''}${esc(p.tag)}</div><p>${esc(p.why)}</p>`;
   h+=`<dl class="kv"><dt>Predicted</dt><dd class="pred"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><span class="rng"><i style="left:${L(p.lo)}%;width:${(L(p.hi)-L(p.lo)).toFixed(1)}%"></i><u style="left:calc(${L(p.pred)}% - 1px)"></u></span><span style="font-size:12.5px;font-weight:800;color:var(--mute)">likely ${p.lo.toFixed(1)}–${p.hi.toFixed(1)}</span></dd>`;
   h+=`<dt>Because you rated</dt><dd class="comps">${p.comps.map(x=>`<span>${esc(x.t)}<b style="background:${BAND[x.s]}">${x.s}</b></span>`).join('')}</dd>`;
+  if(p.model)h+=`<dt>Data model</dt><dd>${p.model.toFixed(1)}, from patterns across all your ${c.id==='movies'?'movie':'board game'} ratings</dd>`;
   if(p.risk)h+=`<dt>Watch out</dt><dd>${esc(p.risk)}</dd>`;
   h+=`</dl>`;
   h+=awardsHTML(p);

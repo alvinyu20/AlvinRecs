@@ -33,3 +33,5 @@ EXTRA = {
 }
 import more_travel
 EXTRA.update(more_travel.EXTRA)
+import wide_travel
+EXTRA.update(wide_travel.EXTRA)

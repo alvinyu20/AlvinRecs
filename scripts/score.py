@@ -47,6 +47,22 @@ def predict(item, cat):
     unc = 0.5 + 0.45 * math.sqrt(var) + (0.35 if len(comps) < 3 else 0) + 0.15 * abs(item.get("adj", 0))
     return dict(pred=round(pred, 1), lo=round(max(1, pred - unc), 1), hi=round(min(10, pred + unc), 1), comps=comps)
 
+# Data models tested on Alvin's own ratings (pool/README.md). Blended with the hand-picked comparisons only where the
+# test showed they work: board games and movies. For TV and video games they barely beat guessing, so they aren't used.
+import os, statistics
+MODEL = json.load(open("../data/model_scores.json")) if os.path.exists("../data/model_scores.json") else {}
+MODEL_WEIGHT = {"board": 0.5, "bga": 0.35, "movies": 0.3}   # lower on BGA: light games are what the board model predicts worst
+def blend(p, key, title):
+    w = MODEL_WEIGHT.get(key, 0); m = MODEL.get("movies" if key == "movies" else "board", {}).get(title)
+    if not w: return p
+    shown = m is not None
+    if m is None:   # too obscure or too new for the data model: use its typical score, so these don't get an edge
+        m = statistics.median(MODEL["movies" if key == "movies" else "board"].values()) if MODEL else None
+        if m is None: return p
+    d = w * (m - p["pred"])
+    q = lambda x: round(max(1, min(10, x + d)), 1)
+    return {**p, "pred": q(p["pred"]), "lo": q(p["lo"]), "hi": q(p["hi"]), **({"model": round(m, 1)} if shown else {})}
+
 def already_rated(title, cat):
     pools = {"games": ["games"], "movies": ["movies"], "tv": ["tv"], "board": ["board"]}[cat]
     n = norm(title)
@@ -74,6 +90,7 @@ def run(items, cat, key):
         if p is None:
             WARN.append(f"dropped (no usable comps): {it['t']}")
             continue
+        p = blend(p, key, it["t"])
         hits = already_rated(it["t"], cat)
         if any(norm(h) == norm(it["t"]) for h in hits):
             DROPPED.append((key, it["t"], "already rated"))

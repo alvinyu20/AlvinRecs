@@ -15,7 +15,7 @@ CRIT = ["food", "culture", "untouched", "pretty", "activities", "nature", "arch"
 LAB = {"W": "Won", "N": "Nominated", "R": "Recommended"}
 wurl = lambda t: "https://en.wikipedia.org/wiki/" + urllib.parse.quote(t.replace(" ", "_"))
 cols = ["category", "list", "rank", "title", "year", "country", "platforms_tags", "predicted_score", "likely_low", "likely_high",
-        "predicted_tier", "travel_score", "best_months", "because_you_rated", "why", "watch_out", "eat", "criteria_scores",
+        "predicted_tier", "travel_score", "best_months", "because_you_rated", "data_model_score", "why", "watch_out", "eat", "criteria_scores",
         "awards", "wikipedia", "boardgamegeek", "updated"]
 rows = []
 upd = __import__("datetime").date.today().isoformat()
@@ -44,7 +44,7 @@ for k in ["travel", "switch", "ios", "other", "board", "bga", "movies", "tv"]:
                          wikipedia=" | ".join(wurl(w) for w in wiki.WIKI_TRAVEL[p["t"]]))
         else:
             r.update(year=p.get("y") or "", platforms_tags=p.get("tag", ""), predicted_score=p["pred"], likely_low=p["lo"], likely_high=p["hi"],
-                     because_you_rated="; ".join(f"{c['t']} ({c['s']})" for c in p["comps"]), watch_out=p.get("risk", ""))
+                     because_you_rated="; ".join(f"{c['t']} ({c['s']})" for c in p["comps"]), watch_out=p.get("risk", ""), data_model_score=p.get("model", ""))
             if p["t"] in bgg.BGG:
                 bid, hon = bgg.BGG[p["t"]]
                 r["boardgamegeek"] = f"https://boardgamegeek.com/boardgame/{bid}"

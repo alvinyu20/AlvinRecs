@@ -79,6 +79,14 @@ def load():
             tiers = {t: [r["title"] for r in sorted(trav, key=lambda r: int(r.get("rank_within_rating_or_tier") or 0)) if r["alvin_tier"] == t] for t in "SABCDF"}
     return base, tiers
 
+def rated_bgg_ids():
+    """BoardGameGeek IDs of every board game Alvin has rated (from the CSV's source_id column)."""
+    import csv, os
+    if not os.path.exists(CSV):
+        return set()
+    return {int(r["source_id"]) for r in csv.DictReader(open(CSV, encoding="utf-8-sig"))
+            if CSV_CATS.get((r.get("category") or "").strip()) == "board" and (r.get("source_id") or "").strip().isdigit()}
+
 if __name__ == "__main__":
     r = parse()
     for k, v in r.items():

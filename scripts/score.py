@@ -2,6 +2,9 @@ import json, math, re, unicodedata
 import ratings, candidates as C
 
 R, TIERS_CSV = ratings.load()
+import bgg as _bgg
+BGG_IDS = {t: v[0] for t, v in _bgg.BGG.items()}
+RATED_BGG = ratings.rated_bgg_ids()
 WARN = []
 
 def norm(s):
@@ -74,6 +77,9 @@ def run(items, cat, key):
         hits = already_rated(it["t"], cat)
         if any(norm(h) == norm(it["t"]) for h in hits):
             DROPPED.append((key, it["t"], "already rated"))
+            continue
+        if cat == "board" and it["t"] in BGG_IDS and BGG_IDS[it["t"]] in RATED_BGG:
+            DROPPED.append((key, it["t"], "already rated (same BGG game)"))
             continue
         rows.append({**{k: v for k, v in it.items() if k not in ("comps", "comp_extra", "comp_cat")}, **p, "dupe": hits})
     rows.sort(key=lambda r: (-r["pred"], -(r["hi"] - r["lo"]) * -1))

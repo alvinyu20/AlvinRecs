@@ -5,14 +5,14 @@ This repo is Alvin's personal recommendations site (https://alvinyu20.github.io/
 ## 1. Get the latest ratings
 - In Google Drive, find `alvin-all-rankings.csv` (owner alvinyu20@gmail.com; search `title contains 'alvin-all-rankings'`).
 - Download the raw file with the Drive download tool, not the "read content" tool, which escapes underscores. Save it over `data/alvin-all-rankings.csv`.
-- Columns: `category` (Movies, TV Shows, Video Games, Travel, and possibly Board Games), `title`, `alvin_rating` (1–10), `alvin_tier` (Travel: S/A/B/C/D/F), plus metadata.
+- Columns: `category` (Movies, TV Shows, Video Games, Board Games, Travel), `title`, `alvin_rating` (1–10), `alvin_tier` (Travel: S/A/B/C/D/F), plus metadata.
 - If the file can't be found, or it is identical to the committed copy (`git diff --quiet data/alvin-all-rankings.csv`), stop. Report that there were no new ratings, and change nothing.
 
 ## 2. Rescore
 ```
 cd scripts && python3 score.py && python3 assemble.py
 ```
-- `ratings.py` reads the CSV first. Categories the CSV lacks (currently board games) fall back to `data/ratings.md`.
+- `ratings.py` reads the CSV first. Categories the CSV lacks fall back to `data/ratings.md`. Board games carry BGG IDs (`source_id`), so a board or BGA pick with a rated BGG ID is dropped even if its title is spelled differently.
 - `aliases.py` maps CSV titles to the short names the picks' comparisons use. Titles that differ only in punctuation are matched automatically.
 - `score.py` drops picks Alvin has now rated and travel picks he has now visited. It refills each list from spare candidates and writes `data/last_run.json` with `dropped`, `warnings` and `short`.
 - Read `warnings`. A "comp missing" warning means a comparison title no longer matches a rating. Fix it with an alias, or by editing that pick's comps. Don't ignore it.

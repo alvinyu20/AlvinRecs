@@ -17,7 +17,7 @@ Travel (top 50 places I haven't been, best-month filter, map, my tier list), Swi
 
 ## Updating
 
-Ratings come from `alvin-all-rankings.csv` in Google Drive (movies, TV, video games, travel tiers). A quarterly scheduled Claude task pulls it into `data/alvin-all-rankings.csv`, rescores everything, drops anything newly rated or visited, backfills each list to 50, and pushes. See `CLAUDE.md` for the exact steps.
+Ratings come from `alvin-all-rankings.csv` in Google Drive (movies, TV, video games, board games, travel tiers). A quarterly scheduled Claude task pulls it into `data/alvin-all-rankings.csv`, rescores everything, drops anything newly rated or visited, backfills each list to 50, and pushes. See `CLAUDE.md` for the exact steps.
 
 To run it by hand from `scripts/`:
 
@@ -26,13 +26,11 @@ python3 score.py
 python3 assemble.py
 ```
 
-Board game ratings aren't in the CSV yet, so they come from `data/ratings.md`. Add a "Board Games" category to the CSV and they'll be picked up automatically.
-
 ## Files
 
 - `index.html`: the whole site in one file
 - `data/alvin-all-rankings.csv`: my ratings (source of truth, synced quarterly)
-- `data/ratings.md`: board game ratings and taste notes
+- `data/ratings.md`: taste notes (and the original Muse ratings, used only as a fallback)
 - `data/last_run.json`: what the last rescore dropped or flagged
 - `data/recs.json`, `data/ratings.json`: generated data
 - `scripts/candidates.py`: picks, comparison titles and notes

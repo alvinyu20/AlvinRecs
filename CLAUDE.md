@@ -38,5 +38,6 @@ Re-run step 2 until `short` is empty and `warnings` is empty.
 ## 4. Check, ship, report
 - Check that every category in `data/recs.json` has 50 picks, and that `index.html` builds.
 - Commit with a message summarizing the new ratings, the dropped picks and the added picks. Push to `main`. GitHub Pages redeploys automatically.
+- Run `python3 export_csv.py` (in `scripts/`) to rebuild `data/claude-recs.csv`. Upload it to Alvin's Google Drive as `claude-recs.csv`, in the same folder as `alvin-all-rankings.csv` (raw CSV, no conversion to Sheets). Drive can't replace a file's contents, so upload the new file first, then trash the old `claude-recs.csv`. The connector created it, so it's allowed to.
 - Also update the claude.ai artifact copy (slug `4c4d31ec-a680-4ada-971c-2ffabbfa3632`, title "Claude Recs for Alvin") with the new `index.html`, if the artifact tools are available.
 - Report to Alvin: how many new ratings came in, which picks dropped out (rated or visited), which new picks were added, and anything you couldn't verify.

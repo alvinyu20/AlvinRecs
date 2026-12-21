@@ -46,39 +46,6 @@
 "dupe": []
 },
 {
-"t": "OneShot: World Machine Edition",
-"y": 2022,
-"plat": "switch",
-"tag": "Switch · meta puzzle adventure",
-"adj": 0,
-"why": "A short puzzle adventure that breaks the fourth wall in clever ways, like Undertale and Inscryption.",
-"risk": "Text-heavy and short.",
-"pred": 8.6,
-"lo": 7.8,
-"hi": 9.3,
-"comps": [
-{
-"t": "Undertale",
-"s": 10,
-"w": 1.5,
-"cat": "games"
-},
-{
-"t": "Deltarune",
-"s": 9,
-"w": 1.0,
-"cat": "games"
-},
-{
-"t": "Inscryption",
-"s": 9,
-"w": 1.0,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
 "t": "Enter the Gungeon",
 "y": 2016,
 "plat": "switch",
@@ -139,33 +106,33 @@
 "dupe": []
 },
 {
-"t": "Risk of Rain 2",
-"y": 2020,
+"t": "OneShot: World Machine Edition",
+"y": 2022,
 "plat": "switch",
-"tag": "Switch · 3D roguelike",
-"adj": -0.4,
-"why": "Isaac-style item stacking in 3D, solo or co-op.",
-"risk": "The Switch port runs worse than other versions.",
+"tag": "Switch · meta puzzle adventure",
+"adj": 0,
+"why": "A short puzzle adventure that breaks the fourth wall in clever ways, like Undertale and Inscryption.",
+"risk": "Text-heavy and short.",
 "pred": 8.5,
 "lo": 7.8,
-"hi": 9.2,
+"hi": 9.3,
 "comps": [
 {
-"t": "Binding of Isaac: Rebirth",
+"t": "Undertale",
 "s": 10,
 "w": 1.5,
 "cat": "games"
 },
 {
-"t": "Hades",
-"s": 10,
+"t": "Deltarune",
+"s": 9,
 "w": 1.0,
 "cat": "games"
 },
 {
-"t": "Rocket League",
+"t": "Inscryption",
 "s": 9,
-"w": 0.3,
+"w": 1.0,
 "cat": "games"
 }
 ],
@@ -199,6 +166,39 @@
 "dupe": []
 },
 {
+"t": "Risk of Rain 2",
+"y": 2020,
+"plat": "switch",
+"tag": "Switch · 3D roguelike",
+"adj": -0.4,
+"why": "Isaac-style item stacking in 3D, solo or co-op.",
+"risk": "The Switch port runs worse than other versions.",
+"pred": 8.4,
+"lo": 7.7,
+"hi": 9.1,
+"comps": [
+{
+"t": "Binding of Isaac: Rebirth",
+"s": 10,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Hades",
+"s": 10,
+"w": 1.0,
+"cat": "games"
+},
+{
+"t": "Rocket League",
+"s": 9,
+"w": 0.3,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
 "t": "Bo: Path of the Teal Lotus",
 "y": 2024,
 "plat": "switch",
@@ -207,7 +207,7 @@
 "why": "A Japanese-folklore metroidvania built around bouncy, precise movement.",
 "risk": "Combat is lighter than the platforming.",
 "pred": 8.4,
-"lo": 7.5,
+"lo": 7.4,
 "hi": 9.3,
 "comps": [
 {
@@ -267,7 +267,7 @@
 "why": "The 2D Zelda that set the formula, with the light and dark world twist. Included with Switch Online.",
 "risk": "Cryptic in places without a guide.",
 "pred": 8.4,
-"lo": 7.3,
+"lo": 7.2,
 "hi": 9.5,
 "comps": [
 {
@@ -391,78 +391,6 @@
 "dupe": []
 },
 {
-"t": "Mewgenics",
-"y": 2026,
-"plat": "switch",
-"tag": "Switch 2 · also PC, PS5, Xbox · tactics roguelike",
-"adj": -0.3,
-"why": "From the Isaac designer (10 for you): grid tactics like Into the Breach with huge build variety. It was among the best-reviewed games of 2026.",
-"risk": "Turn-based and long. The gross-out humour is very Isaac.",
-"pred": 8.2,
-"lo": 7.2,
-"hi": 9.1,
-"comps": [
-{
-"t": "Binding of Isaac: Rebirth",
-"s": 10,
-"w": 2,
-"cat": "games"
-},
-{
-"t": "Into the Breach",
-"s": 8,
-"w": 1.5,
-"cat": "games"
-},
-{
-"t": "Slay the Spire",
-"s": 10,
-"w": 1,
-"cat": "games"
-},
-{
-"t": "Inscryption",
-"s": 9,
-"w": 1,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
-"t": "Omori",
-"y": 2022,
-"plat": "switch",
-"tag": "Switch · psychological RPG",
-"adj": -0.5,
-"why": "An Earthbound-style RPG about grief, with an Undertale-level story twist.",
-"risk": "It has real horror sections and turn-based combat.",
-"pred": 8.1,
-"lo": 7.3,
-"hi": 8.8,
-"comps": [
-{
-"t": "Undertale",
-"s": 10,
-"w": 1.5,
-"cat": "games"
-},
-{
-"t": "Deltarune",
-"s": 9,
-"w": 1.5,
-"cat": "games"
-},
-{
-"t": "Spiritfarer",
-"s": 9,
-"w": 0.5,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
 "t": "Fez",
 "y": 2012,
 "plat": "switch",
@@ -495,6 +423,45 @@
 {
 "t": "Baba Is You",
 "s": 8,
+"w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Mewgenics",
+"y": 2026,
+"plat": "switch",
+"tag": "Switch 2 · also PC, PS5, Xbox · tactics roguelike",
+"adj": -0.3,
+"why": "From the Isaac designer (10 for you): grid tactics like Into the Breach with huge build variety. It was among the best-reviewed games of 2026.",
+"risk": "Turn-based and long. The gross-out humour is very Isaac.",
+"pred": 8.1,
+"lo": 7.2,
+"hi": 9.1,
+"comps": [
+{
+"t": "Binding of Isaac: Rebirth",
+"s": 10,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Into the Breach",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Slay the Spire",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Inscryption",
+"s": 9,
 "w": 1,
 "cat": "games"
 }
@@ -549,6 +516,39 @@
 {
 "t": "Hotline Miami",
 "s": 6,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Omori",
+"y": 2022,
+"plat": "switch",
+"tag": "Switch · psychological RPG",
+"adj": -0.5,
+"why": "An Earthbound-style RPG about grief, with an Undertale-level story twist.",
+"risk": "It has real horror sections and turn-based combat.",
+"pred": 8.0,
+"lo": 7.2,
+"hi": 8.8,
+"comps": [
+{
+"t": "Undertale",
+"s": 10,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Deltarune",
+"s": 9,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Spiritfarer",
+"s": 9,
 "w": 0.5,
 "cat": "games"
 }
@@ -747,39 +747,6 @@
 "dupe": []
 },
 {
-"t": "Ender Magnolia: Bloom in the Mist",
-"y": 2025,
-"plat": "switch",
-"tag": "Switch · metroidvania",
-"adj": -0.2,
-"why": "A melancholy, hand-drawn metroidvania with summonable spirit allies and a strong map.",
-"risk": "Story is told through notes, and bosses can feel soulslike.",
-"pred": 7.9,
-"lo": 6.7,
-"hi": 9.1,
-"comps": [
-{
-"t": "Hollow Knight",
-"s": 10,
-"w": 1.5,
-"cat": "games"
-},
-{
-"t": "Ori and the Will of the Wisps",
-"s": 8,
-"w": 1.0,
-"cat": "games"
-},
-{
-"t": "Dead Cells",
-"s": 6,
-"w": 0.5,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
 "t": "Nine Sols",
 "y": 2024,
 "plat": "switch",
@@ -831,7 +798,7 @@
 "risk": "It's rhythm-first; there's no dungeon-crawling layer.",
 "pred": 7.8,
 "lo": 7.1,
-"hi": 8.5,
+"hi": 8.4,
 "comps": [
 {
 "t": "Crypt of the NecroDancer",
@@ -948,6 +915,39 @@
 "t": "Dead Cells",
 "s": 6,
 "w": 1,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Ender Magnolia: Bloom in the Mist",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch · metroidvania",
+"adj": -0.2,
+"why": "A melancholy, hand-drawn metroidvania with summonable spirit allies and a strong map.",
+"risk": "Story is told through notes, and bosses can feel soulslike.",
+"pred": 7.8,
+"lo": 6.6,
+"hi": 9.0,
+"comps": [
+{
+"t": "Hollow Knight",
+"s": 10,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Ori and the Will of the Wisps",
+"s": 8,
+"w": 1.0,
+"cat": "games"
+},
+{
+"t": "Dead Cells",
+"s": 6,
+"w": 0.5,
 "cat": "games"
 }
 ],
@@ -1185,39 +1185,6 @@
 "dupe": []
 },
 {
-"t": "Pikmin 4",
-"y": 2023,
-"plat": "switch",
-"tag": "Switch · tiny-world strategy",
-"adj": -0.2,
-"why": "Lead tiny creatures through backyards at a miniature scale, like Tinykin but deeper.",
-"risk": "Day timers and juggling multiple tasks at once.",
-"pred": 7.6,
-"lo": 6.8,
-"hi": 8.3,
-"comps": [
-{
-"t": "Tinykin",
-"s": 8,
-"w": 1.5,
-"cat": "games"
-},
-{
-"t": "Animal Crossing: New Horizons",
-"s": 9,
-"w": 0.5,
-"cat": "games"
-},
-{
-"t": "Super Mario Odyssey",
-"s": 8,
-"w": 0.5,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
 "t": "It Takes Two",
 "y": 2021,
 "plat": "switch",
@@ -1245,45 +1212,6 @@
 "t": "A Hat in Time",
 "s": 9,
 "w": 1.0,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
-"t": "Donkey Kong Bananza",
-"y": 2025,
-"plat": "switch",
-"tag": "Switch 2 · 3D platformer",
-"adj": 0,
-"why": "The Odyssey team's follow-up, built around destroying the terrain. It's the Switch 2's best 3D platformer.",
-"risk": "Your Wonder 5 shows that new Nintendo isn't an automatic win for you.",
-"pred": 7.6,
-"lo": 6.6,
-"hi": 8.5,
-"comps": [
-{
-"t": "Super Mario Odyssey",
-"s": 8,
-"w": 2,
-"cat": "games"
-},
-{
-"t": "Super Mario 64",
-"s": 9,
-"w": 1,
-"cat": "games"
-},
-{
-"t": "Super Mario Galaxy",
-"s": 8,
-"w": 1,
-"cat": "games"
-},
-{
-"t": "Super Mario Bros. Wonder",
-"s": 5,
-"w": 0.5,
 "cat": "games"
 }
 ],
@@ -1348,6 +1276,39 @@
 },
 {
 "t": "The Talos Principle",
+"s": 8,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Pikmin 4",
+"y": 2023,
+"plat": "switch",
+"tag": "Switch · tiny-world strategy",
+"adj": -0.2,
+"why": "Lead tiny creatures through backyards at a miniature scale, like Tinykin but deeper.",
+"risk": "Day timers and juggling multiple tasks at once.",
+"pred": 7.5,
+"lo": 6.8,
+"hi": 8.3,
+"comps": [
+{
+"t": "Tinykin",
+"s": 8,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Animal Crossing: New Horizons",
+"s": 9,
+"w": 0.5,
+"cat": "games"
+},
+{
+"t": "Super Mario Odyssey",
 "s": 8,
 "w": 0.5,
 "cat": "games"
@@ -1434,6 +1395,45 @@
 "dupe": []
 },
 {
+"t": "Donkey Kong Bananza",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch 2 · 3D platformer",
+"adj": 0,
+"why": "The Odyssey team's follow-up, built around destroying the terrain. It's the Switch 2's best 3D platformer.",
+"risk": "Your Wonder 5 shows that new Nintendo isn't an automatic win for you.",
+"pred": 7.5,
+"lo": 6.5,
+"hi": 8.5,
+"comps": [
+{
+"t": "Super Mario Odyssey",
+"s": 8,
+"w": 2,
+"cat": "games"
+},
+{
+"t": "Super Mario 64",
+"s": 9,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Super Mario Galaxy",
+"s": 8,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Super Mario Bros. Wonder",
+"s": 5,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
 "t": "Pokémon Pokopia",
 "y": 2026,
 "plat": "switch",
@@ -1476,7 +1476,7 @@
 "risk": "Easy for a puzzle game.",
 "pred": 7.4,
 "lo": 6.9,
-"hi": 8.0,
+"hi": 7.9,
 "comps": [
 {
 "t": "Super Mario Galaxy",
@@ -1822,40 +1822,13 @@
 "why": "A chess-like tactical roguelike. Every move is a puzzle.",
 "risk": "Plain presentation.",
 "pred": 8.1,
-"lo": 6.9,
+"lo": 6.8,
 "hi": 9.4,
 "comps": [
 {
 "t": "Into the Breach",
 "s": 8,
 "w": 1.5,
-"cat": "games"
-},
-{
-"t": "Slay the Spire",
-"s": 10,
-"w": 1.0,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
-"t": "FTL: Faster Than Light",
-"y": 2012,
-"plat": "ios",
-"tag": "iPad · spaceship roguelike · also PC",
-"adj": 0,
-"why": "Into the Breach's studio's first game: run a starship crew across a hostile galaxy.",
-"risk": "iPad only, and brutally random.",
-"pred": 8.1,
-"lo": 6.8,
-"hi": 9.3,
-"comps": [
-{
-"t": "Into the Breach",
-"s": 8,
-"w": 2.0,
 "cat": "games"
 },
 {
@@ -1889,26 +1862,26 @@
 "dupe": []
 },
 {
-"t": "Hexcells Infinite",
-"y": 2014,
+"t": "FTL: Faster Than Light",
+"y": 2012,
 "plat": "ios",
-"tag": "iOS · logic puzzle · also PC",
-"adj": -0.1,
-"why": "Pure Minesweeper-style hex deduction with no guessing.",
-"risk": "Minimal presentation.",
+"tag": "iPad · spaceship roguelike · also PC",
+"adj": 0,
+"why": "Into the Breach's studio's first game: run a starship crew across a hostile galaxy.",
+"risk": "iPad only, and brutally random.",
 "pred": 8.0,
-"lo": 6.7,
-"hi": 9.2,
+"lo": 6.8,
+"hi": 9.3,
 "comps": [
 {
-"t": "Return of the Obra Dinn",
-"s": 10,
-"w": 0.5,
+"t": "Into the Breach",
+"s": 8,
+"w": 2.0,
 "cat": "games"
 },
 {
-"t": "Baba Is You",
-"s": 8,
+"t": "Slay the Spire",
+"s": 10,
 "w": 1.0,
 "cat": "games"
 }
@@ -2029,6 +2002,33 @@
 {
 "t": "Lorelei and the Laser Eyes",
 "s": 9,
+"w": 1.0,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Hexcells Infinite",
+"y": 2014,
+"plat": "ios",
+"tag": "iOS · logic puzzle · also PC",
+"adj": -0.1,
+"why": "Pure Minesweeper-style hex deduction with no guessing.",
+"risk": "Minimal presentation.",
+"pred": 7.9,
+"lo": 6.7,
+"hi": 9.2,
+"comps": [
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"w": 0.5,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
 "w": 1.0,
 "cat": "games"
 }
@@ -2473,7 +2473,7 @@
 "why": "Scrub time back and forth to solve puzzles about two friends' memories.",
 "risk": "Short and easy.",
 "pred": 7.3,
-"lo": 6.4,
+"lo": 6.3,
 "hi": 8.2,
 "comps": [
 {
@@ -2774,7 +2774,7 @@
 "risk": "Short and easy.",
 "pred": 7.1,
 "lo": 6.3,
-"hi": 7.9,
+"hi": 7.8,
 "comps": [
 {
 "t": "Gorogoa",
@@ -2912,6 +2912,39 @@
 "dupe": []
 },
 {
+"t": "Golf Peaks",
+"y": 2017,
+"plat": "ios",
+"tag": "iOS · card puzzle",
+"adj": 0,
+"why": "Golf as a card puzzle: each shot is a card with fixed moves.",
+"risk": "Short.",
+"pred": 7.0,
+"lo": 5.7,
+"hi": 8.2,
+"comps": [
+{
+"t": "Baba Is You",
+"s": 8,
+"w": 1.0,
+"cat": "games"
+},
+{
+"t": "Golf Story",
+"s": 4,
+"w": 0.5,
+"cat": "games"
+},
+{
+"t": "Into the Breach",
+"s": 8,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
 "t": "Card Thief",
 "y": 2016,
 "plat": "ios",
@@ -2937,39 +2970,6 @@
 },
 {
 "t": "Balatro",
-"s": 8,
-"w": 0.5,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
-"t": "Golf Peaks",
-"y": 2017,
-"plat": "ios",
-"tag": "iOS · card puzzle",
-"adj": 0,
-"why": "Golf as a card puzzle: each shot is a card with fixed moves.",
-"risk": "Short.",
-"pred": 7.0,
-"lo": 5.7,
-"hi": 8.3,
-"comps": [
-{
-"t": "Baba Is You",
-"s": 8,
-"w": 1.0,
-"cat": "games"
-},
-{
-"t": "Golf Story",
-"s": 4,
-"w": 0.5,
-"cat": "games"
-},
-{
-"t": "Into the Breach",
 "s": 8,
 "w": 0.5,
 "cat": "games"
@@ -3195,39 +3195,6 @@
 ]
 },
 {
-"t": "Returnal",
-"y": 2021,
-"plat": "other",
-"tag": "PS5, PC · roguelike shooter",
-"adj": -0.5,
-"why": "A bullet-hell roguelike in third person, wrapped in a time-loop mystery.",
-"risk": "Long runs, hard, and partly horror.",
-"pred": 8.3,
-"lo": 7.4,
-"hi": 9.1,
-"comps": [
-{
-"t": "Hades",
-"s": 10,
-"w": 1.0,
-"cat": "games"
-},
-{
-"t": "Binding of Isaac: Rebirth",
-"s": 10,
-"w": 1.0,
-"cat": "games"
-},
-{
-"t": "Inside",
-"s": 8,
-"w": 0.3,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
 "t": "The Hex",
 "y": 2018,
 "plat": "other",
@@ -3255,6 +3222,39 @@
 "dupe": []
 },
 {
+"t": "Returnal",
+"y": 2021,
+"plat": "other",
+"tag": "PS5, PC · roguelike shooter",
+"adj": -0.5,
+"why": "A bullet-hell roguelike in third person, wrapped in a time-loop mystery.",
+"risk": "Long runs, hard, and partly horror.",
+"pred": 8.2,
+"lo": 7.4,
+"hi": 9.1,
+"comps": [
+{
+"t": "Hades",
+"s": 10,
+"w": 1.0,
+"cat": "games"
+},
+{
+"t": "Binding of Isaac: Rebirth",
+"s": 10,
+"w": 1.0,
+"cat": "games"
+},
+{
+"t": "Inside",
+"s": 8,
+"w": 0.3,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
 "t": "Psychonauts 2",
 "y": 2021,
 "plat": "other",
@@ -3263,7 +3263,7 @@
 "why": "Every level is a different person's mind, with very inventive themes.",
 "risk": "The platforming feel is a little loose.",
 "pred": 8.2,
-"lo": 7.4,
+"lo": 7.3,
 "hi": 9.0,
 "comps": [
 {
@@ -3381,6 +3381,27 @@
 "dupe": []
 },
 {
+"t": "Rematch",
+"y": 2025,
+"plat": "other",
+"tag": "PC, PS5, Xbox · competitive soccer",
+"adj": -0.2,
+"why": "Rocket League-style 5v5 soccer with real players, from the Sifu studio.",
+"risk": "It's a competitive grind.",
+"pred": 8.1,
+"lo": 7.2,
+"hi": 8.9,
+"comps": [
+{
+"t": "Rocket League",
+"s": 9,
+"w": 2.0,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
 "t": "Void Stranger",
 "y": 2023,
 "plat": "other",
@@ -3414,27 +3435,6 @@
 "t": "Undertale",
 "s": 10,
 "w": 1,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
-"t": "Rematch",
-"y": 2025,
-"plat": "other",
-"tag": "PC, PS5, Xbox · competitive soccer",
-"adj": -0.2,
-"why": "Rocket League-style 5v5 soccer with real players, from the Sifu studio.",
-"risk": "It's a competitive grind.",
-"pred": 8.1,
-"lo": 7.2,
-"hi": 9.0,
-"comps": [
-{
-"t": "Rocket League",
-"s": 9,
-"w": 2.0,
 "cat": "games"
 }
 ],
@@ -3586,7 +3586,7 @@
 "why": "The sequel to God of War (2018): bigger, and with a better ending.",
 "risk": "Play God of War first.",
 "pred": 8.0,
-"lo": 7.0,
+"lo": 6.9,
 "hi": 9.1,
 "comps": [
 {
@@ -3599,33 +3599,6 @@
 "t": "Zelda BotW",
 "s": 8,
 "w": 0.5,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
-"t": "Tametsi",
-"y": 2017,
-"plat": "other",
-"tag": "PC · logic puzzle",
-"adj": -0.1,
-"why": "Hand-crafted Minesweeper logic boards with zero guessing. Hexcells, but harder.",
-"risk": "Plain and very hard.",
-"pred": 8.0,
-"lo": 6.7,
-"hi": 9.2,
-"comps": [
-{
-"t": "Return of the Obra Dinn",
-"s": 10,
-"w": 0.5,
-"cat": "games"
-},
-{
-"t": "Baba Is You",
-"s": 8,
-"w": 1.0,
 "cat": "games"
 }
 ],
@@ -3659,6 +3632,33 @@
 "t": "Baba Is You",
 "s": 8,
 "w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Tametsi",
+"y": 2017,
+"plat": "other",
+"tag": "PC · logic puzzle",
+"adj": -0.1,
+"why": "Hand-crafted Minesweeper logic boards with zero guessing. Hexcells, but harder.",
+"risk": "Plain and very hard.",
+"pred": 7.9,
+"lo": 6.7,
+"hi": 9.2,
+"comps": [
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"w": 0.5,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"w": 1.0,
 "cat": "games"
 }
 ],
@@ -3935,60 +3935,6 @@
 "dupe": []
 },
 {
-"t": "Detroit: Become Human",
-"y": 2018,
-"plat": "other",
-"tag": "PS, PC · branching drama",
-"adj": -0.4,
-"why": "A branching android story where choices really change the outcome.",
-"risk": "Heavy-handed writing.",
-"pred": 7.7,
-"lo": 6.5,
-"hi": 8.8,
-"comps": [
-{
-"t": "The Last of Us",
-"s": 9,
-"w": 1.0,
-"cat": "games"
-},
-{
-"t": "Papers Please",
-"s": 8,
-"w": 0.5,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
-"t": "Titanfall 2",
-"y": 2016,
-"plat": "other",
-"tag": "PC, PS, Xbox · FPS campaign",
-"adj": -0.1,
-"why": "A short campaign that famously reinvents itself every level (the time-jump level).",
-"risk": "An FPS, with only six hours of campaign.",
-"pred": 7.7,
-"lo": 6.3,
-"hi": 9.0,
-"comps": [
-{
-"t": "Neon White",
-"s": 9,
-"w": 1.5,
-"cat": "games"
-},
-{
-"t": "Portal 2",
-"s": 7,
-"w": 1.0,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
 "t": "Noita",
 "y": 2020,
 "plat": "other",
@@ -4014,33 +3960,6 @@
 },
 {
 "t": "Animal Well",
-"s": 8,
-"w": 0.5,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
-"t": "Marvel's Spider-Man 2",
-"y": 2023,
-"plat": "other",
-"tag": "PS5, PC · superhero open world",
-"adj": -0.5,
-"why": "The best web-swinging traversal ever, in a big open New York.",
-"risk": "Superhero and franchise, which don't count in a pick's favor for you.",
-"pred": 7.6,
-"lo": 6.4,
-"hi": 8.7,
-"comps": [
-{
-"t": "The Last of Us",
-"s": 9,
-"w": 1.0,
-"cat": "games"
-},
-{
-"t": "Super Mario Odyssey",
 "s": 8,
 "w": 0.5,
 "cat": "games"
@@ -4076,6 +3995,60 @@
 "dupe": []
 },
 {
+"t": "Detroit: Become Human",
+"y": 2018,
+"plat": "other",
+"tag": "PS, PC · branching drama",
+"adj": -0.4,
+"why": "A branching android story where choices really change the outcome.",
+"risk": "Heavy-handed writing.",
+"pred": 7.6,
+"lo": 6.5,
+"hi": 8.8,
+"comps": [
+{
+"t": "The Last of Us",
+"s": 9,
+"w": 1.0,
+"cat": "games"
+},
+{
+"t": "Papers Please",
+"s": 8,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Titanfall 2",
+"y": 2016,
+"plat": "other",
+"tag": "PC, PS, Xbox · FPS campaign",
+"adj": -0.1,
+"why": "A short campaign that famously reinvents itself every level (the time-jump level).",
+"risk": "An FPS, with only six hours of campaign.",
+"pred": 7.6,
+"lo": 6.3,
+"hi": 9.0,
+"comps": [
+{
+"t": "Neon White",
+"s": 9,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Portal 2",
+"s": 7,
+"w": 1.0,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
 "t": "Ultrakill",
 "y": 2020,
 "plat": "other",
@@ -4097,48 +4070,6 @@
 "t": "Hotline Miami",
 "s": 6,
 "w": 0.5,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
-"t": "Clair Obscur: Expedition 33",
-"y": 2025,
-"plat": "other",
-"tag": "PC, PS5, Xbox · no Switch 2 version yet · turn-based RPG",
-"badges": [
-"stretch"
-],
-"adj": 0.8,
-"why": "You only allow turn-based RPGs if they're best-of-the-best, and this won Game of the Year at The Game Awards 2025. Its parry and dodge combat plays like action.",
-"risk": "It's a 40-hour RPG, and your Persona 6 and Divinity 3 are real warnings.",
-"pred": 7.6,
-"lo": 5.8,
-"hi": 9.3,
-"comps": [
-{
-"t": "Undertale",
-"s": 10,
-"w": 1,
-"cat": "games"
-},
-{
-"t": "Paper Mario: TTYD",
-"s": 8,
-"w": 1,
-"cat": "games"
-},
-{
-"t": "Persona 5 Royal",
-"s": 6,
-"w": 1.5,
-"cat": "games"
-},
-{
-"t": "Divinity: Original Sin II",
-"s": 3,
-"w": 1,
 "cat": "games"
 }
 ],
@@ -4249,6 +4180,75 @@
 "t": "The Last of Us",
 "s": 9,
 "w": 1.0,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Marvel's Spider-Man 2",
+"y": 2023,
+"plat": "other",
+"tag": "PS5, PC · superhero open world",
+"adj": -0.5,
+"why": "The best web-swinging traversal ever, in a big open New York.",
+"risk": "Superhero and franchise, which don't count in a pick's favor for you.",
+"pred": 7.5,
+"lo": 6.4,
+"hi": 8.7,
+"comps": [
+{
+"t": "The Last of Us",
+"s": 9,
+"w": 1.0,
+"cat": "games"
+},
+{
+"t": "Super Mario Odyssey",
+"s": 8,
+"w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Clair Obscur: Expedition 33",
+"y": 2025,
+"plat": "other",
+"tag": "PC, PS5, Xbox · no Switch 2 version yet · turn-based RPG",
+"badges": [
+"stretch"
+],
+"adj": 0.8,
+"why": "You only allow turn-based RPGs if they're best-of-the-best, and this won Game of the Year at The Game Awards 2025. Its parry and dodge combat plays like action.",
+"risk": "It's a 40-hour RPG, and your Persona 6 and Divinity 3 are real warnings.",
+"pred": 7.5,
+"lo": 5.8,
+"hi": 9.3,
+"comps": [
+{
+"t": "Undertale",
+"s": 10,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Paper Mario: TTYD",
+"s": 8,
+"w": 1,
+"cat": "games"
+},
+{
+"t": "Persona 5 Royal",
+"s": 6,
+"w": 1.5,
+"cat": "games"
+},
+{
+"t": "Divinity: Original Sin II",
+"s": 3,
+"w": 1,
 "cat": "games"
 }
 ],
@@ -4492,7 +4492,7 @@
 "risk": "It looks dated now.",
 "pred": 6.8,
 "lo": 5.9,
-"hi": 7.7,
+"hi": 7.6,
 "comps": [
 {
 "t": "Portal 2",
@@ -4545,7 +4545,7 @@
 "why": "Stealth-assassination levels that are brilliant puzzle boxes, especially the Clockwork Mansion.",
 "risk": "A dark, violent setting.",
 "pred": 6.7,
-"lo": 5.7,
+"lo": 5.6,
 "hi": 7.8,
 "comps": [
 {
@@ -4573,7 +4573,7 @@
 "risk": "Very slow, and you rated Witcher 3 a 4.",
 "pred": 6.7,
 "lo": 5.1,
-"hi": 8.4,
+"hi": 8.3,
 "comps": [
 {
 "t": "The Last of Us",
@@ -4605,7 +4605,7 @@
 "why": "A mind-bending maze where the rules of space keep changing.",
 "risk": "Abstract and disorienting.",
 "pred": 6.6,
-"lo": 5.5,
+"lo": 5.4,
 "hi": 7.8,
 "comps": [
 {

@@ -1,7 +1,8 @@
 import json, math, re, unicodedata
 import ratings, candidates as C
 
-R = ratings.parse()
+R, TIERS_CSV = ratings.load()
+WARN = []
 
 def norm(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
@@ -26,9 +27,15 @@ def predict(item, cat):
     comps, tw, s = [], 0, 0
     for name, w in item["comps"]:
         if w <= 0: continue
-        sc, used = lookup(name, cc, item.get("comp_extra"))
+        try:
+            sc, used = lookup(name, cc, item.get("comp_extra"))
+        except KeyError:
+            WARN.append(f"comp missing (skipped): {item['t']} -> {name}")
+            continue
         comps.append(dict(t=name, s=sc, w=w, cat=used))
         tw += w; s += w * sc
+    if tw == 0:
+        return None
     mean = s / tw
     var = sum(c["w"] * (c["s"] - mean) ** 2 for c in comps) / tw
     base = sum(R[cc].values()) / len(R[cc]) if cc in R else 7
@@ -49,6 +56,7 @@ def already_rated(title, cat):
     return hits
 
 out = {}
+DROPPED = []
 MAX_SEASONS = 3  # Alvin's rule: don't start shows with more than 3 seasons released
 def check_seasons():
     import re
@@ -60,7 +68,13 @@ def run(items, cat, key):
     rows = []
     for it in items:
         p = predict(it, cat)
+        if p is None:
+            WARN.append(f"dropped (no usable comps): {it['t']}")
+            continue
         hits = already_rated(it["t"], cat)
+        if any(norm(h) == norm(it["t"]) for h in hits):
+            DROPPED.append((key, it["t"], "already rated"))
+            continue
         rows.append({**{k: v for k, v in it.items() if k not in ("comps", "comp_extra", "comp_cat")}, **p, "dupe": hits})
     rows.sort(key=lambda r: (-r["pred"], -(r["hi"] - r["lo"]) * -1))
     out[key] = rows
@@ -93,7 +107,13 @@ def tscore(sub):
 def tier(s):
     return "S" if s >= 7.7 else "A" if s >= 7.0 else "B" if s >= 6.4 else "C" if s >= 5.7 else "D" if s >= 4.5 else "F"
 trav = []
+import re as _re
+VISITED = {norm(c) for cs in (TIERS_CSV or {}).values() for c in cs for c in _re.split(r"\s*/\s*", c)}
 for name, country, lat, lon, sub, months, comp, why in C.TRAVEL:
+    parts = [p for p in _re.split(r"\s*(?:&|\(|\)|,)\s*", name) if p]
+    if any(norm(p) in VISITED for p in parts):
+        DROPPED.append(("travel", name, "visited"))
+        continue
     s = round(tscore(sub), 2)
     trav.append(dict(t=name, country=country, lat=lat, lon=lon, sub=dict(zip(keys, sub)), score=s, tier=tier(s), months=months, comp=comp, why=why))
 trav.sort(key=lambda x: -x["score"])
@@ -120,5 +140,10 @@ trav = out["travel"]
 for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
     print(k, [(r["t"], r["pred"]) for r in out[k]])
 print([(t["t"], t["score"], t["tier"]) for t in trav])
+short = {k: len(out[k]) for k in ("travel", "switch", "ios", "other", "movies", "tv", "board", "bga") if len(out[k]) < TOP}
+print("dropped:", DROPPED)
+print("warnings:", WARN)
+print("NEEDS BACKFILL:" if short else "all categories at 50", short)
+json.dump(dict(dropped=DROPPED, warnings=WARN, short=short), open("../data/last_run.json", "w"), indent=1)
 json.dump(out, open("../data/recs.json", "w"), ensure_ascii=False, indent=0)
 json.dump(R, open("../data/ratings.json", "w"), ensure_ascii=False)

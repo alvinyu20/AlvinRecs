@@ -1,0 +1,42 @@
+# AlvinRecs: quarterly update runbook
+
+This repo is Alvin's personal recommendations site (https://alvinyu20.github.io/AlvinRecs/). Every quarter, his ratings are re-exported to Google Drive and the site has to be rescored. Follow these steps in order.
+
+## 1. Get the latest ratings
+- In Google Drive, find `alvin-all-rankings.csv` (owner alvinyu20@gmail.com; search `title contains 'alvin-all-rankings'`).
+- Download the raw file with the Drive download tool, not the "read content" tool, which escapes underscores. Save it over `data/alvin-all-rankings.csv`.
+- Columns: `category` (Movies, TV Shows, Video Games, Travel, and possibly Board Games), `title`, `alvin_rating` (1–10), `alvin_tier` (Travel: S/A/B/C/D/F), plus metadata.
+- If the file can't be found, or it is identical to the committed copy (`git diff --quiet data/alvin-all-rankings.csv`), stop. Report that there were no new ratings, and change nothing.
+
+## 2. Rescore
+```
+cd scripts && python3 score.py && python3 assemble.py
+```
+- `ratings.py` reads the CSV first. Categories the CSV lacks (currently board games) fall back to `data/ratings.md`.
+- `aliases.py` maps CSV titles to the short names the picks' comparisons use. Titles that differ only in punctuation are matched automatically.
+- `score.py` drops picks Alvin has now rated and travel picks he has now visited. It refills each list from spare candidates and writes `data/last_run.json` with `dropped`, `warnings` and `short`.
+- Read `warnings`. A "comp missing" warning means a comparison title no longer matches a rating. Fix it with an alias, or by editing that pick's comps. Don't ignore it.
+
+## 3. Backfill any category in `short` back to 50
+Add new candidates to `scripts/more_games.py`, `more_media.py` or `more_travel.py`, following the existing format. Write a few more than needed, since only the top 50 by score are kept. Every new pick must follow Alvin's rules:
+- **Nothing he's already rated.** This is checked automatically.
+- **No DLC and no board game expansions.** Standalone sequels are fine.
+- **TV:** no show with more than 3 seasons already released. Put the season count in the tag ("· 2 seasons"); `score.py` refuses to build otherwise.
+- **Platforms:** Switch picks must be on Switch or Switch 2. iOS picks must be on iOS. "Other" picks must not be on Switch or iOS. He doesn't play on PC or PS5, but a general list is fine.
+- **BGA picks** must be in Board Game Arena's catalog. The catalog is embedded in any `boardgamearena.com/gamepanel?game=hive` page as `"display_name_en"`, and beta games should be tagged "BGA (beta)".
+- **Ignore** player count, group size and streaming services.
+- **Travel:** food counts double, but a true S tier must be strong across many criteria. No US cities, and nowhere he has visited.
+- **Taste notes** are in `data/ratings.md` under `## TASTE`. They include penalties for reading-heavy games, horror, soulslike and slow pacing, and boosts for deduction, originality and puzzle density.
+- **Comps** must use his exact rating names, chosen for what actually drives his taste, not surface genre.
+- **Never copy picks from Muse.**
+- **Verify** every new pick's platform, year and season count with Wikidata, BoardGameGeek, or the store page. Drop anything you can't verify.
+- **Photos and awards:** add Wikipedia titles to `more_meta.py` (`WIKI_OVERRIDE` / `NO_PAGE`) and BGG IDs and honors to `more_meta.BGG`. For travel, add `WIKI_TRAVEL` and `EXTRA` entries in `more_travel.py`.
+- Write `why` and `risk` as plain, specific sentences, and don't overclaim awards or rankings.
+
+Re-run step 2 until `short` is empty and `warnings` is empty.
+
+## 4. Check, ship, report
+- Check that every category in `data/recs.json` has 50 picks, and that `index.html` builds.
+- Commit with a message summarizing the new ratings, the dropped picks and the added picks. Push to `main`. GitHub Pages redeploys automatically.
+- Also update the claude.ai artifact copy (slug `4c4d31ec-a680-4ada-971c-2ffabbfa3632`, title "Claude Recs for Alvin") with the new `index.html`, if the artifact tools are available.
+- Report to Alvin: how many new ratings came in, which picks dropped out (rated or visited), which new picks were added, and anything you couldn't verify.

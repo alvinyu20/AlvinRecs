@@ -1,10 +1,13 @@
 import json,re
 md=open('../data/ratings.md').read()
 taste=re.search(r"## TASTE.*?\n(.*?)\n\n",md,re.S).group(1).strip()
-tiers={}
-for t in "SABCDF":
-    m=re.search(rf"^{t}: (.*)$",md.split("## TRAVEL")[1],re.M)
-    tiers[t]=[x.strip() for x in m.group(1).split(",")]
+import ratings
+_r, tiers = ratings.load()
+if not tiers:
+    tiers={}
+    for t in "SABCDF":
+        m=re.search(rf"^{t}: (.*)$",md.split("## TRAVEL")[1],re.M)
+        tiers[t]=[x.strip() for x in m.group(1).split(",")]
 html=open('template.html').read()
 import wiki,bgg,travel_extra
 data=json.load(open('../data/recs.json'))

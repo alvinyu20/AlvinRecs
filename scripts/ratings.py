@@ -43,6 +43,42 @@ def parse():
                 out[cur][item] = buf_score
     return out
 
+CSV = "../data/alvin-all-rankings.csv"
+CSV_CATS = {"Video Games": "games", "Movies": "movies", "TV Shows": "tv", "Board Games": "board", "Board games": "board"}
+
+def _alias(title):
+    from aliases import ALIASES
+    if title in ALIASES:
+        return ALIASES[title]
+    if title.startswith("Black Mirror: "):
+        return "BM: " + title[len("Black Mirror: "):]
+    return title
+
+def load():
+    """Ratings + travel tiers. The CSV (Alvin's quarterly export) wins; categories it lacks fall back to ratings.md."""
+    import csv, os
+    base = parse()
+    tiers = None
+    if os.path.exists(CSV):
+        rows = list(csv.DictReader(open(CSV, encoding="utf-8-sig")))
+        rows = [{k.strip().replace("\\_", "_"): (v or "").strip() for k, v in r.items()} for r in rows]
+        import unicodedata
+        nz = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
+        known = {c: {nz(t): t for t in base[c]} for c in base}
+        got = {}
+        for r in rows:
+            cat = CSV_CATS.get(r.get("category", ""))
+            if cat and r.get("alvin_rating"):
+                name = _alias(r["title"])
+                name = known.get(cat, {}).get(nz(name), name)   # same title, different punctuation -> keep the existing name
+                got.setdefault(cat, {})[name] = int(round(float(r["alvin_rating"])))
+        for cat, d in got.items():
+            base[cat] = d
+        trav = [r for r in rows if r.get("category") == "Travel" and r.get("alvin_tier")]
+        if trav:
+            tiers = {t: [r["title"] for r in sorted(trav, key=lambda r: int(r.get("rank_within_rating_or_tier") or 0)) if r["alvin_tier"] == t] for t in "SABCDF"}
+    return base, tiers
+
 if __name__ == "__main__":
     r = parse()
     for k, v in r.items():

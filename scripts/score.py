@@ -135,6 +135,7 @@ for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
             problems.append((k, r["t"], r["dupe"]))
 print("possible dupes:", problems)
 TOP = 50
+FULL = {k: list(out[k]) for k in ("travel", "switch", "ios", "other", "movies", "tv", "board", "bga")}  # every scored candidate, before the top-50 cut
 for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
     names = [r["t"] for r in out[k]]
     assert len(names) == len(set(names)), f"duplicate title in {k}"
@@ -152,4 +153,5 @@ print("warnings:", WARN)
 print("NEEDS BACKFILL:" if short else "all categories at 50", short)
 json.dump(dict(dropped=DROPPED, warnings=WARN, short=short), open("../data/last_run.json", "w"), indent=1)
 json.dump(out, open("../data/recs.json", "w"), ensure_ascii=False, indent=0)
+json.dump(FULL, open("../data/all_ranked.json", "w"), ensure_ascii=False, indent=0)
 json.dump(R, open("../data/ratings.json", "w"), ensure_ascii=False)

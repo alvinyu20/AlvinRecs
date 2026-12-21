@@ -33,6 +33,8 @@ python3 assemble.py
 - `data/ratings.md`: taste notes (and the original Muse ratings, used only as a fallback)
 - `data/last_run.json`: what the last rescore dropped or flagged
 - `data/recs.json`, `data/ratings.json`: generated data
+- `data/all_ranked.json`: every scored candidate before the top-50 cut
+- `data/claude-recs.csv`: the full ranking per category, also saved to Google Drive (built by `scripts/export_csv.py`)
 - `scripts/candidates.py`: picks, comparison titles and notes
 - `scripts/score.py`: the scoring model
 - `scripts/calib.py`: travel weight calibration

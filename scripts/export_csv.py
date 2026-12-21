@@ -1,8 +1,12 @@
-"""Write ../data/claude-recs.csv: every pick with its rank, scores and info (uses the same data as index.html)."""
+"""Write ../data/claude-recs.csv: every scored title in rank order, per category.
+The website shows only the top 50; this file also has everything ranked below that, including the
+"probably not for you" titles, merged in by score."""
 import csv, json, re, urllib.parse
 import wiki, bgg, travel_extra, ratings
 
 data = json.load(open("../data/recs.json"))
+full = json.load(open("../data/all_ranked.json"))
+TOP = 50
 _, tiers = ratings.load()
 tier_of = {c: t for t, cs in (tiers or {}).items() for c in cs}
 NAMES = {"travel": "Travel", "switch": "Games: Switch", "ios": "Games: iOS", "other": "Games: PC & other",
@@ -15,32 +19,41 @@ cols = ["category", "list", "rank", "title", "year", "country", "platforms_tags"
         "awards", "wikipedia", "boardgamegeek", "updated"]
 rows = []
 upd = __import__("datetime").date.today().isoformat()
+# "Probably not for you" titles: which list each game belongs in (platforms checked Dec 21, 2026), and release years
+SKIP_LIST = {"Elden Ring": "switch", "Mixtape": "switch", "Baldur's Gate 3": "other"}
+SKIP_TAG = {"Elden Ring": "Switch 2 (Tarnished Edition) · also PC, PS, Xbox", "Mixtape": "Switch 2 · also PC, PS5, Xbox", "Baldur's Gate 3": "PC, PS5, Xbox"}
+SKIP_YEAR = {"Elden Ring": 2022, "Mixtape": 2026, "Baldur's Gate 3": 2023, "Perfect Days": 2023, "All of a Sudden (2026)": 2026,
+             "Burning": 2018, "A Knight of the Seven Kingdoms": 2026, "Reply 1997": 2012}
+merged = {k: [dict(p, _list="Top 50" if i < TOP else "Below top 50") for i, p in enumerate(v)] for k, v in full.items()}
+for sk, lst in data["skip"].items():
+    for s in lst:
+        k = SKIP_LIST[s["t"]] if sk == "games" else sk   # KeyError here = a new skip game needs a platform list
+        merged[k].append(dict(s, _list="Probably not for you", tag=SKIP_TAG.get(s["t"], ""), y=SKIP_YEAR.get(s["t"], "")))
 for k in ["travel", "switch", "ios", "other", "board", "bga", "movies", "tv"]:
-    for i, p in enumerate(data[k], 1):
-        r = dict(category=NAMES[k], list="Top 50", rank=i, title=p["t"], updated=upd)
+    key = "score" if k == "travel" else "pred"
+    merged[k].sort(key=lambda p: -p[key])      # stable sort, so ties keep the website's order
+    assert [p["t"] for p in merged[k][:TOP]] == [p["t"] for p in data[k]], f"{k}: top 50 differs from the website"
+    for i, p in enumerate(merged[k], 1):
+        r = dict(category=NAMES[k], list=p["_list"], rank=i, title=p["t"], updated=upd, why=p["why"])
         if k == "travel":
-            r.update(country=p["country"], predicted_tier=p["tier"], travel_score=p["score"], best_months=p["months"],
-                     because_you_rated=f"{p['comp']} ({tier_of.get(p['comp'], '?')} tier)", why=p["why"],
-                     eat=travel_extra.EXTRA[p["t"]][1], platforms_tags=travel_extra.EXTRA[p["t"]][0],
-                     criteria_scores="; ".join(f"{c} {p['sub'][c]}" for c in CRIT),
-                     wikipedia=" | ".join(wurl(w) for w in wiki.WIKI_TRAVEL[p["t"]]))
+            r.update(country=p["country"], predicted_tier=p["tier"], travel_score=p["score"])
+            if "sub" in p:
+                r.update(best_months=p["months"], because_you_rated=f"{p['comp']} ({tier_of.get(p['comp'], '?')} tier)",
+                         eat=travel_extra.EXTRA[p["t"]][1], platforms_tags=travel_extra.EXTRA[p["t"]][0],
+                         criteria_scores="; ".join(f"{c} {p['sub'][c]}" for c in CRIT),
+                         wikipedia=" | ".join(wurl(w) for w in wiki.WIKI_TRAVEL[p["t"]]))
         else:
             r.update(year=p.get("y") or "", platforms_tags=p.get("tag", ""), predicted_score=p["pred"], likely_low=p["lo"], likely_high=p["hi"],
-                     because_you_rated="; ".join(f"{c['t']} ({c['s']})" for c in p["comps"]), why=p["why"], watch_out=p.get("risk", ""))
+                     because_you_rated="; ".join(f"{c['t']} ({c['s']})" for c in p["comps"]), watch_out=p.get("risk", ""))
             if p["t"] in bgg.BGG:
                 bid, hon = bgg.BGG[p["t"]]
                 r["boardgamegeek"] = f"https://boardgamegeek.com/boardgame/{bid}"
                 r["awards"] = "; ".join(f"{LAB[w]}: {a} {y}" for y, a, w in hon)
             elif wiki.WIKI.get(p["t"]):
                 r["wikipedia"] = wurl(wiki.WIKI[p["t"]])
-                r["awards"] = "See site (pulled live from Wikidata)"
+                if p["_list"] == "Top 50":
+                    r["awards"] = "See site (pulled live from Wikidata)"
         rows.append(r)
-skipnames = {"games": "Games", "movies": "Movies", "tv": "TV", "travel": "Travel"}
-for k, lst in data["skip"].items():
-    for i, s in enumerate(lst, 1):
-        rows.append(dict(category=skipnames.get(k, k), list="Probably not for you", rank=i, title=s["t"], updated=upd,
-                         predicted_score=s.get("pred", ""), predicted_tier=s.get("tier", "") if k == "travel" else "",
-                         travel_score=s.get("score", "") if k == "travel" else "", why=s.get("why", "")))
 with open("../data/claude-recs.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(rows)
 print(len(rows), "rows")

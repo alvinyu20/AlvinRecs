@@ -53,6 +53,7 @@ Add new candidates to `scripts/more_games.py`, `more_media.py` or `more_travel.p
 Re-run step 3 until `short` is empty and `warnings` is empty.
 
 ## 5. Check, ship, report
+- If `scripts/template.html` changed, check it at phone width too (390px): one swipeable tab row that sticks, search and sort behind icons, popup details folded under "See the math", map clusters that zoom on tap.
 - Check that every category in `data/recs.json` has 50 picks, and that `index.html` builds.
 - Commit with a message summarizing the new ratings, the dropped picks and the added picks. Push to `main`. GitHub Pages redeploys automatically.
 - Run `python3 export_csv.py` (in `scripts/`) to rebuild `data/claude-recs.csv`. It lists every scored title in rank order per category (the site shows only the top 50), including the "probably not for you" titles merged in by score. Alvin asked for the full ranking, so don't cut it to 50. A new "probably not for you" game needs an entry in `SKIP_LIST` in that script. Upload it to Alvin's Google Drive as `claude-recs.csv`, in the same folder as `alvin-all-rankings.csv` (raw CSV, no conversion to Sheets). Drive can't replace a file's contents, so upload the new file first, then trash the old `claude-recs.csv`. The connector created it, so it's allowed to.

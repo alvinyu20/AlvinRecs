@@ -9,7 +9,7 @@ This repo is Alvin's personal recommendations site (https://alvinyu20.github.io/
 - Download the raw file with the Drive download tool, not the "read content" tool, which escapes underscores. Save it over `data/alvin-all-rankings.csv`.
 - Columns: `category` (Movies, TV Shows, Video Games, Board Games, Travel), `title`, `alvin_rating` (1–10), `alvin_tier` (Travel: S/A/B/C/D/F), plus metadata.
 - **Grade the old predictions first:** after saving the new file, run `cd scripts && python3 predlog.py`. It compares every logged prediction with what he actually rated, for each method (v1 = hand-picked comparisons, v2 = public quality + blind taste, v3 = v2 plus the old-games rule, v4 = v3 plus popularity), and by group, wildcards included. Put the result in the report.
-- If the file can't be found, or it is identical to the committed copy (`git diff --quiet data/alvin-all-rankings.csv`), stop. Report that there were no new ratings, and change nothing.
+- If the file can't be found, or it is identical to the committed copy (`git diff --quiet data/alvin-all-rankings.csv`), don't rescore. Run `python3 check/facts.py`, fix only what it asks for (a show with a new season, a game that came to Switch), and report that there were no new ratings.
 
 ## 2. Look for new candidates (prescreen first, analyze second)
 Alvin worried that good titles were missing, so every update checks the wider pool, not just the existing lists. Read `pool/README.md` first.

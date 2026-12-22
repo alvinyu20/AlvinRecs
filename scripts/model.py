@@ -23,11 +23,14 @@ PUB = json.load(open(D + "public.json"))
 # +0.5 above what their public scores predict, and no later era does. So those ratings aren't used as evidence of taste.
 CHILDHOOD = 2007
 HALF = {"Skyrim", "Zelda: Skyward Sword", "Skyward Sword"}      # 2011 games he calls "somewhat" nostalgic: half weight as comparisons
-# He isn't interested in playing anything from before 2010, so those aren't eligible (score.py drops them).
-MIN_YEAR = 2010
+# He's unlikely to be interested in games from before 2010, but doesn't want them removed: they lose 1 point per decade before 2010.
+# The size is an ASSUMPTION; check it with predlog.py once he rates old games he played recently.
+AGE_FROM, AGE_STEP, AGE_MAX = 2010, 0.1, 2.0
 # Ports and remasters that keep the old look count from their original year. Full remakes (Riven 2024, Super Mario RPG 2023) count as new.
 ORIG_YEAR = {"Okami HD": 2006, "Phoenix Wright: Ace Attorney Trilogy": 2001, "Mass Effect Legendary Edition": 2007}
-def too_old(t, year): return 0 < (ORIG_YEAR.get(t) or int(year or 0)) < MIN_YEAR
+def age_cut(c, t, year):
+    y = ORIG_YEAR.get(t) or int(year or 0)
+    return round(min(AGE_MAX, max(0, AGE_FROM - y) * AGE_STEP), 2) if c == "games" and y else 0.0
 def _childhood():
     import ratings
     known = {ratings_nz(t): t for t in ratings.parse()["games"]}; out = set()
@@ -107,11 +110,11 @@ class Model:
             top_fifth_8plus=round(float((y[top] >= 8).mean()), 2), all_8plus=round(float((y >= 8).mean()), 2), low=round(float(np.quantile(r, .1)), 2), high=round(float(np.quantile(r, .9)), 2),
             balance=dict(zip(("start", "quality", "similar", "taste"), map(lambda v: round(float(v), 2), s.fit[c]))),
             chance_check=[[round(float(p8[a].mean()), 2), round(float((y[a] >= 8).mean()), 2)] for a in np.array_split(np.argsort(p8), 3)])
-    def predict(s, c, t):
-        k, f = s.k[c], s.fit[c]; q, m, ta = k.x(t); raw = f[0] + f[1] * q + f[2] * m + f[3] * ta; p = float(np.clip(raw, 1, 10))
-        lo, hi = np.quantile(s.res[c], [.1, .9]); start = f[0] + f[1] * q
+    def predict(s, c, t, year=None):
+        k, f = s.k[c], s.fit[c]; q, m, ta = k.x(t); cut = age_cut(c, t, year); raw = f[0] + f[1] * q + f[2] * m + f[3] * ta - cut; p = float(np.clip(raw, 1, 10))
+        lo, hi = np.quantile(s.res[c], [.1, .9]); start = f[0] + f[1] * q - cut
         return dict(pred=round(p, 1), exact=round(raw, 3), lo=round(max(1, p + lo), 1), hi=round(min(10, p + hi), 1), p8=round(100 * float((p + s.res[c] >= 7.5).mean())),
-            q=round(float(start), 1), fit=round(round(p, 1) - round(float(start), 1), 1), pub=PUB[c].get(t, {}), judged=t in BLIND[c], 
+            q=round(float(start), 1), fit=round(round(p, 1) - round(float(start), 1), 1), pub=PUB[c].get(t, {}), judged=t in BLIND[c], **({"age": cut} if cut else {}), 
             comps=[dict(t=x, s=int(k.r[x]), cat=c) for x in BLIND[c].get(t, (0, []))[1] if x in k.r])
 def _rank(v):
     from scipy.stats import rankdata

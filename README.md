@@ -12,7 +12,7 @@ Travel (top 50 places I haven't been, best-month filter, map, my tier list), Swi
 
 - Every score has two parts. **Quality** is what the public thinks (BoardGameGeek; critics, IMDb and Steam for games; IMDb for movies and TV). **Taste** is how much I tend to like the closest titles more or less than the public does, plus how well the title fits my taste notes.
 - The balance between the two is learned from my own ratings and tested on ratings it hasn't seen (`data/model_report.json`).
-- No video games from before 2010 unless they've been fully remade. My ratings of games from 2007 or earlier aren't used either (nostalgia).
+- Video games from before 2010 lose 1 point per decade unless they've been fully remade. My ratings of games from 2007 or earlier aren't used (nostalgia).
 - The closest titles and city scores were chosen by AI judges who never saw my ratings (`blind/`), so they can't lean toward my favorites.
 - Candidates come from a wide pool (31,600 board games, 8,900 movies, 21,500 shows, 7,700 video games, 1,600 cities). A quick prescreen drops likely low scores before the full analysis. See `pool/README.md`.
 - Every pick shows an 80% range and the chance I'd rate it 8 or higher. Picks are in groups, because exact ranks are mostly noise.

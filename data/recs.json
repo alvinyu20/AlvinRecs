@@ -1455,6 +1455,50 @@
 "group": "Worth a look"
 },
 {
+"t": "The Legend of Zelda: The Minish Cap",
+"y": 2004,
+"plat": "switch",
+"tag": "Switch Online + Expansion · 2D Zelda",
+"why": "Shrink down to explore a dollhouse Hyrule. It's in the style of Wind Waker, your 9.",
+"risk": "Short, with a fiddly side collection.",
+"pred": 6.8,
+"exact": 6.786,
+"lo": 4.7,
+"hi": 9.1,
+"p8": 35,
+"q": 6.2,
+"fit": 0.6,
+"pub": {
+"imdb_z": 0.21
+},
+"judged": true,
+"age": 0.6,
+"comps": [
+{
+"t": "Zelda: Link's Awakening",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Pipistrello and the Cursed Yoyo",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Cadence of Hyrule",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Death's Door",
+"s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Snakebird Complete",
 "y": 2022,
 "plat": "switch",
@@ -2154,6 +2198,50 @@
 "group": "Worth a look"
 },
 {
+"t": "The Legend of Zelda: A Link to the Past",
+"y": 1991,
+"plat": "switch",
+"tag": "Switch Online (SNES) · Zelda",
+"why": "The 2D Zelda that set the formula, with the light and dark world twist. Included with Switch Online.",
+"risk": "Cryptic in places without a guide.",
+"pred": 6.5,
+"exact": 6.528,
+"lo": 4.4,
+"hi": 8.9,
+"p8": 29,
+"q": 5.9,
+"fit": 0.6,
+"pub": {
+"imdb_z": 1.45
+},
+"judged": true,
+"age": 1.9,
+"comps": [
+{
+"t": "Zelda: Link's Awakening",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Pipistrello and the Cursed Yoyo",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Tunic",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Death's Door",
+"s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Hyper Light Drifter",
 "y": 2016,
 "plat": "switch",
@@ -2561,92 +2649,53 @@
 "group": "Worth a look"
 },
 {
-"t": "Pokémon Pokopia",
-"y": 2026,
+"t": "Metroid Fusion",
+"y": 2002,
 "plat": "switch",
-"tag": "Switch 2 · life sim",
-"why": "Reviewers widely call it Animal Crossing with more to do, and you rated New Horizons a 9.",
-"risk": "Stardew 5 shows that farming chores can bore you.",
-"pred": 6.5,
-"exact": 6.452,
-"lo": 4.3,
-"hi": 8.8,
-"p8": 28,
-"q": 7.0,
-"fit": -0.5,
+"tag": "Switch Online + Expansion · metroidvania",
+"why": "A tense, story-led Metroid that sets up Dread.",
+"risk": "More linear than other Metroid games.",
+"pred": 6.3,
+"exact": 6.253,
+"lo": 4.1,
+"hi": 8.6,
+"p8": 23,
+"q": 6.2,
+"fit": 0.1,
 "pub": {
-"critic": 89,
-"imdb_z": 0.18
+"imdb_z": 0.42
 },
 "judged": true,
+"age": 0.8,
 "comps": [
 {
-"t": "Animal Crossing: New Horizons",
-"s": 9,
+"t": "Metroid Prime Remastered",
+"s": 7,
 "cat": "games"
 },
 {
-"t": "Stardew Valley",
-"s": 5,
+"t": "Hollow Knight",
+"s": 10,
 "cat": "games"
 },
 {
-"t": "Spiritfarer",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Unpacking",
-"s": 5,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Mario Kart World",
-"y": 2025,
-"plat": "switch",
-"tag": "Switch 2 · kart racing",
-"why": "Knockout Tour, a cross-country race for 24, is the best new mode in years.",
-"risk": "The open world is thin.",
-"pred": 6.4,
-"exact": 6.439,
-"lo": 4.3,
-"hi": 8.8,
-"p8": 28,
-"q": 6.7,
-"fit": -0.3,
-"pub": {
-"critic": 87,
-"imdb_z": -0.01
-},
-"judged": true,
-"comps": [
-{
-"t": "Rocket League",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Super Mario Odyssey",
+"t": "Ori and the Blind Forest",
 "s": 8,
 "cat": "games"
 },
 {
-"t": "Super Mario Bros. Wonder",
-"s": 5,
+"t": "Carrion",
+"s": 4,
 "cat": "games"
 },
 {
-"t": "Overcooked 2",
-"s": 7,
+"t": "Animal Well",
+"s": 8,
 "cat": "games"
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Wildcard"
 },
 {
 "t": "Minit",
@@ -2698,92 +2747,48 @@
 "group": "Wildcard"
 },
 {
-"t": "Thank Goodness You're Here!",
-"y": 2024,
+"t": "Super Metroid",
+"y": 1994,
 "plat": "switch",
-"tag": "Switch · also PC, PS5 · comedy adventure",
-"why": "Slap your way through a very silly Northern English town. The funniest game of its year.",
-"risk": "Two or three hours, and not much of a game.",
+"tag": "Switch Online (SNES) · metroidvania",
+"why": "The game the metroidvania genre is named after, and still one of the best. Included with Switch Online.",
+"risk": "1994 controls.",
 "pred": 6.2,
-"exact": 6.171,
-"lo": 4.0,
+"exact": 6.212,
+"lo": 4.1,
 "hi": 8.5,
-"p8": 21,
-"q": 6.6,
-"fit": -0.4,
+"p8": 22,
+"q": 6.1,
+"fit": 0.1,
 "pub": {
-"critic": 84,
-"steam": [
-96,
-8019,
-2366980
-],
-"imdb_z": 0.17
+"imdb_z": 1.29
 },
 "judged": true,
+"age": 1.6,
 "comps": [
 {
-"t": "Untitled Goose Game",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Night in the Woods",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "West of Loathing",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "A Short Hike",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Pizza Tower",
-"s": 4,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Wildcard"
-},
-{
-"t": "Super Mario RPG",
-"y": 2023,
-"plat": "switch",
-"tag": "Switch · remake · RPG",
-"why": "The game that led to Paper Mario, beautifully remade.",
-"risk": "Easy and short.",
-"pred": 6.1,
-"exact": 6.139,
-"lo": 4.0,
-"hi": 8.5,
-"p8": 21,
-"q": 6.5,
-"fit": -0.4,
-"pub": {
-"critic": 84,
-"imdb_z": -0.01
-},
-"judged": true,
-"comps": [
-{
-"t": "Paper Mario: Origami King",
+"t": "Metroid Prime Remastered",
 "s": 7,
 "cat": "games"
 },
 {
-"t": "Bug Fables",
-"s": 6,
+"t": "Hollow Knight",
+"s": 10,
 "cat": "games"
 },
 {
-"t": "Deltarune",
-"s": 9,
+"t": "Animal Well",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Ori and the Blind Forest",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Zelda: Link's Awakening",
+"s": 7,
 "cat": "games"
 }
 ],
@@ -3242,6 +3247,60 @@
 },
 {
 "t": "Downwell",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Machinarium",
+"y": 2009,
+"plat": "ios",
+"tag": "iOS · point-and-click puzzle",
+"why": "A wordless, hand-drawn robot adventure with logic puzzles.",
+"risk": "Some old-school item puzzles.",
+"pred": 7.0,
+"exact": 7.034,
+"lo": 4.9,
+"hi": 9.4,
+"p8": 39,
+"q": 6.7,
+"fit": 0.3,
+"pub": {
+"steam": [
+95,
+18831,
+40700
+],
+"imdb_z": 0.1
+},
+"judged": true,
+"age": 0.1,
+"comps": [
+{
+"t": "Gorogoa",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "The Last Campfire",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Strange Horticulture",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Unavowed",
 "s": 6,
 "cat": "games"
 }
@@ -5299,105 +5358,104 @@
 "group": "Worth a look"
 },
 {
-"t": "Cosmic Express",
+"t": "Golf Peaks",
 "y": 2017,
 "plat": "ios",
-"tag": "iOS · train puzzle · also PC",
-"why": "Route a space train to drop every alien at the right house. Short and very hard.",
-"risk": "Brutal difficulty spikes.",
-"pred": 6.0,
-"exact": 5.956,
-"lo": 3.8,
-"hi": 8.3,
-"p8": 20,
-"q": 5.8,
+"tag": "iOS · card puzzle",
+"why": "Golf as a card puzzle: each shot is a card with fixed moves.",
+"risk": "Short.",
+"pred": 5.6,
+"exact": 5.626,
+"lo": 3.5,
+"hi": 8.0,
+"p8": 12,
+"q": 5.4,
 "fit": 0.2,
 "pub": {
+"critic": 75,
 "steam": [
-90,
-482,
-583270
+94,
+1111,
+923260
 ]
 },
 "judged": true,
 "comps": [
+{
+"t": "Baba Is You",
+"s": 8,
+"cat": "games"
+},
 {
 "t": "Is This Seat Taken?",
 "s": 5,
 "cat": "games"
 },
 {
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
 "t": "Helltaker",
 "s": 5,
 "cat": "games"
 },
 {
-"t": "Dorfromantik",
-"s": 5,
+"t": "Dicey Dungeons",
+"s": 6,
 "cat": "games"
 },
 {
-"t": "Cocoon",
+"t": "Golf Story",
 "s": 4,
 "cat": "games"
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Wildcard"
 },
 {
-"t": "Hitman GO",
-"y": 2014,
+"t": "Solitairica",
+"y": 2016,
 "plat": "ios",
-"tag": "iOS · turn-based puzzle",
-"why": "A board-game version of Hitman: every level is a tiny turn-based stealth puzzle.",
-"risk": "Easy after the first chapters.",
-"pred": 5.6,
-"exact": 5.571,
-"lo": 3.4,
-"hi": 7.9,
-"p8": 12,
-"q": 5.2,
-"fit": 0.4,
+"tag": "iOS · solitaire roguelike",
+"why": "Solitaire as RPG battles with spells.",
+"risk": "Very RNG-dependent.",
+"pred": 4.8,
+"exact": 4.847,
+"lo": 2.7,
+"hi": 7.2,
+"p8": 7,
+"q": 4.7,
+"fit": 0.1,
 "pub": {
-"critic": 75,
 "steam": [
-85,
-2145,
-427820
-],
-"imdb_z": -0.83
+78,
+437,
+463980
+]
 },
 "judged": true,
 "comps": [
 {
-"t": "Helltaker",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Into the Breach",
+"t": "Balatro",
 "s": 8,
 "cat": "games"
 },
 {
-"t": "Shogun Showdown",
+"t": "Dicey Dungeons",
 "s": 6,
 "cat": "games"
 },
 {
-"t": "Baba Is You",
+"t": "Slay the Spire",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Hand of Fate 2",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Monster Train",
 "s": 8,
-"cat": "games"
-},
-{
-"t": "The Last Campfire",
-"s": 6,
 "cat": "games"
 }
 ],
@@ -5450,59 +5508,6 @@
 {
 "t": "Yoku's Island Express",
 "s": 7,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Wildcard"
-},
-{
-"t": "Bad North",
-"y": 2018,
-"plat": "ios",
-"tag": "iOS · tactics roguelite",
-"why": "Defend tiny islands from Vikings with squad positioning. Minimalist and tense.",
-"risk": "Repetitive in long runs.",
-"pred": 4.7,
-"exact": 4.747,
-"lo": 2.6,
-"hi": 7.1,
-"p8": 5,
-"q": 4.9,
-"fit": -0.2,
-"pub": {
-"critic": 71,
-"steam": [
-93,
-12669,
-688420
-]
-},
-"judged": true,
-"comps": [
-{
-"t": "Into the Breach",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Loop Hero",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Dorfromantik",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "SteamWorld Heist",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Wildermyth",
-"s": 6,
 "cat": "games"
 }
 ],
@@ -6793,6 +6798,56 @@
 "group": "Strong"
 },
 {
+"t": "Half-Life 2",
+"y": 2004,
+"plat": "other",
+"tag": "PC · FPS",
+"why": "The physics-puzzle shooter that Portal grew out of.",
+"risk": "It looks dated now.",
+"pred": 6.9,
+"exact": 6.908,
+"lo": 4.8,
+"hi": 9.2,
+"p8": 38,
+"q": 7.4,
+"fit": -0.5,
+"pub": {
+"critic": 96,
+"steam": [
+97,
+206701,
+220
+],
+"imdb_z": 1.75
+},
+"judged": true,
+"age": 0.6,
+"comps": [
+{
+"t": "Portal 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Metroid Prime Remastered",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "The Last of Us",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Soma",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Pony Island",
 "y": 2016,
 "plat": "other",
@@ -7991,58 +8046,57 @@
 "group": "Worth a look"
 },
 {
-"t": "Jusant",
-"y": 2023,
+"t": "Islands of Insight",
+"y": 2024,
 "plat": "other",
-"tag": "PC, PS5, Xbox · climbing",
-"why": "Climb a dead tower hand over hand, with a watery creature on your back.",
-"risk": "Its story is in notes you can skip.",
-"pred": 5.9,
-"exact": 5.938,
-"lo": 3.8,
-"hi": 8.3,
-"p8": 20,
-"q": 6.2,
-"fit": -0.3,
+"tag": "PC · open-world puzzle",
+"why": "Thousands of logic puzzles across floating islands.",
+"risk": "Thin structure, and too many puzzles.",
+"pred": 4.8,
+"exact": 4.822,
+"lo": 2.7,
+"hi": 7.2,
+"p8": 6,
+"q": 4.7,
+"fit": 0.1,
 "pub": {
-"critic": 84,
+"critic": 77,
 "steam": [
-93,
-4198,
-1977170
-],
-"imdb_z": -0.7
+75,
+1616,
+2071500
+]
 },
 "judged": true,
 "comps": [
 {
-"t": "Gris",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "A Short Hike",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Celeste",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Stray",
+"t": "The Talos Principle",
 "s": 8,
 "cat": "games"
 },
 {
-"t": "The Last Campfire",
-"s": 6,
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Zelda BotW",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Superliminal",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Animal Well",
+"s": 8,
 "cat": "games"
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Wildcard"
 },
 {
 "t": "Ballionaire",
@@ -8145,60 +8199,6 @@
 {
 "t": "Super Mario Bros. Wonder",
 "s": 5,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Wildcard"
-},
-{
-"t": "Somerville",
-"y": 2022,
-"plat": "other",
-"tag": "PC, Xbox, PS · cinematic adventure",
-"why": "An Inside-style alien-invasion story from Playdead's co-founder.",
-"risk": "Clunky controls.",
-"pred": 3.9,
-"exact": 3.893,
-"lo": 1.8,
-"hi": 6.2,
-"p8": 0,
-"q": 4.7,
-"fit": -0.8,
-"pub": {
-"critic": 69,
-"steam": [
-70,
-1846,
-1671410
-],
-"imdb_z": -1.0
-},
-"judged": true,
-"comps": [
-{
-"t": "Inside",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Limbo",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Little Nightmares",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Cocoon",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Stray",
-"s": 8,
 "cat": "games"
 }
 ],

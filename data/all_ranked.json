@@ -3881,6 +3881,50 @@
 "group": "Worth a look"
 },
 {
+"t": "The Legend of Zelda: The Minish Cap",
+"y": 2004,
+"plat": "switch",
+"tag": "Switch Online + Expansion · 2D Zelda",
+"why": "Shrink down to explore a dollhouse Hyrule. It's in the style of Wind Waker, your 9.",
+"risk": "Short, with a fiddly side collection.",
+"pred": 6.8,
+"exact": 6.786,
+"lo": 4.7,
+"hi": 9.1,
+"p8": 35,
+"q": 6.2,
+"fit": 0.6,
+"pub": {
+"imdb_z": 0.21
+},
+"judged": true,
+"age": 0.6,
+"comps": [
+{
+"t": "Zelda: Link's Awakening",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Pipistrello and the Cursed Yoyo",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Cadence of Hyrule",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Death's Door",
+"s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Snakebird Complete",
 "y": 2022,
 "plat": "switch",
@@ -4580,6 +4624,50 @@
 "group": "Worth a look"
 },
 {
+"t": "The Legend of Zelda: A Link to the Past",
+"y": 1991,
+"plat": "switch",
+"tag": "Switch Online (SNES) · Zelda",
+"why": "The 2D Zelda that set the formula, with the light and dark world twist. Included with Switch Online.",
+"risk": "Cryptic in places without a guide.",
+"pred": 6.5,
+"exact": 6.528,
+"lo": 4.4,
+"hi": 8.9,
+"p8": 29,
+"q": 5.9,
+"fit": 0.6,
+"pub": {
+"imdb_z": 1.45
+},
+"judged": true,
+"age": 1.9,
+"comps": [
+{
+"t": "Zelda: Link's Awakening",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Pipistrello and the Cursed Yoyo",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Tunic",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Death's Door",
+"s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Hyper Light Drifter",
 "y": 2016,
 "plat": "switch",
@@ -5028,7 +5116,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Mario Kart World",
@@ -5072,7 +5160,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Gnosia",
@@ -5386,6 +5474,60 @@
 },
 {
 "t": "Oxenfree",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Phoenix Wright: Ace Attorney Trilogy",
+"y": 2019,
+"plat": "switch",
+"tag": "Switch · courtroom deduction",
+"why": "Contradiction-hunting courtroom puzzles with great twists.",
+"risk": "Very reading-heavy, and the logic sometimes only works one way.",
+"pred": 6.4,
+"exact": 6.393,
+"lo": 4.3,
+"hi": 8.7,
+"p8": 25,
+"q": 6.2,
+"fit": 0.2,
+"pub": {
+"steam": [
+97,
+36513,
+787480
+],
+"imdb_z": 0.46
+},
+"judged": true,
+"age": 0.9,
+"comps": [
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "The Rise of the Golden Idol",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Overboard!",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Unavowed",
 "s": 6,
 "cat": "games"
 }
@@ -6033,6 +6175,55 @@
 "group": "Below top 50"
 },
 {
+"t": "Metroid Fusion",
+"y": 2002,
+"plat": "switch",
+"tag": "Switch Online + Expansion · metroidvania",
+"why": "A tense, story-led Metroid that sets up Dread.",
+"risk": "More linear than other Metroid games.",
+"pred": 6.3,
+"exact": 6.253,
+"lo": 4.1,
+"hi": 8.6,
+"p8": 23,
+"q": 6.2,
+"fit": 0.1,
+"pub": {
+"imdb_z": 0.42
+},
+"judged": true,
+"age": 0.8,
+"comps": [
+{
+"t": "Metroid Prime Remastered",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Hollow Knight",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Ori and the Blind Forest",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Carrion",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Animal Well",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Wildcard"
+},
+{
 "t": "Splatoon 3",
 "y": 2022,
 "plat": "switch",
@@ -6277,6 +6468,55 @@
 "group": "Below top 50"
 },
 {
+"t": "Super Metroid",
+"y": 1994,
+"plat": "switch",
+"tag": "Switch Online (SNES) · metroidvania",
+"why": "The game the metroidvania genre is named after, and still one of the best. Included with Switch Online.",
+"risk": "1994 controls.",
+"pred": 6.2,
+"exact": 6.212,
+"lo": 4.1,
+"hi": 8.5,
+"p8": 22,
+"q": 6.1,
+"fit": 0.1,
+"pub": {
+"imdb_z": 1.29
+},
+"judged": true,
+"age": 1.6,
+"comps": [
+{
+"t": "Metroid Prime Remastered",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Hollow Knight",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Animal Well",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Ori and the Blind Forest",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Zelda: Link's Awakening",
+"s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Wildcard"
+},
+{
 "t": "Risk of Rain 2",
 "y": 2020,
 "plat": "switch",
@@ -6436,7 +6676,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Frostpunk",
@@ -6493,6 +6733,45 @@
 "group": "Below top 50"
 },
 {
+"t": "Okami HD",
+"y": 2017,
+"plat": "switch",
+"tag": "Switch · Zelda-like",
+"why": "A Zelda-structured adventure painted in Japanese ink style, with brush-stroke powers.",
+"risk": "Long, with a slow, chatty opening.",
+"pred": 6.2,
+"exact": 6.153,
+"lo": 4.0,
+"hi": 8.5,
+"p8": 21,
+"q": 6.0,
+"fit": 0.2,
+"pub": {
+"steam": [
+92,
+8344,
+587620
+],
+"imdb_z": -0.05
+},
+"judged": true,
+"age": 0.4,
+"comps": [
+{
+"t": "Skyward Sword",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Spiritfarer",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
 "t": "Super Mario RPG",
 "y": 2023,
 "plat": "switch",
@@ -6529,7 +6808,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Dredge",
@@ -7466,6 +7745,94 @@
 "group": "Below top 50"
 },
 {
+"t": "Super Mario Bros. 3",
+"y": 1988,
+"plat": "switch",
+"tag": "Switch Online · 2D platformer",
+"why": "A new idea in almost every level, and it still plays well.",
+"risk": "Unforgiving without save states.",
+"pred": 5.6,
+"exact": 5.57,
+"lo": 3.4,
+"hi": 7.9,
+"p8": 12,
+"q": 5.8,
+"fit": -0.2,
+"pub": {
+"imdb_z": 1.47
+},
+"judged": true,
+"age": 2.0,
+"comps": [
+{
+"t": "Super Mario Bros. Wonder",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Super Mario Galaxy 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Pizza Tower",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Cuphead",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "EarthBound",
+"y": 1995,
+"plat": "switch",
+"tag": "Switch Online (SNES) · RPG",
+"why": "The direct inspiration for Undertale: a funny, strange suburban RPG. Included with Switch Online.",
+"risk": "Old-school turn-based grind.",
+"pred": 5.5,
+"exact": 5.477,
+"lo": 3.3,
+"hi": 7.8,
+"p8": 12,
+"q": 5.9,
+"fit": -0.4,
+"pub": {
+"imdb_z": 0.88
+},
+"judged": true,
+"age": 1.5,
+"comps": [
+{
+"t": "Undertale",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Deltarune",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Bug Fables",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "West of Loathing",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
 "t": "Detention",
 "y": 2017,
 "plat": "switch",
@@ -7513,6 +7880,45 @@
 {
 "t": "Limbo",
 "s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Yoshi's Island",
+"y": 1995,
+"plat": "switch",
+"tag": "Switch Online · 2D platformer",
+"why": "A hand-drawn, constantly inventive platformer.",
+"risk": "Baby Mario's crying.",
+"pred": 5.3,
+"exact": 5.348,
+"lo": 3.2,
+"hi": 7.7,
+"p8": 11,
+"q": 5.6,
+"fit": -0.3,
+"pub": {
+"imdb_z": 0.58
+},
+"judged": true,
+"age": 1.5,
+"comps": [
+{
+"t": "Super Mario Bros. Wonder",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Yoku's Island Express",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Pizza Tower",
+"s": 4,
 "cat": "games"
 }
 ],
@@ -8177,6 +8583,60 @@
 },
 {
 "t": "Downwell",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Machinarium",
+"y": 2009,
+"plat": "ios",
+"tag": "iOS · point-and-click puzzle",
+"why": "A wordless, hand-drawn robot adventure with logic puzzles.",
+"risk": "Some old-school item puzzles.",
+"pred": 7.0,
+"exact": 7.034,
+"lo": 4.9,
+"hi": 9.4,
+"p8": 39,
+"q": 6.7,
+"fit": 0.3,
+"pub": {
+"steam": [
+95,
+18831,
+40700
+],
+"imdb_z": 0.1
+},
+"judged": true,
+"age": 0.1,
+"comps": [
+{
+"t": "Gorogoa",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "The Last Campfire",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Strange Horticulture",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Unavowed",
 "s": 6,
 "cat": "games"
 }
@@ -10283,7 +10743,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Holedown",
@@ -10710,7 +11170,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Hitman GO",
@@ -10764,7 +11224,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Desktop Dungeons",
@@ -11190,7 +11650,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Peglin",
@@ -11295,7 +11755,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "You Must Build a Boat",
@@ -12837,6 +13297,56 @@
 "group": "Strong"
 },
 {
+"t": "Half-Life 2",
+"y": 2004,
+"plat": "other",
+"tag": "PC · FPS",
+"why": "The physics-puzzle shooter that Portal grew out of.",
+"risk": "It looks dated now.",
+"pred": 6.9,
+"exact": 6.908,
+"lo": 4.8,
+"hi": 9.2,
+"p8": 38,
+"q": 7.4,
+"fit": -0.5,
+"pub": {
+"critic": 96,
+"steam": [
+97,
+206701,
+220
+],
+"imdb_z": 1.75
+},
+"judged": true,
+"age": 0.6,
+"comps": [
+{
+"t": "Portal 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Metroid Prime Remastered",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "The Last of Us",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Soma",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Pony Island",
 "y": 2016,
 "plat": "other",
@@ -14086,7 +14596,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Noita",
@@ -14190,6 +14700,56 @@
 {
 "t": "Wildermyth",
 "s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Mass Effect Legendary Edition",
+"y": 2021,
+"plat": "other",
+"tag": "PC, PS4, Xbox · sci-fi RPG",
+"why": "Three games of choices carried forward, with a crew people love for years.",
+"risk": "Long, dialogue-heavy, and the first game is clunky.",
+"pred": 5.9,
+"exact": 5.853,
+"lo": 3.7,
+"hi": 8.2,
+"p8": 18,
+"q": 6.9,
+"fit": -1.0,
+"pub": {
+"critic": 88,
+"steam": [
+91,
+64831,
+1328670
+],
+"imdb_z": 1.93
+},
+"judged": true,
+"age": 0.3,
+"comps": [
+{
+"t": "The Witcher 3",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Divinity: Original Sin II",
+"s": 3,
+"cat": "games"
+},
+{
+"t": "Disco Elysium",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Skyrim",
+"s": 9,
 "cat": "games"
 }
 ],
@@ -14842,7 +15402,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Ballionaire",
@@ -15003,7 +15563,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 }
 ],
 "movies": [

@@ -11,6 +11,8 @@ if not tiers:
 html=open('template.html').read()
 import wiki,bgg,travel_extra
 data=json.load(open('../data/recs.json'))
+# Alvin wants every scored pick on the site, not only the top 50
+for k,v in json.load(open('../data/all_ranked.json')).items(): data[k]=v
 for k in ['switch','ios','other','movies','tv','board','bga']:
     for p in data[k]:
         if p['t'] in bgg.BGG:

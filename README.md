@@ -6,7 +6,7 @@ My personal recommendations site, a replacement for Muse. Every pick is scored f
 
 ## Categories
 
-Travel (top 50 places I haven't been, best-month filter, map, my tier list), Switch, iOS, PC & other, Board, BGA, Movies and TV. Each category has picks and a "My ratings" view.
+Travel (places I haven't been, best-month filter, map, my tier list), Switch, iOS, PC & other, Board, BGA, Movies and TV. Each category has picks and a "My ratings" view.
 
 ## How picks are scored
 
@@ -39,7 +39,7 @@ python3 assemble.py
 - `data/ratings.md`: taste notes (and the original Muse ratings, used only as a fallback)
 - `data/last_run.json`: what the last rescore dropped or flagged
 - `data/recs.json`, `data/ratings.json`: generated data
-- `data/all_ranked.json`: every scored candidate before the top-50 cut
+- `data/all_ranked.json`: every scored candidate, which is what the site shows
 - `data/claude-recs.csv`: the full ranking per category, also saved to Google Drive (built by `scripts/export_csv.py`)
 - `data/public.json`: public scores. IMDb's raw numbers aren't included, because its licence doesn't allow republishing
 - `blind/`: blind judgments and how to add to them

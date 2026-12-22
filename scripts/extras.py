@@ -13,7 +13,7 @@ def changes(data, rated):
     out = {"since": base[0]}
     for l in LISTS:
         new, old = snaps[now][l][:TOP], snaps[base].get(l, [])[:TOP]
-        assert set(new) == {p["t"] for p in data[l] if p["group"] != "Wildcard"}, f"{l}: the last log differs from recs.json, so run score.py"
+        assert set(new) == {p["t"] for p in data[l] if p["group"] not in ("Wildcard", "Below top 50")}, f"{l}: the last log differs from recs.json, so run score.py"
         o = {t: i for i, t in enumerate(old)}
         out[l] = dict(new=[t for t in new if t not in o], gone=[t for t in old if t not in new and predlog.nz(t) not in rated[l]],
                       moved={t: o[t] - i for i, t in enumerate(new) if t in o and abs(o[t] - i) >= MOVE}) if base != now else dict(new=[], gone=[], moved={})

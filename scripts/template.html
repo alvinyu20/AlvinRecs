@@ -48,7 +48,8 @@ header .sp{flex:1}
 .g1 .card{border:2px solid var(--c);background:color-mix(in srgb,var(--c) 9%,var(--card));padding:14px 13px}.g1 .ct{font-size:18px}.g1 .sc b{font-size:21px;padding:5px 0}.g1 .sc{min-width:54px}
 .g2 .card{border-left:5px solid var(--c)}
 .g3 .card{padding:7px 12px;min-height:50px;box-shadow:none}.g3 .ct{font-size:15px;font-weight:800}.g3 .sc b{font-size:15px;padding:2px 0}
-.g4 .card{border:2px dashed #7c3aed;background:none;box-shadow:none}
+.g4 .card{padding:7px 12px;min-height:50px;box-shadow:none;background:none}.g4 .ct{font-size:15px;font-weight:700}.g4 .sc b{font-size:15px;padding:2px 0}.g4{border-top:3px solid var(--line);padding-top:16px}
+.card.wc{border:2px dashed #7c3aed}
 .em{font-size:14px;line-height:1.2}
 .vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;margin:0}
 .odds{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:5px;overflow:hidden}.odds i{display:block;height:100%;border-radius:2px;background:var(--mute)}
@@ -212,7 +213,7 @@ details.math[open] summary::after{rotate:90deg}details.math .kv{margin:2px 0 12p
 .dotn{display:inline-block;width:8px;height:8px;border-radius:50%;background:#1f9d55;margin-left:7px;vertical-align:middle}
 .mv{font-weight:900;font-size:12.5px;white-space:nowrap}.mv.u{color:#17834a}.mv.d{color:#c2362a}[data-theme=dark] .mv.u{color:#5fd08d}[data-theme=dark] .mv.d{color:#ff8d80}
 .sec{display:flex;align-items:center;gap:8px;margin:16px 0 8px;font-size:15px;font-weight:900}.sec:first-of-type{margin-top:0}
-.gone{display:flex;flex-wrap:wrap;gap:6px}.gone span{border:1px dashed var(--line);border-radius:999px;padding:3px 11px;font-weight:700;font-size:13px;color:var(--mute)}
+.gone{display:flex;flex-wrap:wrap;gap:6px}.gone button{cursor:pointer;min-height:34px;background:none}.gone span,.gone button{border:1px dashed var(--line);border-radius:999px;padding:3px 11px;font-weight:700;font-size:13px;color:var(--mute)}
 .bk{width:13px;height:13px;fill:var(--ct);flex:none}
 .sv{position:absolute;right:62px;top:10px;z-index:6;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,24,31,.78);display:grid;place-items:center;padding:0;box-shadow:0 1px 6px rgba(0,0,0,.35)}
 .sv svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linejoin:round}.sv[aria-pressed=true] svg{fill:#ffc53d;stroke:#ffc53d}.sv[hidden]{display:none}.sv:focus-visible{outline:3px solid #fff;outline-offset:-5px}
@@ -234,6 +235,7 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
  .grab{display:block;position:absolute;top:0;left:0;right:0;height:22px;z-index:5;background:var(--card)}.grab::after{content:'';position:absolute;left:50%;top:8px;width:42px;height:5px;margin-left:-21px;border-radius:3px;background:var(--mute);opacity:.55}
  .x{top:30px;right:22px}.sv{top:30px;right:74px}
  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -14px 10px;padding:0 14px}.chips::-webkit-scrollbar{display:none}
+ .chips button:first-child{position:sticky;left:0;z-index:1;box-shadow:0 0 0 5px var(--bg),-12px 0 0 5px var(--bg)}
  .lk{padding-top:4px}
 }
 @keyframes sheet{from{transform:translateY(60%)}}
@@ -256,11 +258,11 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
 <li><b>Judged blind.</b> The closest titles and taste matches were chosen by AI judges who never saw your ratings, so they couldn't lean toward your favorites.</li>
 </ol>
 <h3>Finding things</h3>
-<p>Genres come from each pick's description, so a pick can have several. ✨ New shows what joined, moved 10 or more places, or left since the last update. Tap anything in My Ratings or your Tier List to see the picks closest to it. Saved picks stay in this browser only.</p>
+<p>Genres come from each pick's description, so a pick can have several. ✨ New shows what joined the top 50, moved 10 or more places in it, or left it since the last update. Tap anything in My Ratings or your Tier List to see the picks closest to it. Saved picks stay in this browser only.</p>
 <h3>How good is it?</h3>
 <p>Tested on ratings it hadn't seen. A match of 1 is perfect and 0 is random.</p>
 <div id="report"></div>
-<p>The range under "See the math" in each popup is wide on purpose: it should contain your real rating about 8 times in 10. 🏆 marks a major award and 🎲 a wildcard. Within a list, highlighted cards score well above that list's average, cards with a colored edge are above average, and wildcards are random picks that test what the ranking misses. The thin line under a score is your chance of rating it 8+. Order among similar scores is close to a coin flip. Every prediction is saved with its date and graded once you rate the title.</p>
+<p>The range under "See the math" in each popup is wide on purpose: it should contain your real rating about 8 times in 10. 🏆 marks a major award and 🎲 a wildcard. Every title that got a full score is listed. Highlighted cards score well above the average of their list's top 50, cards with a colored edge are above it, and everything under the line is outside the top 50. Wildcards are random picks that test what the ranking misses. The thin line under a score is your chance of rating it 8+. Order among similar scores is close to a coin flip. Every prediction is saved with its date and graded once you rate the title.</p>
 <h3>Rules</h3>
 <p>DLC and board game expansions are never eligible (standalone sequels are). Nothing you've already rated appears. TV shows with more than three seasons already out are excluded, and every TV pick shows its season count. Player count and streaming service are ignored.</p>
 <h3>Where the candidates come from</h3>
@@ -458,11 +460,11 @@ const bk=p=>isSaved(p)?`<svg class="bk" viewBox="0 0 24 24" role="img" aria-labe
 const anyCard=(p,lab)=>{const c=pcat(p),h=p._c==='travel'?travelCard(p):pickCard(p);return `<div class="ctx" style="--c:${c.col}">${lab&&c.rk!=='games'?h.replace('<span class="cm">',`<span class="cm"><span class="cl">${esc(c.label)}</span>`):h}</div>`};
 function pickCard(p){
  const i=p._rank;
- return `<button class="card" ${key(p)}><span class="cb"><span class="ct">${ttl(p)}</span><span class="cm"><span>${p.y?p.y+' · ':''}${esc(shortTag(p))}</span>${pillsFor(p,i)}${bk(p)}${moved(p)}</span></span><span class="sc"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><span class="odds" role="img" aria-label="${p.p8}% chance of 8 or higher" title="${p.p8}% chance of 8+"><i style="width:${p.p8}%"></i></span></span><span class="chev">›</span></button>`;
+ return `<button class="card${p.group==='Wildcard'?' wc':''}" ${key(p)}><span class="cb"><span class="ct">${ttl(p)}</span><span class="cm"><span>${p.y?p.y+' · ':''}${esc(shortTag(p))}</span>${pillsFor(p,i)}${bk(p)}${moved(p)}</span></span><span class="sc"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><span class="odds" role="img" aria-label="${p.p8}% chance of 8 or higher" title="${p.p8}% chance of 8+"><i style="width:${p.p8}%"></i></span></span><span class="chev">›</span></button>`;
 }
 function travelCard(p){
  const i=p._rank;
- return `<button class="card" ${key(p)}><span class="cb"><span class="ct">${ttl(p)}</span><span class="cm"><span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>${bk(p)}${moved(p)}</span></span><span class="sc"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b></span><span class="chev">›</span></button>`;
+ return `<button class="card${p.group==='Wildcard'?' wc':''}" ${key(p)}><span class="cb"><span class="ct">${ttl(p)}</span><span class="cm"><span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>${bk(p)}${moved(p)}</span></span><span class="sc"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b></span><span class="chev">›</span></button>`;
 }
 function sortRows(rows){
  const s=st.sort;
@@ -472,16 +474,16 @@ function sortRows(rows){
  else if(s==='fit')rows.sort((a,b)=>b.fit-a.fit);
  return rows;
 }
-function chipRow(){ // one genre at a time; tap it again to clear
+function chipRow(){ // one genre at a time; All is always first and stays in view while the row scrolls
  const c=CHG[st.cat],n=c&&(c.new.length||c.gone.length||Object.keys(c.moved).length);
- return `<div class="chips" id="chips">${n?`<button data-g="new" aria-pressed="${st.g==='new'}">✨ New</button>`:''}${(CHIPS[st.cat]||[]).map(g=>`<button data-g="${esc(g)}" aria-pressed="${st.g===g}">${esc(g)}</button>`).join('')}</div>`;
+ return `<div class="chips" id="chips"><button data-g="" aria-pressed="${!st.g}">All</button>${n?`<button data-g="new" aria-pressed="${st.g==='new'}">✨ New</button>`:''}${(CHIPS[st.cat]||[]).map(g=>`<button data-g="${esc(g)}" aria-pressed="${st.g===g}">${esc(g)}</button>`).join('')}</div>`;
 }
 const inGenre=p=>!st.g||(st.g==='new'?isNew(p):(p.g||[]).includes(st.g));
 function changesView(card){ // new picks, then the biggest moves, then what left
  const c=CHG[st.cat],q=st.q.toLowerCase(),ok=p=>p&&match(p.t,q),P=t=>BY[st.cat+'|'+t];
  const nw=c.new.map(P).filter(ok),mv=Object.entries(c.moved).sort((a,b)=>b[1]-a[1]),up=mv.filter(x=>x[1]>0).slice(0,8).map(x=>P(x[0])).filter(ok),dn=mv.filter(x=>x[1]<0).slice(-8).reverse().map(x=>P(x[0])).filter(ok),gone=c.gone.filter(t=>match(t,q));
  const sec=(h,b)=>b?`<h3 class="sec">${h}</h3>${b}`:'',grid=r=>r.length?`<div class="grid">${r.map(card).join('')}</div>`:'';
- return (nw.length?'<h3 class="vh">New</h3>'+grid(nw):'')+sec('<span class="mv u">▲</span>Up',grid(up))+sec('<span class="mv d">▼</span>Down',grid(dn))+sec('Gone',gone.length?`<div class="gone">${gone.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:'')||'<p class="empty">Nothing matches that search.</p>';
+ return (nw.length?'<h3 class="vh">New</h3>'+grid(nw):'')+sec('<span class="mv u">▲</span>Up',grid(up))+sec('<span class="mv d">▼</span>Down',grid(dn))+sec('Out of the top 50',gone.length?`<div class="gone">${gone.map(t=>P(t)?`<button ${key(P(t))}>${esc(t)}</button>`:`<span>${esc(t)}</span>`).join('')}</div>`:'')||'<p class="empty">Nothing matches that search.</p>';
 }
 function savedView(){
  const q=st.q.toLowerCase(),r=savedPicks().filter(p=>match([p.t,p.tag,p.country].join(' '),q));
@@ -494,9 +496,9 @@ function skipBlock(key){
  const s=DATA.skip[key];if(!s||!s.length)return '';
  return `<div class="skip"><h3>Hyped, but probably not for you</h3><ul>${s.map(x=>`<li><b>${esc(x.t)}</b>: the formula says ${x.pred!=null?x.pred.toFixed(1):'tier '+x.tier}, but: ${esc(x.why)}</li>`).join('')}</ul></div>`;
 }
-const GROUPS=['Best bets','Strong','Worth a look','Wildcard'];
+const GROUPS=['Best bets','Strong','Worth a look','Below top 50'];
 function grouped(rows,card){ // headings are for screen readers only; the card style shows the tier
- return GROUPS.map((g,i)=>{const r=rows.filter(p=>p.group===g);return r.length?`<section class="g g${i+1}"><h3 class="vh">${g}</h3><div class="grid">${r.map(card).join('')}</div></section>`:''}).join('');
+ return GROUPS.map((g,i)=>{const r=rows.filter(p=>p.group===g||(i===3&&p.group==='Wildcard'));return r.length?`<section class="g g${i+1}"><h3 class="vh">${g}</h3><div class="grid">${r.map(card).join('')}</div></section>`:''}).join('');
 }
 const levelHTML=p=>{const n=3-GROUPS.indexOf(p.group);return n<1?'':`<span class="lv" role="img" aria-label="${esc(p.group)}" title="${esc(p.group)}">${[1,2,3].map(k=>`<i class="${k<=n?'on':''}"></i>`).join('')}</span>`};
 function recs(){
@@ -609,9 +611,10 @@ function sortOptions(){
  s.hidden=$('#sortIc').hidden=!o.length;if(!o.some(x=>x[0]===st.sort))st.sort='rank';
  s.innerHTML=s2.innerHTML=o.map(([v,l])=>`<option value="${v}" ${v===st.sort?'selected':''}>${l}</option>`).join('');$('#sortIc').classList.toggle('on',st.sort!=='rank');
 }
+let chipCat='';
 function render(){
  const S=savedPicks().length;if(st.cat==='saved'&&!S){st.cat='travel';st.view=0;if(location.hash==='#saved')history.replaceState(history.state,'','#travel')}
- const c=cat();const cx=($('#chips')||{}).scrollLeft||0;document.documentElement.style.setProperty('--c',c.col);
+ const c=cat();const cx=st.g&&chipCat===st.cat?($('#chips')||{}).scrollLeft||0:0;chipCat=st.cat;document.documentElement.style.setProperty('--c',c.col);
  $('#cats').style.setProperty('--n',S?9:8);$('#cats').innerHTML=CATS.filter(x=>x.id!=='saved'||S).map(x=>`<button data-c="${x.id}" style="--k:${x.col}" aria-pressed="${x.id===st.cat}"><i></i>${x.label}</button>`).join('');
  $('#q').placeholder=st.view===1&&st.cat!=='travel'?'Search your ratings':'Search picks & places';
  sortOptions();

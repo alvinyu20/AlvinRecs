@@ -8,7 +8,7 @@ The judges who filled in blind/*.tsv never saw his ratings, so testing on his ra
 ratings may add rows there (see blind/PROMPT.md). The balance is learned from his ratings; nothing is hand-tuned per title.
 
 python3 model.py   -> retests everything on held-out titles and rewrites data/model_report.json"""
-import collections, csv, json, os
+import collections, csv, json, os, re, unicodedata
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(HERE, "../data/"); B = os.path.join(HERE, "../blind/")
 CATS = ("games", "movies", "tv", "board")
@@ -19,6 +19,26 @@ POOL = {"movies": ("movies", "tv"), "tv": ("movies", "tv")}               # 69 s
 SHARE = {"critic": 1, "imdb": .8, "steam": .4}                              # for games: in proportion to how well each one matches his ratings (0.41, 0.34, 0.17)
 RIDGE, ZCAP, REUSE = 5.0, 2.5, 0.08
 PUB = json.load(open(D + "public.json"))
+# Old games. Alvin says his high ratings of old games are mostly nostalgia, and the data agrees: games from 2007 or earlier sit about
+# +0.5 above what their public scores predict, and no later era does. So those ratings aren't used as evidence of taste, and older
+# candidates start lower. The size of the cut is an ASSUMPTION (he has no ratings of old games played for the first time recently);
+# check it with predlog.py once he rates some.
+CHILDHOOD = 2007                                   # ratings of games released up to this year are left out of the games model
+AGE_FROM, AGE_STEP, AGE_MAX = 2012, 0.075, 1.5     # points off per year before 2012
+# Ports and remasters that keep the old look count from their original year. Full remakes count as new (he gave a 2026 remake a 10).
+ORIG_YEAR = {"Okami HD": 2006, "Phoenix Wright: Ace Attorney Trilogy": 2001, "Mass Effect Legendary Edition": 2010}
+def age_cut(c, t, year):
+    y = ORIG_YEAR.get(t) or int(year or 0)
+    return round(min(AGE_MAX, max(0, AGE_FROM - y) * AGE_STEP), 2) if c == "games" and y else 0.0
+def _childhood():
+    import ratings
+    known = {ratings_nz(t): t for t in ratings.parse()["games"]}; out = set()
+    with open(D + "alvin-all-rankings.csv", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            if r["category"] == "Video Games" and (r["year"] or "9999")[:4].isdigit() and int((r["year"] or "9999")[:4]) <= CHILDHOOD:
+                n = ratings._alias(r["title"]); out.add(known.get(ratings_nz(n), n))
+    return out
+def ratings_nz(s): return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
 def _blind(c):
     with open(B + c + ".tsv", encoding="utf-8") as f:
         return {l[0]: (float(l[1]), l[2].split("|")) for l in (x.rstrip("\n").split("\t") for x in list(f)[1:]) if len(l) == 3}
@@ -30,6 +50,7 @@ def ridge(X, y, l=RIDGE):
 class Cat:
     def __init__(s, c, ratings):
         s.c = c; s.r = {t: float(v) for t, v in ratings.items() if not (c == "tv" and t.startswith("BM: "))}   # single Black Mirror episodes aren't shows
+        if c == "games": s.r = {t: v for t, v in s.r.items() if t not in _childhood()}
         s.ref = {}
         for src in SRC[c]:
             if src == "imdb": continue      # stored already standardized, see pool/README.md
@@ -88,11 +109,11 @@ class Model:
             top_fifth_8plus=round(float((y[top] >= 8).mean()), 2), all_8plus=round(float((y >= 8).mean()), 2), low=round(float(np.quantile(r, .1)), 2), high=round(float(np.quantile(r, .9)), 2),
             balance=dict(zip(("start", "quality", "similar", "taste"), map(lambda v: round(float(v), 2), s.fit[c]))),
             chance_check=[[round(float(p8[a].mean()), 2), round(float((y[a] >= 8).mean()), 2)] for a in np.array_split(np.argsort(p8), 3)])
-    def predict(s, c, t):
-        k, f = s.k[c], s.fit[c]; q, m, ta = k.x(t); raw = f[0] + f[1] * q + f[2] * m + f[3] * ta; p = float(np.clip(raw, 1, 10))
-        lo, hi = np.quantile(s.res[c], [.1, .9]); start = f[0] + f[1] * q
+    def predict(s, c, t, year=None):
+        k, f = s.k[c], s.fit[c]; q, m, ta = k.x(t); cut = age_cut(c, t, year); raw = f[0] + f[1] * q + f[2] * m + f[3] * ta - cut; p = float(np.clip(raw, 1, 10))
+        lo, hi = np.quantile(s.res[c], [.1, .9]); start = f[0] + f[1] * q - cut
         return dict(pred=round(p, 1), exact=round(raw, 3), lo=round(max(1, p + lo), 1), hi=round(min(10, p + hi), 1), p8=round(100 * float((p + s.res[c] >= 7.5).mean())),
-            q=round(float(start), 1), fit=round(round(p, 1) - round(float(start), 1), 1), pub=PUB[c].get(t, {}), judged=t in BLIND[c],
+            q=round(float(start), 1), fit=round(round(p, 1) - round(float(start), 1), 1), pub=PUB[c].get(t, {}), judged=t in BLIND[c], **({"age": cut} if cut else {}),
             comps=[dict(t=x, s=int(k.r[x]), cat=c) for x in BLIND[c].get(t, (0, []))[1] if x in k.r])
 def _rank(v):
     from scipy.stats import rankdata

@@ -26,7 +26,7 @@ import model as _model
 M = _model.Model(R)
 json.dump(M.report, open("../data/model_report.json", "w"), indent=1)
 def predict(item, cat):
-    p = M.predict(cat, item["t"])
+    p = M.predict(cat, item["t"], item.get("y"))
     if not p["judged"]: WARN.append(f"needs blind judging (blind/PROMPT.md): {cat} | {item['t']}")
     if not set(p["pub"]) - {"id"}: NOPUB.append(item["t"])
     return p

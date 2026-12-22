@@ -3,7 +3,7 @@ score.py calls log(). Run  python3 predlog.py  to grade (step 5 of the runbook).
 import csv, os, re, statistics as st, unicodedata
 F = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../data/predictions.csv")
 COLS = ["logged", "method", "list", "title", "pred", "low", "high", "chance_8plus", "public_part", "taste_part", "tier", "group"]
-METHOD = "v2"      # change this when the scoring method changes, so methods can be compared
+METHOD = "v3"      # change this when the scoring method changes, so methods can be compared
 nz = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
 def read():
     if not os.path.exists(F): return []

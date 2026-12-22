@@ -44,3 +44,6 @@ python3 assemble.py
 - `scripts/calib.py`: travel weight calibration
 - `scripts/template.html`, `scripts/assemble.py`: builds the page
 - `scripts/mkland.js`, `scripts/land.txt`: world map outline
+
+## Picture credits
+BoardGameGeek, Steam, TVmaze (CC BY-SA), the App Store, AniList, Wikimedia Commons and Wikipedia. Each picture in a popup is captioned with its source, and travel photos with the photographer and licence.

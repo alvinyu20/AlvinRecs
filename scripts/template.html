@@ -227,10 +227,12 @@ const cache={};const LS='alvin-wiki-v2';
 try{Object.assign(cache,JSON.parse(localStorage.getItem(LS)||'{}'))}catch(e){}
 const persist=()=>{try{localStorage.setItem(LS,JSON.stringify(cache))}catch(e){}};
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
-const loading={},tried={},failed={};
-async function loadCategory(cat){ // page info + awards for every pick in a category (one batch)
+const tried={},failed={};
+const pend={};
+function loadCategory(cat){return pend[cat]||(pend[cat]=fetchCategory(cat).finally(()=>{delete pend[cat]}))} // an open popup waits for the same load
+async function fetchCategory(cat){ // page info + awards for every pick in a category (one batch)
  const picks=DATA[cat].filter(p=>p.wiki&&!cache[p.wiki]);
- if(!picks.length||loading[cat]||tried[cat])return;loading[cat]=tried[cat]=true;let ok=false;
+ if(!picks.length||tried[cat])return;tried[cat]=true;let ok=false;
  try{
   const titles=[...new Set(picks.map(p=>p.wiki))];
   const map={};
@@ -257,7 +259,6 @@ async function loadCategory(cat){ // page info + awards for every pick in a cate
   }
   persist();ok=true;
  }catch(e){console.warn('wiki load failed',e);failed[cat]=true}
- loading[cat]=false;
  if(ok&&st.cat===cat&&st.view===0)render();
 }
 /* ---------- pictures from BoardGameGeek, Steam, TVmaze, the App Store, AniList and Wikimedia Commons ---------- */

@@ -2,7 +2,7 @@
 
 This repo is Alvin's personal recommendations site (https://alvinyu20.github.io/AlvinRecs/). Every quarter, his ratings are re-exported to Google Drive and the site has to be rescored. Follow these steps in order.
 
-**No computer needed.** Every lookup works in the cloud browser (`mcp__remote-browser__*`, find it with ToolSearch). Where this file says "needs Chrome", the cloud browser can do it for a few titles; Claude in Chrome is only faster for hundreds. If neither is there, finish what doesn't need one and say so in the report. **Never push unless `python3 check/run.py` says it's safe.**
+**Lookups.** A trial on December 22, 2026 showed that scheduled runs have **no cloud browser** (chats with Alvin do: `mcp__remote-browser__*`). So first try the sandbox: `curl -s https://api.tvmaze.com/shows/64`. It works if Alvin has allowed the lookup sites (listed in `check/README.md`). If neither works, refill lists only from picks that are already proven, and tell him. Where this file says "needs Chrome", the cloud browser can do it for a few titles; Claude in Chrome is only faster for hundreds. If neither is there, finish what doesn't need one and say so in the report. **Never push unless `python3 check/run.py` says it's safe.**
 
 ## 1. Get the latest ratings
 - In Google Drive, find `alvin-all-rankings.csv` (owner alvinyu20@gmail.com; search `title contains 'alvin-all-rankings'`).

@@ -11,8 +11,10 @@
 | `test_facts.py` | Makes sure the fact checker catches the mistakes that really happened. |
 | `collect.js`, `read_grid.py`, `import_evidence.py` | Refresh all the evidence at once with Claude in Chrome. Once a year is enough. |
 
-## Proving a new pick (no computer needed)
-`python3 check/facts.py --todo` lists the addresses. Open them in the **cloud browser** (`mcp__remote-browser__browser_navigate`): it runs on Claude's servers and reached Steam, BoardGameGeek, TVmaze and Apple in December 2026. Don't use WebFetch for this. It can return copies that are months old, which is how season counts go wrong.
+## Proving a new pick
+**From the sandbox (best for scheduled runs):** works once Alvin has added these under claude.ai > Settings > Capabilities > allowed domains: `api.tvmaze.com`, `store.steampowered.com`, `api.steampowered.com`, `boardgamegeek.com`, `searching.nintendo-europe.com`, `itunes.apple.com`, `en.wikipedia.org`. Then fetch the addresses below with `curl`.
+
+**From a chat with Alvin:** `python3 check/facts.py --todo` lists the addresses. Without sandbox access, open them in the **cloud browser** (`mcp__remote-browser__browser_navigate`): it runs on Claude's servers and reached Steam, BoardGameGeek, TVmaze and Apple in December 2026. Don't use WebFetch for this. It can return copies that are months old, which is how season counts go wrong.
 
 Then add an entry to `evidence.json`:
 
@@ -25,6 +27,8 @@ Then add an entry to `evidence.json`:
 
 - An App Store page is the only proof for iOS. Wikipedia also lists games that Apple has since removed.
 - "Other" means he can't play it on Switch or iOS, so those picks are checked for both. When a game comes to Switch, move it.
+- If lookups are impossible, 26 running shows go stale on April 21, 2027, and the page won't build after that. The April 3 run is still fine, the July 3 run isn't.
+- `git push --dry-run` can't tell you whether you may push when there is nothing to push.
 - `stale` means a show is still running and was last checked over 120 days ago. Look at TVmaze again and update `aired` and `checked`.
 - Only use `known.json` when you have confirmed the claim somewhere, and write down where. If you can't prove a new pick, drop it.
 

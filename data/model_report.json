@@ -8,11 +8,11 @@
   "top_fifth_8plus": 0.75,
   "all_8plus": 0.38,
   "low": -2.13,
-  "high": 2.34,
+  "high": 2.33,
   "balance": {
    "start": 6.65,
    "quality": 0.8,
-   "similar": 0.19,
+   "similar": 0.21,
    "taste": 0.45
   },
   "chance_check": [

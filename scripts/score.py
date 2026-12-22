@@ -26,11 +26,12 @@ import model as _model
 M = _model.Model(R)
 json.dump(M.report, open("../data/model_report.json", "w"), indent=1)
 def predict(item, cat):
-    p = M.predict(cat, item["t"], item.get("y"))
+    p = M.predict(cat, item["t"])
     if not p["judged"]: WARN.append(f"needs blind judging (blind/PROMPT.md): {cat} | {item['t']}")
     if not set(p["pub"]) - {"id"}: NOPUB.append(item["t"])
     return p
 NOPUB = []
+TOO_OLD = []
 
 def already_rated(title, cat):
     pools = {"games": ["games"], "movies": ["movies"], "tv": ["tv"], "board": ["board"]}[cat]
@@ -55,6 +56,8 @@ def check_seasons():
 def run(items, cat, key):
     rows = []
     for it in items:
+        if cat == "games" and _model.too_old(it["t"], it.get("y")):
+            TOO_OLD.append(it["t"]); continue
         p = predict(it, cat)
         hits = already_rated(it["t"], cat)
         if any(norm(h) == norm(it["t"]) for h in hits):
@@ -160,6 +163,7 @@ print([(t["t"], t["score"], t["tier"]) for t in trav])
 short = {k: len(FULL[k][:TOP]) for k in ("travel", "switch", "ios", "other", "movies", "tv", "board", "bga") if len(FULL[k]) < TOP}
 print("dropped:", DROPPED)
 print("warnings:", WARN)
+print("before 2010, not eligible:", TOO_OLD)
 print("NEEDS BACKFILL:" if short else "all categories at 50", short)
 json.dump(dict(dropped=DROPPED, warnings=WARN, short=short), open("../data/last_run.json", "w"), indent=1)
 json.dump(out, open("../data/recs.json", "w"), ensure_ascii=False, indent=0)

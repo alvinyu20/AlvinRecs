@@ -1847,261 +1847,249 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v3,travel,Taroko & Hualien,6.07,,,,,,C,Below top 50
 2026-12-21,v3,travel,Khon Kaen & Udon Thani,6.07,,,,,,C,Below top 50
 2026-12-21,v3,travel,Accra,5.91,,,,,,C,Below top 50
-2026-12-21,v3,switch,OneShot: World Machine Edition,7.796,5.7,10,56,7.6,0.2,,Best bets
-2026-12-21,v3,switch,Opus Magnum,7.787,5.7,10,56,7.3,0.5,,Best bets
-2026-12-21,v3,switch,Blue Prince,7.716,5.6,10,55,6.4,1.3,,Best bets
-2026-12-21,v3,switch,Split Fiction,7.551,5.4,9.9,52,7.5,0.1,,Best bets
-2026-12-21,v3,switch,Super Smash Bros. Ultimate,7.513,5.4,9.8,52,7.5,0.0,,Best bets
-2026-12-21,v3,switch,Donkey Kong Bananza,7.493,5.4,9.8,52,7.4,0.1,,Best bets
-2026-12-21,v3,switch,There Is No Game: Wrong Dimension,7.451,5.3,9.8,50,6.9,0.6,,Best bets
-2026-12-21,v3,switch,Fez,7.407,5.3,9.7,49,6.6,0.8,,Best bets
-2026-12-21,v3,switch,It Takes Two,7.407,5.3,9.7,49,7.2,0.2,,Best bets
-2026-12-21,v3,switch,The Legend of Zelda: Echoes of Wisdom,7.33,5.2,9.7,48,6.6,0.7,,Strong
-2026-12-21,v3,switch,The Séance of Blake Manor,7.291,5.2,9.6,48,6.9,0.4,,Strong
-2026-12-21,v3,switch,Metroid Dread,7.224,5.1,9.6,46,7.0,0.2,,Strong
-2026-12-21,v3,switch,Ghost Trick: Phantom Detective,7.218,5.1,9.6,46,6.7,0.5,,Strong
-2026-12-21,v3,switch,Patrick's Parabox,7.21,5.1,9.5,45,6.8,0.4,,Strong
-2026-12-21,v3,switch,Monster Train 2,7.187,5.1,9.5,44,6.8,0.4,,Strong
-2026-12-21,v3,switch,Super Mario 3D World + Bowser's Fury,7.166,5.0,9.5,42,7.1,0.1,,Strong
-2026-12-21,v3,switch,Mario Kart 8 Deluxe,7.139,5.0,9.5,42,7.3,-0.2,,Strong
-2026-12-21,v3,switch,Pikmin 4,7.136,5.0,9.5,42,7.0,0.1,,Strong
-2026-12-21,v3,switch,Chicory: A Colorful Tale,7.112,5.0,9.4,41,6.8,0.3,,Strong
-2026-12-21,v3,switch,UFO 50,7.107,5.0,9.4,41,6.9,0.2,,Strong
-2026-12-21,v3,switch,Strange Antiquities,7.065,4.9,9.4,40,6.4,0.7,,Strong
-2026-12-21,v3,switch,SteamWorld Dig 2,7.05,4.9,9.4,39,6.8,0.2,,Strong
-2026-12-21,v3,switch,Shovel Knight: Treasure Trove,7.022,4.9,9.4,39,7.0,0.0,,Strong
-2026-12-21,v3,switch,The Sexy Brutale,6.969,4.8,9.3,38,6.0,1.0,,Strong
-2026-12-21,v3,switch,The Legend of Zelda: A Link to the Past,6.92,4.8,9.3,38,6.3,0.6,,Worth a look
-2026-12-21,v3,switch,Tetris Effect: Connected,6.911,4.8,9.2,38,6.9,0.0,,Worth a look
-2026-12-21,v3,switch,Mina the Hollower,6.87,4.7,9.2,38,6.7,0.2,,Worth a look
-2026-12-21,v3,switch,Viewfinder,6.81,4.7,9.1,35,6.3,0.5,,Worth a look
-2026-12-21,v3,switch,ElecHead,6.8,4.7,9.1,35,6.3,0.5,,Worth a look
-2026-12-21,v3,switch,Snakebird Complete,6.789,4.7,9.1,35,6.6,0.2,,Worth a look
-2026-12-21,v3,switch,The Legend of Zelda: The Minish Cap,6.783,4.7,9.1,34,6.2,0.6,,Worth a look
-2026-12-21,v3,switch,Against the Storm,6.766,4.6,9.1,34,6.9,-0.1,,Worth a look
-2026-12-21,v3,switch,Mewgenics,6.765,4.6,9.1,33,6.6,0.2,,Worth a look
-2026-12-21,v3,switch,Hypnospace Outlaw,6.758,4.6,9.1,33,6.6,0.2,,Worth a look
-2026-12-21,v3,switch,What the Golf?,6.744,4.6,9.1,33,6.4,0.3,,Worth a look
-2026-12-21,v3,switch,Rogue Legacy 2,6.743,4.6,9.1,33,6.6,0.1,,Worth a look
-2026-12-21,v3,switch,Superhot,6.713,4.6,9.0,32,6.2,0.5,,Worth a look
-2026-12-21,v3,switch,Kirby and the Forgotten Land,6.697,4.6,9.0,32,6.6,0.1,,Worth a look
-2026-12-21,v3,switch,Rayman Legends,6.687,4.6,9.0,32,6.7,0.0,,Worth a look
-2026-12-21,v3,switch,Duck Detective: The Secret Salami,6.613,4.5,8.9,32,6.1,0.5,,Worth a look
-2026-12-21,v3,switch,The Messenger,6.608,4.5,8.9,32,6.5,0.1,,Worth a look
-2026-12-21,v3,switch,N++,6.589,4.5,8.9,31,6.5,0.1,,Worth a look
-2026-12-21,v3,switch,Luigi's Mansion 3,6.522,4.4,8.9,29,6.6,-0.1,,Worth a look
-2026-12-21,v3,switch,Manifold Garden,6.508,4.4,8.8,29,6.3,0.2,,Worth a look
-2026-12-21,v3,switch,Hyper Light Drifter,6.502,4.4,8.8,29,6.4,0.1,,Worth a look
-2026-12-21,v3,switch,Severed,6.498,4.4,8.8,29,6.5,0.0,,Worth a look
-2026-12-21,v3,switch,Ender Magnolia: Bloom in the Mist,6.491,4.4,8.8,29,6.6,-0.1,,Worth a look
-2026-12-21,v3,switch,Prince of Persia: The Lost Crown,6.473,4.3,8.8,28,6.1,0.4,,Worth a look
-2026-12-21,v3,switch,Subnautica,6.468,4.3,8.8,28,7.0,-0.5,,Worth a look
-2026-12-21,v3,switch,Guacamelee! 2,6.466,4.3,8.8,28,6.5,0.0,,Worth a look
-2026-12-21,v3,switch,Phoenix Wright: Ace Attorney Trilogy,6.462,4.3,8.8,28,6.3,0.2,,Below top 50
-2026-12-21,v3,switch,Super Metroid,6.453,4.3,8.8,28,6.3,0.2,,Below top 50
-2026-12-21,v3,switch,Gnosia,6.447,4.3,8.8,28,6.6,-0.2,,Below top 50
-2026-12-21,v3,switch,Pokémon Pokopia,6.444,4.3,8.8,28,7.0,-0.6,,Below top 50
-2026-12-21,v3,switch,Mario Kart World,6.433,4.3,8.8,28,6.7,-0.3,,Below top 50
-2026-12-21,v3,switch,The Great Ace Attorney Chronicles,6.427,4.3,8.8,26,6.6,-0.2,,Below top 50
-2026-12-21,v3,switch,Absolum,6.421,4.3,8.8,25,6.4,0.0,,Below top 50
-2026-12-21,v3,switch,Sonic Mania,6.414,4.3,8.8,25,6.8,-0.4,,Below top 50
-2026-12-21,v3,switch,Return to Monkey Island,6.413,4.3,8.7,25,6.6,-0.2,,Below top 50
-2026-12-21,v3,switch,Omori,6.391,4.3,8.7,25,7.1,-0.7,,Below top 50
-2026-12-21,v3,switch,Enter the Gungeon,6.368,4.2,8.7,24,6.3,0.1,,Below top 50
-2026-12-21,v3,switch,OlliOlli World,6.366,4.2,8.7,24,6.5,-0.1,,Below top 50
-2026-12-21,v3,switch,Nuclear Throne,6.342,4.2,8.7,24,6.7,-0.4,,Below top 50
-2026-12-21,v3,switch,CrossCode,6.325,4.2,8.7,24,6.2,0.1,,Below top 50
-2026-12-21,v3,switch,Wandersong,6.308,4.2,8.6,24,6.6,-0.3,,Below top 50
-2026-12-21,v3,switch,Neva,6.304,4.2,8.6,24,6.6,-0.3,,Below top 50
-2026-12-21,v3,switch,TOEM,6.303,4.2,8.6,24,6.4,-0.1,,Below top 50
-2026-12-21,v3,switch,Metroid Fusion,6.298,4.2,8.6,24,6.2,0.1,,Below top 50
-2026-12-21,v3,switch,Donkey Kong Country: Tropical Freeze,6.293,4.2,8.6,24,6.3,0.0,,Below top 50
-2026-12-21,v3,switch,Astral Ascent,6.291,4.2,8.6,24,6.4,-0.1,,Below top 50
-2026-12-21,v3,switch,"Invisible, Inc.",6.288,4.2,8.6,24,6.2,0.1,,Below top 50
-2026-12-21,v3,switch,Nine Sols,6.284,4.2,8.6,24,6.7,-0.4,,Wildcard
-2026-12-21,v3,switch,Captain Toad: Treasure Tracker,6.232,4.1,8.6,23,6.0,0.2,,Below top 50
-2026-12-21,v3,switch,Ape Out,6.227,4.1,8.6,23,6.3,-0.1,,Below top 50
-2026-12-21,v3,switch,Minit,6.218,4.1,8.6,23,5.9,0.3,,Below top 50
-2026-12-21,v3,switch,Splatoon 3,6.211,4.1,8.5,22,6.3,-0.1,,Wildcard
-2026-12-21,v3,switch,Axiom Verge,6.208,4.1,8.5,22,6.3,-0.1,,Below top 50
-2026-12-21,v3,switch,Risk of Rain 2,6.202,4.1,8.5,22,6.5,-0.3,,Wildcard
-2026-12-21,v3,switch,Danganronpa: Trigger Happy Havoc,6.181,4.1,8.5,22,6.8,-0.6,,Below top 50
-2026-12-21,v3,switch,Thank Goodness You're Here!,6.176,4.0,8.5,22,6.6,-0.4,,Below top 50
-2026-12-21,v3,switch,Frostpunk,6.161,4.0,8.5,21,6.5,-0.3,,Below top 50
-2026-12-21,v3,switch,Super Mario RPG,6.129,4.0,8.5,21,6.5,-0.4,,Below top 50
-2026-12-21,v3,switch,Cassette Beasts,6.118,4.0,8.5,21,6.5,-0.4,,Below top 50
-2026-12-21,v3,switch,Paradise Killer,6.109,4.0,8.4,21,6.1,0.0,,Below top 50
-2026-12-21,v3,switch,Dredge,6.109,4.0,8.4,21,6.3,-0.2,,Below top 50
-2026-12-21,v3,switch,Okami HD,6.085,4.0,8.4,21,6.0,0.1,,Below top 50
-2026-12-21,v3,switch,"Haiku, the Robot",6.084,4.0,8.4,21,6.3,-0.2,,Below top 50
-2026-12-21,v3,switch,Super Mario Bros. 3,6.082,4.0,8.4,21,6.3,-0.2,,Below top 50
-2026-12-21,v3,switch,Skul: The Hero Slayer,6.063,3.9,8.4,21,6.2,-0.1,,Below top 50
-2026-12-21,v3,switch,Super Meat Boy,6.023,3.9,8.4,21,6.0,0.0,,Below top 50
-2026-12-21,v3,switch,Skate Story,5.976,3.8,8.3,20,6.5,-0.5,,Below top 50
-2026-12-21,v3,switch,BOXBOY! + BOXGIRL!,5.972,3.8,8.3,20,5.7,0.3,,Below top 50
-2026-12-21,v3,switch,Shotgun King: The Final Checkmate,5.933,3.8,8.3,19,5.5,0.4,,Below top 50
-2026-12-21,v3,switch,Thumper,5.925,3.8,8.3,19,6.2,-0.3,,Below top 50
-2026-12-21,v3,switch,Metroid Prime 4: Beyond,5.923,3.8,8.3,19,5.9,0.0,,Below top 50
-2026-12-21,v3,switch,Paranormasight: The Seven Mysteries of Honjo,5.903,3.8,8.2,19,6.4,-0.5,,Below top 50
-2026-12-21,v3,switch,Rift of the NecroDancer,5.874,3.7,8.2,19,6.1,-0.2,,Below top 50
-2026-12-21,v3,switch,Bo: Path of the Teal Lotus,5.854,3.7,8.2,19,5.7,0.2,,Below top 50
-2026-12-21,v3,switch,A Space for the Unbound,5.801,3.7,8.1,18,6.6,-0.8,,Below top 50
-2026-12-21,v3,switch,Planet of Lana,5.76,3.6,8.1,17,6.2,-0.4,,Below top 50
-2026-12-21,v3,switch,EarthBound,5.689,3.6,8.0,14,6.1,-0.4,,Below top 50
-2026-12-21,v3,switch,MIO: Memories in Orbit,5.654,3.5,8.0,13,5.9,-0.2,,Below top 50
-2026-12-21,v3,switch,Sea of Stars,5.635,3.5,8.0,12,6.5,-0.9,,Below top 50
-2026-12-21,v3,switch,"Little Kitty, Big City",5.611,3.5,7.9,12,5.9,-0.3,,Below top 50
-2026-12-21,v3,switch,Yoshi's Island,5.593,3.5,7.9,12,5.8,-0.2,,Below top 50
+2026-12-21,v3,switch,OneShot: World Machine Edition,7.804,5.7,10,56,7.6,0.2,,Best bets
+2026-12-21,v3,switch,Opus Magnum,7.786,5.7,10,56,7.3,0.5,,Best bets
+2026-12-21,v3,switch,Blue Prince,7.727,5.6,10,55,6.4,1.3,,Best bets
+2026-12-21,v3,switch,Split Fiction,7.558,5.4,9.9,52,7.5,0.1,,Best bets
+2026-12-21,v3,switch,Super Smash Bros. Ultimate,7.524,5.4,9.9,52,7.5,0.0,,Best bets
+2026-12-21,v3,switch,Donkey Kong Bananza,7.494,5.4,9.8,52,7.4,0.1,,Best bets
+2026-12-21,v3,switch,There Is No Game: Wrong Dimension,7.444,5.3,9.8,50,6.9,0.5,,Best bets
+2026-12-21,v3,switch,Fez,7.415,5.3,9.7,49,6.6,0.8,,Best bets
+2026-12-21,v3,switch,It Takes Two,7.414,5.3,9.7,49,7.2,0.2,,Best bets
+2026-12-21,v3,switch,Ghost Trick: Phantom Detective,7.37,5.2,9.7,48,6.8,0.6,,Best bets
+2026-12-21,v3,switch,The Legend of Zelda: Echoes of Wisdom,7.333,5.2,9.7,48,6.6,0.7,,Strong
+2026-12-21,v3,switch,The Séance of Blake Manor,7.284,5.2,9.6,48,6.9,0.4,,Strong
+2026-12-21,v3,switch,Metroid Dread,7.23,5.1,9.6,46,7.0,0.2,,Strong
+2026-12-21,v3,switch,Patrick's Parabox,7.197,5.1,9.5,44,6.8,0.4,,Strong
+2026-12-21,v3,switch,Monster Train 2,7.189,5.1,9.5,44,6.8,0.4,,Strong
+2026-12-21,v3,switch,Super Mario 3D World + Bowser's Fury,7.163,5.0,9.5,42,7.1,0.1,,Strong
+2026-12-21,v3,switch,Pikmin 4,7.139,5.0,9.5,42,7.0,0.1,,Strong
+2026-12-21,v3,switch,Mario Kart 8 Deluxe,7.137,5.0,9.5,42,7.3,-0.2,,Strong
+2026-12-21,v3,switch,UFO 50,7.112,5.0,9.4,41,6.9,0.2,,Strong
+2026-12-21,v3,switch,Chicory: A Colorful Tale,7.104,5.0,9.4,41,6.8,0.3,,Strong
+2026-12-21,v3,switch,Strange Antiquities,7.073,4.9,9.4,40,6.4,0.7,,Strong
+2026-12-21,v3,switch,SteamWorld Dig 2,7.059,4.9,9.4,39,6.8,0.3,,Strong
+2026-12-21,v3,switch,Shovel Knight: Treasure Trove,7.023,4.9,9.4,39,7.0,0.0,,Strong
+2026-12-21,v3,switch,The Sexy Brutale,6.976,4.8,9.3,38,6.0,1.0,,Strong
+2026-12-21,v3,switch,Tetris Effect: Connected,6.909,4.8,9.2,38,6.9,0.0,,Worth a look
+2026-12-21,v3,switch,Mina the Hollower,6.883,4.8,9.2,38,6.7,0.2,,Worth a look
+2026-12-21,v3,switch,Viewfinder,6.798,4.7,9.1,35,6.3,0.5,,Worth a look
+2026-12-21,v3,switch,ElecHead,6.796,4.7,9.1,35,6.3,0.5,,Worth a look
+2026-12-21,v3,switch,Snakebird Complete,6.779,4.6,9.1,35,6.6,0.2,,Worth a look
+2026-12-21,v3,switch,Mewgenics,6.775,4.6,9.1,34,6.6,0.2,,Worth a look
+2026-12-21,v3,switch,Hypnospace Outlaw,6.763,4.6,9.1,34,6.6,0.2,,Worth a look
+2026-12-21,v3,switch,Against the Storm,6.755,4.6,9.1,33,6.9,-0.1,,Worth a look
+2026-12-21,v3,switch,Rogue Legacy 2,6.752,4.6,9.1,33,6.6,0.2,,Worth a look
+2026-12-21,v3,switch,What the Golf?,6.734,4.6,9.1,33,6.4,0.3,,Worth a look
+2026-12-21,v3,switch,Superhot,6.706,4.6,9.0,32,6.2,0.5,,Worth a look
+2026-12-21,v3,switch,Kirby and the Forgotten Land,6.701,4.6,9.0,32,6.6,0.1,,Worth a look
+2026-12-21,v3,switch,Rayman Legends,6.684,4.6,9.0,32,6.7,0.0,,Worth a look
+2026-12-21,v3,switch,The Messenger,6.616,4.5,8.9,32,6.5,0.1,,Worth a look
+2026-12-21,v3,switch,Duck Detective: The Secret Salami,6.611,4.5,8.9,32,6.1,0.5,,Worth a look
+2026-12-21,v3,switch,N++,6.593,4.5,8.9,31,6.5,0.1,,Worth a look
+2026-12-21,v3,switch,Hyper Light Drifter,6.514,4.4,8.8,29,6.4,0.1,,Worth a look
+2026-12-21,v3,switch,Ender Magnolia: Bloom in the Mist,6.508,4.4,8.8,29,6.6,-0.1,,Worth a look
+2026-12-21,v3,switch,Severed,6.499,4.4,8.8,29,6.5,0.0,,Worth a look
+2026-12-21,v3,switch,Luigi's Mansion 3,6.497,4.4,8.8,29,6.6,-0.1,,Worth a look
+2026-12-21,v3,switch,Manifold Garden,6.493,4.4,8.8,29,6.3,0.2,,Worth a look
+2026-12-21,v3,switch,Prince of Persia: The Lost Crown,6.485,4.4,8.8,29,6.1,0.4,,Worth a look
+2026-12-21,v3,switch,Subnautica,6.469,4.3,8.8,28,7.0,-0.5,,Worth a look
+2026-12-21,v3,switch,Guacamelee! 2,6.462,4.3,8.8,28,6.5,0.0,,Worth a look
+2026-12-21,v3,switch,Pokémon Pokopia,6.452,4.3,8.8,28,7.0,-0.5,,Worth a look
+2026-12-21,v3,switch,Mario Kart World,6.439,4.3,8.8,28,6.7,-0.3,,Worth a look
+2026-12-21,v3,switch,Gnosia,6.438,4.3,8.8,28,6.6,-0.2,,Below top 50
+2026-12-21,v3,switch,Absolum,6.428,4.3,8.8,27,6.4,0.0,,Below top 50
+2026-12-21,v3,switch,The Great Ace Attorney Chronicles,6.425,4.3,8.8,26,6.6,-0.2,,Below top 50
+2026-12-21,v3,switch,Sonic Mania,6.417,4.3,8.7,25,6.8,-0.4,,Below top 50
+2026-12-21,v3,switch,Return to Monkey Island,6.411,4.3,8.7,25,6.6,-0.2,,Below top 50
+2026-12-21,v3,switch,Omori,6.404,4.3,8.7,25,7.1,-0.7,,Below top 50
+2026-12-21,v3,switch,Enter the Gungeon,6.377,4.2,8.7,25,6.3,0.1,,Below top 50
+2026-12-21,v3,switch,OlliOlli World,6.368,4.2,8.7,24,6.5,-0.1,,Below top 50
+2026-12-21,v3,switch,Nuclear Throne,6.345,4.2,8.7,24,6.7,-0.4,,Below top 50
+2026-12-21,v3,switch,CrossCode,6.331,4.2,8.7,24,6.2,0.1,,Below top 50
+2026-12-21,v3,switch,Danganronpa: Trigger Happy Havoc,6.328,4.2,8.7,24,6.9,-0.6,,Below top 50
+2026-12-21,v3,switch,Wandersong,6.315,4.2,8.6,24,6.6,-0.3,,Below top 50
+2026-12-21,v3,switch,Neva,6.309,4.2,8.6,24,6.6,-0.3,,Below top 50
+2026-12-21,v3,switch,Astral Ascent,6.306,4.2,8.6,24,6.4,-0.1,,Below top 50
+2026-12-21,v3,switch,TOEM,6.299,4.2,8.6,24,6.4,-0.1,,Below top 50
+2026-12-21,v3,switch,Nine Sols,6.293,4.2,8.6,24,6.7,-0.4,,Below top 50
+2026-12-21,v3,switch,Donkey Kong Country: Tropical Freeze,6.289,4.2,8.6,24,6.3,0.0,,Below top 50
+2026-12-21,v3,switch,"Invisible, Inc.",6.287,4.2,8.6,24,6.2,0.1,,Below top 50
+2026-12-21,v3,switch,Splatoon 3,6.226,4.1,8.6,23,6.3,-0.1,,Below top 50
+2026-12-21,v3,switch,Ape Out,6.221,4.1,8.6,23,6.3,-0.1,,Below top 50
+2026-12-21,v3,switch,Captain Toad: Treasure Tracker,6.218,4.1,8.5,23,6.0,0.2,,Below top 50
+2026-12-21,v3,switch,Minit,6.213,4.1,8.5,22,5.9,0.3,,Wildcard
+2026-12-21,v3,switch,Axiom Verge,6.212,4.1,8.5,22,6.3,-0.1,,Below top 50
+2026-12-21,v3,switch,Risk of Rain 2,6.208,4.1,8.5,22,6.5,-0.3,,Below top 50
+2026-12-21,v3,switch,Super Meat Boy,6.174,4.0,8.5,21,6.1,0.1,,Below top 50
+2026-12-21,v3,switch,Thank Goodness You're Here!,6.171,4.0,8.5,21,6.6,-0.4,,Wildcard
+2026-12-21,v3,switch,Frostpunk,6.166,4.0,8.5,21,6.5,-0.3,,Below top 50
+2026-12-21,v3,switch,Super Mario RPG,6.139,4.0,8.5,21,6.5,-0.4,,Wildcard
+2026-12-21,v3,switch,Dredge,6.12,4.0,8.4,21,6.3,-0.2,,Below top 50
+2026-12-21,v3,switch,Cassette Beasts,6.119,4.0,8.4,21,6.5,-0.4,,Below top 50
+2026-12-21,v3,switch,Paradise Killer,6.108,4.0,8.4,21,6.1,0.0,,Below top 50
+2026-12-21,v3,switch,"Haiku, the Robot",6.096,4.0,8.4,21,6.3,-0.2,,Below top 50
+2026-12-21,v3,switch,Skul: The Hero Slayer,6.08,4.0,8.4,21,6.2,-0.1,,Below top 50
+2026-12-21,v3,switch,Skate Story,5.978,3.8,8.3,20,6.5,-0.5,,Below top 50
+2026-12-21,v3,switch,BOXBOY! + BOXGIRL!,5.953,3.8,8.3,20,5.7,0.3,,Below top 50
+2026-12-21,v3,switch,Thumper,5.933,3.8,8.3,20,6.2,-0.3,,Below top 50
+2026-12-21,v3,switch,Shotgun King: The Final Checkmate,5.925,3.8,8.3,19,5.5,0.4,,Below top 50
+2026-12-21,v3,switch,Metroid Prime 4: Beyond,5.92,3.8,8.2,19,5.9,0.0,,Below top 50
+2026-12-21,v3,switch,Paranormasight: The Seven Mysteries of Honjo,5.898,3.8,8.2,19,6.4,-0.5,,Below top 50
+2026-12-21,v3,switch,Rift of the NecroDancer,5.88,3.8,8.2,19,6.1,-0.2,,Below top 50
+2026-12-21,v3,switch,Bo: Path of the Teal Lotus,5.871,3.7,8.2,19,5.7,0.2,,Below top 50
+2026-12-21,v3,switch,A Space for the Unbound,5.806,3.7,8.1,18,6.6,-0.8,,Below top 50
+2026-12-21,v3,switch,Planet of Lana,5.765,3.6,8.1,17,6.2,-0.4,,Below top 50
+2026-12-21,v3,switch,MIO: Memories in Orbit,5.664,3.5,8.0,13,5.9,-0.2,,Below top 50
+2026-12-21,v3,switch,Sea of Stars,5.639,3.5,8.0,12,6.5,-0.9,,Below top 50
+2026-12-21,v3,switch,"Little Kitty, Big City",5.616,3.5,7.9,12,5.9,-0.3,,Below top 50
 2026-12-21,v3,switch,Detention,5.401,3.3,7.7,12,6.3,-0.9,,Below top 50
-2026-12-21,v3,switch,Wildfrost,5.214,3.1,7.5,11,4.9,0.3,,Below top 50
-2026-12-21,v3,switch,Professor Layton and the New World of Steam,5.183,3.1,7.5,11,4.7,0.5,,Below top 50
-2026-12-21,v3,switch,Penny's Big Breakaway,5.053,2.9,7.4,10,5.4,-0.3,,Below top 50
-2026-12-21,v3,switch,Iris and the Giant,4.873,2.7,7.2,7,5.1,-0.2,,Below top 50
-2026-12-21,v3,ios,The Roottrees Are Dead,7.899,5.8,10,58,6.7,1.2,,Best bets
-2026-12-21,v3,ios,Slice & Dice,7.627,5.5,10.0,52,7.0,0.6,,Best bets
-2026-12-21,v3,ios,The Room: Old Sins,7.482,5.4,9.8,52,6.9,0.6,,Best bets
-2026-12-21,v3,ios,The Room Two,7.305,5.2,9.6,48,6.8,0.5,,Best bets
-2026-12-21,v3,ios,Blackbox,7.249,5.1,9.6,47,6.7,0.5,,Best bets
-2026-12-21,v3,ios,The Room,7.213,5.1,9.5,45,6.7,0.5,,Best bets
-2026-12-21,v3,ios,The Room Three,7.212,5.1,9.5,45,6.7,0.5,,Best bets
-2026-12-21,v3,ios,Hoplite,7.101,5.0,9.4,41,6.7,0.4,,Strong
-2026-12-21,v3,ios,Imbroglio,7.088,5.0,9.4,41,6.7,0.4,,Strong
-2026-12-21,v3,ios,LOK Digital,7.016,4.9,9.4,39,6.5,0.5,,Strong
-2026-12-21,v3,ios,Card Thief,6.996,4.9,9.3,39,6.7,0.3,,Strong
-2026-12-21,v3,ios,Monument Valley,6.995,4.9,9.3,39,7.1,-0.1,,Strong
-2026-12-21,v3,ios,Device 6,6.967,4.8,9.3,38,6.7,0.3,,Strong
-2026-12-21,v3,ios,Grindstone,6.931,4.8,9.3,38,6.5,0.4,,Strong
-2026-12-21,v3,ios,Machinarium,6.915,4.8,9.3,38,6.5,0.4,,Strong
-2026-12-21,v3,ios,A Monster's Expedition,6.913,4.8,9.2,38,6.5,0.4,,Strong
-2026-12-21,v3,ios,Knotwords,6.848,4.7,9.2,38,6.4,0.4,,Strong
-2026-12-21,v3,ios,The Witness,6.835,4.7,9.2,35,6.1,0.7,,Strong
-2026-12-21,v3,ios,Dawncaster,6.821,4.7,9.2,35,6.7,0.1,,Strong
-2026-12-21,v3,ios,Card of Darkness,6.815,4.7,9.2,35,6.7,0.1,,Strong
-2026-12-21,v3,ios,Good Sudoku,6.796,4.7,9.1,35,6.7,0.1,,Strong
-2026-12-21,v3,ios,Her Story,6.765,4.6,9.1,33,6.2,0.6,,Strong
-2026-12-21,v3,ios,Framed,6.695,4.6,9.0,32,6.4,0.3,,Strong
-2026-12-21,v3,ios,FTL: Faster Than Light,6.686,4.6,9.0,32,6.6,0.1,,Strong
-2026-12-21,v3,ios,Threes!,6.675,4.5,9.0,32,6.7,0.0,,Strong
-2026-12-21,v3,ios,Journey,6.669,4.5,9.0,32,7.2,-0.5,,Strong
-2026-12-21,v3,ios,Agent A: A Puzzle in Disguise,6.643,4.5,9.0,32,6.1,0.5,,Worth a look
-2026-12-21,v3,ios,SpellTower+,6.62,4.5,9.0,32,6.7,-0.1,,Worth a look
-2026-12-21,v3,ios,Pocket Run Pool,6.607,4.5,8.9,32,6.7,-0.1,,Worth a look
-2026-12-21,v3,ios,Shattered Pixel Dungeon,6.552,4.4,8.9,30,6.8,-0.2,,Worth a look
-2026-12-21,v3,ios,Prune,6.538,4.4,8.9,29,6.7,-0.2,,Worth a look
-2026-12-21,v3,ios,Lara Croft GO,6.516,4.4,8.9,29,6.2,0.3,,Worth a look
-2026-12-21,v3,ios,Super Hexagon,6.513,4.4,8.8,29,6.8,-0.3,,Worth a look
-2026-12-21,v3,ios,Mini Motorways,6.498,4.4,8.8,29,6.4,0.1,,Worth a look
-2026-12-21,v3,ios,Railbound,6.481,4.4,8.8,29,6.3,0.2,,Worth a look
-2026-12-21,v3,ios,Immortality,6.408,4.3,8.7,25,6.4,0.0,,Worth a look
-2026-12-21,v3,ios,868-HACK,6.372,4.2,8.7,24,6.2,0.2,,Worth a look
-2026-12-21,v3,ios,Sneaky Sasquatch,6.364,4.2,8.7,24,6.8,-0.4,,Worth a look
-2026-12-21,v3,ios,Botanicula,6.348,4.2,8.7,24,6.5,-0.2,,Worth a look
-2026-12-21,v3,ios,Monument Valley 3,6.338,4.2,8.7,24,6.4,-0.1,,Worth a look
-2026-12-21,v3,ios,Monument Valley 2,6.293,4.2,8.6,24,6.4,-0.1,,Worth a look
-2026-12-21,v3,ios,The White Door,6.209,4.1,8.5,22,6.3,-0.1,,Worth a look
-2026-12-21,v3,ios,Kathy Rain,6.186,4.1,8.5,22,6.3,-0.1,,Worth a look
-2026-12-21,v3,ios,Rusty Lake: Roots,6.115,4.0,8.5,21,5.9,0.2,,Worth a look
-2026-12-21,v3,ios,Mini Metro,6.079,4.0,8.4,21,5.9,0.2,,Worth a look
-2026-12-21,v3,ios,Marvel Snap,6.029,3.9,8.4,21,5.4,0.6,,Worth a look
-2026-12-21,v3,ios,Plague Inc.,5.998,3.9,8.3,20,6.5,-0.5,,Worth a look
-2026-12-21,v3,ios,Alto's Odyssey,5.996,3.9,8.3,20,6.5,-0.5,,Worth a look
-2026-12-21,v3,ios,Card Crawl Adventure,5.984,3.9,8.3,20,5.8,0.2,,Worth a look
-2026-12-21,v3,ios,Year Walk,5.974,3.8,8.3,20,6.2,-0.2,,Worth a look
-2026-12-21,v3,ios,Cosmic Express,5.973,3.8,8.3,20,5.8,0.2,,Below top 50
-2026-12-21,v3,ios,Holedown,5.922,3.8,8.3,19,6.1,-0.2,,Below top 50
+2026-12-21,v3,switch,Wildfrost,5.219,3.1,7.5,11,4.9,0.3,,Below top 50
+2026-12-21,v3,switch,Professor Layton and the New World of Steam,5.187,3.1,7.5,11,4.7,0.5,,Below top 50
+2026-12-21,v3,switch,Penny's Big Breakaway,5.055,2.9,7.4,10,5.4,-0.3,,Below top 50
+2026-12-21,v3,switch,Iris and the Giant,4.878,2.7,7.2,7,5.1,-0.2,,Below top 50
+2026-12-21,v3,ios,The Roottrees Are Dead,7.907,5.8,10,60,6.7,1.2,,Best bets
+2026-12-21,v3,ios,Slice & Dice,7.632,5.5,10.0,53,7.0,0.6,,Best bets
+2026-12-21,v3,ios,The Room: Old Sins,7.475,5.3,9.8,52,6.9,0.6,,Best bets
+2026-12-21,v3,ios,The Room Two,7.297,5.2,9.6,48,6.8,0.5,,Best bets
+2026-12-21,v3,ios,Blackbox,7.245,5.1,9.6,46,6.7,0.5,,Best bets
+2026-12-21,v3,ios,The Room,7.205,5.1,9.5,44,6.7,0.5,,Best bets
+2026-12-21,v3,ios,The Room Three,7.205,5.1,9.5,44,6.7,0.5,,Best bets
+2026-12-21,v3,ios,Hoplite,7.097,5.0,9.4,41,6.7,0.4,,Strong
+2026-12-21,v3,ios,Imbroglio,7.091,5.0,9.4,41,6.7,0.4,,Strong
+2026-12-21,v3,ios,LOK Digital,7.009,4.9,9.3,39,6.5,0.5,,Strong
+2026-12-21,v3,ios,Card Thief,6.993,4.9,9.3,38,6.7,0.3,,Strong
+2026-12-21,v3,ios,Monument Valley,6.982,4.9,9.3,38,7.1,-0.1,,Strong
+2026-12-21,v3,ios,Device 6,6.962,4.8,9.3,38,6.7,0.3,,Strong
+2026-12-21,v3,ios,Grindstone,6.922,4.8,9.3,38,6.5,0.4,,Strong
+2026-12-21,v3,ios,A Monster's Expedition,6.905,4.8,9.2,38,6.5,0.4,,Strong
+2026-12-21,v3,ios,Knotwords,6.851,4.7,9.2,37,6.4,0.5,,Strong
+2026-12-21,v3,ios,The Witness,6.838,4.7,9.2,36,6.1,0.7,,Strong
+2026-12-21,v3,ios,Dawncaster,6.831,4.7,9.2,35,6.7,0.1,,Strong
+2026-12-21,v3,ios,Card of Darkness,6.817,4.7,9.1,35,6.7,0.1,,Strong
+2026-12-21,v3,ios,Good Sudoku,6.797,4.7,9.1,35,6.7,0.1,,Strong
+2026-12-21,v3,ios,Her Story,6.775,4.6,9.1,34,6.2,0.6,,Strong
+2026-12-21,v3,ios,FTL: Faster Than Light,6.69,4.6,9.0,32,6.6,0.1,,Strong
+2026-12-21,v3,ios,Framed,6.689,4.6,9.0,32,6.4,0.3,,Strong
+2026-12-21,v3,ios,Journey,6.67,4.5,9.0,32,7.2,-0.5,,Strong
+2026-12-21,v3,ios,Threes!,6.669,4.5,9.0,32,6.7,0.0,,Strong
+2026-12-21,v3,ios,Agent A: A Puzzle in Disguise,6.64,4.5,9.0,32,6.1,0.5,,Worth a look
+2026-12-21,v3,ios,SpellTower+,6.618,4.5,8.9,32,6.7,-0.1,,Worth a look
+2026-12-21,v3,ios,Pocket Run Pool,6.605,4.5,8.9,31,6.7,-0.1,,Worth a look
+2026-12-21,v3,ios,Shattered Pixel Dungeon,6.561,4.4,8.9,30,6.8,-0.2,,Worth a look
+2026-12-21,v3,ios,Prune,6.531,4.4,8.9,29,6.7,-0.2,,Worth a look
+2026-12-21,v3,ios,Super Hexagon,6.522,4.4,8.9,29,6.8,-0.3,,Worth a look
+2026-12-21,v3,ios,Lara Croft GO,6.508,4.4,8.8,29,6.2,0.3,,Worth a look
+2026-12-21,v3,ios,Mini Motorways,6.483,4.4,8.8,29,6.4,0.1,,Worth a look
+2026-12-21,v3,ios,Railbound,6.468,4.3,8.8,28,6.3,0.2,,Worth a look
+2026-12-21,v3,ios,Immortality,6.41,4.3,8.7,25,6.4,0.0,,Worth a look
+2026-12-21,v3,ios,868-HACK,6.373,4.2,8.7,25,6.2,0.2,,Worth a look
+2026-12-21,v3,ios,Sneaky Sasquatch,6.362,4.2,8.7,24,6.8,-0.4,,Worth a look
+2026-12-21,v3,ios,Botanicula,6.346,4.2,8.7,24,6.5,-0.2,,Worth a look
+2026-12-21,v3,ios,Monument Valley 3,6.325,4.2,8.7,24,6.4,-0.1,,Worth a look
+2026-12-21,v3,ios,Monument Valley 2,6.28,4.2,8.6,24,6.4,-0.1,,Worth a look
+2026-12-21,v3,ios,The White Door,6.211,4.1,8.5,22,6.3,-0.1,,Worth a look
+2026-12-21,v3,ios,Kathy Rain,6.189,4.1,8.5,22,6.3,-0.1,,Worth a look
+2026-12-21,v3,ios,Rusty Lake: Roots,6.116,4.0,8.4,21,5.9,0.2,,Worth a look
+2026-12-21,v3,ios,Mini Metro,6.063,3.9,8.4,21,5.9,0.2,,Worth a look
+2026-12-21,v3,ios,Marvel Snap,6.038,3.9,8.4,21,5.4,0.6,,Worth a look
+2026-12-21,v3,ios,Plague Inc.,5.993,3.9,8.3,20,6.5,-0.5,,Worth a look
+2026-12-21,v3,ios,Alto's Odyssey,5.989,3.9,8.3,20,6.5,-0.5,,Worth a look
+2026-12-21,v3,ios,Card Crawl Adventure,5.986,3.9,8.3,20,5.8,0.2,,Worth a look
+2026-12-21,v3,ios,Year Walk,5.985,3.9,8.3,20,6.2,-0.2,,Worth a look
+2026-12-21,v3,ios,Cosmic Express,5.956,3.8,8.3,20,5.8,0.2,,Worth a look
+2026-12-21,v3,ios,Holedown,5.916,3.8,8.2,19,6.1,-0.2,,Below top 50
 2026-12-21,v3,ios,Meteorfall: Krumit's Tale,5.897,3.8,8.2,19,5.7,0.2,,Below top 50
-2026-12-21,v3,ios,80 Days,5.851,3.7,8.2,18,6.2,-0.3,,Below top 50
-2026-12-21,v3,ios,The Gardens Between,5.787,3.7,8.1,18,5.9,-0.1,,Below top 50
-2026-12-21,v3,ios,Florence,5.778,3.7,8.1,18,6.4,-0.6,,Below top 50
-2026-12-21,v3,ios,Samorost 3,5.776,3.6,8.1,18,6.0,-0.2,,Below top 50
-2026-12-21,v3,ios,Golf Peaks,5.64,3.5,8.0,13,5.4,0.2,,Below top 50
-2026-12-21,v3,ios,Reigns,5.62,3.5,8.0,12,5.9,-0.3,,Wildcard
-2026-12-21,v3,ios,Hitman GO,5.577,3.4,7.9,12,5.2,0.4,,Below top 50
-2026-12-21,v3,ios,Desktop Dungeons,5.483,3.4,7.8,12,5.2,0.3,,Below top 50
-2026-12-21,v3,ios,The Battle of Polytopia,5.42,3.3,7.8,12,5.6,-0.2,,Below top 50
-2026-12-21,v3,ios,Reigns: Her Majesty,5.337,3.2,7.7,11,5.7,-0.4,,Below top 50
-2026-12-21,v3,ios,Hidden Folks,5.321,3.2,7.7,11,5.8,-0.5,,Below top 50
-2026-12-21,v3,ios,The Past Within,5.272,3.1,7.6,11,4.8,0.5,,Below top 50
-2026-12-21,v3,ios,Luck be a Landlord,5.051,2.9,7.4,10,5.0,0.1,,Below top 50
-2026-12-21,v3,ios,XCOM 2 Collection,4.875,2.7,7.2,7,5.4,-0.5,,Below top 50
-2026-12-21,v3,ios,Solitairica,4.84,2.7,7.2,7,4.7,0.1,,Wildcard
-2026-12-21,v3,ios,Peglin,4.811,2.7,7.1,6,4.7,0.1,,Wildcard
-2026-12-21,v3,ios,Bad North,4.753,2.6,7.1,5,4.9,-0.1,,Below top 50
-2026-12-21,v3,ios,You Must Build a Boat,4.676,2.5,7.0,4,4.7,0.0,,Below top 50
-2026-12-21,v3,ios,Pirates Outlaws,4.654,2.5,7.0,4,4.7,0.0,,Below top 50
-2026-12-21,v3,ios,Mekorama,4.619,2.5,7.0,4,4.7,-0.1,,Below top 50
-2026-12-21,v3,ios,Old Man's Journey,4.596,2.5,6.9,3,5.3,-0.7,,Below top 50
-2026-12-21,v3,ios,Telling Lies,4.592,2.5,6.9,3,4.7,-0.1,,Below top 50
-2026-12-21,v3,other,Astro Bot,7.893,5.8,10,57,7.8,0.1,,Best bets
-2026-12-21,v3,other,StarVaders,7.748,5.6,10,56,7.1,0.6,,Best bets
-2026-12-21,v3,other,The Looker,7.686,5.6,10,55,7.3,0.4,,Best bets
-2026-12-21,v3,other,Hexcells Infinite,7.583,5.5,9.9,52,7.1,0.5,,Best bets
-2026-12-21,v3,other,Tametsi,7.573,5.4,9.9,52,7.0,0.6,,Best bets
-2026-12-21,v3,other,Can of Wormholes,7.571,5.4,9.9,52,7.4,0.2,,Best bets
-2026-12-21,v3,other,Stephen's Sausage Roll,7.399,5.3,9.7,49,7.1,0.3,,Best bets
-2026-12-21,v3,other,The Talos Principle 2,7.323,5.2,9.7,48,6.9,0.4,,Strong
-2026-12-21,v3,other,Uncharted 4: A Thief's End,7.308,5.2,9.6,48,7.9,-0.6,,Strong
-2026-12-21,v3,other,Clair Obscur: Expedition 33,7.213,5.1,9.5,45,7.6,-0.4,,Strong
-2026-12-21,v3,other,Tactical Breach Wizards,7.207,5.1,9.5,45,6.8,0.4,,Strong
-2026-12-21,v3,other,Psychonauts 2,7.202,5.1,9.5,44,7.0,0.2,,Strong
-2026-12-21,v3,other,Recursed,7.2,5.1,9.5,44,7.0,0.2,,Strong
-2026-12-21,v3,other,Exapunks,7.167,5.0,9.5,42,7.0,0.2,,Strong
-2026-12-21,v3,other,Gunpoint,7.137,5.0,9.5,42,6.7,0.4,,Strong
-2026-12-21,v3,other,The Hex,7.134,5.0,9.5,42,6.5,0.6,,Strong
-2026-12-21,v3,other,Riven,7.115,5.0,9.5,42,6.4,0.7,,Strong
-2026-12-21,v3,other,Hi-Fi Rush,7.102,5.0,9.4,41,7.0,0.1,,Strong
-2026-12-21,v3,other,God of War,7.089,5.0,9.4,41,7.8,-0.7,,Strong
-2026-12-21,v3,other,Antichamber,7.058,4.9,9.4,39,6.5,0.6,,Strong
-2026-12-21,v3,other,Taiji,7.028,4.9,9.4,39,6.3,0.7,,Strong
-2026-12-21,v3,other,Lingo,7.017,4.9,9.4,39,6.4,0.6,,Strong
-2026-12-21,v3,other,Marvel's Spider-Man,7.01,4.9,9.3,39,7.5,-0.5,,Strong
-2026-12-21,v3,other,Titanfall 2,7.007,4.9,9.3,39,7.1,-0.1,,Strong
-2026-12-21,v3,other,Pseudoregalia,6.928,4.8,9.3,38,6.7,0.2,,Strong
-2026-12-21,v3,other,Half-Life 2,6.91,4.8,9.2,38,7.4,-0.5,,Strong
-2026-12-21,v3,other,Pony Island,6.889,4.8,9.2,38,6.4,0.5,,Strong
-2026-12-21,v3,other,Hermit and Pig,6.826,4.7,9.2,35,7.1,-0.3,,Worth a look
-2026-12-21,v3,other,Metal Gear Solid V: The Phantom Pain,6.774,4.6,9.1,34,7.2,-0.4,,Worth a look
-2026-12-21,v3,other,God of War Ragnarök,6.732,4.6,9.1,33,7.5,-0.8,,Worth a look
-2026-12-21,v3,other,Astro's Playroom,6.712,4.6,9.0,32,6.6,0.1,,Worth a look
+2026-12-21,v3,ios,80 Days,5.839,3.7,8.2,18,6.2,-0.4,,Below top 50
+2026-12-21,v3,ios,Florence,5.778,3.6,8.1,18,6.4,-0.6,,Below top 50
+2026-12-21,v3,ios,The Gardens Between,5.772,3.6,8.1,18,5.9,-0.1,,Below top 50
+2026-12-21,v3,ios,Samorost 3,5.77,3.6,8.1,17,6.0,-0.2,,Below top 50
+2026-12-21,v3,ios,Reigns,5.626,3.5,8.0,12,5.9,-0.3,,Below top 50
+2026-12-21,v3,ios,Golf Peaks,5.626,3.5,8.0,12,5.4,0.2,,Below top 50
+2026-12-21,v3,ios,Hitman GO,5.571,3.4,7.9,12,5.2,0.4,,Wildcard
+2026-12-21,v3,ios,Desktop Dungeons,5.472,3.3,7.8,12,5.2,0.3,,Below top 50
+2026-12-21,v3,ios,The Battle of Polytopia,5.409,3.3,7.7,12,5.6,-0.2,,Below top 50
+2026-12-21,v3,ios,Reigns: Her Majesty,5.336,3.2,7.7,11,5.7,-0.4,,Below top 50
+2026-12-21,v3,ios,Hidden Folks,5.316,3.2,7.6,11,5.8,-0.5,,Below top 50
+2026-12-21,v3,ios,The Past Within,5.275,3.1,7.6,11,4.8,0.5,,Below top 50
+2026-12-21,v3,ios,Luck be a Landlord,5.049,2.9,7.4,10,5.0,0.0,,Below top 50
+2026-12-21,v3,ios,XCOM 2 Collection,4.865,2.7,7.2,7,5.4,-0.5,,Below top 50
+2026-12-21,v3,ios,Solitairica,4.847,2.7,7.2,7,4.7,0.1,,Below top 50
+2026-12-21,v3,ios,Peglin,4.816,2.7,7.1,6,4.7,0.1,,Wildcard
+2026-12-21,v3,ios,Bad North,4.747,2.6,7.1,5,4.9,-0.2,,Wildcard
+2026-12-21,v3,ios,You Must Build a Boat,4.673,2.5,7.0,4,4.7,0.0,,Below top 50
+2026-12-21,v3,ios,Pirates Outlaws,4.657,2.5,7.0,4,4.7,0.0,,Below top 50
+2026-12-21,v3,ios,Mekorama,4.605,2.5,6.9,4,4.7,-0.1,,Below top 50
+2026-12-21,v3,ios,Old Man's Journey,4.591,2.5,6.9,3,5.3,-0.7,,Below top 50
+2026-12-21,v3,ios,Telling Lies,4.591,2.5,6.9,3,4.7,-0.1,,Below top 50
+2026-12-21,v3,other,Astro Bot,7.891,5.8,10,57,7.8,0.1,,Best bets
+2026-12-21,v3,other,StarVaders,7.751,5.6,10,56,7.1,0.7,,Best bets
+2026-12-21,v3,other,The Looker,7.685,5.6,10,55,7.3,0.4,,Best bets
+2026-12-21,v3,other,Hexcells Infinite,7.584,5.5,9.9,52,7.1,0.5,,Best bets
+2026-12-21,v3,other,Tametsi,7.575,5.4,9.9,52,7.0,0.6,,Best bets
+2026-12-21,v3,other,Can of Wormholes,7.562,5.4,9.9,52,7.4,0.2,,Best bets
+2026-12-21,v3,other,Stephen's Sausage Roll,7.395,5.3,9.7,49,7.1,0.3,,Best bets
+2026-12-21,v3,other,Uncharted 4: A Thief's End,7.316,5.2,9.6,48,7.9,-0.6,,Strong
+2026-12-21,v3,other,The Talos Principle 2,7.316,5.2,9.6,48,6.9,0.4,,Strong
+2026-12-21,v3,other,Psychonauts 2,7.212,5.1,9.5,44,7.0,0.2,,Strong
+2026-12-21,v3,other,Clair Obscur: Expedition 33,7.197,5.1,9.5,44,7.6,-0.4,,Strong
+2026-12-21,v3,other,Recursed,7.191,5.1,9.5,44,7.0,0.2,,Strong
+2026-12-21,v3,other,Tactical Breach Wizards,7.19,5.1,9.5,44,6.8,0.4,,Strong
+2026-12-21,v3,other,Exapunks,7.177,5.0,9.5,43,7.0,0.2,,Strong
+2026-12-21,v3,other,The Hex,7.146,5.0,9.5,42,6.5,0.6,,Strong
+2026-12-21,v3,other,Gunpoint,7.133,5.0,9.5,42,6.7,0.4,,Strong
+2026-12-21,v3,other,Riven,7.132,5.0,9.5,42,6.4,0.7,,Strong
+2026-12-21,v3,other,Hi-Fi Rush,7.106,5.0,9.4,41,7.0,0.1,,Strong
+2026-12-21,v3,other,God of War,7.081,5.0,9.4,41,7.8,-0.7,,Strong
+2026-12-21,v3,other,Antichamber,7.051,4.9,9.4,39,6.5,0.6,,Strong
+2026-12-21,v3,other,Taiji,7.038,4.9,9.4,39,6.3,0.7,,Strong
+2026-12-21,v3,other,Lingo,7.017,4.9,9.3,39,6.4,0.6,,Strong
+2026-12-21,v3,other,Titanfall 2,7.012,4.9,9.3,39,7.1,-0.1,,Strong
+2026-12-21,v3,other,Marvel's Spider-Man,7.005,4.9,9.3,39,7.5,-0.5,,Strong
+2026-12-21,v3,other,Pseudoregalia,6.948,4.8,9.3,38,6.7,0.2,,Strong
+2026-12-21,v3,other,Pony Island,6.887,4.8,9.2,38,6.4,0.5,,Strong
+2026-12-21,v3,other,Hermit and Pig,6.842,4.7,9.2,37,7.1,-0.3,,Worth a look
+2026-12-21,v3,other,Metal Gear Solid V: The Phantom Pain,6.776,4.6,9.1,34,7.2,-0.4,,Worth a look
+2026-12-21,v3,other,God of War Ragnarök,6.722,4.6,9.1,33,7.5,-0.8,,Worth a look
+2026-12-21,v3,other,Astro's Playroom,6.716,4.6,9.0,33,6.6,0.1,,Worth a look
 2026-12-21,v3,other,Ultrakill,6.706,4.6,9.0,32,7.1,-0.4,,Worth a look
-2026-12-21,v3,other,The Swapper,6.65,4.5,9.0,32,6.4,0.2,,Worth a look
-2026-12-21,v3,other,Dishonored 2,6.619,4.5,9.0,32,6.6,0.0,,Worth a look
-2026-12-21,v3,other,ZeroRanger,6.578,4.5,8.9,30,6.8,-0.2,,Worth a look
-2026-12-21,v3,other,Red Dead Redemption 2,6.508,4.4,8.8,29,7.4,-0.9,,Worth a look
-2026-12-21,v3,other,Ghost of Yōtei,6.488,4.4,8.8,29,7.1,-0.6,,Worth a look
+2026-12-21,v3,other,The Swapper,6.642,4.5,9.0,32,6.4,0.2,,Worth a look
+2026-12-21,v3,other,Dishonored 2,6.611,4.5,8.9,32,6.6,0.0,,Worth a look
+2026-12-21,v3,other,ZeroRanger,6.589,4.5,8.9,31,6.8,-0.2,,Worth a look
+2026-12-21,v3,other,Red Dead Redemption 2,6.49,4.4,8.8,29,7.4,-0.9,,Worth a look
 2026-12-21,v3,other,Shadow of the Colossus,6.486,4.4,8.8,29,7.0,-0.5,,Worth a look
-2026-12-21,v3,other,Ratchet & Clank: Rift Apart,6.457,4.3,8.8,28,6.8,-0.3,,Worth a look
-2026-12-21,v3,other,Tearaway Unfolded,6.457,4.3,8.8,28,6.2,0.3,,Worth a look
-2026-12-21,v3,other,The Last of Us Part II,6.427,4.3,8.8,26,7.3,-0.9,,Worth a look
-2026-12-21,v3,other,Understand,6.362,4.2,8.7,24,5.7,0.7,,Worth a look
-2026-12-21,v3,other,The Pedestrian,6.36,4.2,8.7,24,6.1,0.3,,Worth a look
-2026-12-21,v3,other,Dishonored,6.335,4.2,8.7,24,6.4,-0.1,,Worth a look
-2026-12-21,v3,other,Void Stranger,6.315,4.2,8.7,24,5.8,0.5,,Worth a look
-2026-12-21,v3,other,The Murder of Sonic the Hedgehog,6.229,4.1,8.6,23,6.3,-0.1,,Worth a look
-2026-12-21,v3,other,Uncharted: The Lost Legacy,6.198,4.1,8.5,22,6.7,-0.5,,Worth a look
-2026-12-21,v3,other,Ghost of Tsushima,6.181,4.1,8.5,22,6.8,-0.6,,Worth a look
-2026-12-21,v3,other,Horizon Zero Dawn,6.165,4.0,8.5,21,6.8,-0.6,,Worth a look
-2026-12-21,v3,other,Mass Effect Legendary Edition,6.091,4.0,8.4,21,7.0,-0.9,,Worth a look
-2026-12-21,v3,other,Resogun,5.977,3.8,8.3,20,6.4,-0.4,,Below top 50
-2026-12-21,v3,other,Jusant,5.934,3.8,8.3,19,6.2,-0.3,,Below top 50
-2026-12-21,v3,other,Noita,5.926,3.8,8.3,19,6.2,-0.3,,Below top 50
-2026-12-21,v3,other,Pyre,5.898,3.8,8.2,19,6.3,-0.4,,Below top 50
-2026-12-21,v3,other,Rift Wizard,5.82,3.7,8.2,18,5.9,-0.1,,Below top 50
-2026-12-21,v3,other,Prey,5.788,3.7,8.1,18,6.1,-0.3,,Below top 50
-2026-12-21,v3,other,Deathloop,5.784,3.7,8.1,18,5.7,0.1,,Below top 50
-2026-12-21,v3,other,Marvel's Spider-Man 2,5.751,3.6,8.1,15,6.4,-0.6,,Below top 50
-2026-12-21,v3,other,Detroit: Become Human,5.593,3.5,7.9,12,6.6,-1.0,,Below top 50
-2026-12-21,v3,other,Sackboy: A Big Adventure,5.466,3.3,7.8,12,5.5,0.0,,Below top 50
-2026-12-21,v3,other,Gravity Rush Remastered,5.413,3.3,7.7,12,5.6,-0.2,,Below top 50
-2026-12-21,v3,other,The Last Guardian,5.389,3.3,7.7,12,6.2,-0.8,,Below top 50
+2026-12-21,v3,other,Ghost of Yōtei,6.483,4.4,8.8,29,7.1,-0.6,,Worth a look
+2026-12-21,v3,other,Tearaway Unfolded,6.472,4.3,8.8,28,6.2,0.3,,Worth a look
+2026-12-21,v3,other,Ratchet & Clank: Rift Apart,6.461,4.3,8.8,28,6.8,-0.3,,Worth a look
+2026-12-21,v3,other,The Last of Us Part II,6.432,4.3,8.8,28,7.3,-0.9,,Worth a look
+2026-12-21,v3,other,Understand,6.36,4.2,8.7,24,5.7,0.7,,Worth a look
+2026-12-21,v3,other,The Pedestrian,6.345,4.2,8.7,24,6.1,0.2,,Worth a look
+2026-12-21,v3,other,Dishonored,6.325,4.2,8.7,24,6.4,-0.1,,Worth a look
+2026-12-21,v3,other,Void Stranger,6.32,4.2,8.6,24,5.8,0.5,,Worth a look
+2026-12-21,v3,other,The Murder of Sonic the Hedgehog,6.234,4.1,8.6,23,6.3,-0.1,,Worth a look
+2026-12-21,v3,other,Uncharted: The Lost Legacy,6.197,4.1,8.5,22,6.7,-0.5,,Worth a look
+2026-12-21,v3,other,Ghost of Tsushima,6.175,4.0,8.5,22,6.8,-0.6,,Worth a look
+2026-12-21,v3,other,Horizon Zero Dawn,6.159,4.0,8.5,21,6.8,-0.6,,Worth a look
+2026-12-21,v3,other,Resogun,5.982,3.9,8.3,20,6.4,-0.4,,Worth a look
+2026-12-21,v3,other,Jusant,5.938,3.8,8.3,20,6.2,-0.3,,Worth a look
+2026-12-21,v3,other,Noita,5.934,3.8,8.3,20,6.2,-0.3,,Below top 50
+2026-12-21,v3,other,Pyre,5.905,3.8,8.2,19,6.3,-0.4,,Below top 50
+2026-12-21,v3,other,Rift Wizard,5.837,3.7,8.2,18,5.9,-0.1,,Below top 50
+2026-12-21,v3,other,Deathloop,5.796,3.7,8.1,18,5.7,0.1,,Below top 50
+2026-12-21,v3,other,Prey,5.776,3.6,8.1,18,6.1,-0.3,,Below top 50
+2026-12-21,v3,other,Marvel's Spider-Man 2,5.743,3.6,8.1,15,6.4,-0.7,,Below top 50
+2026-12-21,v3,other,Detroit: Become Human,5.592,3.5,7.9,12,6.6,-1.0,,Below top 50
+2026-12-21,v3,other,Sackboy: A Big Adventure,5.468,3.3,7.8,12,5.5,0.0,,Below top 50
+2026-12-21,v3,other,Gravity Rush Remastered,5.424,3.3,7.8,12,5.6,-0.2,,Below top 50
+2026-12-21,v3,other,The Last Guardian,5.393,3.3,7.7,12,6.2,-0.8,,Below top 50
 2026-12-21,v3,other,Slay the Spire 2,5.242,3.1,7.6,11,4.7,0.5,,Below top 50
-2026-12-21,v3,other,Shadows of Doubt,5.206,3.1,7.5,11,4.8,0.4,,Below top 50
-2026-12-21,v3,other,Returnal,5.126,3.0,7.5,10,5.9,-0.8,,Below top 50
-2026-12-21,v3,other,A Way Out,5.102,3.0,7.4,10,5.8,-0.7,,Below top 50
-2026-12-21,v3,other,Islands of Insight,4.824,2.7,7.2,6,4.7,0.1,,Wildcard
-2026-12-21,v3,other,Ballionaire,4.529,2.4,6.9,3,4.7,-0.2,,Wildcard
-2026-12-21,v3,other,Rematch,4.249,2.1,6.6,1,4.7,-0.5,,Wildcard
-2026-12-21,v3,other,Somerville,3.888,1.8,6.2,0,4.7,-0.8,,Below top 50
+2026-12-21,v3,other,Shadows of Doubt,5.204,3.1,7.5,11,4.8,0.4,,Below top 50
+2026-12-21,v3,other,Returnal,5.133,3.0,7.5,10,5.9,-0.8,,Below top 50
+2026-12-21,v3,other,A Way Out,5.113,3.0,7.4,10,5.8,-0.7,,Below top 50
+2026-12-21,v3,other,Islands of Insight,4.822,2.7,7.2,6,4.7,0.1,,Below top 50
+2026-12-21,v3,other,Ballionaire,4.523,2.4,6.9,3,4.7,-0.2,,Wildcard
+2026-12-21,v3,other,Rematch,4.252,2.1,6.6,1,4.7,-0.4,,Wildcard
+2026-12-21,v3,other,Somerville,3.893,1.8,6.2,0,4.7,-0.8,,Wildcard
 2026-12-21,v3,movies,Oldboy,8.287,6.7,9.7,75,7.3,1.0,,Best bets
 2026-12-21,v3,movies,Stand by Me,8.234,6.7,9.7,75,7.2,1.0,,Best bets
 2026-12-21,v3,movies,American History X,8.122,6.6,9.6,72,7.4,0.7,,Best bets

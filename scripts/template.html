@@ -47,19 +47,22 @@ header .sp{flex:1}
 .seg button[aria-pressed=true]{background:var(--card);color:var(--ct);box-shadow:var(--shadow)}[data-theme=dark] .seg button[aria-pressed=true]{background:#32363d}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 @media(max-width:640px){.grid{grid-template-columns:1fr}}
-.card{display:flex;align-items:center;gap:12px;border:0;background:var(--card);border-radius:16px;padding:11px 14px;text-align:left;width:100%;min-height:62px;box-shadow:var(--shadow)}
+.card{display:flex;align-items:center;gap:12px;border:0;background:var(--card);border-radius:16px;padding:8px 14px 8px 8px;text-align:left;width:100%;min-height:62px;box-shadow:var(--shadow)}
 .card,.mcard,button.rcard,.btn,.chips button,.tier button,.comps button,.seg button{transition:transform .18s var(--ease),background .2s,color .2s;-webkit-tap-highlight-color:transparent}.card:active,.mcard:active,button.rcard:active{transform:scale(.975)}.btn:active,.chips button:active,.tier button:active,.comps button:active,.seg button:active{transform:scale(.95)}
 @media(hover:hover){.card:hover,.mcard:hover,button.rcard:hover{background:color-mix(in srgb,var(--a) 7%,var(--card))}}:is(button,a,select,summary):focus-visible{outline:2px solid var(--ct);outline-offset:2px}
 .g{margin-bottom:16px}
 /* tiers are shown by the look of the card, not by headings */
-.g1 .card{background:color-mix(in srgb,var(--c) 11%,var(--card));padding:14px 16px}[data-theme=dark] .g1 .card{background:color-mix(in srgb,var(--c) 17%,var(--card))}.g1 .ct{font-size:18px}.g1 .rg{--s:54px;font-size:18px}
-.g3 .card{padding:8px 14px;min-height:54px;box-shadow:none}.g3 .ct{font-size:15px;font-weight:800}.g3 .rg,.g4 .rg{--s:40px;font-size:14px}
-.g4 .card{padding:6px 14px;min-height:50px;box-shadow:none;background:none}.g4 .ct{font-size:15px;font-weight:700}.g4 .grid{gap:2px 8px}.g4{border-top:1px solid var(--line);padding-top:14px}
+.g1 .card{background:color-mix(in srgb,var(--c) 11%,var(--card));padding:9px 16px 9px 9px}[data-theme=dark] .g1 .card{background:color-mix(in srgb,var(--c) 17%,var(--card))}.g1 .ct{font-size:17px}.g1 .rg{--s:50px;font-size:17px}
+.g3 .card{padding:7px 14px 7px 7px;min-height:54px;box-shadow:none}.g3 .ct{font-size:15px;font-weight:800}.g3 .rg,.g4 .rg{--s:40px;font-size:14px}
+.g4 .card{padding:5px 14px 5px 7px;min-height:50px;box-shadow:none;background:none}.g4 .ct{font-size:15px;font-weight:700}.g4 .grid{gap:2px 8px}.g4{border-top:1px solid var(--line);padding-top:14px}
 /* score: a thin ring filled to the score. Solid badges are his own ratings */
 .rg{--s:46px;position:relative;flex:none;width:var(--s);height:var(--s);display:grid;place-items:center;font-size:15.5px}.rg svg{position:absolute;inset:0;width:100%;height:100%;rotate:-90deg;fill:none;stroke-width:3.4;stroke-linecap:round}.rg .t{stroke:color-mix(in srgb,var(--ink) 11%,transparent)}.rg b{font-weight:900;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+/* small covers: 2:3 for games, films and TV, square for boxes, places and app icons */
+.th{flex:none;position:relative;width:42px;aspect-ratio:2/3;border-radius:9px;overflow:hidden;display:grid;place-items:center;background-color:color-mix(in srgb,var(--c) 24%,var(--card));color:var(--ct);font-size:20px;box-shadow:0 1px 4px rgba(0,0,0,.14)}.th.q{width:56px;aspect-ratio:1}.th.ic1{aspect-ratio:1;border-radius:11px}.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.th b{font-weight:900}
+.g1 .th{width:47px}.g1 .th.q{width:62px}.g3 .th,.g4 .th{width:36px}.g3 .th.q,.g4 .th.q{width:46px}
 /* the top pick */
 .card.top{position:relative;display:block;height:212px;padding:0;overflow:hidden;margin-bottom:10px;color:#fff;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 40%,#0b0c0e));isolation:isolate}
-.top .im,.top .im *{position:absolute;inset:0;width:100%;height:100%}.top .im{overflow:hidden}.top .im img{object-fit:cover}
+.top .im,.top .im *{position:absolute;inset:0;width:100%;height:100%}.top .im{overflow:hidden}.top .im img{object-fit:cover;object-position:50% 30%}
 .top .im i{inset:-30px;width:auto;height:auto;background:center/cover;filter:blur(24px) saturate(1.3) brightness(.45);display:none}
 .top::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 22%,rgba(6,8,12,.86))}
 .top .in2{position:absolute;inset:auto 16px 14px;z-index:1;display:flex;align-items:flex-end;gap:14px}.top .ct{font-size:25px;line-height:1.1;text-wrap:balance}.top .cm{color:rgba(255,255,255,.86);font-size:14px;font-weight:700;margin-top:5px}.top .cm .t{background:rgba(255,255,255,.2);color:#fff}.top .bk{fill:#ffc53d}
@@ -71,7 +74,7 @@ header .sp{flex:1}
 .sk{background:linear-gradient(100deg,var(--soft) 40%,color-mix(in srgb,var(--soft) 45%,var(--card)) 50%,var(--soft) 60%) 0 0/300% 100%;animation:sk 1.5s linear infinite}@keyframes sk{from{background-position:130% 0}to{background-position:-20% 0}}
 .top .sk{background-image:linear-gradient(100deg,transparent 40%,rgba(255,255,255,.16) 50%,transparent 60%)}
 .pic{opacity:0;transition:opacity .45s}.pic.in{opacity:1}.ln{display:block;height:13px;border-radius:7px;margin:9px 0}
-.em{display:inline-flex;font-size:15px;color:var(--gold)}[data-theme=dark] .em{color:#e5ab57}.em.w{color:#7c3aed}[data-theme=dark] .em.w{color:#b79bff}.top .em{color:#ffd27a!important}
+.cm .em{vertical-align:-2px;margin-left:2px}.em{display:inline-flex;font-size:15px;color:var(--gold)}[data-theme=dark] .em{color:#e5ab57}.em.w{color:#7c3aed}[data-theme=dark] .em.w{color:#b79bff}.top .em{color:#ffd27a!important}
 .vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;margin:0}
 .lv{display:inline-flex;gap:3px;align-items:flex-end}.lv i{width:5px;border-radius:2px;background:var(--line)}.lv i:nth-child(1){height:7px}.lv i:nth-child(2){height:11px}.lv i:nth-child(3){height:15px}.lv i.on{background:var(--a)}
 .moB{position:relative;display:inline-flex;align-items:center;gap:6px;flex:none}.moB .i{font-size:17px}
@@ -120,23 +123,19 @@ dialog{position:fixed;inset:0;margin:auto;height:fit-content;z-index:50;border:0
 dialog::backdrop{background:rgba(10,12,16,.6);opacity:0;transition:opacity .28s,overlay .3s allow-discrete,display .3s allow-discrete}dialog[open]::backdrop{opacity:1}@starting-style{dialog[open]::backdrop{opacity:0}}
 /* the cover, blurred, colours the top of the popup */
 .amb{position:absolute;inset:0 0 auto;height:480px;pointer-events:none;background:linear-gradient(color-mix(in srgb,var(--c) 26%,transparent),transparent);-webkit-mask:linear-gradient(#000 45%,transparent);mask:linear-gradient(#000 45%,transparent);overflow:hidden}.amb i{position:absolute;inset:-60px;background:center/cover;filter:blur(46px) saturate(1.7);opacity:0;transition:opacity .6s}.amb i.in{opacity:.34}[data-theme=dark] .amb i.in{opacity:.5}.amb:has(i.in){background:none}
-.md{position:relative;padding:14px;overflow:auto;max-height:calc(100dvh - 40px)}
-.car{position:relative;border-radius:16px;overflow:hidden;background:var(--soft);height:230px}
-.car img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .35s}
-.car .pic:not(.on){opacity:0}
-.car .bgimg{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(18px) saturate(1.2);opacity:.45}
-.car .n{position:absolute;top:10px;background:rgba(20,24,31,.65);color:#fff;font-weight:900;font-size:11px;padding:3px 8px;border-radius:7px;z-index:2}
-.car .n{left:10px}
-.car .nav{position:absolute;top:50%;translate:0 -50%;z-index:2;width:34px;height:34px;border-radius:50%;border:0;background:rgba(20,24,31,.55);color:#fff;font-size:18px;font-weight:900}
-.car .prev{left:8px}.car .next{right:8px}
-.car .dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:5px;z-index:2}
-.car .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55)}.car .dots i.on{background:#fff}
-.cap{font-size:12px;font-weight:700;color:color-mix(in srgb,var(--ink) 74%,transparent);margin:6px 2px 0;min-height:17px;line-height:1.35}.cap a{color:inherit}
+.md{position:relative;padding:0 16px 16px;overflow:auto;max-height:calc(100dvh - 40px)}
+.car{position:relative;margin:0 -16px;height:340px;overflow:hidden}.car.no{height:190px}
+.ims{position:absolute;inset:0;overflow:hidden}.ims.sk,.ims img:not(.tall),.ims .ph,.bgw{-webkit-mask:linear-gradient(#000 42%,rgba(0,0,0,.2) 77%,transparent);mask:linear-gradient(#000 42%,rgba(0,0,0,.2) 77%,transparent)}.bgw{position:absolute;inset:0}
+.ims img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:opacity .35s}.ims .pic:not(.on){opacity:0}
+.ims img.tall{inset:18px 0 auto;height:calc(100% - 128px);object-fit:contain;object-position:center;filter:drop-shadow(0 8px 22px rgba(0,0,0,.4))}
+.car .bgimg{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(26px) saturate(1.3) brightness(.8);opacity:0;transition:opacity .4s}.car:has(img.on.tall.in) .bgimg{opacity:.8}
+.ch{position:absolute;left:14px;top:14px;max-width:calc(100% - 136px);z-index:2;display:flex;gap:8px;background:rgba(14,17,22,.6);color:#fff;font-size:11px;font-weight:700;padding:4px 9px;border-radius:9px;line-height:1.35}.ch:empty{display:none}.ch .n{font-weight:900;white-space:nowrap}.cap{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cap a{color:inherit;text-decoration:none;opacity:.9}
+.car .nav{position:absolute;top:38%;translate:0 -50%;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:rgba(14,17,22,.42);color:#fff;font-size:18px;font-weight:900}.car .prev{left:10px}.car .next{right:10px}
+.tt{position:relative;z-index:2;margin-top:-92px;min-height:92px;display:flex;flex-direction:column;justify-content:flex-end}.tt .mtags{margin:0 0 6px}.md .tt h2{font-size:27px;letter-spacing:-.01em;text-wrap:balance}.tt .msub{color:color-mix(in srgb,var(--ink) 78%,transparent);margin:4px 0 6px}
 .eatrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px;margin:10px 0 12px}
 .eatrow a{display:block;color:var(--ink);text-decoration:none;font-weight:800;font-size:12.5px;line-height:1.25;border-radius:12px;overflow:hidden;background:var(--soft)}
 .eatrow img{display:block;width:100%;height:78px;object-fit:cover}.eatrow .sk{display:block;height:78px}.eatrow span{display:block;padding:5px 8px 7px}
-.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:#fff;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 45%,#14181f))}
-.ph b{font-size:26px;font-weight:900;line-height:1.15}.ph small{display:block;margin-top:8px;font-weight:800;opacity:.85}
+.ph{position:absolute;inset:0;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 45%,#14181f))}
 .mtags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px;align-items:center}
 .mtags .t{background:var(--cs);color:var(--ct);font-weight:900;font-size:12px;padding:2px 8px;border-radius:7px}
 .md h2{margin:2px 0 0;font-size:23px;font-weight:900;line-height:1.15}
@@ -224,7 +223,7 @@ details.math[open] summary::after{rotate:90deg}details.math .split a,details.mat
 .chips{display:flex;flex-wrap:wrap;gap:6px;flex:1;min-width:0}
 .chips button,.moB{flex:none;border:0;background:var(--soft);border-radius:999px;padding:0 13px;min-height:36px;font-weight:800;font-size:13.5px;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
 .chips button[aria-pressed=true],.moB.on{background:var(--a);color:var(--on)}
-.dotn{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--a);margin-left:7px;vertical-align:middle}
+.dotn{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--a);margin-left:3px;vertical-align:middle}
 .mv{font-weight:900;font-size:12.5px;white-space:nowrap}.mv.u{color:#17834a}.mv.d{color:#c2362a}[data-theme=dark] .mv.u{color:#5fd08d}[data-theme=dark] .mv.d{color:#ff8d80}
 .sec{display:flex;align-items:center;gap:8px;margin:16px 0 8px;font-size:15px;font-weight:900}.sec:first-of-type{margin-top:0}
 .gone{display:flex;flex-wrap:wrap;gap:6px}.gone button{cursor:pointer;min-height:34px;background:none}.gone span,.gone button{border:1px dashed var(--line);border-radius:999px;padding:3px 11px;font-weight:700;font-size:13px;color:var(--mute)}
@@ -235,7 +234,7 @@ details.math[open] summary::after{rotate:90deg}details.math .split a,details.mat
 button.rcard{width:100%;text-align:left;cursor:pointer}
 .tier button{border:0;background:var(--soft);border-radius:999px;padding:3px 11px;font-weight:800;font-size:13.5px;color:var(--ink);cursor:pointer;min-height:32px}
 .comps button{font-family:inherit;color:inherit;cursor:pointer}
-.lk{padding:8px 0 4px}.lk h2{display:flex;align-items:center;gap:10px;margin:0 104px 14px 0;min-height:44px}.lk h2 b{flex:none;min-width:36px;text-align:center;border-radius:9px;padding:4px 7px;color:#fff;font-size:18px}
+.lk{padding:10px 0 4px}.lk h2{display:flex;align-items:center;gap:10px;margin:0 104px 14px 0;min-height:44px}.lk h2 b{flex:none;min-width:36px;text-align:center;border-radius:9px;padding:4px 7px;color:#fff;font-size:18px}
 .lk .grid{grid-template-columns:minmax(0,1fr)}
 button.back{border:0;cursor:pointer;min-height:30px}
 html:has(dialog[open]){overflow:hidden}
@@ -244,15 +243,15 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
 .x:focus-visible{outline:3px solid #fff;outline-offset:-5px}.grab{display:none}
 @media(max-width:640px){ /* a sheet from the bottom: tap above it, swipe down, press x or go back to close */
  dialog{margin:auto 0 0;width:100%;max-width:100%;max-height:88dvh;border-radius:24px 24px 0 0;opacity:1;scale:1;translate:0 105%}dialog[open]{translate:0 0}@starting-style{dialog[open]{translate:0 70%;opacity:1;scale:1}}
- .md{max-height:calc(88dvh - 20px);padding:4px 14px calc(16px + env(safe-area-inset-bottom))}
- .grab{display:block;position:relative;height:20px;z-index:5}.grab::after{content:'';position:absolute;left:50%;top:8px;width:38px;height:5px;margin-left:-19px;border-radius:3px;background:var(--ink);opacity:.28}
- .x{top:32px;right:22px}.sv{top:32px;right:74px}
+ .md{max-height:88dvh;padding:0 16px calc(16px + env(safe-area-inset-bottom))}.car{height:324px}.ims img.tall{inset:26px 0 auto}.ch{top:24px}
+ .grab{display:block;position:absolute;inset:0 0 auto;height:20px;z-index:5;pointer-events:none}.grab::after{content:'';position:absolute;left:50%;top:8px;width:38px;height:5px;margin-left:-19px;border-radius:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.12),0 1px 4px rgba(0,0,0,.3);opacity:.85}
+ .x{top:22px;right:14px}.sv{top:22px;right:64px}
  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-14px;padding-left:14px;-webkit-mask:linear-gradient(90deg,#000 calc(100% - 22px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 22px),transparent);padding-right:16px}.chips::-webkit-scrollbar{display:none}
  .chips button:first-child{position:sticky;left:0;z-index:1;box-shadow:0 0 0 5px var(--bg),-12px 0 0 5px var(--bg)}
- .lk{padding-top:4px}
+ .lk{padding-top:22px}
 }
 /* the top pick's picture grows into its popup */
-.vt .car{view-transition-name:pic}dialog.vt{transition:none;view-transition-name:sheet}
+.vt .ims{view-transition-name:pic}dialog.vt{transition:none;view-transition-name:sheet}
 ::view-transition-group(pic){animation-duration:.38s;animation-timing-function:var(--ease);z-index:2}::view-transition-old(pic),::view-transition-new(pic){height:100%;width:100%;object-fit:cover;overflow:clip}
 ::view-transition-new(sheet){animation:sheet .38s var(--ease)}::view-transition-old(root),::view-transition-new(root){animation-duration:.25s}
 .slide{animation:slide .26s var(--ease)}@keyframes slide{from{opacity:0;transform:translateX(var(--dx))}}
@@ -384,7 +383,7 @@ const persist=()=>{try{localStorage.setItem(LS,JSON.stringify(cache))}catch(e){}
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(r.status);return r.json()}
 const tried={},failed={};
 const pend={};
-function loadCategory(cat){return pend[cat]||(pend[cat]=fetchCategory(cat).finally(()=>{delete pend[cat]}))} // an open popup waits for the same load
+function loadCategory(cat){return pend[cat]||(pend[cat]=Promise.all([fetchCategory(cat),cat==='ios'?loadIcons(cat):0]).finally(()=>{delete pend[cat];settled[cat]=true;patchThumbs()}))} // an open popup waits for the same load
 async function fetchCategory(cat){ // page info + awards for every pick in a category (one batch)
  const picks=DATA[cat].filter(p=>p.wiki&&!cache[p.wiki]);
  if(!picks.length||tried[cat])return;tried[cat]=true;let ok=false;
@@ -422,25 +421,25 @@ const dead=new Set(); // picture addresses that failed to load in this visit
 const okImg=new Map(); // loaded ones -> width / height
 const pic=(u,cls='',extra='')=>`<img src="${esc(u)}" alt="" referrerpolicy="no-referrer" class="pic ${cls}${okImg.has(u)?' in':''}" ${extra}>`;
 document.addEventListener('load',e=>{const im=e.target;if(im.tagName!=='IMG')return;const u=im.getAttribute('src');okImg.set(u,im.naturalWidth/(im.naturalHeight||1));im.classList.add('in');
- const b=im.closest('.sk');if(b)b.classList.remove('sk');const t=im.closest('.top');if(t)t.classList.toggle('poster',okImg.get(u)<1.2);if(cur&&im.closest('.car'))ambient(cur)},true);
+ const b=im.closest('.sk');if(b)b.classList.remove('sk');const t=im.closest('.top');if(t)t.classList.toggle('poster',okImg.get(u)<1.2);if(cur&&im.closest('.car')){im.classList.toggle('tall',okImg.get(u)<1.25);ambient(cur)}},true);
 function storedPics(p){ // addresses saved in the page: [{u:url,c:credit,h:link}]
  const x=p.px||{},out=[];
  if(x.b){const [a,b]=x.b.split('|').map(s=>s.split(' '));const h='https://boardgamegeek.com/boardgame/'+p.bgg;
-  out.push({u:`${GEEK}${a[0]}__previewthumb/img/${a[1]}/fit-in/300x320/filters:strip_icc()/${a[2]}`,c:'Box art: BoardGameGeek',h});
-  if(b)out.push({u:`${GEEK}${b[0]}__itemheader/img/${b[1]}/800x450/filters:quality(30):strip_icc()/${b[2]}`,c:'BoardGameGeek',h})}
- if(x.s){const h='https://store.steampowered.com/app/'+x.s[0];out.push({u:STEAM+x.s[1],c:'Steam',h});x.s[2].forEach(s=>out.push({u:STEAM+s,c:'Screenshot: Steam',h}))}
+  const box={u:`${GEEK}${a[0]}__previewthumb/img/${a[1]}/fit-in/300x320/filters:strip_icc()/${a[2]}`,c:'Box art: BoardGameGeek',h};
+  if(b)out.push({u:`${GEEK}${b[0]}__itemheader/img/${b[1]}/800x450/filters:quality(30):strip_icc()/${b[2]}`,c:'BoardGameGeek',h});out.push(box)}
+ if(x.s){const h='https://store.steampowered.com/app/'+x.s[0];x.s[2].forEach(s=>out.push({u:STEAM+s,c:'Screenshot: Steam',h}));out.push({u:STEAM+(x.v||x.s[1]),c:'Steam',h})}
  (x.c||[]).forEach(([f,a,l])=>{const n=encodeURIComponent(f.replace(/ /g,'_'));out.push({u:`https://commons.wikimedia.org/wiki/Special:FilePath/${n}?width=1000`,c:`Photo: ${a||'Wikimedia Commons'}${l?' · '+l:''}`,h:'https://commons.wikimedia.org/wiki/File:'+n})});
  return out;
 }
 async function livePics(p){ // looked up when a popup opens
- const x=p.px||{};const key=x.m?'tvm:'+x.m:x.i?'ios:'+x.i:x.a?'ani:'+x.a:'';if(!key)return [];
+ const x=p.px||{};const key=x.m?'tvm2:'+x.m:x.i?'ios:'+x.i:x.a?'ani2:'+x.a:'';if(!key)return [];
  if(cache[key])return cache[key];let out=[];
  try{
   if(x.m){const j=await getJSON(`https://api.tvmaze.com/shows/${x.m}/images`);const h='https://www.tvmaze.com/shows/'+x.m;
    const im=k=>j.filter(i=>i.type===k).sort((a,b)=>(b.main?1:0)-(a.main?1:0)).map(i=>({u:i.resolutions.original.url,c:(k==='poster'?'Poster':'Still')+': TVmaze',h}));
-   const b=im('background').slice(0,4);out=[...im('poster').slice(0,1),...b,...(b.length?[]:im('poster').slice(1,3))]}
+   const b=im('background').slice(0,4);out=[...b,...im('poster').slice(0,b.length?1:3)]}
   else if(x.i){const j=await getJSON('https://itunes.apple.com/lookup?id='+x.i);const r=j.results[0];if(r){const h=r.trackViewUrl;out=[{u:r.artworkUrl512||r.artworkUrl100,c:'App Store',h},...((r.screenshotUrls||[]).length?r.screenshotUrls:r.ipadScreenshotUrls||[]).slice(0,5).map(u=>({u,c:'Screenshot: App Store',h}))]}}
-  else{const r=await fetch('https://graphql.anilist.co',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:`{Media(id:${+x.a}){siteUrl coverImage{extraLarge} bannerImage}}`})});if(!r.ok)throw new Error(r.status);const m=(await r.json()).data.Media;out=[{u:m.coverImage.extraLarge,c:'Poster: AniList',h:m.siteUrl}];if(m.bannerImage)out.push({u:m.bannerImage,c:'AniList',h:m.siteUrl})}
+  else{const r=await fetch('https://graphql.anilist.co',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:`{Media(id:${+x.a}){siteUrl coverImage{extraLarge} bannerImage}}`})});if(!r.ok)throw new Error(r.status);const m=(await r.json()).data.Media;out=[{u:m.coverImage.extraLarge,c:'Poster: AniList',h:m.siteUrl}];if(m.bannerImage)out.unshift({u:m.bannerImage,c:'AniList',h:m.siteUrl})}
  }catch(e){return []}
  cache[key]=out;persist();return out;
 }
@@ -455,7 +454,7 @@ function foodHTML(p){
  return `<div class="eatrow">${got.map(([d,w,u])=>`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.replace(/ /g,'_'))}" target="_blank" rel="noopener">${pic(u)}<span>${esc(d)}</span></a>`).join('')}</div>`;
 }
 function allPics(p,wiki){ // official pictures first, Wikipedia's after
- const x=p.px||{};const key=x.m?'tvm:'+x.m:x.i?'ios:'+x.i:x.a?'ani:'+x.a:'';
+ const x=p.px||{};const key=x.m?'tvm2:'+x.m:x.i?'ios:'+x.i:x.a?'ani2:'+x.a:'';
  const top=[...storedPics(p),...(cache[key]||[])];
  const w=(wiki||[]).map(u=>({u,c:'Wikipedia',h:'https://en.wikipedia.org/wiki/'+encodeURIComponent([].concat(p.wiki||[])[0]||'')}));
  const list=top.length>=2&&p._c!=='travel'?top:[...top,...w];
@@ -491,15 +490,35 @@ function pillsFor(p){
  return s;
 }
 const key=p=>`data-p="${p._rank}" data-k="${esc(p._c+'|'+p.t)}"`;
-const ttl=p=>esc(p.t)+(isNew(p)?'<i class="dotn" role="img" aria-label="New" title="New"></i>':'');
+const ttl=p=>esc(p.t)+(isNew(p)?'&nbsp;<i class="dotn" role="img" aria-label="New" title="New"></i>':'');
 const isNew=p=>!!(CHG[p._c]&&CHG[p._c].new.includes(p.t));
 function moved(p){const m=(CHG[p._c]||{moved:{}}).moved[p.t];return m&&st.g==='new'?`<span class="mv ${m>0?'u':'d'}">${m>0?'▲':'▼'} ${Math.abs(m)}</span>`:''}
 const bk=p=>isSaved(p)?`<svg class="bk" viewBox="0 0 24 24" role="img" aria-label="Saved">${BMK}</svg>`:'';
 const anyCard=(p,lab)=>{const c=pcat(p),h=pickCard(p);return `<div class="ctx" style="--c:${c.col}">${lab&&c.rk!=='games'?h.replace('<span class="cm">',`<span class="cm"><span class="cl">${esc(c.label)}</span>`):h}</div>`};
 const ring=(v,col,lab)=>`<span class="rg"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="t" cx="22" cy="22" r="19.8"/><circle cx="22" cy="22" r="19.8" pathLength="100" stroke="${col}" stroke-dasharray="${(v*10).toFixed(1)} 100"/></svg><b>${lab}</b></span>`;
 const ringOf=p=>p._c==='travel'?ring(p.score,TIERC[p.tier],p.tier):ring(p.pred,band(p.pred),p.pred.toFixed(1));
-const metaOf=p=>p._c==='travel'?`<span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>`:`<span>${p.y?p.y+' · ':''}${esc(shortTag(p))}</span>${pillsFor(p)}`;
-const pickCard=p=>`<button class="card" ${key(p)}><span class="cb"><span class="ct">${ttl(p)}</span><span class="cm">${metaOf(p)}${bk(p)}${moved(p)}</span></span>${ringOf(p)}</button>`;
+const metaOf=p=>p._c==='travel'?`<span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>`:`<span>${p.y?p.y+' · ':''}${esc(shortTag(p))}${pillsFor(p).replace(/<span/g,'&nbsp;<span')}</span>`;
+const settled={}; // lists whose Wikipedia covers have been looked up
+function thumbs(p){ // small covers, best first
+ const x=p.px||{},w=wikiPics(p),l=[];
+ if(x.b){const a=x.b.split('|')[0].split(' ');l.push(`${GEEK}${a[0]}__previewthumb/img/${a[1]}/fit-in/300x320/filters:strip_icc()/${a[2]}`)}
+ if(x.v)l.push(STEAM+x.v);if(x.t)l.push(`https://static.tvmaze.com/uploads/images/medium_portrait/${x.t}.jpg`);
+ if(x.h)l.push(`https://upload.wikimedia.org/wikipedia/commons/thumb/${x.h}/250px-${x.h.split('/').pop()}`,`https://commons.wikimedia.org/wiki/Special:FilePath/${x.h.split('/').pop()}?width=250`);
+ if(x.i&&cache['icon:'+x.i])l.push(cache['icon:'+x.i]);if(w&&w[0]&&p._c!=='travel')l.push(w[0].replace(/\/\d+px-/,'/250px-'));if(x.s)l.push(STEAM+x.s[1]);
+ return l.filter(u=>u&&!dead.has(u));
+}
+function thumb(p){
+ const u=thumbs(p)[0],q=/travel|board|bga/.test(p._c)?' q':(p.px||{}).i?' ic1':'',wait=!u&&!q.includes('q')&&!settled[p._c];
+ return `<span class="th${q}${(u?!okImg.has(u):wait)?' sk':''}"${wait?' data-w':''}>${u?pic(u,'','loading="lazy" decoding="async"'):wait?'':`<b aria-hidden="true">${esc([...p.t.replace(/^(The|A) /,'')][0])}</b>`}</span>`;
+}
+const redrawThumb=e=>{const c=e.closest('[data-k]'),p=c&&findPick(c.dataset.k);if(p)e.outerHTML=thumb(p)};
+const patchThumbs=()=>document.querySelectorAll('.th[data-w]').forEach(redrawThumb);
+function wantCovers(){new Set([...document.querySelectorAll('.th[data-w]')].map(e=>e.closest('[data-k]').dataset.k.split('|')[0])).forEach(c=>loadCategory(c))}
+async function loadIcons(cat){ // App Store icons, one request for all
+ const ids=DATA[cat].map(p=>(p.px||{}).i).filter(i=>i&&!cache['icon:'+i]);if(!ids.length)return;
+ try{const j=await getJSON('https://itunes.apple.com/lookup?id='+ids.join(','));j.results.forEach(r=>{if(r.trackId)cache['icon:'+r.trackId]=r.artworkUrl512||r.artworkUrl100});persist()}catch(e){}
+}
+const pickCard=p=>`<button class="card" ${key(p)}>${thumb(p)}<span class="cb"><span class="ct">${ttl(p)}</span><span class="cm">${metaOf(p)}${bk(p)}${moved(p)}</span></span>${ringOf(p)}</button>`;
 const travelCard=pickCard;
 const wikiPics=p=>{const k='img:'+[].concat(p.wiki||[]).join('|'),m=p.wiki&&!Array.isArray(p.wiki)?cache[p.wiki]:null;return cache[k]||cache[k+':tmp']||(m&&m.img?[m.img]:null)};
 function topPic(p){const l=allPics(p,wikiPics(p));return l.find(o=>/^(Screenshot: Steam|BoardGameGeek|Photo|Still|AniList)/.test(o.c))||l[0]} // a wide picture if there is one, otherwise the poster
@@ -512,7 +531,7 @@ function findTop(p){ // look the picture up, then swap only this card
  (async()=>{await livePics(p);if(!topPic(p)&&p.wiki){if(!Array.isArray(p.wiki))await loadCategory(p._c);if(!topPic(p)){const g=await loadImages(p);cache['img:'+[].concat(p.wiki).join('|')+':tmp']=g}}p._top=true;redrawTop(p)})();
 }
 function redrawTop(p){const e=$('#out .top');if(e&&e.dataset.k===p._c+'|'+p.t)e.outerHTML=topCard(p)}
-$('#out').addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')return;dead.add(im.getAttribute('src'));const t=im.closest('.top');if(t)redrawTop(findPick(t.dataset.k));else im.remove()},true);
+$('#out').addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')return;dead.add(im.getAttribute('src'));const t=im.closest('.top');if(im.closest('.th')){redrawThumb(im.closest('.th'));return}if(t)redrawTop(findPick(t.dataset.k));else im.remove()},true);
 const withTop=(rows,q)=>rows.length&&st.sort==='rank'&&!q&&rows[0].group!=='Below top 50'&&rows[0].group!=='Wildcard'?topCard(rows[0])+grouped(rows.slice(1),pickCard):null;
 function sortRows(rows){
  const s=st.sort;
@@ -679,7 +698,7 @@ function render(){
  $('#out').innerHTML=`<div>${h}</div>`;save();if($('#chips'))$('#chips').scrollLeft=cx;
  startMap();slideIn();
  const cs=$('#cats'),on=cs.querySelector('[aria-pressed=true]');if(on&&cs.scrollWidth>cs.clientWidth)cs.scrollTo({left:on.offsetLeft-(cs.clientWidth-on.offsetWidth)/2,behavior:'smooth'});
- if(c.id!=='travel'&&c.id!=='saved'&&st.view===0)loadCategory(c.id);
+ if(c.id!=='travel'&&c.id!=='saved'&&st.view===0)loadCategory(c.id);else if(c.id==='saved')wantCovers();
 }
 
 /* ---------- popup ---------- */
@@ -697,9 +716,9 @@ function awardsHTML(p){
 }
 const capHTML=o=>`<a href="${esc(o.h)}" target="_blank" rel="noopener">${esc(o.c)}</a>`;
 function carousel(p,imgs,busy){
- if(!imgs.length)return busy?'<div class="car sk" role="img" aria-label="Loading photos"></div><div class="cap"></div>':`<div class="car"><div class="ph"><div><b>${esc(p.t)}</b><small>No photo available</small></div></div></div>`;
- const many=imgs.length>1;
- return `<div class="car${okImg.has(imgs[0].u)?'':' sk'}" data-i="0"><div class="bgimg" style="background-image:url('${esc(imgs[0].u)}')"></div>${imgs.map((o,i)=>pic(o.u,i?'':'on',`data-cap="${esc(capHTML(o))}"`)).join('')}${many?`<span class="n">1 / ${imgs.length}</span><button class="nav prev" data-nav="-1" aria-label="Previous photo">‹</button><button class="nav next" data-nav="1" aria-label="Next photo">›</button><div class="dots">${imgs.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}</div><div class="cap">${capHTML(imgs[0])}</div>`;
+ if(!imgs.length)return busy?'<div class="car"><div class="ims sk" role="img" aria-label="Loading photos"></div></div>':'<div class="car no"><div class="ims"><div class="ph"></div></div></div>';
+ const many=imgs.length>1,tall=u=>okImg.has(u)&&okImg.get(u)<1.25?' tall':'';
+ return `<div class="car" data-i="0"><div class="ims${okImg.has(imgs[0].u)?'':' sk'}"><div class="bgw"><div class="bgimg" style="background-image:url('${esc(imgs[0].u)}')"></div></div>${imgs.map((o,i)=>pic(o.u,(i?'':'on')+tall(o.u),`data-cap="${esc(capHTML(o))}"`)).join('')}</div><div class="ch">${many?`<span class="n">1 / ${imgs.length}</span>`:''}<span class="cap">${capHTML(imgs[0])}</span></div>${many?'<button class="nav prev" data-nav="-1" aria-label="Previous photo">‹</button><button class="nav next" data-nav="1" aria-label="Next photo">›</button>':''}</div>`;
 }
 function msgs(p){
  const c=pcat(p);const list=c.id==='travel'?'Travel Recs':c.sec;
@@ -732,16 +751,16 @@ function modalHTML(p){
  const c=pcat(p);const m=p.wiki&&!Array.isArray(p.wiki)?cache[p.wiki]:null;
  const imgs=wikiPics(p);
  let h=carousel(p,allPics(p,imgs),!p._done);
- h+=`<div class="mtags">${from?`<button class="t back" data-like="${esc(from.t)}" data-rk="${from.rk}">‹ ${esc(from.t)}</button>`:''}<span class="t">${esc(c.id==='travel'?'Travel':c.sec)}</span>${levelHTML(p)}${pillsFor(p)}</div>`;
+ h+=`<div class="tt"><div class="mtags">${from?`<button class="t back" data-like="${esc(from.t)}" data-rk="${from.rk}">‹ ${esc(from.t)}</button>`:''}<span class="t">${esc(c.id==='travel'?'Travel':c.sec)}</span>${levelHTML(p)}${pillsFor(p)}</div>`;
  h+=`<h2>${esc(p.t)}</h2>`;
  if(c.id==='travel'){
-  h+=`<div class="msub">${esc(p.country)} · ${esc(p.line)}</div>`;
+  h+=`<div class="msub">${esc(p.country)} · ${esc(p.line)}</div></div>`;
   h+=`<div class="hero">${ringOf(p)}<div><strong>${p.sa} of 15</strong> similar cities got an S or A from you</div></div><p>${esc(p.why)}</p>`;
   h+=`<dl class="kv"><dt>Best time</dt><dd>${esc(p.months)}</dd><dt>Eat</dt><dd>${esc(p.eat)}</dd></dl>`;
   h+=foodHTML(p);
   h+=mathHTML(`<div class="crit">${Object.entries(p.sub).map(([k,v])=>`<div><span>${CRIT[k]}${k==='food'?' ×2':''}</span><em><i style="width:${v*10}%"></i></em></div>`).join('')}</div><dl class="kv"><dt>Score</dt><dd>${p.score.toFixed(2)} out of 10, with food counted double</dd><dt>Most like</dt><dd>${esc(p.comp)} (your ${Object.entries(TIERS).find(([t,cs])=>cs.includes(p.comp))?.[0]||'?'} tier)</dd></dl>`);
  }else{
-  h+=`<div class="msub">${p.y?p.y+' · ':''}${esc(p.tag)}</div>`;
+  h+=`<div class="msub">${p.y?p.y+' · ':''}${esc(p.tag)}</div></div>`;
   h+=`<div class="hero">${ringOf(p)}<div><strong>${p.p8}% chance</strong> of an 8+</div></div><p>${esc(p.why)}</p>`;
   h+=mixHTML(p);
   if(p.risk)h+=`<p class="wo"><b>Watch out:</b> ${esc(p.risk)}</p>`;
@@ -769,7 +788,7 @@ function openLike(t,rk){ // the picks closest to something he rated
  const c=CATS.find(c=>c.id===st.cat&&(c.rk===rk||(rk==='travel'&&c.id==='travel')))||CATS.find(c=>rk==='travel'?c.id==='travel':c.rk===rk);d.style.setProperty('--c',c.col);
  const v=rk==='travel'?Object.entries(TIERS).find(([,cs])=>cs.includes(t))[0]:RATINGS[rk][t];
  $('#md').innerHTML=`<div class="lk"><h2><b style="background:${rk==='travel'?TIERC[v]+';color:#14181f':BAND[v]}">${v}</b>${esc(t)}</h2><h3 class="vh">Closest picks</h3><div class="grid">${L.map(k=>BY[k]).filter(Boolean).map(p=>anyCard(p)).join('')}</div></div>`;
- likeOf={t,rk};showDlg();
+ likeOf={t,rk};showDlg();wantCovers();
 }
 async function openPick(p,f,el){
  if(!p)return;p._done=false;cur=p;from=f||null;const d=$('#dlg');d.style.setProperty('--c',pcat(p).col);saveBtn(p);
@@ -790,12 +809,12 @@ async function openPick(p,f,el){
 function stepCar(car,dir){
  const imgs=car.querySelectorAll('img');if(imgs.length<2)return;
  let i=(+car.dataset.i+dir+imgs.length)%imgs.length;car.dataset.i=i;
- imgs.forEach((im,j)=>im.classList.toggle('on',j===i));car.querySelectorAll('.dots i').forEach((d,j)=>d.classList.toggle('on',j===i));
+ imgs.forEach((im,j)=>im.classList.toggle('on',j===i));
  car.querySelector('.n').textContent=`${i+1} / ${imgs.length}`;car.querySelector('.bgimg').style.backgroundImage=`url('${imgs[i].src}')`;
- const cp=car.nextElementSibling;if(cp&&cp.classList.contains('cap'))cp.innerHTML=imgs[i].dataset.cap;
+ car.querySelector('.cap').innerHTML=imgs[i].dataset.cap;
 }
 // a picture that fails to load is dropped, so nobody sees a broken image
-let deadT=0;$('#md').addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')return;const u=im.getAttribute('src');if(dead.has(u))return;dead.add(u);
+let deadT=0;$('#md').addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')return;const u=im.getAttribute('src');if(im.closest('.th')){dead.add(u);redrawThumb(im.closest('.th'));return}if(dead.has(u))return;dead.add(u);
  clearTimeout(deadT);deadT=setTimeout(()=>{if(cur)ambient(cur);if(!cur||!$('#dlg').open)return;const sc=$('#md').scrollTop;$('#md').innerHTML=modalHTML(cur);$('#md').scrollTop=sc},120)},true);
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1600)}
 $('#sv').addEventListener('click',()=>{if(cur)toggleSave(cur)});

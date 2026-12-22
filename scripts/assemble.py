@@ -23,6 +23,9 @@ for p in data['travel']:
 # pictures (built by scripts/images.py): only what each shown pick needs
 im=json.load(open('../data/images.json'))
 nopic=[]
+import hashlib,urllib.parse
+def commons_path(f):   # where Wikimedia keeps a file: a/ab/Name.jpg
+    f=f.replace(' ','_');f=f[0].upper()+f[1:];h=hashlib.md5(f.encode()).hexdigest();return f'{h[0]}/{h[:2]}/{urllib.parse.quote(f)}'
 for k in ['switch','ios','other','movies','tv','board','bga','travel']:
     for p in data[k]:
         t=p['t']; x={}
@@ -32,6 +35,10 @@ for k in ['switch','ios','other','movies','tv','board','bga','travel']:
         elif k=='movies': x={'a':im['anime'].get(t)}
         else: x={'s':im['steam'].get(t)} if t in im['steam'] else {'i':im['ios'].get(t)}
         x={a:b for a,b in x.items() if b}
+        # small covers for the cards: v = Steam's portrait cover, t = TV poster, h = first travel photo
+        if 's' in x: x['v']=f"{x['s'][0]}/{im['steam_cover'].get(str(x['s'][0]),'library_600x900.jpg')}"
+        if 'm' in x and str(x['m']) in im['tv_poster']: x['t']=im['tv_poster'][str(x['m'])]
+        if 'c' in x: x['h']=commons_path(x['c'][0][0])
         if x: p['px']=x
         elif k!='movies': nopic.append(t)
 print('only Wikipedia pictures or none:',nopic)

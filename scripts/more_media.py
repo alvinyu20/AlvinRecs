@@ -373,7 +373,7 @@ BGA = [
    "Roll for worms in Knizia's dice filler.", "Swingy."),
  B("Nippon", 2015, "BGA · economic", "Brass: Birmingham:1; Concordia:1", -0.2,
    "Industrialize Meiji Japan with heavy optimization.", "Dry."),
- B("Bonsai", 2018, "BGA · light abstract", "Azul:1; Cascadia:1", -0.3,
+ B("Bonsai", 2023, "BGA · light abstract", "Azul:1; Cascadia:1", -0.3,
    "Grow a bonsai tree by placing branch pieces.", "Light."),
  B("Wizard", 1984, "BGA · trick-taking", "Hearts:1; The Fox in the Forest:1; The Crew: Planet Nine:0.5", -0.2,
    "Bid-exact trick-taking with wizards and jesters.", "Long with many players."),

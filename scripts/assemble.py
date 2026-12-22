@@ -18,6 +18,21 @@ for k in ['switch','ios','other','movies','tv','board','bga']:
         elif wiki.WIKI.get(p['t']): p['wiki']=wiki.WIKI[p['t']]
 for p in data['travel']:
     p['wiki']=wiki.WIKI_TRAVEL[p['t']]; p['line'],p['eat']=travel_extra.EXTRA[p['t']]
+# pictures (built by scripts/images.py): only what each shown pick needs
+im=json.load(open('../data/images.json'))
+nopic=[]
+for k in ['switch','ios','other','movies','tv','board','bga','travel']:
+    for p in data[k]:
+        t=p['t']; x={}
+        if k in('board','bga'): x={'b':im['bgg'].get(str(p.get('bgg')))}
+        elif k=='travel': x={'c':im['travel'].get(t),'f':im['food'].get(t)}
+        elif k=='tv': x={'m':im['tv'].get(t)}
+        elif k=='movies': x={'a':im['anime'].get(t)}
+        else: x={'s':im['steam'].get(t)} if t in im['steam'] else {'i':im['ios'].get(t)}
+        x={a:b for a,b in x.items() if b}
+        if x: p['px']=x
+        elif k!='movies': nopic.append(t)
+print('only Wikipedia pictures or none:',nopic)
 miss=[p['t'] for k in ['switch','ios','other','movies','tv'] for p in data[k] if 'wiki' not in p]
 print('no wiki page:',miss)
 html=html.replace('/*DATA*/null',json.dumps(data,ensure_ascii=False).replace('</','<\\/'))

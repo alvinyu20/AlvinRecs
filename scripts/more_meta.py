@@ -73,6 +73,7 @@ BGG = {
  "Twice as Clever": (269210, [(2019, GG+" Solo Game", "N")]),
  "Risk Legacy": (105134, [(2012, GG+" Most Innovative", "W")]),
  "Nations": (126042, []),
+ "Bonsai": (366994, []),
  "Hive": (2655, [(2007, GG+" 2-Player Game", "N")]),
  "YINSH": (7854, [(2004, "Spiel des Jahres", "R"), (2005, "As d'Or Game of the Year", "N")]),
  "Abalone": (526, [(1989, "Spiel des Jahres", "R")]),

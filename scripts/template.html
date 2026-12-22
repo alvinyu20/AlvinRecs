@@ -98,12 +98,16 @@ dialog::backdrop{background:rgba(15,19,24,.55)}
 .car img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .25s}
 .car img.on{opacity:1}
 .car .bgimg{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(18px) saturate(1.2);opacity:.45}
-.car .lab,.car .n{position:absolute;top:10px;background:rgba(20,24,31,.65);color:#fff;font-weight:900;font-size:11px;padding:3px 8px;border-radius:7px;z-index:2}
-.car .lab{left:10px}.car .n{right:10px}
+.car .n{position:absolute;top:10px;background:rgba(20,24,31,.65);color:#fff;font-weight:900;font-size:11px;padding:3px 8px;border-radius:7px;z-index:2}
+.car .n{right:10px}
 .car .nav{position:absolute;top:50%;translate:0 -50%;z-index:2;width:34px;height:34px;border-radius:50%;border:0;background:rgba(20,24,31,.55);color:#fff;font-size:18px;font-weight:900}
 .car .prev{left:8px}.car .next{right:8px}
 .car .dots{position:absolute;bottom:8px;left:0;right:0;display:flex;justify-content:center;gap:5px;z-index:2}
 .car .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55)}.car .dots i.on{background:#fff}
+.cap{font-size:12px;font-weight:700;color:var(--mute);margin:6px 2px 0;min-height:17px;line-height:1.35}.cap a{color:inherit}
+.eatrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px;margin:10px 0 12px}
+.eatrow a{display:block;color:var(--ink);text-decoration:none;font-weight:800;font-size:12.5px;line-height:1.25;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--soft)}
+.eatrow img{display:block;width:100%;height:78px;object-fit:cover}.eatrow span{display:block;padding:5px 8px 7px}
 .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:#fff;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 45%,#14181f))}
 .ph b{font-size:26px;font-weight:900;line-height:1.15}.ph small{display:block;margin-top:8px;font-weight:800;opacity:.85}
 .mtags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
@@ -173,7 +177,7 @@ details.method ol,details.method ul{padding-left:18px}
 <h3>Travel</h3>
 <p>Eight criteria in your order of importance, with food counted double. The weights were checked against 23 cities you've visited and reproduce your tiers with a rank correlation of 0.88. A city has to be strong across the board to reach S.</p>
 <h3>Sources</h3>
-<p>Awards come live from Wikidata for games, films and TV, and from BoardGameGeek for board games (pulled Dec 19–21, 2026). Photos and summaries come from Wikipedia. Only major awards are shown, and anything Wikidata doesn't record isn't shown. Platforms were checked against store listings.</p>
+<p>Awards come live from Wikidata for games, films and TV, and from BoardGameGeek for board games (pulled Dec 19–21, 2026). Pictures come from BoardGameGeek, Steam, TVmaze, the App Store, AniList, Wikimedia Commons and Wikipedia, credited under each one. Summaries come from Wikipedia. Only major awards are shown, and anything Wikidata doesn't record isn't shown. Platforms were checked against store listings.</p>
 <p><b>Your taste notes:</b> <span id="taste"></span></p>
 </details>
 </div>
@@ -255,6 +259,47 @@ async function loadCategory(cat){ // page info + awards for every pick in a cate
  }catch(e){console.warn('wiki load failed',e);failed[cat]=true}
  loading[cat]=false;
  if(ok&&st.cat===cat&&st.view===0)render();
+}
+/* ---------- pictures from BoardGameGeek, Steam, TVmaze, the App Store, AniList and Wikimedia Commons ---------- */
+const GEEK='https://cf.geekdo-images.com/',STEAM='https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/';
+const dead=new Set(); // picture addresses that failed to load in this visit
+function storedPics(p){ // addresses saved in the page: [{u:url,c:credit,h:link}]
+ const x=p.px||{},out=[];
+ if(x.b){const [a,b]=x.b.split('|').map(s=>s.split(' '));const h='https://boardgamegeek.com/boardgame/'+p.bgg;
+  out.push({u:`${GEEK}${a[0]}__previewthumb/img/${a[1]}/fit-in/300x320/filters:strip_icc()/${a[2]}`,c:'Box art: BoardGameGeek',h});
+  if(b)out.push({u:`${GEEK}${b[0]}__itemheader/img/${b[1]}/800x450/filters:quality(30):strip_icc()/${b[2]}`,c:'BoardGameGeek',h})}
+ if(x.s){const h='https://store.steampowered.com/app/'+x.s[0];out.push({u:STEAM+x.s[1],c:'Steam',h});x.s[2].forEach(s=>out.push({u:STEAM+s,c:'Screenshot: Steam',h}))}
+ (x.c||[]).forEach(([f,a,l])=>{const n=encodeURIComponent(f.replace(/ /g,'_'));out.push({u:`https://commons.wikimedia.org/wiki/Special:FilePath/${n}?width=1000`,c:`Photo: ${a||'Wikimedia Commons'}${l?' · '+l:''}`,h:'https://commons.wikimedia.org/wiki/File:'+n})});
+ return out;
+}
+async function livePics(p){ // looked up when a popup opens
+ const x=p.px||{};const key=x.m?'tvm:'+x.m:x.i?'ios:'+x.i:x.a?'ani:'+x.a:'';if(!key)return [];
+ if(cache[key])return cache[key];let out=[];
+ try{
+  if(x.m){const j=await getJSON(`https://api.tvmaze.com/shows/${x.m}/images`);const h='https://www.tvmaze.com/shows/'+x.m;
+   const im=k=>j.filter(i=>i.type===k).sort((a,b)=>(b.main?1:0)-(a.main?1:0)).map(i=>({u:i.resolutions.original.url,c:(k==='poster'?'Poster':'Still')+': TVmaze',h}));
+   const b=im('background').slice(0,4);out=[...im('poster').slice(0,1),...b,...(b.length?[]:im('poster').slice(1,3))]}
+  else if(x.i){const j=await getJSON('https://itunes.apple.com/lookup?id='+x.i);const r=j.results[0];if(r){const h=r.trackViewUrl;out=[{u:r.artworkUrl512||r.artworkUrl100,c:'App Store',h},...((r.screenshotUrls||[]).length?r.screenshotUrls:r.ipadScreenshotUrls||[]).slice(0,5).map(u=>({u,c:'Screenshot: App Store',h}))]}}
+  else{const r=await fetch('https://graphql.anilist.co',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:`{Media(id:${+x.a}){siteUrl coverImage{extraLarge} bannerImage}}`})});if(!r.ok)throw new Error(r.status);const m=(await r.json()).data.Media;out=[{u:m.coverImage.extraLarge,c:'Poster: AniList',h:m.siteUrl}];if(m.bannerImage)out.push({u:m.bannerImage,c:'AniList',h:m.siteUrl})}
+ }catch(e){return []}
+ cache[key]=out;persist();return out;
+}
+async function loadFood(p){ // one photo per dish, from the dish's Wikipedia page
+ const f=(p.px||{}).f;if(!f)return;const key='food2:'+f.map(x=>x[1]).join('|');if(cache[key])return cache[key];
+ try{const j=await getJSON(API+'action=query&redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=400&pilimit=50&titles='+encodeURIComponent(f.map(x=>x[1]).join('|')));
+  const to={};(j.query.normalized||[]).concat(j.query.redirects||[]).forEach(n=>to[n.from]=n.to);const pg={};(j.query.pages||[]).forEach(q=>pg[q.title]=q);
+  cache[key]=f.map(([d,w])=>{let u=w,k=0;while(to[u]&&k++<4)u=to[u];const q=pg[u];return [d,u,q&&q.thumbnail&&q.thumbnail.source]}).filter(x=>x[2]);persist();return cache[key]}catch(e){}
+}
+function foodHTML(p){
+ const f=(p.px||{}).f;if(!f)return '';const got=(cache['food2:'+f.map(x=>x[1]).join('|')]||[]).filter(x=>!dead.has(x[2]));if(!got.length)return '';
+ return `<div class="eatrow">${got.map(([d,w,u])=>`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.replace(/ /g,'_'))}" target="_blank" rel="noopener"><img src="${esc(u)}" alt="" referrerpolicy="no-referrer"><span>${esc(d)}</span></a>`).join('')}</div>`;
+}
+function allPics(p,wiki){ // official pictures first, Wikipedia's after
+ const x=p.px||{};const key=x.m?'tvm:'+x.m:x.i?'ios:'+x.i:x.a?'ani:'+x.a:'';
+ const top=[...storedPics(p),...(cache[key]||[])];
+ const w=(wiki||[]).map(u=>({u,c:'Wikipedia',h:'https://en.wikipedia.org/wiki/'+encodeURIComponent([].concat(p.wiki||[])[0]||'')}));
+ const list=top.length>=2&&st.cat!=='travel'?top:[...top,...w];
+ return list.filter(o=>o.u&&!dead.has(o.u)).slice(0,8);
 }
 async function loadImages(p){ // extra photos for the carousel, fetched when a popup opens
  const titles=[].concat(p.wiki||[]);const key='img:'+titles.join('|');
@@ -387,13 +432,11 @@ function awardsHTML(p){
  const li=(a,i)=>`<li ${i>=lim?'hidden class="x"':''}><em class="${a[2]}">${lab[a[2]]}</em><span>${esc(a[1])}${a[0]?' · '+esc(a[0]):''}</span></li>`;
  return `<div class="aw" id="aw"><h4><span class="pill p-award">Award</span> Major awards · ${wins} won${noms?`, ${noms} nominated`:''}</h4><ul>${list.map(li).join('')}</ul>${list.length>lim?`<button class="more" data-more>Show all ${list.length}</button>`:''}<div class="src">${src}</div></div>`;
 }
-function carousel(p,imgs){
- const label=st.cat==='travel'?'Photo':st.cat==='movies'||st.cat==='tv'?'Poster & stills':'Cover & screenshots';
- if(!imgs||!imgs.length){
-  const sub=p.bgg?'Box art on BoardGameGeek':p.wiki&&!imgs?'Loading photos…':'No photo available';
-  return `<div class="car"><div class="ph"><div><b>${esc(p.t)}</b><small>${sub}</small></div></div></div>`;
- }
- return `<div class="car" data-i="0"><div class="bgimg" style="background-image:url('${esc(imgs[0])}')"></div>${imgs.map((u,i)=>`<img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer" class="${i?'':'on'}">`).join('')}<span class="lab">${label}</span>${imgs.length>1?`<span class="n">1 / ${imgs.length}</span><button class="nav prev" data-nav="-1" aria-label="Previous photo">‹</button><button class="nav next" data-nav="1" aria-label="Next photo">›</button><div class="dots">${imgs.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}</div>`;
+const capHTML=o=>`<a href="${esc(o.h)}" target="_blank" rel="noopener">${esc(o.c)}</a>`;
+function carousel(p,imgs,busy){
+ if(!imgs.length)return `<div class="car"><div class="ph"><div><b>${esc(p.t)}</b><small>${busy?'Loading photos…':'No photo available'}</small></div></div></div>`;
+ const many=imgs.length>1;
+ return `<div class="car" data-i="0"><div class="bgimg" style="background-image:url('${esc(imgs[0].u)}')"></div>${imgs.map((o,i)=>`<img src="${esc(o.u)}" alt="" referrerpolicy="no-referrer" data-cap="${esc(capHTML(o))}" class="${i?'':'on'}">`).join('')}${many?`<span class="n">1 / ${imgs.length}</span><button class="nav prev" data-nav="-1" aria-label="Previous photo">‹</button><button class="nav next" data-nav="1" aria-label="Next photo">›</button><div class="dots">${imgs.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}</div><div class="cap">${capHTML(imgs[0])}</div>`;
 }
 function msgs(p){
  const c=cat();const list=c.id==='travel'?'Travel Recs':c.sec;
@@ -404,12 +447,13 @@ function msgs(p){
 function modalHTML(p){
  const c=cat();const i=p._rank;const m=p.wiki&&!Array.isArray(p.wiki)?cache[p.wiki]:null;
  const ik='img:'+[].concat(p.wiki||[]).join('|');const imgs=cache[ik]||cache[ik+':tmp']||(m&&m.img?[m.img]:null);
- let h=carousel(p,imgs);
+ let h=carousel(p,allPics(p,imgs),!p._done);
  h+=`<div class="mtags"><span class="t">${esc(c.id==='travel'?'Travel Recs':c.sec)} · #${i+1}</span>${pillsFor(p,i).replace('<span class="pill p-top">Top pick</span>','')}</div>`;
  h+=`<h2>${esc(p.t)}</h2>`;
  if(c.id==='travel'){
   h+=`<div class="msub">${esc(p.country)} · ${esc(p.line)}</div><p>${esc(p.why)}</p>`;
   h+=`<dl class="kv"><dt>Predicted</dt><dd class="pred"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b><span>score ${p.score.toFixed(2)} on your S-to-F scale</span></dd><dt>Best time</dt><dd>${esc(p.months)}</dd><dt>Eat</dt><dd>${esc(p.eat)}</dd><dt>Most like</dt><dd>${esc(p.comp)} (your ${Object.entries(TIERS).find(([t,cs])=>cs.includes(p.comp))?.[0]||'?'} tier)</dd></dl>`;
+  h+=foodHTML(p);
   h+=`<div class="crit">${Object.entries(p.sub).map(([k,v])=>`<div><span>${CRIT[k]}${k==='food'?' ×2':''}</span><em><i style="width:${v*10}%"></i></em></div>`).join('')}</div>`;
  }else{
   const L=x=>((x-1)/9*100).toFixed(1);
@@ -431,21 +475,27 @@ function modalHTML(p){
  return h;
 }
 async function openPick(i){
- const p=(st.cat==='travel'?DATA.travel:DATA[st.cat])[i];if(!p)return;p._rank=i;cur=p;
+ const p=(st.cat==='travel'?DATA.travel:DATA[st.cat])[i];if(!p)return;p._rank=i;p._done=false;cur=p;
  $('#md').innerHTML=modalHTML(p);$('#md').scrollTop=0;
  const d=$('#dlg');if(!d.open){d.showModal();document.activeElement&&document.activeElement.blur();}$('#md').scrollTop=0;
- if(p.wiki){
-  if(!Array.isArray(p.wiki)&&!cache[p.wiki]){await loadCategory(st.cat);if(cur===p)$('#md').innerHTML=modalHTML(p)}
-  const got=await loadImages(p);if(!cache['img:'+[].concat(p.wiki).join('|')])cache['img:'+[].concat(p.wiki).join('|')+':tmp']=got;
-  if(cur===p&&d.open){const sc=$('#md').scrollTop;$('#md').innerHTML=modalHTML(p);$('#md').scrollTop=sc}
- }
+ const redraw=()=>{if(cur!==p||!d.open)return;const sc=$('#md').scrollTop,k=+(($('#md .car')||{dataset:{}}).dataset.i||0),old=k&&($('#md .car img.on')||{}).src;$('#md').innerHTML=modalHTML(p);$('#md').scrollTop=sc;
+  if(old){const car=$('#md .car'),j=[...car.querySelectorAll('img')].findIndex(m=>m.src===old);if(j>0)stepCar(car,j)}};
+ const jobs=[livePics(p).then(r=>r.length&&redraw()),loadFood(p).then(r=>r&&redraw())];
+ if(p.wiki)jobs.push((async()=>{
+  if(!Array.isArray(p.wiki)&&!cache[p.wiki]){await loadCategory(st.cat);redraw()}
+  const got=await loadImages(p);const ik='img:'+[].concat(p.wiki).join('|');if(!cache[ik])cache[ik+':tmp']=got;redraw()})());
+ await Promise.all(jobs);p._done=true;if(!$('#md .car img'))redraw();
 }
 function stepCar(car,dir){
  const imgs=car.querySelectorAll('img');if(imgs.length<2)return;
  let i=(+car.dataset.i+dir+imgs.length)%imgs.length;car.dataset.i=i;
  imgs.forEach((im,j)=>im.classList.toggle('on',j===i));car.querySelectorAll('.dots i').forEach((d,j)=>d.classList.toggle('on',j===i));
  car.querySelector('.n').textContent=`${i+1} / ${imgs.length}`;car.querySelector('.bgimg').style.backgroundImage=`url('${imgs[i].src}')`;
+ const cp=car.nextElementSibling;if(cp&&cp.classList.contains('cap'))cp.innerHTML=imgs[i].dataset.cap;
 }
+// a picture that fails to load is dropped, so nobody sees a broken image
+let deadT=0;$('#md').addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')return;const u=im.getAttribute('src');if(dead.has(u))return;dead.add(u);
+ clearTimeout(deadT);deadT=setTimeout(()=>{if(!cur||!$('#dlg').open)return;const sc=$('#md').scrollTop;$('#md').innerHTML=modalHTML(cur);$('#md').scrollTop=sc},120)},true);
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1600)}
 $('#md').addEventListener('click',async e=>{
  const nav=e.target.closest('[data-nav]');if(nav){stepCar(nav.closest('.car'),+nav.dataset.nav);return}

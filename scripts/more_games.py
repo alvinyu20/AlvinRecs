@@ -281,7 +281,6 @@ GAMES += [
 _DROP = {"Riven", "Indiana Jones and the Great Circle", "Kena: Bridge of Spirits", "We Were Here Together"}
 _MOVE = {
  "Luck be a Landlord": ("ios", "iOS · slot-machine roguelike · also PC"),
- "Hexcells Infinite": ("ios", "iOS · logic puzzle · also PC"),
  "Viewfinder": ("switch", "Switch · perspective puzzle · also PC, PS"),
  "Opus Magnum": ("switch", "Switch · engineering puzzle · also PC"),
  "Nuclear Throne": ("switch", "Switch · roguelike shooter · also PC, PS"),

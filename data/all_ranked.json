@@ -6418,33 +6418,6 @@
 "dupe": []
 },
 {
-"t": "Hexcells Infinite",
-"y": 2014,
-"plat": "ios",
-"tag": "iOS · logic puzzle · also PC",
-"adj": -0.1,
-"why": "Pure Minesweeper-style hex deduction with no guessing.",
-"risk": "Minimal presentation.",
-"pred": 7.9,
-"lo": 6.7,
-"hi": 9.2,
-"comps": [
-{
-"t": "Return of the Obra Dinn",
-"s": 10,
-"w": 0.5,
-"cat": "games"
-},
-{
-"t": "Baba Is You",
-"s": 8,
-"w": 1.0,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
 "t": "Solitairica",
 "y": 2016,
 "plat": "ios",
@@ -8374,45 +8347,6 @@
 "dupe": []
 },
 {
-"t": "The Silent Age",
-"y": 2012,
-"plat": "ios",
-"tag": "iOS · also Switch, PC · time-travel point-and-click",
-"adj": -0.3,
-"why": "A janitor hops between 1972 and an empty future to solve things in both.",
-"risk": "Simple puzzles.",
-"pred": 6.3,
-"lo": 5.6,
-"hi": 7.1,
-"comps": [
-{
-"t": "Oxenfree",
-"s": 6,
-"w": 0.5,
-"cat": "games"
-},
-{
-"t": "Gorogoa",
-"s": 7,
-"w": 0.5,
-"cat": "games"
-},
-{
-"t": "Portal 2",
-"s": 7,
-"w": 0.5,
-"cat": "games"
-},
-{
-"t": "Unavowed",
-"s": 6,
-"w": 0.5,
-"cat": "games"
-}
-],
-"dupe": []
-},
-{
 "t": "Hidden Folks",
 "y": 2017,
 "plat": "ios",
@@ -9019,6 +8953,33 @@
 "t": "Baba Is You",
 "s": 8,
 "w": 0.5,
+"cat": "games"
+}
+],
+"dupe": []
+},
+{
+"t": "Hexcells Infinite",
+"y": 2014,
+"plat": "other",
+"tag": "PC · logic puzzle",
+"adj": -0.1,
+"why": "Pure Minesweeper-style hex deduction with no guessing.",
+"risk": "Minimal presentation.",
+"pred": 7.9,
+"lo": 6.7,
+"hi": 9.2,
+"comps": [
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"w": 0.5,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"w": 1.0,
 "cat": "games"
 }
 ],
@@ -25496,32 +25457,6 @@
 "dupe": []
 },
 {
-"t": "Bonsai",
-"y": 2018,
-"tag": "BGA · light abstract",
-"adj": -0.3,
-"why": "Grow a bonsai tree by placing branch pieces.",
-"risk": "Light.",
-"pred": 7.8,
-"lo": 6.9,
-"hi": 8.7,
-"comps": [
-{
-"t": "Azul",
-"s": 9,
-"w": 1.0,
-"cat": "board"
-},
-{
-"t": "Cascadia",
-"s": 9,
-"w": 1.0,
-"cat": "board"
-}
-],
-"dupe": []
-},
-{
 "t": "Tichu",
 "y": 1991,
 "tag": "BGA · partnership climbing",
@@ -26342,6 +26277,33 @@
 }
 ],
 "model": 6.3,
+"dupe": []
+},
+{
+"t": "Bonsai",
+"y": 2023,
+"tag": "BGA · light abstract",
+"adj": -0.3,
+"why": "Grow a bonsai tree by placing branch pieces.",
+"risk": "Light.",
+"pred": 7.4,
+"lo": 6.5,
+"hi": 8.3,
+"comps": [
+{
+"t": "Azul",
+"s": 9,
+"w": 1.0,
+"cat": "board"
+},
+{
+"t": "Cascadia",
+"s": 9,
+"w": 1.0,
+"cat": "board"
+}
+],
+"model": 6.6,
 "dupe": []
 },
 {

@@ -10,7 +10,7 @@ Travel (places I haven't been, best-month filter, map, my tier list), Switch, iO
 
 ## How picks are scored
 
-- Every score has two parts. **Quality** is what the public thinks (BoardGameGeek; critics, IMDb and Steam for games; IMDb for movies and TV). **Taste** is how much I tend to like the closest titles more or less than the public does, plus how well the title fits my taste notes.
+- Every score has two parts. **Quality** is what the public thinks (BoardGameGeek; critics, IMDb and Steam for games; IMDb for movies and TV), plus popularity for board and video games. **Taste** is how much I tend to like the closest titles more or less than the public does, plus how well the title fits my taste notes.
 - The balance between the two is learned from my own ratings and tested on ratings it hasn't seen (`data/model_report.json`).
 - Video games from before 2010 lose 1 point per decade unless they've been fully remade. My ratings of games from 2007 or earlier aren't used (nostalgia).
 - The closest titles and city scores were chosen by AI judges who never saw my ratings (`blind/`), so they can't lean toward my favorites.

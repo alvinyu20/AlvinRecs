@@ -40,6 +40,13 @@ One entry per rated title and per candidate, under `games`, `movies`, `tv` or `b
 | `critic` | Wikidata P444 reviewed by (P447) Metacritic Q150248, or OpenCritic Q21039459 if missing. Ask for labels in both `en` and `mul`: most game names moved to `mul`. | Chrome |
 | `imdb_z` | IMDb's daily files at datasets.imdbws.com (`title.ratings`, `title.basics`) | Chrome |
 
+| `pop` | How many people rated it, for its age. Games: IMDb votes and Steam reviews. Board: BGG ratings. | Work it out from the counts above |
+
+**Working out `pop`** (games and board only): for each count `n`, `z = (log10(n) - a*ln(max(1, 2027 - year)) - b) / sd`, with `[a, b, sd]` for that source in `_pop_ref`. Average the sources and keep it between -1.5 and 1.5. Keep 2027 fixed, or refit `_pop_ref` for every title at once. Special cases:
+- iOS picks: use the higher of 0 and each source's `z`. Few Steam or IMDb votes say nothing about a phone game, so they never count against it.
+- Re-releases with few votes of their own (Donkey Kong Country: Tropical Freeze, Captain Toad): use the original release's votes and year.
+- Other games with no counts: use the median of the non-iOS picks (-0.3).
+
 **IMDb numbers must not be committed.** The licence allows personal use but not republishing, and this repo is public. Store only our standardized number: `((n*r + k*mu)/(n+k) - mu)/sd`, with `mu`, `sd` and `k` from `_imdb_ref` in the same file (`r` is the rating, `n` the votes).
 
 How well each source matches his ratings: BGG 0.59 (all 439 matched games). Games: critics 0.41, IMDb 0.34, Steam 0.17. IMDb for TV 0.22, for movies 0.18.

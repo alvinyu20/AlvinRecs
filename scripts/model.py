@@ -2,6 +2,9 @@
 
   quality : public scores (data/public.json), pulled toward average when there are few votes, on a common scale.
             Games combine critics, IMDb and Steam. Movies and TV use IMDb. Board games use BoardGameGeek.
+  popular : how many people rated it, compared with titles of the same age (`pop` in data/public.json, see pool/README.md). Alvin
+            suggested this. It is part of quality, for video games and board games only: in testing it helped there, did nothing
+            for TV, and for movies it pointed the other way (he likes widely seen movies less than their scores suggest).
   similar : how far above or below its public score he rated the 5 closest titles he knows (blind/<cat>.tsv).
   taste   : 0-10 match with his stated taste (blind/<cat>.tsv).
 The judges who filled in blind/*.tsv never saw his ratings, so testing on his ratings is fair. Nobody who has seen the
@@ -14,6 +17,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(HERE, "../da
 CATS = ("games", "movies", "tv", "board")
 SRC = {"games": ("critic", "imdb", "steam"), "movies": ("imdb",), "tv": ("imdb",), "board": ("bgg",)}
 VOTES = {("steam", "games"): 200, ("bgg", "board"): 300}  # votes at which a score counts half
+USE_POP = {"games": True, "movies": False, "tv": False, "board": True}
 USE_TASTE = {"games": True, "movies": True, "tv": True, "board": False}   # for board games the taste match added nothing in testing
 POOL = {"movies": ("movies", "tv"), "tv": ("movies", "tv")}               # 69 shows are too few alone, so TV and movies share one balance
 SHARE = {"critic": 1, "imdb": .8, "steam": .4}                              # for games: in proportion to how well each one matches his ratings (0.41, 0.34, 0.17)
@@ -59,11 +63,13 @@ class Cat:
         s.q = {t: s.quality(t) for t in s.r}
         use = collections.Counter(x for _, cs in BLIND[c].values() for x in cs); cap = REUSE * len(BLIND[c])
         s.w = {t: min(1, cap / n) * (.5 if c == "games" and t in HALF else 1) for t, n in use.items()}      # a title used as a comparison too often counts less each time
-        s.base = ridge(np.array([[s.q[t]] for t in s.r]), np.array(list(s.r.values())), 1)
+        s.p = {t: s.popular(t) for t in s.r}
+        s.base = ridge(np.array([[s.q[t], s.p[t]] for t in s.r]), np.array(list(s.r.values())), 1)
     def raw(s, t, src):
         e = PUB[s.c].get(t, {})
         if src not in e: return None
         return (e[src] / 10, 1e9) if src == "critic" else (e[src][0] / 10, e[src][1]) if src == "steam" else tuple(e[src][:2])
+    def popular(s, t): return PUB[s.c].get(t, {}).get("pop", 0.0) if USE_POP[s.c] else 0.0      # unknown counts as average
     def quality(s, t):
         z, w = [], []
         for src in SRC[s.c]:
@@ -79,10 +85,10 @@ class Cat:
     def similar(s, t, hide=(), base=None):
         if t not in BLIND[s.c]: return 0.0
         b = s.base if base is None else base
-        v = [(s.r[x] - b[0] - b[1] * s.q[x], s.w.get(x, 1)) for x in BLIND[s.c][t][1] if x in s.r and x not in hide and x != t]
+        v = [(s.r[x] - b[0] - b[1] * s.q[x] - b[2] * s.p[x], s.w.get(x, 1)) for x in BLIND[s.c][t][1] if x in s.r and x not in hide and x != t]
         return sum(a * w for a, w in v) / (sum(w for _, w in v) + 1)
     def taste(s, t): return (BLIND[s.c][t][0] - 5) / 2 if t in BLIND[s.c] else 0.0
-    def x(s, t, hide=(), base=None): return [s.q.get(t, s.quality(t)), s.similar(t, hide, base), s.taste(t) if USE_TASTE[s.c] else 0.0]
+    def x(s, t, hide=(), base=None): return [s.q.get(t, s.quality(t)), s.similar(t, hide, base), s.taste(t) if USE_TASTE[s.c] else 0.0, s.popular(t)]
 
 class Model:
     def __init__(s, R):
@@ -99,20 +105,21 @@ class Model:
             p = np.random.default_rng(seed).permutation(n)
             for i in range(5):
                 te = p[i::5]; tr = np.setdiff1d(np.arange(n), te); hide = {names[j] for j in te}
-                ok = [t for t in k.r if t not in hide]; b = ridge(np.array([[k.q[t]] for t in ok]), np.array([k.r[t] for t in ok]), 1)
+                ok = [t for t in k.r if t not in hide]; b = ridge(np.array([[k.q[t], k.p[t]] for t in ok]), np.array([k.r[t] for t in ok]), 1)
                 Xh = np.array([k.x(t, hide, b) for t in names])                 # hidden titles are also removed from everyone's comparisons
                 X2, Y2 = {**X, c: Xh[tr]}, {**Y, c: y[tr]}; f = s._fit(c, X2, Y2)
-                P[te] += (f[0] + Xh[te] @ f[1:]) / reps; P0[te] += (b[0] + b[1] * Xh[te, 0]) / reps
+                P[te] += (f[0] + Xh[te] @ f[1:]) / reps; P0[te] += (b[0] + b[1] * Xh[te, 0] + b[2] * Xh[te, 3]) / reps
         r = y - P; s.res[c] = np.sort(r)
         rho = lambda a: float(np.corrcoef(np.argsort(np.argsort(a)), _rank(y))[0, 1])
         top = np.argsort(-P)[:max(10, n // 5)]; p8 = np.array([(p + r >= 7.5).mean() for p in P])
         s.report[c] = dict(n=n, match=round(rho(P), 2), match_public_only=round(rho(P0), 2), typical_miss=round(float(np.sqrt((r ** 2).mean())), 2), guess_miss=round(float(y.std()), 2),
             top_fifth_8plus=round(float((y[top] >= 8).mean()), 2), all_8plus=round(float((y >= 8).mean()), 2), low=round(float(np.quantile(r, .1)), 2), high=round(float(np.quantile(r, .9)), 2),
-            balance=dict(zip(("start", "quality", "similar", "taste"), map(lambda v: round(float(v), 2), s.fit[c]))),
+            yours={src: round(float(np.mean([PUB[c][t][src] if src == "critic" else PUB[c][t][src][0] for t in k.r if src in PUB[c].get(t, {})])), 1) for src in SRC[c] if src != "imdb"},
+            balance=dict(zip(("start", "quality", "similar", "taste", "popular"), map(lambda v: round(float(v), 2), s.fit[c]))),
             chance_check=[[round(float(p8[a].mean()), 2), round(float((y[a] >= 8).mean()), 2)] for a in np.array_split(np.argsort(p8), 3)])
     def predict(s, c, t, year=None):
-        k, f = s.k[c], s.fit[c]; q, m, ta = k.x(t); cut = age_cut(c, t, year); raw = f[0] + f[1] * q + f[2] * m + f[3] * ta - cut; p = float(np.clip(raw, 1, 10))
-        lo, hi = np.quantile(s.res[c], [.1, .9]); start = f[0] + f[1] * q - cut
+        k, f = s.k[c], s.fit[c]; q, m, ta, po = k.x(t); cut = age_cut(c, t, year); raw = f[0] + f[1] * q + f[2] * m + f[3] * ta + f[4] * po - cut; p = float(np.clip(raw, 1, 10))
+        lo, hi = np.quantile(s.res[c], [.1, .9]); start = f[0] + f[1] * q + f[4] * po - cut
         return dict(pred=round(p, 1), exact=round(raw, 3), lo=round(max(1, p + lo), 1), hi=round(min(10, p + hi), 1), p8=round(100 * float((p + s.res[c] >= 7.5).mean())),
             q=round(float(start), 1), fit=round(round(p, 1) - round(float(start), 1), 1), pub=PUB[c].get(t, {}), judged=t in BLIND[c], **({"age": cut} if cut else {}), 
             comps=[dict(t=x, s=int(k.r[x]), cat=c) for x in BLIND[c].get(t, (0, []))[1] if x in k.r])

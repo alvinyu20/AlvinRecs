@@ -35,6 +35,18 @@ for k in ['switch','ios','other','movies','tv','board','bga','travel']:
 print('only Wikipedia pictures or none:',nopic)
 miss=[p['t'] for k in ['switch','ios','other','movies','tv'] for p in data[k] if 'wiki' not in p]
 print('no wiki page:',miss)
+# genre chips, what changed since the last update, and the closest picks to each title he rated
+import genres,extras,predlog
+chips={}
+for k in extras.LISTS:
+    for p in data[k]:
+        p['g']=genres.of(k,p); assert p['g'], f"no genre for {k} | {p['t']}: add it to genres.py"
+    chips[k]=genres.chips(k,data[k])
+_rk=dict(switch='games',ios='games',other='games',board='board',bga='board',movies='movies',tv='tv')
+_rated={k:{predlog.nz(t) for t in (_r[_rk[k]] if k in _rk else [c for cs in tiers.values() for c in cs])} for k in extras.LISTS}
+ch=extras.changes(data,_rated)
+print('since',ch['since'],{k:(len(v['new']),len(v['moved']),len(v['gone'])) for k,v in ch.items() if k!='since'})
+html=html.replace('/*CHIPS*/null',json.dumps(chips)).replace('/*CHANGES*/null',json.dumps(ch,ensure_ascii=False)).replace('/*LIKE*/null',json.dumps(extras.like(data,_r,tiers),ensure_ascii=False))
 html=html.replace('/*DATA*/null',json.dumps(data,ensure_ascii=False).replace('</','<\\/'))
 html=html.replace('/*RATINGS*/null',open('../data/ratings.json').read().replace('</','<\\/'))
 html=html.replace('/*LAND*/',open('land.txt').read())

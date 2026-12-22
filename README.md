@@ -43,6 +43,7 @@ python3 assemble.py
 - `data/claude-recs.csv`: the full ranking per category, also saved to Google Drive (built by `scripts/export_csv.py`)
 - `data/public.json`: public scores. IMDb's raw numbers aren't included, because its licence doesn't allow republishing
 - `blind/`: blind judgments and how to add to them
+- `scripts/genres.py`, `scripts/extras.py`: genre chips, what's new since the last update, and the closest picks to each title I've rated
 - `scripts/model.py`: the scoring model and its test
 - `pool/`: the wide candidate pool and prescreen
 - `data/model_scores.json`: data-model scores for board games and movies

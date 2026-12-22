@@ -1,14 +1,15 @@
 """Two things the page needs beyond the picks: what changed since the last update, and which picks are closest to each title he rated."""
-import csv, math, os
+import csv, json, math, os
 import predlog
 D = os.path.dirname(os.path.abspath(__file__)) + "/../"
 TOP, MOVE = 50, 10      # a move of fewer than 10 places is mostly noise, so it isn't shown
 LISTS = ("travel", "switch", "ios", "other", "board", "bga", "movies", "tv")
 def changes(data, rated):
-    """Compares the current top 50 with the last logged one from an EARLIER DAY (or the first log, if there is none). Uses data/predictions.csv, which is in rank order."""
+    """Compares the current top 50 with the last one logged before Alvin's newest ratings came in (or the first log, if there is none), so fixes in between don't clear the New marks.
+    Uses data/predictions.csv, which is in rank order, and data/updates.json."""
     snaps = {}
     for r in predlog.read(): snaps.setdefault((r["logged"], r["method"]), {}).setdefault(r["list"], []).append(r["title"])
-    keys = sorted(snaps, key=lambda k: (k[0], k[1])); now = keys[-1]; older = [k for k in keys if k[0] < now[0]]
+    keys = sorted(snaps, key=lambda k: (k[0], k[1])); now = keys[-1]; older = [k for k in keys if k[0] < json.load(open(predlog.UPDATES))[-1]["day"]]
     base = older[-1] if older else keys[0]
     out = {"since": base[0]}
     for l in LISTS:

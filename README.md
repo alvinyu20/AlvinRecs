@@ -4,6 +4,8 @@ My personal recommendations site, a replacement for Muse. Every pick is scored f
 
 **Live site:** https://alvinyu20.github.io/AlvinRecs/
 
+Every pick's platform, year and season count is checked against store pages and databases before the site can be built (`check/`).
+
 ## Categories
 
 Travel (places I haven't been, best-month filter, map, my tier list), Switch, iOS, PC & other, Board, BGA, Movies and TV. Each category has picks and a "My ratings" view.

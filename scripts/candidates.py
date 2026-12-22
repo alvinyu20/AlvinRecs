@@ -93,7 +93,7 @@ GAMES = [
   comps=[("Dorfromantik",1),("Into the Breach",0.5)], adj=+1.0,
   why="Elegant 10-minute logistics puzzles with real pressure, unlike Dorfromantik's chill.",
   risk="It's samey after 20 runs."),
- dict(t="Peglin", y=None, plat="ios", tag="iOS · pachinko roguelike",
+ dict(t="Peglin", y=2024, plat="ios", tag="iOS · pachinko roguelike",
   comps=[("Balatro",1.5),("Ball x Pit",1.5),("Slay the Spire",0.5)], adj=-0.3,
   why="A Slay the Spire map with pachinko balls instead of cards. You liked Ball x Pit and Balatro.",
   risk="Luck plays a big part in each shot."),

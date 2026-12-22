@@ -4036,6 +4036,59 @@
 "group": "Worth a look"
 },
 {
+"t": "Can of Wormholes",
+"y": 2023,
+"plat": "switch",
+"tag": "Switch · puzzle · also PC",
+"why": "You're a tin can solving worm puzzles, with the best hint system in the genre.",
+"risk": "Tough, and little known.",
+"pred": 6.7,
+"exact": 6.666,
+"lo": 4.4,
+"hi": 8.8,
+"p8": 34,
+"q": 6.4,
+"fit": 0.3,
+"pub": {
+"steam": [
+98,
+573,
+1295320
+],
+"pop": -1.5
+},
+"judged": true,
+"comps": [
+{
+"t": "Baba Is You",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Helltaker",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Cocoon",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "The Talos Principle",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Superliminal",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "UFO 50",
 "y": 2024,
 "plat": "switch",
@@ -4139,6 +4192,59 @@
 {
 "t": "Overboard!",
 "s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Taiji",
+"y": 2022,
+"plat": "switch",
+"tag": "Switch · puzzle · also PC",
+"why": "A Witness-like island of panel puzzles with hidden rules.",
+"risk": "Hard, and stark-looking.",
+"pred": 6.6,
+"exact": 6.588,
+"lo": 4.3,
+"hi": 8.7,
+"p8": 29,
+"q": 5.8,
+"fit": 0.8,
+"pub": {
+"steam": [
+93,
+1159,
+1141580
+],
+"pop": -1.5
+},
+"judged": true,
+"comps": [
+{
+"t": "The Talos Principle",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Animal Well",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Tunic",
+"s": 9,
 "cat": "games"
 }
 ],
@@ -4985,7 +5091,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Frostpunk",
@@ -5040,7 +5146,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "ElecHead",
@@ -5377,7 +5483,7 @@
 "t": "Metroid Prime 4: Beyond",
 "y": 2025,
 "plat": "switch",
-"tag": "Switch 2 · first-person adventure",
+"tag": "Switch · first-person adventure",
 "why": "The long-awaited Prime sequel, with psychic powers and a hub-world desert.",
 "risk": "You rated Prime 7, and reviews were mixed on the open hub.",
 "pred": 6.3,
@@ -5511,6 +5617,61 @@
 {
 "t": "Pipistrello and the Cursed Yoyo",
 "s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "The Pedestrian",
+"y": 2020,
+"plat": "switch",
+"tag": "Switch · puzzle · also PC, PS",
+"why": "Connect street signs to move a stick figure through a 3D world.",
+"risk": "Easy compared with Baba.",
+"pred": 6.3,
+"exact": 6.295,
+"lo": 4.1,
+"hi": 8.5,
+"p8": 24,
+"q": 5.9,
+"fit": 0.4,
+"pub": {
+"critic": 79,
+"steam": [
+96,
+5255,
+466630
+],
+"imdb_z": -0.61,
+"pop": -0.91
+},
+"judged": true,
+"comps": [
+{
+"t": "Superliminal",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Gorogoa",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Portal 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Cocoon",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Limbo",
+"s": 7,
 "cat": "games"
 }
 ],
@@ -5664,9 +5825,9 @@
 },
 {
 "t": "Snakebird Complete",
-"y": 2022,
+"y": 2023,
 "plat": "switch",
-"tag": "Switch · puzzle · also iOS",
+"tag": "Switch · puzzle · also PC",
 "why": "Fiendish snake-gravity puzzles, rated among the best in the genre.",
 "risk": "Very hard, very quickly.",
 "pred": 6.2,
@@ -5764,6 +5925,59 @@
 {
 "t": "Unavowed",
 "s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Understand",
+"y": 2020,
+"plat": "switch",
+"tag": "Switch · rule-deduction puzzle · also PC",
+"why": "Each puzzle set has a hidden rule you have to work out from examples, like The Witness's panels.",
+"risk": "Very abstract.",
+"pred": 6.2,
+"exact": 6.217,
+"lo": 4.0,
+"hi": 8.4,
+"p8": 22,
+"q": 5.5,
+"fit": 0.7,
+"pub": {
+"steam": [
+90,
+836,
+1299400
+],
+"pop": -1.5
+},
+"judged": true,
+"comps": [
+{
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "The Rise of the Golden Idol",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Is This Seat Taken?",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Storyteller",
+"s": 5,
 "cat": "games"
 }
 ],
@@ -6187,7 +6401,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Shotgun King: The Final Checkmate",
@@ -6396,7 +6610,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "N++",
@@ -6570,7 +6784,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Gnosia",
@@ -7053,61 +7267,6 @@
 "group": "Below top 50"
 },
 {
-"t": "Paradise Killer",
-"y": 2021,
-"plat": "switch",
-"tag": "Switch · open-world investigation",
-"why": "Collect evidence across a vaporwave island, then make your own accusation at the trial.",
-"risk": "Reading-heavy, and the deduction is looser than Obra Dinn's.",
-"pred": 5.8,
-"exact": 5.813,
-"lo": 3.6,
-"hi": 8.0,
-"p8": 15,
-"q": 5.8,
-"fit": 0.0,
-"pub": {
-"critic": 81,
-"steam": [
-93,
-3345,
-1160220
-],
-"imdb_z": -0.44,
-"pop": -1.28
-},
-"judged": true,
-"comps": [
-{
-"t": "Disco Elysium",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Return of the Obra Dinn",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "The Rise of the Golden Idol",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Umurangi Generation",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Unavowed",
-"s": 6,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Below top 50"
-},
-{
 "t": "Astral Ascent",
 "y": 2023,
 "plat": "switch",
@@ -7215,7 +7374,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "OlliOlli World",
@@ -7265,6 +7424,61 @@
 },
 {
 "t": "Hotline Miami",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Paradise Killer",
+"y": 2020,
+"plat": "switch",
+"tag": "Switch · open-world investigation",
+"why": "Collect evidence across a vaporwave island, then make your own accusation at the trial.",
+"risk": "Reading-heavy, and the deduction is looser than Obra Dinn's.",
+"pred": 5.8,
+"exact": 5.777,
+"lo": 3.5,
+"hi": 7.9,
+"p8": 15,
+"q": 5.8,
+"fit": 0.0,
+"pub": {
+"critic": 81,
+"steam": [
+93,
+3345,
+1160220
+],
+"imdb_z": -0.44,
+"pop": -1.36
+},
+"judged": true,
+"comps": [
+{
+"t": "Disco Elysium",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "The Rise of the Golden Idol",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Umurangi Generation",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Unavowed",
 "s": 6,
 "cat": "games"
 }
@@ -7579,7 +7793,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Bo: Path of the Teal Lotus",
@@ -7843,7 +8057,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Professor Layton and the New World of Steam",
@@ -8300,7 +8514,7 @@
 },
 {
 "t": "Slice & Dice",
-"y": 2021,
+"y": 2024,
 "plat": "ios",
 "tag": "iOS · dice roguelike · also PC",
 "why": "Five heroes, five dice, full information and undo. Many roguelike players call it the best on a phone.",
@@ -8461,7 +8675,7 @@
 },
 {
 "t": "Blackbox",
-"y": 2017,
+"y": 2016,
 "plat": "ios",
 "tag": "iOS only · phone-sensor puzzles",
 "why": "Puzzles you solve without touching the screen, using the phone itself. It could only exist on iOS.",
@@ -8877,7 +9091,7 @@
 },
 {
 "t": "Card Thief",
-"y": 2016,
+"y": 2017,
 "plat": "ios",
 "tag": "iOS · card stealth",
 "why": "A solitaire stealth game from the maker of Card Crawl Adventure.",
@@ -9923,7 +10137,7 @@
 },
 {
 "t": "SpellTower+",
-"y": 2022,
+"y": 2020,
 "plat": "ios",
 "tag": "iOS · word puzzle",
 "why": "A word-search tower puzzle with many modes, also from Zach Gage.",
@@ -9971,7 +10185,7 @@
 },
 {
 "t": "Pocket Run Pool",
-"y": 2019,
+"y": 2018,
 "plat": "ios",
 "tag": "iOS · pool puzzle",
 "why": "Zach Gage's pool game with roguelike scoring.",
@@ -10284,7 +10498,7 @@
 },
 {
 "t": "Shattered Pixel Dungeon",
-"y": 2014,
+"y": 2021,
 "plat": "ios",
 "tag": "iOS · roguelike",
 "why": "A free, deep classic roguelike built for phones.",
@@ -10822,7 +11036,7 @@
 },
 {
 "t": "Golf Peaks",
-"y": 2017,
+"y": 2018,
 "plat": "ios",
 "tag": "iOS · card puzzle",
 "why": "Golf as a card puzzle: each shot is a card with fixed moves.",
@@ -10927,7 +11141,7 @@
 "t": "Desktop Dungeons",
 "y": 2013,
 "plat": "ios",
-"tag": "iOS · puzzle roguelike",
+"tag": "iPad · puzzle roguelike · also PC",
 "why": "Ten-minute dungeons that play like a logic puzzle.",
 "risk": "The UI is busy on a phone.",
 "pred": 6.2,
@@ -11734,7 +11948,7 @@
 },
 {
 "t": "Peglin",
-"y": null,
+"y": 2024,
 "plat": "ios",
 "tag": "iOS · pachinko roguelike",
 "why": "A Slay the Spire map with pachinko balls instead of cards. You liked Ball x Pit and Balatro.",
@@ -13702,59 +13916,6 @@
 "group": "Worth a look"
 },
 {
-"t": "Can of Wormholes",
-"y": 2023,
-"plat": "other",
-"tag": "PC only · puzzle",
-"why": "You're a tin can solving worm puzzles, with the best hint system in the genre.",
-"risk": "Tough, and little known.",
-"pred": 6.7,
-"exact": 6.666,
-"lo": 4.4,
-"hi": 8.8,
-"p8": 34,
-"q": 6.4,
-"fit": 0.3,
-"pub": {
-"steam": [
-98,
-573,
-1295320
-],
-"pop": -1.5
-},
-"judged": true,
-"comps": [
-{
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Helltaker",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Cocoon",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "The Talos Principle",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "The Last of Us Part II",
 "y": 2020,
 "plat": "other",
@@ -14025,61 +14186,8 @@
 "group": "Worth a look"
 },
 {
-"t": "Taiji",
-"y": 2022,
-"plat": "other",
-"tag": "PC · puzzle",
-"why": "A Witness-like island of panel puzzles with hidden rules.",
-"risk": "Hard, and stark-looking.",
-"pred": 6.6,
-"exact": 6.588,
-"lo": 4.3,
-"hi": 8.7,
-"p8": 29,
-"q": 5.8,
-"fit": 0.8,
-"pub": {
-"steam": [
-93,
-1159,
-1141580
-],
-"pop": -1.5
-},
-"judged": true,
-"comps": [
-{
-"t": "The Talos Principle",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Chants of Sennaar",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Animal Well",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Tunic",
-"s": 9,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Lingo",
-"y": 2023,
+"y": 2021,
 "plat": "other",
 "tag": "PC · word puzzle exploration",
 "why": "A Witness-style world of word-panel puzzles with hidden rules to decode.",
@@ -14589,61 +14697,6 @@
 "group": "Worth a look"
 },
 {
-"t": "The Pedestrian",
-"y": 2020,
-"plat": "other",
-"tag": "PC, PS · puzzle",
-"why": "Connect street signs to move a stick figure through a 3D world.",
-"risk": "Easy compared with Baba.",
-"pred": 6.3,
-"exact": 6.295,
-"lo": 4.1,
-"hi": 8.5,
-"p8": 24,
-"q": 5.9,
-"fit": 0.4,
-"pub": {
-"critic": 79,
-"steam": [
-96,
-5255,
-466630
-],
-"imdb_z": -0.61,
-"pop": -0.91
-},
-"judged": true,
-"comps": [
-{
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Gorogoa",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Portal 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Cocoon",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Limbo",
-"s": 7,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Tearaway Unfolded",
 "y": 2015,
 "plat": "other",
@@ -14677,59 +14730,6 @@
 {
 "t": "Paper Mario: Origami King",
 "s": 7,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Understand",
-"y": 2023,
-"plat": "other",
-"tag": "PC · rule-deduction puzzle",
-"why": "Each puzzle set has a hidden rule you have to work out from examples, like The Witness's panels.",
-"risk": "Very abstract.",
-"pred": 6.2,
-"exact": 6.217,
-"lo": 4.0,
-"hi": 8.4,
-"p8": 22,
-"q": 5.5,
-"fit": 0.7,
-"pub": {
-"steam": [
-90,
-836,
-1299400
-],
-"pop": -1.5
-},
-"judged": true,
-"comps": [
-{
-"t": "Chants of Sennaar",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "The Rise of the Golden Idol",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Is This Seat Taken?",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Storyteller",
-"s": 5,
 "cat": "games"
 }
 ],
@@ -14837,7 +14837,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Worth a look"
 },
 {
 "t": "Detroit: Become Human",
@@ -14892,7 +14892,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Worth a look"
 },
 {
 "t": "Mass Effect Legendary Edition",
@@ -14943,7 +14943,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Worth a look"
 },
 {
 "t": "Noita",
@@ -14998,7 +14998,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Worth a look"
 },
 {
 "t": "Hermit and Pig",
@@ -15294,7 +15294,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Sackboy: A Big Adventure",
@@ -15721,21 +15721,21 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Ballionaire",
-"y": 2025,
+"y": 2024,
 "plat": "other",
 "tag": "PC · pachinko roguelike",
 "why": "Build trigger chains on a pachinko board. Balatro-style number crunching.",
 "risk": "You watch more than you play.",
-"pred": 4.9,
-"exact": 4.867,
-"lo": 2.6,
-"hi": 7.0,
+"pred": 4.8,
+"exact": 4.782,
+"lo": 2.5,
+"hi": 6.9,
 "p8": 4,
-"q": 5.1,
+"q": 5.0,
 "fit": -0.2,
 "pub": {
 "critic": 74,
@@ -15744,7 +15744,7 @@
 2439,
 2667120
 ],
-"pop": -1.14
+"pop": -1.33
 },
 "judged": true,
 "comps": [
@@ -15775,7 +15775,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Somerville",
@@ -15830,7 +15830,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 }
 ],
 "movies": [
@@ -26491,7 +26491,7 @@
 {
 "t": "Weak Hero Class 1",
 "y": 2022,
-"tag": "Korea · school action · 1 season",
+"tag": "Korea · school action · 2 seasons",
 "why": "A quiet top student fights back against bullies using his brains. Short and gripping.",
 "risk": "Violent.",
 "pred": 8.1,
@@ -37531,7 +37531,7 @@
 {
 "t": "Azul: Stained Glass of Sintra",
 "y": 2018,
-"tag": "BGA · abstract",
+"tag": "BGA (beta) · abstract",
 "why": "The stained-glass Azul standalone.",
 "risk": "You may prefer the original Azul.",
 "pred": 7.1,
@@ -38936,7 +38936,7 @@
 },
 {
 "t": "Japanese (Riichi) Mahjong",
-"y": 1924,
+"y": 1920,
 "tag": "BGA (beta) · tile classic",
 "why": "One of the deepest tile games ever, and a way into a big part of Japanese game culture.",
 "risk": "A lot of scoring rules to learn, and still in beta.",

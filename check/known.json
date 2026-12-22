@@ -1,0 +1,44 @@
+{
+ "switch|The Legend of Zelda: The Minish Cap": {
+  "platform": "Included with Nintendo Switch Online, not sold on its own. Listed on Wikipedia's 'Nintendo Classics' page, Dec 22, 2026."
+ },
+ "switch|Super Metroid": {
+  "platform": "Included with Nintendo Switch Online, not sold on its own. Listed on Wikipedia's 'Nintendo Classics' page, Dec 22, 2026."
+ },
+ "switch|Super Mario Bros. 3": {
+  "platform": "Included with Nintendo Switch Online, not sold on its own. Listed on Wikipedia's 'Nintendo Classics' page, Dec 22, 2026."
+ },
+ "ios|The Room: Old Sins": {
+  "steam": "Same game. Steam calls it The Room 4: Old Sins."
+ },
+ "other|Uncharted 4: A Thief's End": {
+  "steam": "On PC it is only sold inside the Legacy of Thieves Collection."
+ },
+ "other|Uncharted: The Lost Legacy": {
+  "steam": "On PC it is only sold inside the Legacy of Thieves Collection."
+ },
+ "other|Shadow of the Colossus": {
+  "year": "We mean the 2018 remake, which has its own Wikipedia page."
+ },
+ "other|Riven": {
+  "platform": "We mean the 2024 remake. The iOS app is the 1997 original, sold as Riven (Legacy)."
+ },
+ "movies|The Departed": {
+  "year": "2006 is right. The 1969 date in Wikidata is an error."
+ },
+ "tv|The World Between Us": {
+  "seasons": "Season 2, After the Flames, aired from June 7, 2025. TVmaze doesn't list it yet."
+ },
+ "board|Final Girl": {
+  "name": "BoardGameGeek files the core box under a longer name."
+ },
+ "bga|For Northwood!": {
+  "name": "Same game, longer name on BoardGameGeek."
+ },
+ "bga|Japanese (Riichi) Mahjong": {
+  "name": "Board Game Arena's name for BoardGameGeek's Riichi Mahjong."
+ },
+ "bga|Incan Gold": {
+  "name": "Same game as Diamant. Board Game Arena uses Incan Gold."
+ }
+}

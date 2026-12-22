@@ -11,6 +11,10 @@ if not tiers:
 html=open('template.html').read()
 import wiki,bgg,travel_extra
 data=json.load(open('../data/recs.json'))
+# Nothing goes live with a wrong or unproven platform, year or season count (check/README.md)
+import sys; sys.path.append('../check'); import facts
+_bad=facts.run()
+if _bad: raise SystemExit("Fact check failed, so index.html was not built:\n"+"\n".join(f"  {b[0]}: {b[1]} | {b[2]}: {b[4]}" for b in _bad)+"\nSee check/README.md: python3 check/facts.py --todo lists the lookups.")
 # Alvin wants every scored pick on the site, not only the top 50
 for k,v in json.load(open('../data/all_ranked.json')).items(): data[k]=v
 for k in ['switch','ios','other','movies','tv','board','bga']:

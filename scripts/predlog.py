@@ -11,7 +11,13 @@ def read():
 def write(rows):
     with open(F, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, COLS); w.writeheader(); w.writerows(rows)
+UPDATES = os.path.join(os.path.dirname(F), "updates.json")      # the days on which new ratings came in
+def note_update(day):
+    import hashlib, json
+    h = hashlib.sha256(open(os.path.join(os.path.dirname(F), "alvin-all-rankings.csv"), "rb").read()).hexdigest()[:16]; u = json.load(open(UPDATES)) if os.path.exists(UPDATES) else []
+    if not u or u[-1]["ratings"] != h: json.dump(u + [dict(day=day, ratings=h)], open(UPDATES, "w"), indent=1)
 def log(full, day):
+    note_update(day)
     rows = [r for r in read() if not (r["logged"] == day and r["method"] == METHOD)]      # a second run on the same day replaces the first
     for k, v in full.items():
         for r in v:

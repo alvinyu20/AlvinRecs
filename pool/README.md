@@ -6,6 +6,8 @@ Goal: look at everything, but only do the full analysis (comparisons, why, watch
 
 Hard rules cut first: already rated or visited, DLC and expansions, more than 3 seasons out, wrong platform, US cities. New editions of a game Alvin has rated don't count as new.
 
+"Needs a browser" below includes the cloud browser, which needs no computer.
+
 | Category | Pool (Dec 2026) | Cheap score | Works without a browser? |
 |---|---|---|---|
 | Board | 31,569 unrated BGG games → 2,905 with 1,500+ raters → 614 at 7.0+ | `board_pool.py`, trained on his 421 matched games. Rank correlation 0.59 in testing. | Yes |
@@ -24,7 +26,7 @@ What cutting costs, tested on his own ratings: dropping the bottom 40% of board 
 - Picks that came out of this live in `scripts/wide_media.py`, `wide_games.py`, `wide_travel.py`, with metadata in `wide_meta.py`.
 
 ## Browser-only sources
-The cloud sandbox can't reach these. With Claude in Chrome, run `fetch` from a tab on the same site:
+The sandbox can't reach these. For a few titles, open the address in the cloud browser. For bulk pulls, use Claude in Chrome and run `fetch` from a tab on the same site (`check/collect.js` shows how, including how to get the results out):
 - **IMDb**: `datasets.imdbws.com` (`title.basics`, `title.ratings`, `title.episode`, gzipped TSV). Count aired seasons from `title.episode`. IMDb has weak coverage of indie games.
 - **Wikidata**: `query.wikidata.org/sparql` for games by platform (P400) with review scores (P444), and cities (Q515) by sitelinks.
 - **BGA**: open `boardgamearena.com/gamepanel?game=hive`; the page source holds the whole catalog (`display_name_en`, `status` public or beta, `games_played`).
@@ -38,11 +40,10 @@ One entry per rated title and per candidate, under `games`, `movies`, `tv` or `b
 | `bgg` `[average, ratings]`, `id` | BGG ranks file on GitHub (`pool/cache/rank-*.csv`) | Works without a browser |
 | `steam` `[% positive, reviews, app id]` | `api.steampowered.com/IStoreBrowseService/GetItems/v1?input_json=` with `{"ids":[{"appid":1}],"context":{"language":"english","country_code":"US"},"data_request":{"include_reviews":true}}`; read `reviews.summary_filtered`. Up to about 80 games a call. | Chrome, from a store.steampowered.com tab. Don't use `/appreviews/`: it rate-limits quickly. |
 | `critic` | Wikidata P444 reviewed by (P447) Metacritic Q150248, or OpenCritic Q21039459 if missing. Ask for labels in both `en` and `mul`: most game names moved to `mul`. | Chrome |
-| `imdb_z` | IMDb's daily files at datasets.imdbws.com (`title.ratings`, `title.basics`) | Chrome |
-
+| `imdb_z` | IMDb's daily files at datasets.imdbws.com (`title.ratings`, `title.basics`). For a few titles, the title's own IMDb page. | Chrome or cloud browser |
 | `pop` | How many people rated it, for its age. Games: IMDb votes and Steam reviews. Board: BGG ratings. | Work it out from the counts above |
 
-**Working out `pop`** (games and board only): for each count `n`, `z = (log10(n) - a*ln(max(1, 2027 - year)) - b) / sd`, with `[a, b, sd]` for that source in `_pop_ref`. Average the sources and keep it between -1.5 and 1.5. Keep 2027 fixed, or refit `_pop_ref` for every title at once. Special cases:
+**`python3 pool/public_scores.py NEW.json` works out `imdb_z` and `pop` and saves them.** The formulas, for reference. `pop` (games and board only): for each count `n`, `z = (log10(n) - a*ln(max(1, 2027 - year)) - b) / sd`, with `[a, b, sd]` for that source in `_pop_ref`. Average the sources and keep it between -1.5 and 1.5. Keep 2027 fixed, or refit `_pop_ref` for every title at once. Special cases:
 - iOS picks: use the higher of 0 and each source's `z`. Few Steam or IMDb votes say nothing about a phone game, so they never count against it.
 - Re-releases with few votes of their own (Donkey Kong Country: Tropical Freeze, Captain Toad): use the original release's votes and year.
 - Other games with no counts: use the median of the non-iOS picks (-0.3).

@@ -3482,3 +3482,871 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v4,bga,Abalone,5.471,3.7,7.1,5,5.7,-0.2,,Below top 50
 2026-12-21,v4,bga,Living Forest Duel,5.335,3.6,6.9,3,5.4,-0.1,,Below top 50
 2026-12-21,v4,bga,Sherlock 13,5.212,3.5,6.8,2,5.3,-0.1,,Below top 50
+2026-12-22,v4,travel,Dali & Yunnan,7.75,,,,,,S,Best bets
+2026-12-22,v4,travel,Penang (George Town),7.71,,,,,,S,Best bets
+2026-12-22,v4,travel,Beijing,7.66,,,,,,S,Best bets
+2026-12-22,v4,travel,Guiyang & Kaili,7.65,,,,,,S,Best bets
+2026-12-22,v4,travel,Hue & Hoi An,7.59,,,,,,A,Best bets
+2026-12-22,v4,travel,Chaozhou & Shantou,7.56,,,,,,A,Best bets
+2026-12-22,v4,travel,Salvador da Bahia,7.53,,,,,,A,Best bets
+2026-12-22,v4,travel,Lahore,7.48,,,,,,A,Best bets
+2026-12-22,v4,travel,Quanzhou,7.45,,,,,,A,Best bets
+2026-12-22,v4,travel,Xi'an,7.45,,,,,,A,Best bets
+2026-12-22,v4,travel,Puebla,7.42,,,,,,A,Strong
+2026-12-22,v4,travel,Tainan,7.41,,,,,,A,Strong
+2026-12-22,v4,travel,Morelia & Pátzcuaro,7.39,,,,,,A,Strong
+2026-12-22,v4,travel,Tbilisi,7.38,,,,,,A,Strong
+2026-12-22,v4,travel,Xiamen & the Tulou,7.36,,,,,,A,Strong
+2026-12-22,v4,travel,Mardin & Şanlıurfa,7.35,,,,,,A,Strong
+2026-12-22,v4,travel,Mérida & Yucatán,7.34,,,,,,A,Strong
+2026-12-22,v4,travel,Guangzhou & Shunde,7.23,,,,,,A,Strong
+2026-12-22,v4,travel,Cusco & Sacred Valley,7.23,,,,,,A,Strong
+2026-12-22,v4,travel,Kolkata,7.17,,,,,,A,Worth a look
+2026-12-22,v4,travel,Bukittinggi & Padang,7.17,,,,,,A,Worth a look
+2026-12-22,v4,travel,Belém,7.13,,,,,,A,Worth a look
+2026-12-22,v4,travel,Mumbai,7.12,,,,,,A,Worth a look
+2026-12-22,v4,travel,Beirut,7.12,,,,,,A,Worth a look
+2026-12-22,v4,travel,Isfahan,7.09,,,,,,A,Worth a look
+2026-12-22,v4,travel,Kuching,7.09,,,,,,A,Worth a look
+2026-12-22,v4,travel,Kashgar,7.08,,,,,,A,Worth a look
+2026-12-22,v4,travel,Yogyakarta,7.07,,,,,,A,Worth a look
+2026-12-22,v4,travel,Ahmedabad & Kutch,7.06,,,,,,A,Worth a look
+2026-12-22,v4,travel,Kochi & Kerala,7.05,,,,,,A,Worth a look
+2026-12-22,v4,travel,Nanjing,7.04,,,,,,A,Worth a look
+2026-12-22,v4,travel,Srinagar,7.03,,,,,,A,Worth a look
+2026-12-22,v4,travel,Hangzhou & Suzhou,7.03,,,,,,A,Worth a look
+2026-12-22,v4,travel,Shanghai,7.03,,,,,,A,Worth a look
+2026-12-22,v4,travel,Addis Ababa & Lalibela,7.0,,,,,,A,Worth a look
+2026-12-22,v4,travel,Arequipa,7.0,,,,,,A,Worth a look
+2026-12-22,v4,travel,Zhangjiajie & Fenghuang,7.0,,,,,,A,Worth a look
+2026-12-22,v4,travel,Dunhuang & Lanzhou,6.98,,,,,,A,Worth a look
+2026-12-22,v4,travel,Hampi & Mysuru,6.98,,,,,,A,Worth a look
+2026-12-22,v4,travel,Makassar & Tana Toraja,6.97,,,,,,A,Worth a look
+2026-12-22,v4,travel,Chennai & Madurai,6.97,,,,,,A,Worth a look
+2026-12-22,v4,travel,Gaziantep,6.96,,,,,,A,Worth a look
+2026-12-22,v4,travel,Mokpo & Jeolla,6.94,,,,,,A,Worth a look
+2026-12-22,v4,travel,Hyderabad,6.94,,,,,,A,Worth a look
+2026-12-22,v4,travel,Shiraz & Yazd,6.93,,,,,,A,Worth a look
+2026-12-22,v4,travel,Kathmandu Valley,6.92,,,,,,A,Worth a look
+2026-12-22,v4,travel,Xalapa & Veracruz,6.92,,,,,,A,Worth a look
+2026-12-22,v4,travel,Kanazawa,6.92,,,,,,A,Worth a look
+2026-12-22,v4,travel,Recife & Olinda,6.91,,,,,,A,Worth a look
+2026-12-22,v4,travel,Changsha,6.9,,,,,,A,Worth a look
+2026-12-22,v4,travel,Nagasaki,6.9,,,,,,A,Below top 50
+2026-12-22,v4,travel,Gondar & Harar,6.89,,,,,,A,Below top 50
+2026-12-22,v4,travel,Jaipur & Udaipur,6.87,,,,,,A,Below top 50
+2026-12-22,v4,travel,Lamu & Mombasa,6.87,,,,,,A,Below top 50
+2026-12-22,v4,travel,Ipoh,6.87,,,,,,A,Below top 50
+2026-12-22,v4,travel,Guadalajara,6.86,,,,,,A,Below top 50
+2026-12-22,v4,travel,Delhi & Agra,6.85,,,,,,A,Below top 50
+2026-12-22,v4,travel,Lhasa,6.84,,,,,,A,Below top 50
+2026-12-22,v4,travel,Amritsar,6.8,,,,,,A,Below top 50
+2026-12-22,v4,travel,Medan & Lake Toba,6.79,,,,,,A,Below top 50
+2026-12-22,v4,travel,Ouro Preto & Belo Horizonte,6.78,,,,,,A,Below top 50
+2026-12-22,v4,travel,San Cristóbal de las Casas,6.74,,,,,,A,Below top 50
+2026-12-22,v4,travel,Lima,6.74,,,,,,A,Below top 50
+2026-12-22,v4,travel,Tehran,6.74,,,,,,A,Below top 50
+2026-12-22,v4,travel,Rio de Janeiro,6.73,,,,,,A,Below top 50
+2026-12-22,v4,travel,Kuala Lumpur,6.72,,,,,,A,Below top 50
+2026-12-22,v4,travel,Kohima & Nagaland,6.69,,,,,,A,Below top 50
+2026-12-22,v4,travel,São Luís & Lençóis Maranhenses,6.64,,,,,,B,Below top 50
+2026-12-22,v4,travel,Lucknow,6.63,,,,,,B,Below top 50
+2026-12-22,v4,travel,Algiers,6.59,,,,,,B,Below top 50
+2026-12-22,v4,travel,Dakar,6.56,,,,,,B,Below top 50
+2026-12-22,v4,travel,Varanasi,6.55,,,,,,B,Below top 50
+2026-12-22,v4,travel,Takayama & Shirakawa-go,6.54,,,,,,B,Wildcard
+2026-12-22,v4,travel,Gyeongju,6.51,,,,,,B,Below top 50
+2026-12-22,v4,travel,Macau,6.51,,,,,,B,Below top 50
+2026-12-22,v4,travel,Zanzibar (Stone Town),6.5,,,,,,B,Below top 50
+2026-12-22,v4,travel,Réunion,6.5,,,,,,B,Below top 50
+2026-12-22,v4,travel,Kandy & Colombo,6.49,,,,,,B,Below top 50
+2026-12-22,v4,travel,Darjeeling & Sikkim,6.49,,,,,,B,Below top 50
+2026-12-22,v4,travel,Cape Town,6.46,,,,,,B,Below top 50
+2026-12-22,v4,travel,Batumi & Kutaisi,6.46,,,,,,B,Below top 50
+2026-12-22,v4,travel,Van & Kars,6.45,,,,,,B,Below top 50
+2026-12-22,v4,travel,Goa,6.44,,,,,,B,Below top 50
+2026-12-22,v4,travel,Granada & Seville,6.44,,,,,,B,Below top 50
+2026-12-22,v4,travel,Jeju,6.43,,,,,,B,Below top 50
+2026-12-22,v4,travel,Antigua Guatemala,6.41,,,,,,B,Below top 50
+2026-12-22,v4,travel,Takamatsu & Naoshima,6.4,,,,,,B,Below top 50
+2026-12-22,v4,travel,Dhaka,6.37,,,,,,B,Below top 50
+2026-12-22,v4,travel,Kashan & Abyaneh,6.37,,,,,,B,Below top 50
+2026-12-22,v4,travel,Siem Reap (Angkor),6.36,,,,,,B,Below top 50
+2026-12-22,v4,travel,Inle Lake,6.35,,,,,,B,Below top 50
+2026-12-22,v4,travel,Rasht,6.31,,,,,,B,Below top 50
+2026-12-22,v4,travel,Muscat & Nizwa,6.29,,,,,,B,Below top 50
+2026-12-22,v4,travel,Yerevan,6.27,,,,,,B,Wildcard
+2026-12-22,v4,travel,Samarkand & Bukhara,6.24,,,,,,B,Wildcard
+2026-12-22,v4,travel,Okinawa,6.22,,,,,,B,Below top 50
+2026-12-22,v4,travel,Cappadocia,6.2,,,,,,B,Below top 50
+2026-12-22,v4,travel,Essaouira,6.12,,,,,,C,Below top 50
+2026-12-22,v4,travel,Taroko & Hualien,6.07,,,,,,C,Below top 50
+2026-12-22,v4,travel,Khon Kaen & Udon Thani,6.07,,,,,,C,Below top 50
+2026-12-22,v4,travel,Accra,5.91,,,,,,C,Below top 50
+2026-12-22,v4,switch,Blue Prince,8.201,6.0,10,67,6.7,1.5,,Best bets
+2026-12-22,v4,switch,It Takes Two,7.868,5.6,10,60,7.6,0.3,,Best bets
+2026-12-22,v4,switch,Split Fiction,7.816,5.6,10.0,59,7.7,0.1,,Best bets
+2026-12-22,v4,switch,Super Smash Bros. Ultimate,7.669,5.4,9.8,57,7.7,0.0,,Best bets
+2026-12-22,v4,switch,The Legend of Zelda: Echoes of Wisdom,7.613,5.4,9.8,57,6.8,0.8,,Best bets
+2026-12-22,v4,switch,Donkey Kong Bananza,7.608,5.4,9.8,57,7.5,0.1,,Best bets
+2026-12-22,v4,switch,Mario Kart 8 Deluxe,7.318,5.1,9.5,50,7.5,-0.2,,Strong
+2026-12-22,v4,switch,Metroid Dread,7.309,5.1,9.5,49,7.1,0.2,,Strong
+2026-12-22,v4,switch,Super Mario 3D World + Bowser's Fury,7.278,5.0,9.4,48,7.2,0.1,,Strong
+2026-12-22,v4,switch,There Is No Game: Wrong Dimension,7.249,5.0,9.4,47,6.6,0.6,,Strong
+2026-12-22,v4,switch,Fez,7.242,5.0,9.4,47,6.4,0.8,,Strong
+2026-12-22,v4,switch,Mewgenics,7.167,4.9,9.3,44,7.0,0.2,,Strong
+2026-12-22,v4,switch,Superhot,7.101,4.9,9.3,43,6.5,0.6,,Strong
+2026-12-22,v4,switch,Pikmin 4,7.051,4.8,9.2,42,6.8,0.3,,Strong
+2026-12-22,v4,switch,Opus Magnum,7.031,4.8,9.2,42,6.5,0.5,,Strong
+2026-12-22,v4,switch,Viewfinder,6.989,4.7,9.1,41,6.4,0.6,,Strong
+2026-12-22,v4,switch,OneShot: World Machine Edition,6.978,4.7,9.1,41,6.7,0.3,,Strong
+2026-12-22,v4,switch,The Séance of Blake Manor,6.942,4.7,9.1,40,6.4,0.5,,Strong
+2026-12-22,v4,switch,Mina the Hollower,6.907,4.7,9.1,40,6.7,0.2,,Strong
+2026-12-22,v4,switch,Monster Train 2,6.904,4.7,9.1,40,6.4,0.5,,Strong
+2026-12-22,v4,switch,Kirby and the Forgotten Land,6.898,4.7,9.1,40,6.8,0.1,,Strong
+2026-12-22,v4,switch,Strange Antiquities,6.877,4.6,9.0,40,6.1,0.8,,Strong
+2026-12-22,v4,switch,Ghost Trick: Phantom Detective,6.864,4.6,9.0,40,6.2,0.7,,Strong
+2026-12-22,v4,switch,Patrick's Parabox,6.79,4.5,9.0,38,6.3,0.5,,Worth a look
+2026-12-22,v4,switch,Against the Storm,6.788,4.5,8.9,38,7.0,-0.2,,Worth a look
+2026-12-22,v4,switch,The Legend of Zelda: The Minish Cap,6.783,4.5,8.9,38,6.1,0.7,,Worth a look
+2026-12-22,v4,switch,Subnautica,6.775,4.5,8.9,38,7.4,-0.6,,Worth a look
+2026-12-22,v4,switch,Prince of Persia: The Lost Crown,6.768,4.5,8.9,38,6.4,0.4,,Worth a look
+2026-12-22,v4,switch,Luigi's Mansion 3,6.751,4.5,8.9,37,6.9,-0.1,,Worth a look
+2026-12-22,v4,switch,Mario Kart World,6.751,4.5,8.9,37,7.1,-0.3,,Worth a look
+2026-12-22,v4,switch,The Sexy Brutale,6.733,4.5,8.9,36,5.7,1.0,,Worth a look
+2026-12-22,v4,switch,Can of Wormholes,6.666,4.4,8.8,34,6.4,0.3,,Worth a look
+2026-12-22,v4,switch,UFO 50,6.661,4.4,8.8,33,6.4,0.3,,Worth a look
+2026-12-22,v4,switch,Duck Detective: The Secret Salami,6.615,4.4,8.8,31,6.0,0.6,,Worth a look
+2026-12-22,v4,switch,Taiji,6.588,4.3,8.7,29,5.8,0.8,,Worth a look
+2026-12-22,v4,switch,SteamWorld Dig 2,6.584,4.3,8.7,29,6.3,0.3,,Worth a look
+2026-12-22,v4,switch,Chicory: A Colorful Tale,6.579,4.3,8.7,29,6.3,0.3,,Worth a look
+2026-12-22,v4,switch,Rayman Legends,6.572,4.3,8.7,29,6.6,0.0,,Worth a look
+2026-12-22,v4,switch,Enter the Gungeon,6.564,4.3,8.7,29,6.6,0.0,,Worth a look
+2026-12-22,v4,switch,Rogue Legacy 2,6.502,4.3,8.7,28,6.4,0.1,,Worth a look
+2026-12-22,v4,switch,Shovel Knight: Treasure Trove,6.497,4.3,8.7,28,6.5,0.0,,Worth a look
+2026-12-22,v4,switch,Risk of Rain 2,6.487,4.2,8.6,28,6.8,-0.3,,Worth a look
+2026-12-22,v4,switch,Donkey Kong Country: Tropical Freeze,6.484,4.2,8.6,28,6.5,0.0,,Worth a look
+2026-12-22,v4,switch,Omori,6.447,4.2,8.6,28,7.3,-0.9,,Worth a look
+2026-12-22,v4,switch,Sonic Mania,6.421,4.2,8.6,28,6.8,-0.4,,Worth a look
+2026-12-22,v4,switch,Dredge,6.421,4.2,8.6,28,6.7,-0.3,,Worth a look
+2026-12-22,v4,switch,Captain Toad: Treasure Tracker,6.416,4.2,8.6,28,6.2,0.2,,Worth a look
+2026-12-22,v4,switch,Absolum,6.414,4.2,8.6,28,6.5,-0.1,,Worth a look
+2026-12-22,v4,switch,Pokémon Pokopia,6.405,4.2,8.6,28,7.0,-0.6,,Worth a look
+2026-12-22,v4,switch,What the Golf?,6.404,4.2,8.6,28,6.0,0.4,,Worth a look
+2026-12-22,v4,switch,The Messenger,6.384,4.1,8.5,28,6.3,0.1,,Below top 50
+2026-12-22,v4,switch,Frostpunk,6.373,4.1,8.5,28,6.8,-0.4,,Below top 50
+2026-12-22,v4,switch,ElecHead,6.369,4.1,8.5,28,5.8,0.6,,Below top 50
+2026-12-22,v4,switch,Ender Magnolia: Bloom in the Mist,6.359,4.1,8.5,28,6.5,-0.1,,Below top 50
+2026-12-22,v4,switch,Return to Monkey Island,6.357,4.1,8.5,27,6.5,-0.1,,Below top 50
+2026-12-22,v4,switch,Tetris Effect: Connected,6.355,4.1,8.5,26,6.4,0.0,,Below top 50
+2026-12-22,v4,switch,Super Meat Boy,6.352,4.1,8.5,26,6.3,0.1,,Below top 50
+2026-12-22,v4,switch,Nine Sols,6.349,4.1,8.5,26,6.8,-0.5,,Below top 50
+2026-12-22,v4,switch,Metroid Prime 4: Beyond,6.33,4.1,8.5,25,6.3,0.0,,Below top 50
+2026-12-22,v4,switch,BOXBOY! + BOXGIRL!,6.328,4.1,8.5,25,6.0,0.3,,Below top 50
+2026-12-22,v4,switch,Hyper Light Drifter,6.307,4.1,8.5,24,6.3,0.0,,Below top 50
+2026-12-22,v4,switch,The Pedestrian,6.295,4.1,8.5,24,5.9,0.4,,Below top 50
+2026-12-22,v4,switch,Splatoon 3,6.272,4.0,8.4,24,6.5,-0.2,,Below top 50
+2026-12-22,v4,switch,The Legend of Zelda: A Link to the Past,6.27,4.0,8.4,24,5.6,0.7,,Below top 50
+2026-12-22,v4,switch,Hypnospace Outlaw,6.245,4.0,8.4,24,6.0,0.2,,Below top 50
+2026-12-22,v4,switch,Snakebird Complete,6.239,4.0,8.4,23,5.9,0.3,,Below top 50
+2026-12-22,v4,switch,Phoenix Wright: Ace Attorney Trilogy,6.226,4.0,8.4,23,6.0,0.2,,Below top 50
+2026-12-22,v4,switch,Understand,6.217,4.0,8.4,22,5.5,0.7,,Below top 50
+2026-12-22,v4,switch,Manifold Garden,6.206,4.0,8.4,22,6.0,0.2,,Below top 50
+2026-12-22,v4,switch,TOEM,6.192,3.9,8.4,22,6.2,0.0,,Below top 50
+2026-12-22,v4,switch,Neva,6.192,3.9,8.4,22,6.6,-0.4,,Below top 50
+2026-12-22,v4,switch,Super Mario RPG,6.192,3.9,8.4,22,6.6,-0.4,,Below top 50
+2026-12-22,v4,switch,The Great Ace Attorney Chronicles,6.185,3.9,8.3,22,6.3,-0.1,,Below top 50
+2026-12-22,v4,switch,Danganronpa: Trigger Happy Havoc,6.143,3.9,8.3,21,6.8,-0.7,,Below top 50
+2026-12-22,v4,switch,CrossCode,6.136,3.9,8.3,21,6.0,0.1,,Below top 50
+2026-12-22,v4,switch,Thank Goodness You're Here!,6.12,3.9,8.3,21,6.6,-0.5,,Below top 50
+2026-12-22,v4,switch,Shotgun King: The Final Checkmate,6.104,3.9,8.3,20,5.6,0.5,,Below top 50
+2026-12-22,v4,switch,Skul: The Hero Slayer,6.087,3.8,8.2,20,6.3,-0.2,,Below top 50
+2026-12-22,v4,switch,Guacamelee! 2,6.005,3.8,8.2,18,6.1,-0.1,,Below top 50
+2026-12-22,v4,switch,Metroid Fusion,5.998,3.8,8.2,18,5.9,0.1,,Below top 50
+2026-12-22,v4,switch,N++,5.994,3.8,8.2,18,5.9,0.1,,Below top 50
+2026-12-22,v4,switch,Minit,5.963,3.7,8.1,18,5.6,0.4,,Below top 50
+2026-12-22,v4,switch,Gnosia,5.954,3.7,8.1,18,6.1,-0.1,,Below top 50
+2026-12-22,v4,switch,"Invisible, Inc.",5.893,3.7,8.1,18,5.7,0.2,,Below top 50
+2026-12-22,v4,switch,Axiom Verge,5.89,3.6,8.1,18,6.0,-0.1,,Below top 50
+2026-12-22,v4,switch,Severed,5.888,3.6,8.0,18,5.9,0.0,,Below top 50
+2026-12-22,v4,switch,Ape Out,5.861,3.6,8.0,18,5.9,0.0,,Below top 50
+2026-12-22,v4,switch,Cassette Beasts,5.835,3.6,8.0,18,6.2,-0.4,,Below top 50
+2026-12-22,v4,switch,Planet of Lana,5.828,3.6,8.0,18,6.3,-0.5,,Below top 50
+2026-12-22,v4,switch,Nuclear Throne,5.826,3.6,8.0,17,6.2,-0.4,,Below top 50
+2026-12-22,v4,switch,Super Metroid,5.822,3.6,8.0,17,5.7,0.1,,Below top 50
+2026-12-22,v4,switch,Astral Ascent,5.791,3.5,8.0,15,6.0,-0.2,,Below top 50
+2026-12-22,v4,switch,MIO: Memories in Orbit,5.784,3.5,7.9,15,6.1,-0.3,,Wildcard
+2026-12-22,v4,switch,OlliOlli World,5.781,3.5,7.9,15,5.9,-0.1,,Below top 50
+2026-12-22,v4,switch,Paradise Killer,5.777,3.5,7.9,15,5.8,0.0,,Below top 50
+2026-12-22,v4,switch,"Little Kitty, Big City",5.77,3.5,7.9,15,6.1,-0.3,,Below top 50
+2026-12-22,v4,switch,Okami HD,5.77,3.5,7.9,15,5.7,0.1,,Below top 50
+2026-12-22,v4,switch,Wildfrost,5.712,3.5,7.9,15,5.4,0.3,,Below top 50
+2026-12-22,v4,switch,Rift of the NecroDancer,5.701,3.5,7.9,14,6.0,-0.3,,Below top 50
+2026-12-22,v4,switch,Skate Story,5.678,3.4,7.8,14,6.2,-0.5,,Below top 50
+2026-12-22,v4,switch,Wandersong,5.631,3.4,7.8,14,6.0,-0.4,,Wildcard
+2026-12-22,v4,switch,Bo: Path of the Teal Lotus,5.589,3.3,7.7,13,5.4,0.2,,Below top 50
+2026-12-22,v4,switch,Paranormasight: The Seven Mysteries of Honjo,5.561,3.3,7.7,13,6.1,-0.5,,Below top 50
+2026-12-22,v4,switch,"Haiku, the Robot",5.554,3.3,7.7,13,5.8,-0.2,,Below top 50
+2026-12-22,v4,switch,Sea of Stars,5.537,3.3,7.7,13,6.5,-1.0,,Below top 50
+2026-12-22,v4,switch,Thumper,5.491,3.2,7.7,12,5.8,-0.3,,Wildcard
+2026-12-22,v4,switch,Professor Layton and the New World of Steam,5.463,3.2,7.6,12,4.9,0.6,,Below top 50
+2026-12-22,v4,switch,A Space for the Unbound,5.418,3.2,7.6,12,6.4,-1.0,,Below top 50
+2026-12-22,v4,switch,Super Mario Bros. 3,5.333,3.1,7.5,10,5.6,-0.3,,Below top 50
+2026-12-22,v4,switch,Yoshi's Island,5.228,3.0,7.4,9,5.5,-0.3,,Below top 50
+2026-12-22,v4,switch,Detention,4.995,2.8,7.2,5,6.1,-1.1,,Below top 50
+2026-12-22,v4,switch,EarthBound,4.983,2.7,7.1,5,5.5,-0.5,,Below top 50
+2026-12-22,v4,switch,Penny's Big Breakaway,4.904,2.7,7.1,4,5.3,-0.4,,Below top 50
+2026-12-22,v4,switch,Iris and the Giant,4.822,2.6,7.0,4,5.1,-0.3,,Below top 50
+2026-12-22,v4,ios,The Roottrees Are Dead,8.049,5.8,10,63,6.7,1.3,,Best bets
+2026-12-22,v4,ios,Slice & Dice,7.555,5.3,9.7,57,6.9,0.7,,Best bets
+2026-12-22,v4,ios,The Room: Old Sins,7.479,5.2,9.6,55,6.8,0.7,,Best bets
+2026-12-22,v4,ios,The Room Two,7.367,5.1,9.5,52,6.7,0.7,,Best bets
+2026-12-22,v4,ios,Blackbox,7.357,5.1,9.5,51,6.7,0.7,,Best bets
+2026-12-22,v4,ios,The Room Three,7.32,5.1,9.5,50,6.7,0.6,,Best bets
+2026-12-22,v4,ios,The Room,7.315,5.1,9.5,49,6.7,0.6,,Best bets
+2026-12-22,v4,ios,Hoplite,7.209,5.0,9.4,46,6.7,0.5,,Strong
+2026-12-22,v4,ios,LOK Digital,7.203,5.0,9.4,46,6.6,0.6,,Strong
+2026-12-22,v4,ios,The Witness,7.192,4.9,9.4,45,6.4,0.8,,Strong
+2026-12-22,v4,ios,Imbroglio,7.175,4.9,9.3,44,6.7,0.5,,Strong
+2026-12-22,v4,ios,Grindstone,7.082,4.8,9.2,42,6.6,0.5,,Strong
+2026-12-22,v4,ios,Card Thief,7.08,4.8,9.2,42,6.7,0.4,,Strong
+2026-12-22,v4,ios,Machinarium,7.076,4.8,9.2,42,6.6,0.5,,Strong
+2026-12-22,v4,ios,A Monster's Expedition,7.074,4.8,9.2,42,6.6,0.5,,Strong
+2026-12-22,v4,ios,Her Story,7.061,4.8,9.2,42,6.4,0.7,,Strong
+2026-12-22,v4,ios,Device 6,7.049,4.8,9.2,42,6.7,0.3,,Strong
+2026-12-22,v4,ios,Knotwords,7.032,4.8,9.2,42,6.5,0.5,,Strong
+2026-12-22,v4,ios,Agent A: A Puzzle in Disguise,6.959,4.7,9.1,40,6.4,0.6,,Strong
+2026-12-22,v4,ios,Framed,6.89,4.6,9.0,40,6.5,0.4,,Strong
+2026-12-22,v4,ios,Card of Darkness,6.849,4.6,9.0,40,6.7,0.1,,Worth a look
+2026-12-22,v4,ios,Good Sudoku,6.841,4.6,9.0,39,6.7,0.1,,Worth a look
+2026-12-22,v4,ios,Monument Valley,6.838,4.6,9.0,39,6.9,-0.1,,Worth a look
+2026-12-22,v4,ios,Dawncaster,6.837,4.6,9.0,39,6.7,0.1,,Worth a look
+2026-12-22,v4,ios,FTL: Faster Than Light,6.779,4.5,8.9,38,6.7,0.1,,Worth a look
+2026-12-22,v4,ios,Lara Croft GO,6.772,4.5,8.9,38,6.4,0.4,,Worth a look
+2026-12-22,v4,ios,Journey,6.771,4.5,8.9,38,7.4,-0.6,,Worth a look
+2026-12-22,v4,ios,Marvel Snap,6.726,4.5,8.9,36,6.1,0.6,,Worth a look
+2026-12-22,v4,ios,Threes!,6.721,4.5,8.9,36,6.7,0.0,,Worth a look
+2026-12-22,v4,ios,Railbound,6.72,4.5,8.9,36,6.5,0.2,,Worth a look
+2026-12-22,v4,ios,Mini Motorways,6.702,4.5,8.9,35,6.5,0.2,,Worth a look
+2026-12-22,v4,ios,Immortality,6.661,4.4,8.8,33,6.6,0.1,,Worth a look
+2026-12-22,v4,ios,SpellTower+,6.639,4.4,8.8,32,6.7,-0.1,,Worth a look
+2026-12-22,v4,ios,Pocket Run Pool,6.632,4.4,8.8,32,6.7,-0.1,,Worth a look
+2026-12-22,v4,ios,868-HACK,6.622,4.4,8.8,31,6.4,0.2,,Worth a look
+2026-12-22,v4,ios,Prune,6.555,4.3,8.7,29,6.7,-0.1,,Worth a look
+2026-12-22,v4,ios,Mini Metro,6.479,4.2,8.6,28,6.3,0.2,,Worth a look
+2026-12-22,v4,ios,Monument Valley 3,6.468,4.2,8.6,28,6.5,0.0,,Worth a look
+2026-12-22,v4,ios,Rusty Lake: Roots,6.465,4.2,8.6,28,6.3,0.2,,Worth a look
+2026-12-22,v4,ios,Shattered Pixel Dungeon,6.452,4.2,8.6,28,6.7,-0.2,,Worth a look
+2026-12-22,v4,ios,Monument Valley 2,6.442,4.2,8.6,28,6.5,-0.1,,Worth a look
+2026-12-22,v4,ios,Super Hexagon,6.435,4.2,8.6,28,6.7,-0.3,,Worth a look
+2026-12-22,v4,ios,Botanicula,6.413,4.2,8.6,28,6.6,-0.2,,Worth a look
+2026-12-22,v4,ios,Cosmic Express,6.412,4.2,8.6,28,6.2,0.2,,Worth a look
+2026-12-22,v4,ios,Card Crawl Adventure,6.393,4.2,8.6,28,6.2,0.2,,Worth a look
+2026-12-22,v4,ios,Kathy Rain,6.37,4.1,8.5,28,6.4,0.0,,Worth a look
+2026-12-22,v4,ios,The White Door,6.369,4.1,8.5,28,6.5,-0.1,,Worth a look
+2026-12-22,v4,ios,Meteorfall: Krumit's Tale,6.331,4.1,8.5,25,6.1,0.2,,Worth a look
+2026-12-22,v4,ios,Hitman GO,6.274,4.0,8.4,24,5.9,0.4,,Worth a look
+2026-12-22,v4,ios,Golf Peaks,6.259,4.0,8.4,24,6.0,0.3,,Worth a look
+2026-12-22,v4,ios,Sneaky Sasquatch,6.252,4.0,8.4,24,6.7,-0.4,,Below top 50
+2026-12-22,v4,ios,Desktop Dungeons,6.189,3.9,8.3,22,5.9,0.3,,Below top 50
+2026-12-22,v4,ios,The Past Within,6.175,3.9,8.3,22,5.6,0.6,,Below top 50
+2026-12-22,v4,ios,The Gardens Between,6.157,3.9,8.3,21,6.2,0.0,,Below top 50
+2026-12-22,v4,ios,Holedown,6.146,3.9,8.3,21,6.4,-0.3,,Below top 50
+2026-12-22,v4,ios,Year Walk,6.137,3.9,8.3,21,6.4,-0.3,,Below top 50
+2026-12-22,v4,ios,80 Days,6.09,3.8,8.2,20,6.4,-0.3,,Below top 50
+2026-12-22,v4,ios,Plague Inc.,6.08,3.8,8.2,20,6.6,-0.5,,Below top 50
+2026-12-22,v4,ios,Samorost 3,6.063,3.8,8.2,19,6.3,-0.2,,Wildcard
+2026-12-22,v4,ios,Alto's Odyssey,6.032,3.8,8.2,18,6.6,-0.6,,Below top 50
+2026-12-22,v4,ios,The Battle of Polytopia,5.921,3.7,8.1,18,6.1,-0.2,,Below top 50
+2026-12-22,v4,ios,Reigns,5.919,3.7,8.1,18,6.2,-0.3,,Below top 50
+2026-12-22,v4,ios,Florence,5.801,3.6,8.0,15,6.5,-0.7,,Below top 50
+2026-12-22,v4,ios,Luck be a Landlord,5.76,3.5,7.9,15,5.7,0.1,,Below top 50
+2026-12-22,v4,ios,Reigns: Her Majesty,5.728,3.5,7.9,15,6.1,-0.4,,Below top 50
+2026-12-22,v4,ios,Solitairica,5.723,3.5,7.9,15,5.5,0.2,,Below top 50
+2026-12-22,v4,ios,Peglin,5.693,3.5,7.9,14,5.5,0.2,,Below top 50
+2026-12-22,v4,ios,XCOM 2 Collection,5.679,3.4,7.8,14,6.2,-0.5,,Wildcard
+2026-12-22,v4,ios,Hidden Folks,5.671,3.4,7.8,14,6.2,-0.5,,Wildcard
+2026-12-22,v4,ios,You Must Build a Boat,5.566,3.3,7.7,13,5.5,0.1,,Below top 50
+2026-12-22,v4,ios,Mekorama,5.53,3.3,7.7,12,5.5,0.0,,Below top 50
+2026-12-22,v4,ios,Bad North,5.527,3.3,7.7,12,5.7,-0.2,,Below top 50
+2026-12-22,v4,ios,Pirates Outlaws,5.526,3.3,7.7,12,5.5,0.0,,Below top 50
+2026-12-22,v4,ios,Telling Lies,5.471,3.2,7.6,12,5.5,0.0,,Below top 50
+2026-12-22,v4,ios,Old Man's Journey,5.113,2.9,7.3,7,5.9,-0.8,,Below top 50
+2026-12-22,v4,other,Astro Bot,8.005,5.8,10,63,7.9,0.1,,Best bets
+2026-12-22,v4,other,Clair Obscur: Expedition 33,7.446,5.2,9.6,52,7.9,-0.5,,Best bets
+2026-12-22,v4,other,Titanfall 2,7.356,5.1,9.5,51,7.4,0.0,,Best bets
+2026-12-22,v4,other,Uncharted 4: A Thief's End,7.343,5.1,9.5,50,8.0,-0.7,,Best bets
+2026-12-22,v4,other,StarVaders,7.329,5.1,9.5,50,6.5,0.8,,Best bets
+2026-12-22,v4,other,The Looker,7.324,5.1,9.5,50,6.9,0.4,,Best bets
+2026-12-22,v4,other,Marvel's Spider-Man,7.247,5.0,9.4,47,7.8,-0.6,,Best bets
+2026-12-22,v4,other,God of War,7.201,5.0,9.4,46,8.0,-0.8,,Best bets
+2026-12-22,v4,other,The Talos Principle 2,7.191,4.9,9.4,45,6.7,0.5,,Best bets
+2026-12-22,v4,other,Hi-Fi Rush,7.166,4.9,9.3,44,7.1,0.1,,Best bets
+2026-12-22,v4,other,Astro's Playroom,7.161,4.9,9.3,44,7.1,0.1,,Best bets
+2026-12-22,v4,other,Tactical Breach Wizards,7.133,4.9,9.3,44,6.7,0.4,,Strong
+2026-12-22,v4,other,Psychonauts 2,7.06,4.8,9.2,42,6.9,0.2,,Strong
+2026-12-22,v4,other,Dishonored 2,6.898,4.7,9.1,40,6.9,0.0,,Strong
+2026-12-22,v4,other,Metal Gear Solid V: The Phantom Pain,6.897,4.7,9.1,40,7.3,-0.4,,Strong
+2026-12-22,v4,other,God of War Ragnarök,6.891,4.6,9.1,40,7.7,-0.8,,Strong
+2026-12-22,v4,other,Ghost of Yōtei,6.882,4.6,9.0,40,7.6,-0.7,,Strong
+2026-12-22,v4,other,Tametsi,6.852,4.6,9.0,40,6.2,0.7,,Strong
+2026-12-22,v4,other,Hexcells Infinite,6.85,4.6,9.0,40,6.2,0.6,,Strong
+2026-12-22,v4,other,Dishonored,6.844,4.6,9.0,39,6.8,0.0,,Strong
+2026-12-22,v4,other,Half-Life 2,6.77,4.5,8.9,38,7.3,-0.5,,Strong
+2026-12-22,v4,other,Ultrakill,6.762,4.5,8.9,38,7.2,-0.4,,Strong
+2026-12-22,v4,other,Antichamber,6.762,4.5,8.9,38,6.1,0.7,,Strong
+2026-12-22,v4,other,Riven,6.76,4.5,8.9,37,6.0,0.8,,Strong
+2026-12-22,v4,other,Uncharted: The Lost Legacy,6.755,4.5,8.9,37,7.4,-0.6,,Strong
+2026-12-22,v4,other,Pony Island,6.739,4.5,8.9,36,6.2,0.5,,Worth a look
+2026-12-22,v4,other,Slay the Spire 2,6.712,4.5,8.9,36,6.1,0.6,,Worth a look
+2026-12-22,v4,other,Shadow of the Colossus,6.681,4.4,8.8,35,7.3,-0.6,,Worth a look
+2026-12-22,v4,other,Red Dead Redemption 2,6.676,4.4,8.8,35,7.8,-1.1,,Worth a look
+2026-12-22,v4,other,The Last of Us Part II,6.656,4.4,8.8,33,7.6,-0.9,,Worth a look
+2026-12-22,v4,other,Ghost of Tsushima,6.656,4.4,8.8,33,7.4,-0.7,,Worth a look
+2026-12-22,v4,other,Gunpoint,6.645,4.4,8.8,32,6.1,0.5,,Worth a look
+2026-12-22,v4,other,Stephen's Sausage Roll,6.621,4.4,8.8,31,6.2,0.4,,Worth a look
+2026-12-22,v4,other,Horizon Zero Dawn,6.597,4.4,8.8,29,7.3,-0.7,,Worth a look
+2026-12-22,v4,other,Lingo,6.585,4.3,8.7,29,5.8,0.8,,Worth a look
+2026-12-22,v4,other,The Hex,6.584,4.3,8.7,29,5.9,0.7,,Worth a look
+2026-12-22,v4,other,Pseudoregalia,6.562,4.3,8.7,29,6.4,0.2,,Worth a look
+2026-12-22,v4,other,Ratchet & Clank: Rift Apart,6.474,4.2,8.6,28,6.9,-0.4,,Worth a look
+2026-12-22,v4,other,Recursed,6.462,4.2,8.6,28,6.2,0.3,,Worth a look
+2026-12-22,v4,other,The Murder of Sonic the Hedgehog,6.406,4.2,8.6,28,6.4,0.0,,Worth a look
+2026-12-22,v4,other,The Swapper,6.369,4.1,8.5,28,6.0,0.4,,Worth a look
+2026-12-22,v4,other,Exapunks,6.365,4.1,8.5,28,6.2,0.2,,Worth a look
+2026-12-22,v4,other,Marvel's Spider-Man 2,6.361,4.1,8.5,28,7.1,-0.7,,Worth a look
+2026-12-22,v4,other,Deathloop,6.315,4.1,8.5,25,6.2,0.1,,Worth a look
+2026-12-22,v4,other,Tearaway Unfolded,6.275,4.0,8.4,24,6.0,0.3,,Worth a look
+2026-12-22,v4,other,Void Stranger,6.193,4.0,8.4,22,5.6,0.6,,Worth a look
+2026-12-22,v4,other,Prey,6.193,4.0,8.4,22,6.5,-0.3,,Worth a look
+2026-12-22,v4,other,Detroit: Become Human,6.129,3.9,8.3,21,7.3,-1.2,,Worth a look
+2026-12-22,v4,other,Mass Effect Legendary Edition,5.964,3.7,8.1,18,7.1,-1.1,,Worth a look
+2026-12-22,v4,other,Noita,5.954,3.7,8.1,18,6.2,-0.2,,Worth a look
+2026-12-22,v4,other,Hermit and Pig,5.914,3.7,8.1,18,6.3,-0.4,,Below top 50
+2026-12-22,v4,other,Jusant,5.856,3.6,8.0,18,6.2,-0.3,,Below top 50
+2026-12-22,v4,other,Shadows of Doubt,5.813,3.6,8.0,15,5.3,0.5,,Below top 50
+2026-12-22,v4,other,ZeroRanger,5.802,3.6,8.0,15,6.1,-0.3,,Below top 50
+2026-12-22,v4,other,A Way Out,5.736,3.5,7.9,15,6.6,-0.9,,Below top 50
+2026-12-22,v4,other,Gravity Rush Remastered,5.695,3.5,7.9,14,5.9,-0.2,,Wildcard
+2026-12-22,v4,other,Sackboy: A Big Adventure,5.665,3.4,7.8,14,5.7,0.0,,Below top 50
+2026-12-22,v4,other,The Last Guardian,5.653,3.4,7.8,14,6.6,-0.9,,Below top 50
+2026-12-22,v4,other,Pyre,5.599,3.4,7.8,13,6.1,-0.5,,Below top 50
+2026-12-22,v4,other,Resogun,5.577,3.3,7.7,13,6.1,-0.5,,Below top 50
+2026-12-22,v4,other,Rift Wizard,5.439,3.2,7.6,12,5.6,-0.2,,Below top 50
+2026-12-22,v4,other,Returnal,5.252,3.0,7.4,10,6.2,-0.9,,Below top 50
+2026-12-22,v4,other,Rematch,5.174,2.9,7.3,8,5.7,-0.5,,Wildcard
+2026-12-22,v4,other,Islands of Insight,5.05,2.8,7.2,6,4.9,0.2,,Below top 50
+2026-12-22,v4,other,Ballionaire,4.782,2.5,6.9,4,5.0,-0.2,,Below top 50
+2026-12-22,v4,other,Somerville,4.151,1.9,6.3,0,5.1,-0.9,,Wildcard
+2026-12-22,v4,movies,Oldboy,8.287,6.7,9.7,75,7.3,1.0,,Best bets
+2026-12-22,v4,movies,Stand by Me,8.234,6.7,9.7,75,7.2,1.0,,Best bets
+2026-12-22,v4,movies,American History X,8.122,6.6,9.6,72,7.4,0.7,,Best bets
+2026-12-22,v4,movies,The Secret in Their Eyes,8.117,6.6,9.6,72,7.3,0.8,,Best bets
+2026-12-22,v4,movies,Capernaum,8.087,6.5,9.5,70,7.4,0.7,,Best bets
+2026-12-22,v4,movies,Incendies,8.036,6.5,9.5,69,7.3,0.7,,Best bets
+2026-12-22,v4,movies,Sing Street,7.963,6.4,9.4,67,7.2,0.8,,Best bets
+2026-12-22,v4,movies,Mary and Max,7.948,6.4,9.4,67,7.2,0.7,,Strong
+2026-12-22,v4,movies,I Want to Eat Your Pancreas,7.933,6.4,9.4,67,7.2,0.7,,Strong
+2026-12-22,v4,movies,A Silent Voice,7.904,6.3,9.4,66,7.3,0.6,,Strong
+2026-12-22,v4,movies,WALL·E,7.88,6.3,9.3,65,7.4,0.5,,Strong
+2026-12-22,v4,movies,Drishyam,7.858,6.3,9.3,64,7.3,0.6,,Strong
+2026-12-22,v4,movies,Good Will Hunting,7.84,6.3,9.3,62,7.4,0.4,,Strong
+2026-12-22,v4,movies,The Usual Suspects,7.832,6.3,9.3,62,7.4,0.4,,Strong
+2026-12-22,v4,movies,Nine Queens,7.831,6.3,9.3,62,7.2,0.6,,Strong
+2026-12-22,v4,movies,The Hunt,7.827,6.3,9.3,61,7.3,0.5,,Strong
+2026-12-22,v4,movies,Look Back,7.826,6.3,9.3,61,7.1,0.7,,Strong
+2026-12-22,v4,movies,Wolf Children,7.78,6.2,9.2,59,7.2,0.6,,Strong
+2026-12-22,v4,movies,Inside Out,7.759,6.2,9.2,58,7.2,0.6,,Strong
+2026-12-22,v4,movies,Dead Poets Society,7.758,6.2,9.2,58,7.2,0.6,,Strong
+2026-12-22,v4,movies,Cinema Paradiso,7.756,6.2,9.2,58,7.4,0.4,,Strong
+2026-12-22,v4,movies,Before Sunset,7.746,6.2,9.2,58,7.2,0.5,,Worth a look
+2026-12-22,v4,movies,Children of Men,7.707,6.1,9.2,57,7.2,0.5,,Worth a look
+2026-12-22,v4,movies,The Way Way Back,7.686,6.1,9.1,57,6.9,0.8,,Worth a look
+2026-12-22,v4,movies,Portrait of a Lady on Fire,7.683,6.1,9.1,57,7.2,0.5,,Worth a look
+2026-12-22,v4,movies,Perfect Blue,7.678,6.1,9.1,57,7.2,0.5,,Worth a look
+2026-12-22,v4,movies,Castaway on the Moon,7.669,6.1,9.1,57,7.1,0.6,,Worth a look
+2026-12-22,v4,movies,Ex Machina,7.66,6.1,9.1,57,7.1,0.6,,Worth a look
+2026-12-22,v4,movies,Dear Ex,7.611,6.1,9.1,56,6.9,0.7,,Worth a look
+2026-12-22,v4,movies,Flow,7.598,6.0,9.1,56,7.1,0.5,,Worth a look
+2026-12-22,v4,movies,12th Fail,7.592,6.0,9.0,56,7.5,0.1,,Worth a look
+2026-12-22,v4,movies,Laapataa Ladies,7.589,6.0,9.0,56,7.3,0.3,,Worth a look
+2026-12-22,v4,movies,Little Miss Sunshine,7.589,6.0,9.0,56,7.1,0.5,,Worth a look
+2026-12-22,v4,movies,Seven,7.575,6.0,9.0,54,7.5,0.1,,Worth a look
+2026-12-22,v4,movies,The Voice of Hind Rajab,7.575,6.0,9.0,54,7.3,0.3,,Worth a look
+2026-12-22,v4,movies,Maquia: When the Promised Flower Blooms,7.564,6.0,9.0,54,7.0,0.6,,Worth a look
+2026-12-22,v4,movies,The Iron Giant,7.554,6.0,9.0,54,7.2,0.4,,Worth a look
+2026-12-22,v4,movies,The Farewell,7.552,6.0,9.0,54,7.0,0.6,,Worth a look
+2026-12-22,v4,movies,The Holdovers,7.544,6.0,9.0,54,7.2,0.3,,Worth a look
+2026-12-22,v4,movies,Sentimental Value,7.541,6.0,9.0,54,7.1,0.4,,Worth a look
+2026-12-22,v4,movies,Mirror Game,7.526,6.0,9.0,53,7.5,0.0,,Worth a look
+2026-12-22,v4,movies,Klaus,7.526,6.0,9.0,53,7.3,0.2,,Worth a look
+2026-12-22,v4,movies,The Sixth Sense,7.525,6.0,9.0,53,7.3,0.2,,Worth a look
+2026-12-22,v4,movies,Forgotten,7.51,6.0,9.0,53,6.9,0.6,,Worth a look
+2026-12-22,v4,movies,Mid90s,7.493,5.9,8.9,52,6.9,0.6,,Worth a look
+2026-12-22,v4,movies,Chhichhore,7.492,5.9,8.9,52,7.3,0.2,,Worth a look
+2026-12-22,v4,movies,Taare Zameen Par,7.491,5.9,8.9,52,7.3,0.2,,Worth a look
+2026-12-22,v4,movies,Bad Genius,7.486,5.9,8.9,52,7.0,0.5,,Worth a look
+2026-12-22,v4,movies,Comrades: Almost a Love Story,7.485,5.9,8.9,52,7.2,0.3,,Worth a look
+2026-12-22,v4,movies,Before Sunrise,7.484,5.9,8.9,52,7.2,0.3,,Worth a look
+2026-12-22,v4,movies,Confessions,7.478,5.9,8.9,52,7.0,0.5,,Below top 50
+2026-12-22,v4,movies,Léon: The Professional,7.475,5.9,8.9,52,7.4,0.1,,Below top 50
+2026-12-22,v4,movies,Departures,7.44,5.9,8.9,51,7.2,0.2,,Below top 50
+2026-12-22,v4,movies,A Sun,7.434,5.9,8.9,51,7.0,0.4,,Below top 50
+2026-12-22,v4,movies,The Wild Robot,7.434,5.9,8.9,51,7.2,0.2,,Wildcard
+2026-12-22,v4,movies,Tokyo Godfathers,7.427,5.9,8.9,50,7.1,0.3,,Below top 50
+2026-12-22,v4,movies,Prisoners,7.426,5.9,8.9,50,7.3,0.1,,Below top 50
+2026-12-22,v4,movies,Silenced,7.426,5.9,8.9,50,7.2,0.2,,Below top 50
+2026-12-22,v4,movies,Arrival,7.398,5.8,8.9,50,7.2,0.2,,Below top 50
+2026-12-22,v4,movies,Dying to Survive,7.396,5.8,8.9,50,7.1,0.3,,Below top 50
+2026-12-22,v4,movies,Trainspotting,7.389,5.8,8.8,50,7.2,0.2,,Wildcard
+2026-12-22,v4,movies,Mad World,7.354,5.8,8.8,47,7.0,0.4,,Below top 50
+2026-12-22,v4,movies,About Elly,7.351,5.8,8.8,47,7.2,0.2,,Below top 50
+2026-12-22,v4,movies,Once,7.349,5.8,8.8,47,7.1,0.2,,Below top 50
+2026-12-22,v4,movies,Wild Tales,7.348,5.8,8.8,47,7.2,0.1,,Below top 50
+2026-12-22,v4,movies,Millennium Actress,7.324,5.8,8.8,47,7.1,0.2,,Below top 50
+2026-12-22,v4,movies,"Like Father, Like Son",7.317,5.8,8.8,47,7.1,0.2,,Below top 50
+2026-12-22,v4,movies,5 Centimeters per Second,7.304,5.7,8.8,46,6.9,0.4,,Below top 50
+2026-12-22,v4,movies,The Invisible Guest,7.302,5.7,8.8,46,7.2,0.1,,Below top 50
+2026-12-22,v4,movies,Aftersun,7.291,5.7,8.7,46,7.0,0.3,,Below top 50
+2026-12-22,v4,movies,The Platform,7.284,5.7,8.7,45,6.7,0.6,,Below top 50
+2026-12-22,v4,movies,Suzume,7.283,5.7,8.7,45,7.0,0.3,,Below top 50
+2026-12-22,v4,movies,One Cut of the Dead,7.271,5.7,8.7,45,7.0,0.3,,Below top 50
+2026-12-22,v4,movies,The Departed,7.271,5.7,8.7,45,7.4,-0.1,,Below top 50
+2026-12-22,v4,movies,Kahaani,7.263,5.7,8.7,43,7.2,0.1,,Below top 50
+2026-12-22,v4,movies,Petite Maman,7.261,5.7,8.7,43,6.9,0.4,,Below top 50
+2026-12-22,v4,movies,"Hi, Mom",7.258,5.7,8.7,43,6.9,0.4,,Below top 50
+2026-12-22,v4,movies,My Life as a Zucchini,7.255,5.7,8.7,43,7.1,0.2,,Below top 50
+2026-12-22,v4,movies,Raise the Red Lantern,7.255,5.7,8.7,43,7.2,0.1,,Below top 50
+2026-12-22,v4,movies,Moon,7.252,5.7,8.7,43,7.1,0.2,,Below top 50
+2026-12-22,v4,movies,Captain Fantastic,7.24,5.7,8.7,42,7.1,0.1,,Below top 50
+2026-12-22,v4,movies,The Lunchbox,7.24,5.7,8.7,42,7.1,0.1,,Below top 50
+2026-12-22,v4,movies,Andhadhun,7.222,5.7,8.7,42,7.3,-0.1,,Below top 50
+2026-12-22,v4,movies,Society of the Snow,7.217,5.7,8.7,42,7.1,0.1,,Below top 50
+2026-12-22,v4,movies,Decision to Leave,7.214,5.7,8.7,42,6.8,0.4,,Below top 50
+2026-12-22,v4,movies,A Simple Life,7.213,5.7,8.7,42,7.0,0.2,,Below top 50
+2026-12-22,v4,movies,A Man Called Ove,7.213,5.7,8.7,42,7.1,0.1,,Below top 50
+2026-12-22,v4,movies,Searching,7.194,5.6,8.6,42,7.0,0.2,,Below top 50
+2026-12-22,v4,movies,Hamnet,7.194,5.6,8.6,42,7.1,0.1,,Below top 50
+2026-12-22,v4,movies,Infernal Affairs,7.176,5.6,8.6,41,7.2,0.0,,Below top 50
+2026-12-22,v4,movies,Happy Together,7.174,5.6,8.6,41,7.0,0.2,,Below top 50
+2026-12-22,v4,movies,Another Round,7.171,5.6,8.6,41,7.1,0.1,,Below top 50
+2026-12-22,v4,movies,The Girl Who Leapt Through Time,7.168,5.6,8.6,41,7.0,0.2,,Below top 50
+2026-12-22,v4,movies,The Truman Show,7.164,5.6,8.6,40,7.3,-0.1,,Below top 50
+2026-12-22,v4,movies,Your Name Engraved Herein,7.158,5.6,8.6,40,6.9,0.3,,Below top 50
+2026-12-22,v4,movies,Central Station,7.149,5.6,8.6,40,7.2,-0.1,,Below top 50
+2026-12-22,v4,movies,Flipped,7.145,5.6,8.6,40,7.0,0.1,,Below top 50
+2026-12-22,v4,movies,A Taxi Driver,7.131,5.6,8.6,39,7.1,0.0,,Below top 50
+2026-12-22,v4,movies,Anatomy of a Fall,7.121,5.6,8.6,39,7.0,0.1,,Below top 50
+2026-12-22,v4,movies,Secret,7.118,5.6,8.6,39,7.0,0.1,,Below top 50
+2026-12-22,v4,movies,Gone Baby Gone,7.102,5.5,8.6,38,7.0,0.1,,Below top 50
+2026-12-22,v4,movies,"Josee, the Tiger and the Fish",7.102,5.5,8.6,38,7.1,0.0,,Below top 50
+2026-12-22,v4,movies,There's Still Tomorrow,7.099,5.5,8.6,38,7.1,0.0,,Below top 50
+2026-12-22,v4,movies,Nightcrawler,7.087,5.5,8.5,38,7.1,0.0,,Below top 50
+2026-12-22,v4,movies,Perfect Strangers,7.086,5.5,8.5,38,7.1,0.0,,Below top 50
+2026-12-22,v4,movies,The Body,7.077,5.5,8.5,38,7.0,0.1,,Below top 50
+2026-12-22,v4,movies,The Last Dance,7.07,5.5,8.5,38,7.1,0.0,,Below top 50
+2026-12-22,v4,movies,A Moment to Remember,7.066,5.5,8.5,38,7.2,-0.1,,Below top 50
+2026-12-22,v4,movies,Chungking Express,7.064,5.5,8.5,38,7.2,-0.1,,Below top 50
+2026-12-22,v4,movies,Our Times,7.06,5.5,8.5,37,7.0,0.1,,Below top 50
+2026-12-22,v4,movies,The Salesman,7.06,5.5,8.5,37,7.1,0.0,,Below top 50
+2026-12-22,v4,movies,Mystic River,7.05,5.5,8.5,37,7.2,-0.2,,Below top 50
+2026-12-22,v4,movies,Knives Out,7.038,5.5,8.5,37,7.2,-0.2,,Below top 50
+2026-12-22,v4,movies,The Guilty,7.026,5.5,8.5,37,7.0,0.0,,Below top 50
+2026-12-22,v4,movies,Miracle in Cell No. 7,7.016,5.5,8.5,37,7.2,-0.2,,Below top 50
+2026-12-22,v4,movies,Still Walking,7.015,5.5,8.5,37,7.1,-0.1,,Below top 50
+2026-12-22,v4,movies,It Was Just an Accident,6.984,5.4,8.4,37,6.9,0.1,,Below top 50
+2026-12-22,v4,movies,20th Century Girl,6.97,5.4,8.4,35,7.0,0.0,,Below top 50
+2026-12-22,v4,movies,Coherence,6.948,5.4,8.4,34,6.8,0.1,,Below top 50
+2026-12-22,v4,movies,Train to Busan,6.948,5.4,8.4,34,7.0,-0.1,,Below top 50
+2026-12-22,v4,movies,The Teachers' Lounge,6.945,5.4,8.4,34,6.9,0.0,,Below top 50
+2026-12-22,v4,movies,Begin Again,6.941,5.4,8.4,34,6.9,0.0,,Below top 50
+2026-12-22,v4,movies,1987: When the Day Comes,6.937,5.4,8.4,34,7.1,-0.2,,Below top 50
+2026-12-22,v4,movies,Ratsasan,6.925,5.4,8.4,34,7.3,-0.4,,Below top 50
+2026-12-22,v4,movies,Zodiac,6.922,5.4,8.4,33,7.1,-0.2,,Below top 50
+2026-12-22,v4,movies,Badhaai Ho,6.921,5.4,8.4,33,7.1,-0.2,,Below top 50
+2026-12-22,v4,movies,Tangerines,6.909,5.3,8.4,33,7.2,-0.3,,Wildcard
+2026-12-22,v4,movies,The Man from Earth,6.866,5.3,8.3,30,7.1,-0.2,,Below top 50
+2026-12-22,v4,movies,Dangal,6.861,5.3,8.3,30,7.3,-0.4,,Below top 50
+2026-12-22,v4,movies,My Sassy Girl,6.826,5.3,8.3,29,7.1,-0.3,,Below top 50
+2026-12-22,v4,movies,In Bruges,6.792,5.2,8.2,28,7.2,-0.4,,Below top 50
+2026-12-22,v4,movies,Beyond the Infinite Two Minutes,6.785,5.2,8.2,28,6.9,-0.1,,Below top 50
+2026-12-22,v4,movies,Palm Springs,6.74,5.2,8.2,26,6.9,-0.2,,Below top 50
+2026-12-22,v4,movies,3-Iron,6.731,5.2,8.2,26,7.2,-0.5,,Below top 50
+2026-12-22,v4,movies,Catch Me If You Can,6.709,5.1,8.2,25,7.2,-0.5,,Below top 50
+2026-12-22,v4,movies,The Call,6.707,5.1,8.2,24,6.8,-0.1,,Below top 50
+2026-12-22,v4,movies,Timecrimes,6.684,5.1,8.1,23,6.8,-0.1,,Below top 50
+2026-12-22,v4,movies,Primal Fear,6.604,5.0,8.1,20,7.1,-0.5,,Below top 50
+2026-12-22,v4,movies,More Than Blue,6.391,4.8,7.8,14,6.9,-0.5,,Below top 50
+2026-12-22,v4,movies,Primer,6.33,4.8,7.8,14,6.6,-0.3,,Below top 50
+2026-12-22,v4,movies,Summer Wars,6.144,4.6,7.6,13,6.9,-0.8,,Below top 50
+2026-12-22,v4,movies,KPop Demon Hunters,5.93,4.4,7.4,7,6.9,-1.0,,Below top 50
+2026-12-22,v4,tv,How To with John Wilson,9.199,7.6,10,91,8.3,0.9,,Best bets
+2026-12-22,v4,tv,Reservation Dogs,9.0,7.4,10,88,8.2,0.8,,Best bets
+2026-12-22,v4,tv,Tear Along the Dotted Line,8.928,7.3,10,88,8.3,0.6,,Best bets
+2026-12-22,v4,tv,Watchmen,8.923,7.3,10,88,8.1,0.8,,Best bets
+2026-12-22,v4,tv,Utopia,8.857,7.3,10,88,8.2,0.7,,Best bets
+2026-12-22,v4,tv,The Leftovers,8.836,7.2,10,88,8.2,0.6,,Best bets
+2026-12-22,v4,tv,Someday or One Day,8.817,7.2,10,88,8.2,0.6,,Best bets
+2026-12-22,v4,tv,Joe Pera Talks with You,8.812,7.2,10,88,8.4,0.4,,Best bets
+2026-12-22,v4,tv,First Love,8.797,7.2,10,88,8.2,0.6,,Best bets
+2026-12-22,v4,tv,Scavengers Reign,8.787,7.2,10,88,8.3,0.5,,Best bets
+2026-12-22,v4,tv,Takopi's Original Sin,8.695,7.1,10,86,8.4,0.3,,Strong
+2026-12-22,v4,tv,I Told Sunset About You,8.694,7.1,10,86,8.3,0.4,,Strong
+2026-12-22,v4,tv,The OA,8.671,7.1,10,86,8.0,0.7,,Strong
+2026-12-22,v4,tv,Undone,8.666,7.1,10,86,8.1,0.6,,Strong
+2026-12-22,v4,tv,Dave,8.664,7.1,10,86,8.1,0.6,,Strong
+2026-12-22,v4,tv,Cowboy Bebop,8.66,7.1,10,86,8.5,0.2,,Strong
+2026-12-22,v4,tv,Odd Taxi,8.65,7.0,10,86,8.2,0.5,,Strong
+2026-12-22,v4,tv,My Liberation Notes,8.65,7.0,10,86,8.1,0.6,,Strong
+2026-12-22,v4,tv,Review,8.646,7.0,10,83,8.2,0.4,,Strong
+2026-12-22,v4,tv,Normal People,8.64,7.0,10,83,8.2,0.4,,Strong
+2026-12-22,v4,tv,Frieren: Beyond Journey's End,8.628,7.0,10,83,8.5,0.1,,Strong
+2026-12-22,v4,tv,Ping Pong the Animation,8.607,7.0,10.0,81,8.3,0.3,,Strong
+2026-12-22,v4,tv,The Midnight Gospel,8.589,7.0,10.0,81,8.1,0.5,,Strong
+2026-12-22,v4,tv,Detectorists,8.576,7.0,10.0,81,8.3,0.3,,Strong
+2026-12-22,v4,tv,My So-Called Life,8.566,7.0,9.9,81,8.2,0.4,,Strong
+2026-12-22,v4,tv,Mo,8.532,6.9,9.9,80,8.0,0.5,,Worth a look
+2026-12-22,v4,tv,Big Boys,8.521,6.9,9.9,80,8.2,0.3,,Worth a look
+2026-12-22,v4,tv,Years and Years,8.512,6.9,9.9,80,8.1,0.4,,Worth a look
+2026-12-22,v4,tv,Pluto,8.509,6.9,9.9,78,8.1,0.4,,Worth a look
+2026-12-22,v4,tv,Pantheon,8.508,6.9,9.9,78,8.3,0.2,,Worth a look
+2026-12-22,v4,tv,Carol & the End of the World,8.507,6.9,9.9,78,7.8,0.7,,Worth a look
+2026-12-22,v4,tv,Devs,8.491,6.9,9.9,78,7.9,0.6,,Worth a look
+2026-12-22,v4,tv,Over the Garden Wall,8.483,6.9,9.9,78,8.4,0.1,,Worth a look
+2026-12-22,v4,tv,After Life,8.481,6.9,9.9,78,8.2,0.3,,Worth a look
+2026-12-22,v4,tv,Pen15,8.46,6.9,9.8,78,8.1,0.4,,Worth a look
+2026-12-22,v4,tv,Life on Mars,8.454,6.8,9.8,77,8.2,0.3,,Worth a look
+2026-12-22,v4,tv,Pluribus,8.447,6.8,9.8,77,8.0,0.4,,Worth a look
+2026-12-22,v4,tv,Flight of the Conchords,8.438,6.8,9.8,77,8.3,0.1,,Worth a look
+2026-12-22,v4,tv,Maniac,8.391,6.8,9.8,75,7.9,0.5,,Worth a look
+2026-12-22,v4,tv,The Jinx,8.391,6.8,9.8,75,8.3,0.1,,Worth a look
+2026-12-22,v4,tv,Extras,8.389,6.8,9.8,75,8.2,0.2,,Worth a look
+2026-12-22,v4,tv,The Curse,8.379,6.8,9.8,75,7.7,0.7,,Worth a look
+2026-12-22,v4,tv,Common Side Effects,8.37,6.8,9.8,74,8.3,0.1,,Worth a look
+2026-12-22,v4,tv,Somebody Somewhere,8.368,6.8,9.7,74,8.2,0.2,,Worth a look
+2026-12-22,v4,tv,Feel Good,8.366,6.8,9.7,74,7.9,0.5,,Worth a look
+2026-12-22,v4,tv,Russian Doll,8.36,6.8,9.7,74,7.9,0.5,,Worth a look
+2026-12-22,v4,tv,Band of Brothers,8.339,6.7,9.7,74,8.7,-0.4,,Worth a look
+2026-12-22,v4,tv,Arcane,8.336,6.7,9.7,74,8.5,-0.2,,Worth a look
+2026-12-22,v4,tv,Your Lie in April,8.328,6.7,9.7,74,8.3,0.0,,Worth a look
+2026-12-22,v4,tv,This Country,8.325,6.7,9.7,74,8.2,0.1,,Worth a look
+2026-12-22,v4,tv,The Long Season,8.319,6.7,9.7,74,8.3,0.0,,Below top 50
+2026-12-22,v4,tv,The Inbetweeners,8.315,6.7,9.7,74,8.2,0.1,,Below top 50
+2026-12-22,v4,tv,Counterpart,8.274,6.7,9.7,71,8.0,0.3,,Below top 50
+2026-12-22,v4,tv,Twenty-Five Twenty-One,8.27,6.7,9.7,71,8.3,0.0,,Below top 50
+2026-12-22,v4,tv,Shrinking,8.266,6.7,9.6,71,8.1,0.2,,Below top 50
+2026-12-22,v4,tv,Baby Reindeer,8.266,6.7,9.6,71,7.9,0.4,,Below top 50
+2026-12-22,v4,tv,Steins;Gate,8.257,6.7,9.6,71,8.4,-0.1,,Below top 50
+2026-12-22,v4,tv,Colin from Accounts,8.251,6.6,9.6,70,8.1,0.2,,Below top 50
+2026-12-22,v4,tv,Move to Heaven,8.246,6.6,9.6,70,8.3,-0.1,,Below top 50
+2026-12-22,v4,tv,Adolescence,8.226,6.6,9.6,70,8.1,0.1,,Below top 50
+2026-12-22,v4,tv,The Haunting of Hill House,8.217,6.6,9.6,70,8.3,-0.1,,Below top 50
+2026-12-22,v4,tv,D.P.,8.215,6.6,9.6,70,8.1,0.1,,Below top 50
+2026-12-22,v4,tv,Long Story Short,8.213,6.6,9.6,70,8.0,0.2,,Below top 50
+2026-12-22,v4,tv,Silo,8.213,6.6,9.6,70,8.1,0.1,,Below top 50
+2026-12-22,v4,tv,When They See Us,8.21,6.6,9.6,70,8.4,-0.2,,Below top 50
+2026-12-22,v4,tv,Spaced,8.201,6.6,9.6,70,8.3,-0.1,,Below top 50
+2026-12-22,v4,tv,I Think You Should Leave,8.188,6.6,9.6,70,8.1,0.1,,Below top 50
+2026-12-22,v4,tv,Summer Time Rendering,8.187,6.6,9.6,70,8.1,0.1,,Below top 50
+2026-12-22,v4,tv,Ripley,8.185,6.6,9.6,70,8.1,0.1,,Below top 50
+2026-12-22,v4,tv,Violet Evergarden,8.171,6.6,9.6,70,8.2,0.0,,Below top 50
+2026-12-22,v4,tv,Pushing Daisies,8.165,6.6,9.5,70,8.2,0.0,,Below top 50
+2026-12-22,v4,tv,Death's Game,8.163,6.6,9.5,70,8.2,0.0,,Below top 50
+2026-12-22,v4,tv,Twinkling Watermelon,8.148,6.5,9.5,70,8.4,-0.3,,Below top 50
+2026-12-22,v4,tv,The Bad Kids,8.148,6.5,9.5,70,8.2,-0.1,,Below top 50
+2026-12-22,v4,tv,Detroiters,8.137,6.5,9.5,68,8.1,0.0,,Below top 50
+2026-12-22,v4,tv,Navillera,8.136,6.5,9.5,68,8.3,-0.2,,Below top 50
+2026-12-22,v4,tv,Heated Rivalry,8.135,6.5,9.5,68,8.4,-0.3,,Below top 50
+2026-12-22,v4,tv,This Is Going to Hurt,8.129,6.5,9.5,68,8.2,-0.1,,Below top 50
+2026-12-22,v4,tv,Anne with an E,8.125,6.5,9.5,68,8.3,-0.2,,Below top 50
+2026-12-22,v4,tv,The Chair Company,8.124,6.5,9.5,68,7.8,0.3,,Below top 50
+2026-12-22,v4,tv,Mindhunter,8.12,6.5,9.5,68,8.3,-0.2,,Below top 50
+2026-12-22,v4,tv,Station Eleven,8.117,6.5,9.5,67,7.8,0.3,,Below top 50
+2026-12-22,v4,tv,Young Royals,8.109,6.5,9.5,67,8.1,0.0,,Below top 50
+2026-12-22,v4,tv,Wave Makers,8.1,6.5,9.5,67,8.2,-0.1,,Below top 50
+2026-12-22,v4,tv,Weak Hero Class 1,8.085,6.5,9.5,67,8.2,-0.1,,Below top 50
+2026-12-22,v4,tv,Vinland Saga,8.084,6.5,9.5,67,8.5,-0.4,,Below top 50
+2026-12-22,v4,tv,The World Between Us,8.08,6.5,9.5,67,8.3,-0.2,,Below top 50
+2026-12-22,v4,tv,Fawlty Towers,8.078,6.5,9.5,67,8.4,-0.3,,Below top 50
+2026-12-22,v4,tv,Goblin,8.071,6.5,9.5,67,8.3,-0.2,,Below top 50
+2026-12-22,v4,tv,Paul T. Goldman,8.068,6.5,9.5,67,7.9,0.2,,Below top 50
+2026-12-22,v4,tv,Fullmetal Alchemist: Brotherhood,8.059,6.5,9.4,67,8.5,-0.4,,Below top 50
+2026-12-22,v4,tv,The Penguin,8.054,6.4,9.4,67,8.3,-0.2,,Below top 50
+2026-12-22,v4,tv,Cunk on Earth,8.048,6.4,9.4,67,8.1,-0.1,,Below top 50
+2026-12-22,v4,tv,Moving,8.04,6.4,9.4,67,8.2,-0.2,,Below top 50
+2026-12-22,v4,tv,Breathtaking,8.038,6.4,9.4,67,8.0,0.0,,Below top 50
+2026-12-22,v4,tv,Anohana: The Flower We Saw That Day,8.037,6.4,9.4,67,8.1,-0.1,,Below top 50
+2026-12-22,v4,tv,Sort Of,8.034,6.4,9.4,67,7.9,0.1,,Below top 50
+2026-12-22,v4,tv,Daily Dose of Sunshine,8.029,6.4,9.4,67,8.1,-0.1,,Below top 50
+2026-12-22,v4,tv,Weightlifting Fairy Kim Bok-joo,8.015,6.4,9.4,67,8.2,-0.2,,Below top 50
+2026-12-22,v4,tv,Crashing (UK),8.015,6.4,9.4,67,7.9,0.1,,Below top 50
+2026-12-22,v4,tv,Our Beloved Summer,8.007,6.4,9.4,67,8.1,-0.1,,Below top 50
+2026-12-22,v4,tv,Unbelievable,8.005,6.4,9.4,67,8.2,-0.2,,Below top 50
+2026-12-22,v4,tv,Death Note,8.004,6.4,9.4,67,8.5,-0.5,,Below top 50
+2026-12-22,v4,tv,Party Down,7.986,6.4,9.4,65,8.1,-0.1,,Below top 50
+2026-12-22,v4,tv,Bad Sisters,7.981,6.4,9.4,64,8.1,-0.1,,Below top 50
+2026-12-22,v4,tv,Ugly Delicious,7.97,6.4,9.4,64,8.0,0.0,,Wildcard
+2026-12-22,v4,tv,Poker Face,7.963,6.4,9.3,64,7.9,0.1,,Below top 50
+2026-12-22,v4,tv,Lovely Runner,7.961,6.4,9.3,64,8.3,-0.3,,Below top 50
+2026-12-22,v4,tv,Light Shop,7.96,6.4,9.3,64,8.0,0.0,,Below top 50
+2026-12-22,v4,tv,Overcompensating,7.959,6.4,9.3,64,7.9,0.1,,Below top 50
+2026-12-22,v4,tv,Starstruck,7.958,6.4,9.3,64,7.9,0.1,,Below top 50
+2026-12-22,v4,tv,Big Little Lies,7.942,6.3,9.3,64,8.2,-0.3,,Below top 50
+2026-12-22,v4,tv,The Studio,7.942,6.3,9.3,64,8.0,-0.1,,Below top 50
+2026-12-22,v4,tv,Monster (anime),7.937,6.3,9.3,64,8.4,-0.5,,Below top 50
+2026-12-22,v4,tv,Everything Sucks!,7.935,6.3,9.3,64,7.8,0.1,,Below top 50
+2026-12-22,v4,tv,Reset,7.931,6.3,9.3,64,8.1,-0.2,,Below top 50
+2026-12-22,v4,tv,The Trauma Code: Heroes on Call,7.913,6.3,9.3,64,8.2,-0.3,,Below top 50
+2026-12-22,v4,tv,Dark Matter,7.902,6.3,9.3,64,7.9,0.0,,Below top 50
+2026-12-22,v4,tv,Heartstopper,7.894,6.3,9.3,64,8.2,-0.3,,Below top 50
+2026-12-22,v4,tv,Sharp Objects,7.864,6.3,9.2,64,8.0,-0.1,,Below top 50
+2026-12-22,v4,tv,Blue Eye Samurai,7.852,6.2,9.2,64,8.4,-0.5,,Below top 50
+2026-12-22,v4,tv,11.22.63,7.786,6.2,9.2,59,8.0,-0.2,,Below top 50
+2026-12-22,v4,tv,Taste the Nation,7.784,6.2,9.2,59,8.1,-0.3,,Below top 50
+2026-12-22,v4,tv,Unnatural,7.769,6.2,9.2,58,8.1,-0.3,,Below top 50
+2026-12-22,v4,tv,A Bite of China,7.75,6.1,9.1,57,8.2,-0.5,,Below top 50
+2026-12-22,v4,tv,Alice in Borderland,7.746,6.1,9.1,57,8.0,-0.3,,Below top 50
+2026-12-22,v4,tv,Mr. Sunshine,7.741,6.1,9.1,57,8.3,-0.6,,Below top 50
+2026-12-22,v4,tv,Tuca & Bertie,7.728,6.1,9.1,57,7.8,-0.1,,Below top 50
+2026-12-22,v4,tv,Extraordinary Attorney Woo,7.723,6.1,9.1,57,8.3,-0.6,,Below top 50
+2026-12-22,v4,tv,Culinary Class Wars,7.716,6.1,9.1,57,8.2,-0.5,,Below top 50
+2026-12-22,v4,tv,Juvenile Justice,7.709,6.1,9.1,57,8.0,-0.3,,Below top 50
+2026-12-22,v4,tv,Kingdom,7.7,6.1,9.1,57,8.2,-0.5,,Below top 50
+2026-12-22,v4,tv,Dopesick,7.691,6.1,9.1,57,8.3,-0.6,,Below top 50
+2026-12-22,v4,tv,Street Food: Asia,7.674,6.1,9.1,57,8.0,-0.3,,Below top 50
+2026-12-22,v4,tv,The Glory,7.67,6.1,9.1,57,8.1,-0.4,,Below top 50
+2026-12-22,v4,tv,The Good Bad Mother,7.668,6.1,9.1,57,8.2,-0.5,,Below top 50
+2026-12-22,v4,tv,Say Nothing,7.665,6.1,9.0,57,8.1,-0.4,,Wildcard
+2026-12-22,v4,tv,Hometown Cha-Cha-Cha,7.665,6.1,9.0,57,8.2,-0.5,,Below top 50
+2026-12-22,v4,tv,Rap Sh!t,7.661,6.1,9.0,57,7.7,0.0,,Below top 50
+2026-12-22,v4,tv,The Makanai: Cooking for the Maiko House,7.659,6.1,9.0,57,8.1,-0.4,,Below top 50
+2026-12-22,v4,tv,Paradise,7.658,6.1,9.0,57,8.0,-0.3,,Below top 50
+2026-12-22,v4,tv,Vincenzo,7.63,6.0,9.0,54,8.2,-0.6,,Below top 50
+2026-12-22,v4,tv,Salt Fat Acid Heat,7.625,6.0,9.0,54,8.0,-0.4,,Below top 50
+2026-12-22,v4,tv,Street Food: Latin America,7.624,6.0,9.0,54,8.0,-0.4,,Below top 50
+2026-12-22,v4,tv,Mare of Easttown,7.584,6.0,9.0,54,8.2,-0.6,,Below top 50
+2026-12-22,v4,tv,The Night Of,7.581,6.0,9.0,54,8.2,-0.6,,Below top 50
+2026-12-22,v4,tv,Wild Wild Country,7.58,6.0,9.0,54,8.0,-0.4,,Below top 50
+2026-12-22,v4,tv,Erased,7.566,6.0,8.9,54,8.2,-0.6,,Below top 50
+2026-12-22,v4,tv,Lessons in Chemistry,7.542,5.9,8.9,51,8.1,-0.6,,Below top 50
+2026-12-22,v4,tv,Flavorful Origins,7.482,5.9,8.9,51,8.1,-0.6,,Below top 50
+2026-12-22,v4,tv,Flower of Evil,7.476,5.9,8.9,51,8.3,-0.8,,Below top 50
+2026-12-22,v4,tv,Queen of Tears,7.431,5.8,8.8,49,8.1,-0.7,,Wildcard
+2026-12-22,v4,tv,Bodies,7.413,5.8,8.8,49,7.7,-0.3,,Below top 50
+2026-12-22,v4,tv,Black Bird,7.347,5.7,8.7,48,8.1,-0.8,,Below top 50
+2026-12-22,v4,tv,Mouse,7.297,5.7,8.7,46,8.3,-1.0,,Below top 50
+2026-12-22,v4,tv,Signal,7.246,5.6,8.6,45,8.2,-1.0,,Below top 50
+2026-12-22,v4,tv,Stranger,7.119,5.5,8.5,43,8.2,-1.1,,Below top 50
+2026-12-22,v4,tv,The Victims' Game,7.074,5.5,8.5,41,7.9,-0.8,,Below top 50
+2026-12-22,v4,tv,Physical: 100,7.056,5.5,8.4,39,7.9,-0.8,,Below top 50
+2026-12-22,v4,tv,Dept. Q,7.032,5.4,8.4,38,8.1,-1.1,,Below top 50
+2026-12-22,v4,tv,Kaleidoscope,6.685,5.1,8.1,29,7.6,-0.9,,Below top 50
+2026-12-22,v4,board,Gloomhaven: Jaws of the Lion,8.753,7.0,10,81,8.4,0.4,,Best bets
+2026-12-22,v4,board,Dune: Imperium – Uprising,8.727,7.0,10,81,8.6,0.1,,Best bets
+2026-12-22,v4,board,Frosthaven,8.667,6.9,10,81,8.4,0.3,,Best bets
+2026-12-22,v4,board,The Elder Scrolls: Betrayal of the Second Era,8.623,6.9,10,80,8.5,0.1,,Best bets
+2026-12-22,v4,board,SETI: Search for Extraterrestrial Intelligence,8.618,6.9,10,79,8.4,0.2,,Best bets
+2026-12-22,v4,board,The Lord of the Rings: Duel for Middle-earth,8.575,6.8,10,79,8.4,0.2,,Best bets
+2026-12-22,v4,board,Slay the Spire: The Board Game,8.555,6.8,10,79,8.5,0.1,,Best bets
+2026-12-22,v4,board,Arydia: The Paths We Dare Tread,8.55,6.8,10,79,8.2,0.4,,Best bets
+2026-12-22,v4,board,Nemesis: Retaliation,8.507,6.7,10,79,8.1,0.4,,Best bets
+2026-12-22,v4,board,Oathsworn: Into the Deepwood,8.488,6.7,10,79,8.2,0.3,,Best bets
+2026-12-22,v4,board,Clank! Catacombs,8.423,6.7,10,78,8.0,0.4,,Strong
+2026-12-22,v4,board,The Lord of the Rings: Fate of the Fellowship,8.41,6.7,10,78,8.2,0.2,,Strong
+2026-12-22,v4,board,Star Wars: Rebellion,8.39,6.6,10.0,78,8.4,0.0,,Strong
+2026-12-22,v4,board,War of the Ring: Second Edition,8.34,6.6,9.9,77,8.3,0.0,,Strong
+2026-12-22,v4,board,Aeon Trespass: Odyssey,8.245,6.5,9.8,76,8.1,0.1,,Strong
+2026-12-22,v4,board,The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game,8.232,6.5,9.8,76,7.8,0.4,,Strong
+2026-12-22,v4,board,Mage Knight Board Game,8.209,6.4,9.8,75,7.9,0.3,,Strong
+2026-12-22,v4,board,Bomb Busters,8.202,6.4,9.8,75,7.9,0.3,,Strong
+2026-12-22,v4,board,Eclipse: Second Dawn for the Galaxy,8.13,6.4,9.7,73,8.2,-0.1,,Strong
+2026-12-22,v4,board,Cthulhu: Death May Die,8.068,6.3,9.7,71,7.9,0.2,,Strong
+2026-12-22,v4,board,Ticket to Ride Legacy: Legends of the West,8.007,6.2,9.6,69,8.2,-0.2,,Worth a look
+2026-12-22,v4,board,Endeavor: Deep Sea,8.004,6.2,9.6,69,8.0,0.0,,Worth a look
+2026-12-22,v4,board,ISS Vanguard,7.983,6.2,9.6,67,7.8,0.2,,Worth a look
+2026-12-22,v4,board,Voidfall,7.944,6.2,9.5,66,8.1,-0.2,,Worth a look
+2026-12-22,v4,board,Grand Austria Hotel,7.943,6.2,9.5,66,7.7,0.2,,Worth a look
+2026-12-22,v4,board,Pandemic Legacy: Season 0,7.935,6.2,9.5,66,7.9,0.0,,Worth a look
+2026-12-22,v4,board,Return to Dark Tower,7.908,6.1,9.5,65,7.6,0.3,,Worth a look
+2026-12-22,v4,board,Underwater Cities,7.902,6.1,9.5,65,7.8,0.1,,Worth a look
+2026-12-22,v4,board,Blood on the Clocktower,7.882,6.1,9.5,64,8.0,-0.1,,Worth a look
+2026-12-22,v4,board,Final Girl,7.878,6.1,9.5,63,7.9,0.0,,Worth a look
+2026-12-22,v4,board,Eternal Decks,7.869,6.1,9.5,63,7.6,0.3,,Worth a look
+2026-12-22,v4,board,Teotihuacan: City of Gods,7.867,6.1,9.5,63,7.6,0.3,,Worth a look
+2026-12-22,v4,board,Tainted Grail: The Fall of Avalon,7.85,6.1,9.5,63,7.7,0.1,,Worth a look
+2026-12-22,v4,board,Pandemic Legacy: Season 2,7.829,6.1,9.4,63,7.7,0.1,,Worth a look
+2026-12-22,v4,board,Civolution,7.829,6.1,9.4,63,7.8,0.0,,Worth a look
+2026-12-22,v4,board,Food Chain Magnate,7.805,6.0,9.4,61,7.8,0.0,,Worth a look
+2026-12-22,v4,board,SCOUT,7.796,6.0,9.4,61,7.7,0.1,,Worth a look
+2026-12-22,v4,board,Earthborne Rangers,7.795,6.0,9.4,61,7.4,0.4,,Worth a look
+2026-12-22,v4,board,Speakeasy,7.748,6.0,9.4,59,7.9,-0.2,,Worth a look
+2026-12-22,v4,board,Dune: War for Arrakis,7.744,6.0,9.3,59,7.9,-0.2,,Worth a look
+2026-12-22,v4,board,Lisboa,7.727,6.0,9.3,59,7.8,-0.1,,Worth a look
+2026-12-22,v4,board,Mechs vs. Minions,7.718,6.0,9.3,59,7.6,0.1,,Worth a look
+2026-12-22,v4,board,The 7th Citadel,7.679,5.9,9.3,59,7.5,0.2,,Worth a look
+2026-12-22,v4,board,Sleeping Gods: Distant Skies,7.673,5.9,9.3,58,7.4,0.3,,Worth a look
+2026-12-22,v4,board,Wonderland's War,7.645,5.9,9.2,58,7.7,-0.1,,Worth a look
+2026-12-22,v4,board,El Grande,7.642,5.9,9.2,58,7.5,0.1,,Worth a look
+2026-12-22,v4,board,Kanban EV,7.638,5.9,9.2,58,8.0,-0.4,,Worth a look
+2026-12-22,v4,board,On Mars,7.623,5.9,9.2,57,7.9,-0.3,,Worth a look
+2026-12-22,v4,board,Mind MGMT,7.621,5.9,9.2,57,7.3,0.3,,Worth a look
+2026-12-22,v4,board,Hansa Teutonica,7.599,5.8,9.2,56,7.3,0.3,,Worth a look
+2026-12-22,v4,board,Imperial Struggle,7.541,5.8,9.1,54,7.4,0.1,,Below top 50
+2026-12-22,v4,board,Undaunted: Stalingrad,7.53,5.8,9.1,54,7.5,0.0,,Below top 50
+2026-12-22,v4,board,Aeon's End,7.525,5.8,9.1,54,7.6,-0.1,,Below top 50
+2026-12-22,v4,board,The 7th Continent,7.517,5.8,9.1,53,7.5,0.0,,Below top 50
+2026-12-22,v4,board,Marvel Champions: The Card Game,7.507,5.7,9.1,53,8.0,-0.5,,Wildcard
+2026-12-22,v4,board,The Anarchy,7.499,5.7,9.1,53,7.4,0.1,,Below top 50
+2026-12-22,v4,board,Clank! In! Space!,7.491,5.7,9.1,53,7.4,0.1,,Below top 50
+2026-12-22,v4,board,Dwellings of Eldervale,7.478,5.7,9.1,52,7.6,-0.1,,Below top 50
+2026-12-22,v4,board,So Clover!,7.47,5.7,9.1,52,7.3,0.2,,Below top 50
+2026-12-22,v4,board,Clans of Caledonia,7.451,5.7,9.1,52,7.7,-0.2,,Below top 50
+2026-12-22,v4,board,The Red Cathedral,7.45,5.7,9.1,52,7.4,0.1,,Below top 50
+2026-12-22,v4,board,Kinfire Chronicles: Night's Fall,7.444,5.7,9.0,52,7.2,0.2,,Below top 50
+2026-12-22,v4,board,Battlestar Galactica: The Board Game,7.421,5.7,9.0,49,7.5,-0.1,,Below top 50
+2026-12-22,v4,board,Betrayal Legacy,7.418,5.7,9.0,49,7.0,0.4,,Below top 50
+2026-12-22,v4,board,Lands of Galzyr,7.405,5.6,9.0,49,7.0,0.4,,Below top 50
+2026-12-22,v4,board,Unsettled,7.404,5.6,9.0,49,7.3,0.1,,Below top 50
+2026-12-22,v4,board,Twice as Clever,7.399,5.6,9.0,49,7.0,0.4,,Below top 50
+2026-12-22,v4,board,Alchemists,7.396,5.6,9.0,49,7.4,0.0,,Below top 50
+2026-12-22,v4,board,Cosmic Encounter,7.395,5.6,9.0,49,7.3,0.1,,Below top 50
+2026-12-22,v4,board,Roll Player Adventures,7.374,5.6,9.0,49,7.2,0.2,,Below top 50
+2026-12-22,v4,board,Undaunted: Normandy,7.336,5.6,8.9,47,7.4,-0.1,,Below top 50
+2026-12-22,v4,board,Tiletum,7.313,5.6,8.9,47,7.4,-0.1,,Below top 50
+2026-12-22,v4,board,Rebirth,7.31,5.6,8.9,47,7.4,-0.1,,Below top 50
+2026-12-22,v4,board,Scholars of the South Tigris,7.3,5.5,8.9,47,7.3,0.0,,Below top 50
+2026-12-22,v4,board,Frostpunk: The Board Game,7.3,5.5,8.9,46,7.5,-0.2,,Below top 50
+2026-12-22,v4,board,MicroMacro: Crime City,7.284,5.5,8.9,45,7.2,0.1,,Below top 50
+2026-12-22,v4,board,Mysterium,7.28,5.5,8.9,45,7.1,0.2,,Below top 50
+2026-12-22,v4,board,Horizons of Spirit Island,7.258,5.5,8.9,45,7.4,-0.1,,Below top 50
+2026-12-22,v4,board,Ankh: Gods of Egypt,7.247,5.5,8.9,45,7.4,-0.2,,Below top 50
+2026-12-22,v4,board,The Gallerist,7.247,5.5,8.9,44,7.6,-0.4,,Below top 50
+2026-12-22,v4,board,Shackleton Base: A Journey to the Moon,7.246,5.5,8.9,44,7.5,-0.3,,Below top 50
+2026-12-22,v4,board,Near and Far,7.238,5.5,8.8,44,7.2,0.0,,Below top 50
+2026-12-22,v4,board,Radlands,7.219,5.5,8.8,43,7.4,-0.2,,Below top 50
+2026-12-22,v4,board,Tyrants of the Underdark,7.207,5.4,8.8,42,7.4,-0.2,,Below top 50
+2026-12-22,v4,board,Coimbra,7.205,5.4,8.8,42,7.2,0.0,,Below top 50
+2026-12-22,v4,board,Letters from Whitechapel,7.155,5.4,8.8,40,6.9,0.3,,Below top 50
+2026-12-22,v4,board,Under Falling Skies,7.152,5.4,8.8,40,7.3,-0.1,,Below top 50
+2026-12-22,v4,board,Detective: City of Angels,7.135,5.4,8.7,40,7.0,0.1,,Below top 50
+2026-12-22,v4,board,Nations,7.13,5.4,8.7,40,7.1,0.0,,Below top 50
+2026-12-22,v4,board,The King's Dilemma,7.125,5.4,8.7,40,7.1,0.0,,Below top 50
+2026-12-22,v4,board,The Search for Lost Species,7.125,5.4,8.7,40,6.9,0.2,,Below top 50
+2026-12-22,v4,board,1960: The Making of the President,7.123,5.4,8.7,40,7.0,0.1,,Below top 50
+2026-12-22,v4,board,Wavelength,7.059,5.3,8.7,37,6.9,0.2,,Below top 50
+2026-12-22,v4,board,Kutná Hora: The City of Silver,7.009,5.2,8.6,36,7.2,-0.2,,Below top 50
+2026-12-22,v4,board,Crokinole,6.983,5.2,8.6,35,7.4,-0.4,,Below top 50
+2026-12-22,v4,board,Detective: A Modern Crime Board Game,6.925,5.2,8.5,33,7.1,-0.2,,Below top 50
+2026-12-22,v4,board,Unlock!: Game Adventures,6.91,5.2,8.5,33,6.8,0.1,,Below top 50
+2026-12-22,v4,board,"Air, Land & Sea",6.904,5.1,8.5,33,7.0,-0.1,,Below top 50
+2026-12-22,v4,board,Sherlock Holmes Consulting Detective,6.886,5.1,8.5,31,7.1,-0.2,,Below top 50
+2026-12-22,v4,board,Kronologic: Paris 1920,6.864,5.1,8.5,31,6.7,0.2,,Wildcard
+2026-12-22,v4,board,MicroMacro: Crime City – All In,6.847,5.1,8.5,31,6.8,0.0,,Below top 50
+2026-12-22,v4,board,Telestrations,6.833,5.1,8.4,30,7.0,-0.2,,Below top 50
+2026-12-22,v4,board,Unfathomable,6.817,5.1,8.4,30,6.9,-0.1,,Below top 50
+2026-12-22,v4,board,The Shipwreck Arcana,6.724,5.0,8.3,27,6.6,0.1,,Wildcard
+2026-12-22,v4,board,Chronicles of Crime: 1900,6.724,5.0,8.3,27,7.0,-0.3,,Below top 50
+2026-12-22,v4,board,Specter Ops,6.71,5.0,8.3,26,6.5,0.2,,Below top 50
+2026-12-22,v4,board,Risk Legacy,6.642,4.9,8.2,23,6.7,-0.1,,Below top 50
+2026-12-22,v4,board,Molly House,6.619,4.9,8.2,23,6.5,0.1,,Below top 50
+2026-12-22,v4,board,Pictomania,6.618,4.9,8.2,23,6.6,0.0,,Below top 50
+2026-12-22,v4,board,Riftforce,6.593,4.8,8.2,23,6.4,0.2,,Below top 50
+2026-12-22,v4,board,Votes for Women,6.517,4.8,8.1,23,6.4,0.1,,Below top 50
+2026-12-22,v4,board,A Fake Artist Goes to New York,6.118,4.4,7.7,13,6.5,-0.4,,Below top 50
+2026-12-22,v4,bga,Nemesis: Retaliation,8.507,6.7,10,79,8.1,0.4,,Best bets
+2026-12-22,v4,bga,The Lord of the Rings: Fate of the Fellowship,8.41,6.7,10,78,8.2,0.2,,Best bets
+2026-12-22,v4,bga,Hegemony: Lead Your Class to Victory,8.327,6.6,9.9,77,8.1,0.2,,Best bets
+2026-12-22,v4,bga,The Crew: Mission Deep Sea,8.068,6.3,9.7,71,8.0,0.1,,Best bets
+2026-12-22,v4,bga,Just One,7.977,6.2,9.6,67,7.5,0.5,,Best bets
+2026-12-22,v4,bga,Age of Innovation,7.95,6.2,9.6,66,8.0,-0.1,,Best bets
+2026-12-22,v4,bga,Teotihuacan: City of Gods,7.867,6.1,9.5,63,7.6,0.3,,Best bets
+2026-12-22,v4,bga,Civolution,7.829,6.1,9.4,63,7.8,0.0,,Best bets
+2026-12-22,v4,bga,El Grande,7.642,5.9,9.2,58,7.5,0.1,,Strong
+2026-12-22,v4,bga,Andromeda's Edge,7.622,5.9,9.2,57,7.8,-0.2,,Strong
+2026-12-22,v4,bga,Mind MGMT,7.621,5.9,9.2,57,7.3,0.3,,Strong
+2026-12-22,v4,bga,Wondrous Creatures,7.618,5.9,9.2,57,7.7,-0.1,,Strong
+2026-12-22,v4,bga,Take Time,7.501,5.7,9.1,53,7.3,0.2,,Strong
+2026-12-22,v4,bga,Faraway,7.492,5.7,9.1,53,7.4,0.1,,Strong
+2026-12-22,v4,bga,Keyflower,7.451,5.7,9.1,52,7.4,0.1,,Strong
+2026-12-22,v4,bga,Clans of Caledonia,7.451,5.7,9.1,52,7.7,-0.2,,Strong
+2026-12-22,v4,bga,Sushi Go Party!,7.448,5.7,9.1,52,7.3,0.1,,Strong
+2026-12-22,v4,bga,The Gang,7.423,5.7,9.0,49,7.3,0.1,,Strong
+2026-12-22,v4,bga,Alchemists,7.396,5.6,9.0,49,7.4,0.0,,Strong
+2026-12-22,v4,bga,Shallow Sea,7.377,5.6,9.0,49,7.1,0.3,,Strong
+2026-12-22,v4,bga,Luthier,7.37,5.6,9.0,48,7.6,-0.2,,Strong
+2026-12-22,v4,bga,The Guild of Merchant Explorers,7.348,5.6,9.0,47,7.2,0.1,,Worth a look
+2026-12-22,v4,bga,Welcome to the Moon,7.339,5.6,8.9,47,7.4,-0.1,,Worth a look
+2026-12-22,v4,bga,For Northwood!,7.338,5.6,8.9,47,7.1,0.2,,Worth a look
+2026-12-22,v4,bga,Skull King,7.321,5.6,8.9,47,7.1,0.2,,Worth a look
+2026-12-22,v4,bga,Fate: Defenders of Grimheim,7.253,5.5,8.9,45,7.0,0.3,,Worth a look
+2026-12-22,v4,bga,Tichu,7.214,5.5,8.8,43,7.0,0.2,,Worth a look
+2026-12-22,v4,bga,Arboretum,7.195,5.4,8.8,42,7.0,0.2,,Worth a look
+2026-12-22,v4,bga,Castles of Mad King Ludwig,7.164,5.4,8.8,40,7.3,-0.1,,Worth a look
+2026-12-22,v4,bga,Hive,7.163,5.4,8.8,40,7.1,0.1,,Worth a look
+2026-12-22,v4,bga,Azul: Stained Glass of Sintra,7.138,5.4,8.7,40,6.9,0.2,,Worth a look
+2026-12-22,v4,bga,Expeditions,7.12,5.4,8.7,40,7.2,-0.1,,Worth a look
+2026-12-22,v4,bga,The LOOP,7.117,5.4,8.7,40,7.1,0.0,,Worth a look
+2026-12-22,v4,bga,Libertalia: Winds of Galecrest,7.103,5.3,8.7,39,7.0,0.1,,Worth a look
+2026-12-22,v4,bga,Caylus,7.098,5.3,8.7,39,7.4,-0.3,,Worth a look
+2026-12-22,v4,bga,Deliverance,7.065,5.3,8.7,38,6.9,0.2,,Worth a look
+2026-12-22,v4,bga,Trio,7.049,5.3,8.7,37,7.0,0.0,,Worth a look
+2026-12-22,v4,bga,River of Gold,7.043,5.3,8.6,37,7.0,0.0,,Worth a look
+2026-12-22,v4,bga,Flip 7,7.043,5.3,8.6,37,7.2,-0.2,,Worth a look
+2026-12-22,v4,bga,Awkward Guests: The Walton Case,7.005,5.2,8.6,36,7.0,0.0,,Worth a look
+2026-12-22,v4,bga,Champions of Midgard,6.991,5.2,8.6,35,7.4,-0.4,,Worth a look
+2026-12-22,v4,bga,Regicide,6.988,5.2,8.6,35,6.9,0.1,,Worth a look
+2026-12-22,v4,bga,Rats of Wistar,6.984,5.2,8.6,35,6.8,0.2,,Worth a look
+2026-12-22,v4,bga,Azul: Queen's Garden,6.966,5.2,8.6,35,6.9,0.1,,Worth a look
+2026-12-22,v4,bga,Pagan: Fate of Roanoke,6.943,5.2,8.5,35,7.2,-0.3,,Worth a look
+2026-12-22,v4,bga,YINSH,6.941,5.2,8.5,35,7.0,-0.1,,Worth a look
+2026-12-22,v4,bga,Tiny Towns,6.918,5.2,8.5,33,7.0,-0.1,,Worth a look
+2026-12-22,v4,bga,For Sale,6.904,5.1,8.5,33,7.0,-0.1,,Worth a look
+2026-12-22,v4,bga,Lewis & Clark,6.895,5.1,8.5,33,7.0,-0.1,,Worth a look
+2026-12-22,v4,bga,Draftosaurus,6.876,5.1,8.5,31,6.8,0.1,,Worth a look
+2026-12-22,v4,bga,Burgle Bros.,6.865,5.1,8.5,31,6.9,0.0,,Below top 50
+2026-12-22,v4,bga,Stonespine Architects,6.851,5.1,8.5,31,6.8,0.1,,Below top 50
+2026-12-22,v4,bga,Nippon,6.842,5.1,8.4,31,6.9,-0.1,,Below top 50
+2026-12-22,v4,bga,The White Castle Duel,6.836,5.1,8.4,30,6.9,-0.1,,Below top 50
+2026-12-22,v4,bga,Knarr,6.807,5.0,8.4,30,7.1,-0.3,,Below top 50
+2026-12-22,v4,bga,Newton,6.772,5.0,8.4,29,6.9,-0.1,,Below top 50
+2026-12-22,v4,bga,Tobago,6.765,5.0,8.4,28,6.6,0.2,,Below top 50
+2026-12-22,v4,bga,Japanese (Riichi) Mahjong,6.751,5.0,8.4,28,6.9,-0.1,,Below top 50
+2026-12-22,v4,bga,Captain Flip,6.742,5.0,8.3,28,6.8,-0.1,,Below top 50
+2026-12-22,v4,bga,Stella: Dixit Universe,6.732,5.0,8.3,28,6.6,0.1,,Wildcard
+2026-12-22,v4,bga,The Shipwreck Arcana,6.724,5.0,8.3,27,6.6,0.1,,Below top 50
+2026-12-22,v4,bga,Bonsai,6.718,5.0,8.3,26,6.5,0.2,,Below top 50
+2026-12-22,v4,bga,La Granja,6.714,5.0,8.3,26,7.1,-0.4,,Below top 50
+2026-12-22,v4,bga,Space Empires: 4X,6.702,4.9,8.3,26,6.9,-0.2,,Below top 50
+2026-12-22,v4,bga,Seasons,6.667,4.9,8.3,25,7.1,-0.4,,Below top 50
+2026-12-22,v4,bga,No Thanks!,6.643,4.9,8.2,24,6.8,-0.2,,Below top 50
+2026-12-22,v4,bga,Rebel Princess,6.643,4.9,8.2,24,6.8,-0.2,,Wildcard
+2026-12-22,v4,bga,Skull,6.627,4.9,8.2,23,6.9,-0.3,,Below top 50
+2026-12-22,v4,bga,Saboteur,6.615,4.9,8.2,23,6.3,0.3,,Below top 50
+2026-12-22,v4,bga,Schadenfreude,6.609,4.8,8.2,23,6.7,-0.1,,Below top 50
+2026-12-22,v4,bga,Riftforce,6.593,4.8,8.2,23,6.4,0.2,,Below top 50
+2026-12-22,v4,bga,Mythic Battles: Ragnarök,6.585,4.8,8.2,23,6.9,-0.3,,Below top 50
+2026-12-22,v4,bga,Bus,6.584,4.8,8.2,23,6.8,-0.2,,Below top 50
+2026-12-22,v4,bga,Coloretto,6.576,4.8,8.2,23,6.6,0.0,,Below top 50
+2026-12-22,v4,bga,Dragon Castle,6.518,4.8,8.1,23,6.5,0.0,,Below top 50
+2026-12-22,v4,bga,Challengers!,6.461,4.7,8.1,21,6.6,-0.1,,Below top 50
+2026-12-22,v4,bga,Incan Gold,6.45,4.7,8.1,21,6.5,-0.1,,Below top 50
+2026-12-22,v4,bga,Wizard,6.429,4.7,8.0,20,6.3,0.1,,Below top 50
+2026-12-22,v4,bga,The Fox in the Forest Duet,6.385,4.6,8.0,20,6.3,0.1,,Below top 50
+2026-12-22,v4,bga,Signorie,6.381,4.6,8.0,20,6.5,-0.1,,Below top 50
+2026-12-22,v4,bga,In the Year of the Dragon,6.364,4.6,8.0,19,6.7,-0.3,,Below top 50
+2026-12-22,v4,bga,Ultimate Railroads,6.359,4.6,8.0,19,6.7,-0.3,,Below top 50
+2026-12-22,v4,bga,Maquis,6.359,4.6,8.0,19,6.6,-0.2,,Below top 50
+2026-12-22,v4,bga,Lords of Xidit,6.345,4.6,7.9,19,6.4,-0.1,,Below top 50
+2026-12-22,v4,bga,Codex Naturalis,6.321,4.6,7.9,18,6.7,-0.4,,Below top 50
+2026-12-22,v4,bga,DinoGenics,6.312,4.6,7.9,18,6.7,-0.4,,Below top 50
+2026-12-22,v4,bga,Pickomino,6.13,4.4,7.7,14,6.0,0.1,,Below top 50
+2026-12-22,v4,bga,Dungeon Twister,6.117,4.4,7.7,13,6.0,0.1,,Wildcard
+2026-12-22,v4,bga,"Hey, That's My Fish!",5.977,4.2,7.6,11,6.3,-0.3,,Below top 50
+2026-12-22,v4,bga,Quoridor,5.842,4.1,7.4,9,5.9,-0.1,,Below top 50
+2026-12-22,v4,bga,Lucky Numbers,5.751,4.0,7.4,7,5.6,0.2,,Below top 50
+2026-12-22,v4,bga,Dragonheart,5.654,3.9,7.3,7,5.6,0.1,,Below top 50
+2026-12-22,v4,bga,Battle Sheep,5.654,3.9,7.3,7,5.8,-0.1,,Below top 50
+2026-12-22,v4,bga,Marrakech,5.621,3.9,7.2,6,5.9,-0.3,,Below top 50
+2026-12-22,v4,bga,Abalone,5.471,3.7,7.1,5,5.7,-0.2,,Below top 50
+2026-12-22,v4,bga,Living Forest Duel,5.335,3.6,6.9,3,5.4,-0.1,,Below top 50
+2026-12-22,v4,bga,Sherlock 13,5.212,3.5,6.8,2,5.3,-0.1,,Below top 50

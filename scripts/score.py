@@ -21,47 +21,16 @@ def lookup(name, cat, extra=None):
         c = found[0]
     return R[c][name], c
 
-SHRINK = 0.65
-
+# The score: public quality + how much his taste moves it. Learned from his ratings and tested on held-out titles (model.py).
+import model as _model
+M = _model.Model(R)
+json.dump(M.report, open("../data/model_report.json", "w"), indent=1)
 def predict(item, cat):
-    if "fixed" in item:
-        return dict(pred=item["fixed"], lo=item["fixed"]-1, hi=item["fixed"]+1, comps=[])
-    cc = item.get("comp_cat", cat)
-    comps, tw, s = [], 0, 0
-    for name, w in item["comps"]:
-        if w <= 0: continue
-        try:
-            sc, used = lookup(name, cc, item.get("comp_extra"))
-        except KeyError:
-            WARN.append(f"comp missing (skipped): {item['t']} -> {name}")
-            continue
-        comps.append(dict(t=name, s=sc, w=w, cat=used))
-        tw += w; s += w * sc
-    if tw == 0:
-        return None
-    mean = s / tw
-    var = sum(c["w"] * (c["s"] - mean) ** 2 for c in comps) / tw
-    base = sum(R[cc].values()) / len(R[cc]) if cc in R else 7
-    shrunk = base + SHRINK * (mean - base)
-    pred = max(1, min(10, shrunk + item.get("adj", 0)))
-    unc = 0.5 + 0.45 * math.sqrt(var) + (0.35 if len(comps) < 3 else 0) + 0.15 * abs(item.get("adj", 0))
-    return dict(pred=round(pred, 1), lo=round(max(1, pred - unc), 1), hi=round(min(10, pred + unc), 1), comps=comps)
-
-# Data models tested on Alvin's own ratings (pool/README.md). Blended with the hand-picked comparisons only where the
-# test showed they work: board games and movies. For TV and video games they barely beat guessing, so they aren't used.
-import os, statistics
-MODEL = json.load(open("../data/model_scores.json")) if os.path.exists("../data/model_scores.json") else {}
-MODEL_WEIGHT = {"board": 0.5, "bga": 0.35, "movies": 0.3}   # lower on BGA: light games are what the board model predicts worst
-def blend(p, key, title):
-    w = MODEL_WEIGHT.get(key, 0); m = MODEL.get("movies" if key == "movies" else "board", {}).get(title)
-    if not w: return p
-    shown = m is not None
-    if m is None:   # too obscure or too new for the data model: use its typical score, so these don't get an edge
-        m = statistics.median(MODEL["movies" if key == "movies" else "board"].values()) if MODEL else None
-        if m is None: return p
-    d = w * (m - p["pred"])
-    q = lambda x: round(max(1, min(10, x + d)), 1)
-    return {**p, "pred": q(p["pred"]), "lo": q(p["lo"]), "hi": q(p["hi"]), **({"model": round(m, 1)} if shown else {})}
+    p = M.predict(cat, item["t"])
+    if not p["judged"]: WARN.append(f"needs blind judging (blind/PROMPT.md): {cat} | {item['t']}")
+    if not set(p["pub"]) - {"id"}: NOPUB.append(item["t"])
+    return p
+NOPUB = []
 
 def already_rated(title, cat):
     pools = {"games": ["games"], "movies": ["movies"], "tv": ["tv"], "board": ["board"]}[cat]
@@ -87,10 +56,6 @@ def run(items, cat, key):
     rows = []
     for it in items:
         p = predict(it, cat)
-        if p is None:
-            WARN.append(f"dropped (no usable comps): {it['t']}")
-            continue
-        p = blend(p, key, it["t"])
         hits = already_rated(it["t"], cat)
         if any(norm(h) == norm(it["t"]) for h in hits):
             DROPPED.append((key, it["t"], "already rated"))
@@ -98,8 +63,8 @@ def run(items, cat, key):
         if cat == "board" and it["t"] in BGG_IDS and BGG_IDS[it["t"]] in RATED_BGG:
             DROPPED.append((key, it["t"], "already rated (same BGG game)"))
             continue
-        rows.append({**{k: v for k, v in it.items() if k not in ("comps", "comp_extra", "comp_cat")}, **p, "dupe": hits})
-    rows.sort(key=lambda r: (-r["pred"], -(r["hi"] - r["lo"]) * -1))
+        rows.append({**{k: v for k, v in it.items() if k not in ("comps", "comp_extra", "comp_cat", "adj", "fixed")}, **p, "dupe": hits})
+    rows.sort(key=lambda r: -r["exact"])
     out[key] = rows
     return rows
 
@@ -114,21 +79,30 @@ run(C.TV, "tv", "tv")
 run(C.BOARD, "board", "board")
 run(C.BGA, "board", "bga")
 out["skip"] = dict(
-    games=[{**s, **predict(s, "games")} for s in C.PROBABLY_SKIP_GAMES],
-    movies=[{**s, **predict(s, "movies")} for s in C.PROBABLY_SKIP_MOVIES],
-    tv=[{**s, **predict(s, "tv")} for s in C.PROBABLY_SKIP_TV],
+    games=[{"t": s["t"], "why": s["why"], **predict(s, "games")} for s in C.PROBABLY_SKIP_GAMES],
+    movies=[{"t": s["t"], "why": s["why"], **predict(s, "movies")} for s in C.PROBABLY_SKIP_MOVIES],
+    tv=[{"t": s["t"], "why": s["why"], **predict(s, "tv")} for s in C.PROBABLY_SKIP_TV],
 )
-for k in ("games", "movies", "tv"):
-    for s in out["skip"][k]:
-        s.pop("comp_extra", None)
-
 # travel: weighted criteria score -> 10-pt scale -> predicted tier
 keys = list(C.TRAVEL_WEIGHTS)
 W = {k: round(1.1 ** (-i) * (2 if k == "food" else 1), 3) for i, k in enumerate(keys)}  # food doubled per Alvin; Spearman 0.88 on 23 visited cities
 def tscore(sub):
     return sum(W[k] * v for k, v in zip(keys, sub)) / sum(W.values())
-def tier(s):
-    return "S" if s >= 7.7 else "A" if s >= 7.0 else "B" if s >= 6.4 else "C" if s >= 5.7 else "D" if s >= 4.5 else "F"
+# Scores come from blind/cities.tsv: judges who didn't know his tiers scored visited and new cities together.
+CITY = {l[0]: [float(v) for v in l[1:]] for l in (x.rstrip("\n").split("\t") for x in list(open("../blind/cities.tsv", encoding="utf-8"))[1:])}
+VIS = sorted(((tscore(CITY[c]), t) for t, cs in TIERS_CSV.items() for c in cs if c in CITY), reverse=True)
+for t, cs in TIERS_CSV.items():
+    for c in cs:
+        if c not in CITY: WARN.append(f"needs blind judging (blind/PROMPT.md): city | {c}")
+CUT, _n = {}, 0
+for t in "SABCD":     # each tier gets the same share of scores that he gave it, so S stays as rare as it is on his own list
+    _n += sum(x == t for _, x in VIS); CUT[t] = (VIS[_n - 1][0] + VIS[_n][0]) / 2
+def tier(s): return next((t for t in "SABCD" if s >= CUT[t]), "F")
+def chance_sa(s):     # of the 15 visited cities that score closest, how many did he put in S or A
+    near = sorted(VIS, key=lambda v: abs(v[0] - s))[:15]; return sum(t in "SA" for _, t in near)
+from scipy.stats import spearmanr
+M.report["travel"] = dict(n=len(VIS), match=round(float(spearmanr([s for s, _ in VIS], ["FDCBAS".index(t) for _, t in VIS])[0]), 2), cut={t: round(v, 2) for t, v in CUT.items()})
+json.dump(M.report, open("../data/model_report.json", "w"), indent=1)
 trav = []
 import re as _re
 VISITED = {norm(c) for cs in (TIERS_CSV or {}).values() for c in cs for c in _re.split(r"\s*/\s*", c)}
@@ -137,11 +111,13 @@ for name, country, lat, lon, sub, months, comp, why in C.TRAVEL:
     if any(norm(p) in VISITED for p in parts):
         DROPPED.append(("travel", name, "visited"))
         continue
-    s = round(tscore(sub), 2)
-    trav.append(dict(t=name, country=country, lat=lat, lon=lon, sub=dict(zip(keys, sub)), score=s, tier=tier(s), months=months, comp=comp, why=why))
-trav.sort(key=lambda x: -x["score"])
+    if name not in CITY:
+        WARN.append(f"needs blind judging (blind/PROMPT.md): city | {name}"); continue
+    sub = CITY[name]; s = round(tscore(sub), 3)
+    trav.append(dict(t=name, country=country, lat=lat, lon=lon, sub=dict(zip(keys, sub)), score=round(s, 2), exact=s, tier=tier(s), sa=chance_sa(s), months=months, comp=comp, why=why))
+trav.sort(key=lambda x: -x["exact"])
 out["travel"] = trav
-out["skip"]["travel"] = [dict(t=n, country=c, score=round(tscore(s), 2), tier=tier(tscore(s)), why=w) for n, c, s, w in C.PROBABLY_SKIP_TRAVEL]
+out["skip"]["travel"] = [dict(t=n, country=c, score=round(tscore(CITY.get(n, s)), 2), tier=tier(tscore(CITY.get(n, s))), why=w) for n, c, s, w in C.PROBABLY_SKIP_TRAVEL]
 out["weights"] = W
 
 # sanity
@@ -161,10 +137,20 @@ for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
 print("travel candidates:", len(out["travel"]))
 out["travel"] = out["travel"][:TOP]
 trav = out["travel"]
+# Groups instead of exact ranks: inside a group the order is close to a coin flip.
+GROUPS = [(10, "Best bets"), (30, "Strong"), (TOP, "Worth a look")]
+import datetime, random
+TODAY = datetime.date.today(); QUARTER = f"{TODAY.year}Q{(TODAY.month + 2) // 3}"
+for k in FULL:
+    for i, r in enumerate(FULL[k]): r["group"] = next((g for n, g in GROUPS if i < n), "Below top 50")
+    # 3 random titles from below the top 50. Rating them shows whether the ranking misses things he'd love.
+    wild = random.Random(QUARTER + k).sample(FULL[k][TOP:], min(3, len(FULL[k][TOP:])))
+    for r in wild: r["group"] = "Wildcard"
+    out[k] = out[k][:TOP] + sorted(wild, key=lambda r: -r["exact"])
 for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
     print(k, [(r["t"], r["pred"]) for r in out[k]])
 print([(t["t"], t["score"], t["tier"]) for t in trav])
-short = {k: len(out[k]) for k in ("travel", "switch", "ios", "other", "movies", "tv", "board", "bga") if len(out[k]) < TOP}
+short = {k: len(FULL[k][:TOP]) for k in ("travel", "switch", "ios", "other", "movies", "tv", "board", "bga") if len(FULL[k]) < TOP}
 print("dropped:", DROPPED)
 print("warnings:", WARN)
 print("NEEDS BACKFILL:" if short else "all categories at 50", short)
@@ -172,3 +158,6 @@ json.dump(dict(dropped=DROPPED, warnings=WARN, short=short), open("../data/last_
 json.dump(out, open("../data/recs.json", "w"), ensure_ascii=False, indent=0)
 json.dump(FULL, open("../data/all_ranked.json", "w"), ensure_ascii=False, indent=0)
 json.dump(R, open("../data/ratings.json", "w"), ensure_ascii=False)
+print("no public score, so quality is assumed average:", NOPUB)
+import predlog; predlog.log(FULL, TODAY.isoformat())
+for c, r in M.report.items(): print("tested match", c, r["match"], "typical miss", r.get("typical_miss", ""))

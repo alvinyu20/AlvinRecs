@@ -10,11 +10,14 @@ Travel (top 50 places I haven't been, best-month filter, map, my tier list), Swi
 
 ## How picks are scored
 
-- Each pick is compared with 2–5 things I've already rated. The weighted average of those ratings is pulled toward my overall average for that category, so one lucky comparison can't make a pick look too good.
-- Board games and movies also get a score from a model trained on all my ratings (50% of the score for board, 35% for BGA, 30% for movies). It was tested on ratings it hadn't seen. It was too weak for TV and video games, so it isn't used there.
+- Every score has two parts. **Quality** is what the public thinks (BoardGameGeek; critics, IMDb and Steam for games; IMDb for movies and TV). **Taste** is how much I tend to like the closest titles more or less than the public does, plus how well the title fits my taste notes.
+- The balance between the two is learned from my own ratings and tested on ratings it hasn't seen (`data/model_report.json`).
+- The closest titles and city scores were chosen by AI judges who never saw my ratings (`blind/`), so they can't lean toward my favorites.
 - Candidates come from a wide pool (31,600 board games, 8,900 movies, 21,500 shows, 7,700 video games, 1,600 cities). A quick prescreen drops likely low scores before the full analysis. See `pool/README.md`.
-- Every pick shows a "likely" range. The range is wider when the comparisons disagree or there are fewer of them.
-- Travel scores 8 criteria in my order of importance (food, culture, untouched, pretty, activities, nature, architecture, history). Food counts double. The weights were checked against 23 cities I've visited.
+- Every pick shows an 80% range and the chance I'd rate it 8 or higher. Picks are in groups, because exact ranks are mostly noise.
+- Each list has 3 random wildcards from below the top 50, to test what the ranking misses.
+- Every prediction is saved with its date (`data/predictions.csv`) and graded once I rate the title (`scripts/predlog.py`).
+- Travel scores 8 criteria in my order of importance (food, culture, untouched, pretty, activities, nature, architecture, history). Food counts double. Scored blind, it matches my tiers for 63 visited cities at 0.68 (1 is perfect).
 - Rules: no DLC or board game expansions (standalone sequels are fine), nothing I've already rated, no TV shows with more than 3 seasons released (the build checks this), and player count and streaming services don't affect picks.
 
 ## Updating
@@ -37,6 +40,9 @@ python3 assemble.py
 - `data/recs.json`, `data/ratings.json`: generated data
 - `data/all_ranked.json`: every scored candidate before the top-50 cut
 - `data/claude-recs.csv`: the full ranking per category, also saved to Google Drive (built by `scripts/export_csv.py`)
+- `data/public.json`: public scores. IMDb's raw numbers aren't included, because its licence doesn't allow republishing
+- `blind/`: blind judgments and how to add to them
+- `scripts/model.py`: the scoring model and its test
 - `pool/`: the wide candidate pool and prescreen
 - `data/model_scores.json`: data-model scores for board games and movies
 - `scripts/candidates.py`: picks, comparison titles and notes

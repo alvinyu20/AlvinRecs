@@ -1,0 +1,103 @@
+"""Predicted rating = public quality + how much Alvin's taste should move it.
+
+  quality : public scores (data/public.json), pulled toward average when there are few votes, on a common scale.
+            Games combine critics, IMDb and Steam. Movies and TV use IMDb. Board games use BoardGameGeek.
+  similar : how far above or below its public score he rated the 5 closest titles he knows (blind/<cat>.tsv).
+  taste   : 0-10 match with his stated taste (blind/<cat>.tsv).
+The judges who filled in blind/*.tsv never saw his ratings, so testing on his ratings is fair. Nobody who has seen the
+ratings may add rows there (see blind/PROMPT.md). The balance is learned from his ratings; nothing is hand-tuned per title.
+
+python3 model.py   -> retests everything on held-out titles and rewrites data/model_report.json"""
+import collections, csv, json, os
+import numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(HERE, "../data/"); B = os.path.join(HERE, "../blind/")
+CATS = ("games", "movies", "tv", "board")
+SRC = {"games": ("critic", "imdb", "steam"), "movies": ("imdb",), "tv": ("imdb",), "board": ("bgg",)}
+VOTES = {("steam", "games"): 200, ("bgg", "board"): 300}  # votes at which a score counts half
+USE_TASTE = {"games": True, "movies": True, "tv": True, "board": False}   # for board games the taste match added nothing in testing
+POOL = {"movies": ("movies", "tv"), "tv": ("movies", "tv")}               # 69 shows are too few alone, so TV and movies share one balance
+SHARE = {"critic": 1, "imdb": .8, "steam": .4}                              # for games: in proportion to how well each one matches his ratings (0.41, 0.34, 0.17)
+RIDGE, ZCAP, REUSE = 5.0, 2.5, 0.08
+PUB = json.load(open(D + "public.json"))
+def _blind(c):
+    with open(B + c + ".tsv", encoding="utf-8") as f:
+        return {l[0]: (float(l[1]), l[2].split("|")) for l in (x.rstrip("\n").split("\t") for x in list(f)[1:]) if len(l) == 3}
+BLIND = {c: _blind(c) for c in CATS}
+def ridge(X, y, l=RIDGE):
+    A = np.c_[np.ones(len(X)), X]; P = np.eye(A.shape[1]) * l; P[0, 0] = 0
+    return np.linalg.solve(A.T @ A + P, A.T @ y)
+
+class Cat:
+    def __init__(s, c, ratings):
+        s.c = c; s.r = {t: float(v) for t, v in ratings.items() if not (c == "tv" and t.startswith("BM: "))}   # single Black Mirror episodes aren't shows
+        s.ref = {}
+        for src in SRC[c]:
+            if src == "imdb": continue      # stored already standardized, see pool/README.md
+            v = [s.raw(t, src)[0] for t in s.r if s.raw(t, src)]; s.ref[src] = (np.mean(v), np.std(v))
+        s.q = {t: s.quality(t) for t in s.r}
+        use = collections.Counter(x for _, cs in BLIND[c].values() for x in cs); cap = REUSE * len(BLIND[c])
+        s.w = {t: min(1, cap / n) for t, n in use.items()}      # a title used as a comparison too often counts less each time
+        s.base = ridge(np.array([[s.q[t]] for t in s.r]), np.array(list(s.r.values())), 1)
+    def raw(s, t, src):
+        e = PUB[s.c].get(t, {})
+        if src not in e: return None
+        return (e[src] / 10, 1e9) if src == "critic" else (e[src][0] / 10, e[src][1]) if src == "steam" else tuple(e[src][:2])
+    def quality(s, t):
+        z, w = [], []
+        for src in SRC[s.c]:
+            if src == "imdb":
+                e = PUB[s.c].get(t, {})
+                if "imdb_z" in e: z.append(e["imdb_z"]); w.append(SHARE["imdb"])
+                continue
+            v = s.raw(t, src)
+            if v:
+                mu, sd = s.ref[src]; k = VOTES.get((src, s.c), 0)
+                z.append(((v[1] * v[0] + k * mu) / (v[1] + k) - mu) / sd); w.append(SHARE.get(src, 1))
+        return float(np.clip(np.average(z, weights=w), -ZCAP, ZCAP)) if z else 0.0
+    def similar(s, t, hide=(), base=None):
+        if t not in BLIND[s.c]: return 0.0
+        b = s.base if base is None else base
+        v = [(s.r[x] - b[0] - b[1] * s.q[x], s.w.get(x, 1)) for x in BLIND[s.c][t][1] if x in s.r and x not in hide and x != t]
+        return sum(a * w for a, w in v) / (sum(w for _, w in v) + 1)
+    def taste(s, t): return (BLIND[s.c][t][0] - 5) / 2 if t in BLIND[s.c] else 0.0
+    def x(s, t, hide=(), base=None): return [s.q.get(t, s.quality(t)), s.similar(t, hide, base), s.taste(t) if USE_TASTE[s.c] else 0.0]
+
+class Model:
+    def __init__(s, R):
+        s.k = {c: Cat(c, R[c]) for c in CATS}; s.names = {c: [t for t in s.k[c].r if t in BLIND[c]] for c in CATS}; s.fit = {}; s.res = {}; s.report = {}
+        X = {c: np.array([s.k[c].x(t) for t in s.names[c]]) for c in CATS}; Y = {c: np.array([s.k[c].r[t] for t in s.names[c]]) for c in CATS}
+        for c in CATS: s.fit[c] = s._fit(c, X, Y)
+        for c in CATS: s._test(c, X, Y)
+    def _fit(s, c, X, Y):
+        ps = POOL.get(c, (c,)); b = ridge(np.vstack([X[p] for p in ps]), np.concatenate([Y[p] - Y[p].mean() for p in ps]))
+        return np.r_[Y[c].mean() - X[c].mean(0) @ b[1:], b[1:]]
+    def _test(s, c, X, Y, reps=20):
+        k, names, y = s.k[c], s.names[c], Y[c]; n = len(y); P = np.zeros(n); P0 = np.zeros(n)
+        for seed in range(reps):
+            p = np.random.default_rng(seed).permutation(n)
+            for i in range(5):
+                te = p[i::5]; tr = np.setdiff1d(np.arange(n), te); hide = {names[j] for j in te}
+                ok = [t for t in k.r if t not in hide]; b = ridge(np.array([[k.q[t]] for t in ok]), np.array([k.r[t] for t in ok]), 1)
+                Xh = np.array([k.x(t, hide, b) for t in names])                 # hidden titles are also removed from everyone's comparisons
+                X2, Y2 = {**X, c: Xh[tr]}, {**Y, c: y[tr]}; f = s._fit(c, X2, Y2)
+                P[te] += (f[0] + Xh[te] @ f[1:]) / reps; P0[te] += (b[0] + b[1] * Xh[te, 0]) / reps
+        r = y - P; s.res[c] = np.sort(r)
+        rho = lambda a: float(np.corrcoef(np.argsort(np.argsort(a)), _rank(y))[0, 1])
+        top = np.argsort(-P)[:max(10, n // 5)]; p8 = np.array([(p + r >= 7.5).mean() for p in P])
+        s.report[c] = dict(n=n, match=round(rho(P), 2), match_public_only=round(rho(P0), 2), typical_miss=round(float(np.sqrt((r ** 2).mean())), 2), guess_miss=round(float(y.std()), 2),
+            top_fifth_8plus=round(float((y[top] >= 8).mean()), 2), all_8plus=round(float((y >= 8).mean()), 2), low=round(float(np.quantile(r, .1)), 2), high=round(float(np.quantile(r, .9)), 2),
+            balance=dict(zip(("start", "quality", "similar", "taste"), map(lambda v: round(float(v), 2), s.fit[c]))),
+            chance_check=[[round(float(p8[a].mean()), 2), round(float((y[a] >= 8).mean()), 2)] for a in np.array_split(np.argsort(p8), 3)])
+    def predict(s, c, t):
+        k, f = s.k[c], s.fit[c]; q, m, ta = k.x(t); raw = f[0] + f[1] * q + f[2] * m + f[3] * ta; p = float(np.clip(raw, 1, 10))
+        lo, hi = np.quantile(s.res[c], [.1, .9]); start = f[0] + f[1] * q
+        return dict(pred=round(p, 1), exact=round(raw, 3), lo=round(max(1, p + lo), 1), hi=round(min(10, p + hi), 1), p8=round(100 * float((p + s.res[c] >= 7.5).mean())),
+            q=round(float(start), 1), fit=round(round(p, 1) - round(float(start), 1), 1), pub=PUB[c].get(t, {}), judged=t in BLIND[c],
+            comps=[dict(t=x, s=int(k.r[x]), cat=c) for x in BLIND[c].get(t, (0, []))[1] if x in k.r])
+def _rank(v):
+    from scipy.stats import rankdata
+    return rankdata(v)
+if __name__ == "__main__":
+    os.chdir(HERE); import ratings
+    m = Model(ratings.load()[0]); json.dump(m.report, open(D + "model_report.json", "w"), indent=1)
+    for c, r in m.report.items(): print(c, r)

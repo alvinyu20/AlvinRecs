@@ -47,12 +47,16 @@ header .sp{flex:1}
 .card{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 12px;text-align:left;width:100%;min-height:58px;box-shadow:var(--shadow)}
 .card:hover{border-color:color-mix(in srgb,var(--c) 45%,var(--line))}
 .rk{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:var(--cs);color:var(--c);font-weight:900;font-size:15px}
+.grp{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:16px 0 8px}.grp:first-of-type{margin-top:2px}
+.grp h3{margin:0;font-size:15px;font-weight:900;color:var(--c)}.grp span{color:var(--mute);font-size:12.5px;font-weight:700}
+.split{display:flex;flex-wrap:wrap;gap:5px 6px;align-items:center}.split b.n{font-weight:900}
+.split a,.split em{font-style:normal;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-weight:700;font-size:13px}.split small{color:var(--mute);font-weight:700;font-size:12.5px;flex-basis:100%}
 .cb{flex:1;min-width:0}
 .ct{font-weight:900;font-size:16px;line-height:1.2}
 .cm{color:var(--mute);font-size:13px;font-weight:600;margin-top:2px;display:flex;flex-wrap:wrap;gap:3px 6px;align-items:center}
 .cm .t{background:var(--cs);color:var(--c);font-weight:900;font-size:12px;padding:1px 7px;border-radius:6px}
 .pill{font-weight:900;font-size:10.5px;letter-spacing:.04em;padding:2px 7px;border-radius:6px;color:#fff;text-transform:uppercase}
-.p-award{background:var(--gold)}.p-wish{background:#1491a8}.p-stretch{background:#7c3aed}.p-top{background:#d63a2f}
+.p-award{background:var(--gold)}.p-wish{background:#1491a8}.p-stretch{background:#7c3aed}.p-wild{background:#7c3aed}
 .sc{flex:none;text-align:center;min-width:44px}
 .sc b{display:block;font-weight:900;font-size:17px;color:#fff;border-radius:9px;padding:3px 0}
 .sc small{display:block;font-size:10.5px;color:var(--mute);font-weight:700;margin-top:2px;white-space:nowrap}
@@ -153,6 +157,7 @@ details.method{margin:26px 0 40px;border:1px solid var(--line);background:var(--
 details.method summary{font-weight:900;min-height:44px;display:flex;align-items:center;cursor:pointer}
 details.method h3{font-size:15px;font-weight:900;margin:12px 0 4px}
 details.method p,details.method li{font-size:14px;color:var(--mute)}
+table.rep{border-collapse:collapse;font-size:13px;margin:6px 0 10px;width:100%;max-width:520px}table.rep th,table.rep td{text-align:left;padding:5px 8px 5px 0;border-bottom:1px solid var(--line);font-weight:700}table.rep th{color:var(--mute);font-size:12px}
 details.method ol,details.method ul{padding-left:18px}
 </style>
 </head>
@@ -163,20 +168,25 @@ details.method ol,details.method ul{padding-left:18px}
 <nav class="cats" id="cats" aria-label="Category"></nav>
 <main id="out"></main>
 <details class="method"><summary>How these picks are made</summary>
-<h3>The score comes from your ratings</h3>
+<h3>Two parts: quality and your taste</h3>
 <ol>
-<li><b>Comparables.</b> Each pick is matched to 2–5 things you've rated that share what drives your taste. The popup shows them under "Because you rated".</li>
-<li><b>Pulled toward your average.</b> The weighted average of those ratings is pulled 35% back toward your category average (games 6.9, movies 7.2, TV 8.3, board 6.6), so a single close match can't inflate a pick.</li>
-<li><b>Your stated rules.</b> Small adjustments apply your notes: penalties for reading-heavy, horror, soulslike and slow pacing; boosts for deduction, originality and puzzle density.</li>
-<li><b>A second opinion from data.</b> For board games and movies, a model trained on all your ratings also scores each pick. It counts for half of a board score, 35% on BGA and 30% for movies. In tests on your own ratings it did well for board games (0.59 rank correlation, where 1 is perfect) and modestly for movies (about 0.35). It was too weak for TV and video games, so those don't use it.</li>
-<li><b>Uncertainty.</b> The "likely" range widens when your comparable ratings disagree or there are few of them.</li>
-<li><b>Exclusions.</b> DLC and board game expansions are never eligible (standalone sequels are). Nothing you've already rated appears. TV shows with more than three seasons already out are excluded, and every TV pick shows its season count. Player count and streaming services don't affect picks.</li>
+<li><b>Quality.</b> What the public thinks, with scores from few voters pulled toward average. Board games use BoardGameGeek. Games combine critics, IMDb and Steam, weighted by how well each has matched you (critics most, Steam least). Movies and TV use IMDb.</li>
+<li><b>Your taste.</b> How much better or worse than the public you rated the five closest titles you know, including ones you disliked. For games, movies and TV, how well the title fits your taste notes also counts.</li>
+<li><b>The balance is learned.</b> Your own ratings decide how much each part counts. Quality matters most for board and video games; for movies and TV, your taste matters more.</li>
+<li><b>Judged blind.</b> The closest titles and taste matches were chosen by AI judges who never saw your ratings, so they couldn't lean toward your favorites.</li>
 </ol>
+<h3>How good is it?</h3>
+<p>Tested on ratings it hadn't seen. A match of 1 is perfect and 0 is random.</p>
+<div id="report"></div>
+<p>The range in each popup is wide on purpose: it should contain your real rating about 8 times in 10. Order inside a group is close to a coin flip. Every prediction is saved with its date and graded once you rate the title.</p>
+<h3>Rules</h3>
+<p>DLC and board game expansions are never eligible (standalone sequels are). Nothing you've already rated appears. TV shows with more than three seasons already out are excluded, and every TV pick shows its season count. Player count and streaming service are ignored.</p>
 <h3>Where the candidates come from</h3>
 <p>The December 2026 search covered about 31,600 board games, Board Game Arena's 1,493-game catalog, 8,900 movies, 21,500 TV shows, 7,700 video games and 1,600 cities. A quick screen drops anything that breaks your rules or is very likely to score low, and only what's left gets a full write-up. The screen isn't perfect: cutting the bottom 40% of board games would have lost 5 of your 58 games rated 9 or 10.</p>
 <h3>Travel</h3>
-<p>Eight criteria in your order of importance, with food counted double. The weights were checked against 23 cities you've visited and reproduce your tiers with a rank correlation of 0.88. A city has to be strong across the board to reach S.</p>
+<p>Eight criteria in your order of importance, with food counted double. AI judges scored all 63 cities you've visited and every new one together, without knowing your tiers. The scores match your real tiers at 0.68. Tiers follow your own habits: S goes only to scores as rare as your own S cities.</p>
 <h3>Sources</h3>
+<p>Public scores were collected Dec 21, 2026: BoardGameGeek and Steam directly, critic scores (Metacritic or OpenCritic) through Wikidata. IMDb ratings are used in the calculation but not shown. Information courtesy of IMDb (https://www.imdb.com). Used with permission.</p>
 <p>Awards come live from Wikidata for games, films and TV, and from BoardGameGeek for board games (pulled Dec 19–21, 2026). Pictures come from BoardGameGeek, Steam, TVmaze, the App Store, AniList, Wikimedia Commons and Wikipedia, credited under each one. Summaries come from Wikipedia. Only major awards are shown, and anything Wikidata doesn't record isn't shown. Platforms were checked against store listings.</p>
 <p><b>Your taste notes:</b> <span id="taste"></span></p>
 </details>
@@ -207,12 +217,14 @@ const SKIPKEY={switch:'games',ios:'games',other:'games',movies:'movies',tv:'tv',
 const BAND={10:'#0b7a43',9:'#2a9d4e',8:'#6cae3c',7:'#a3b52a',6:'#d6a515',5:'#e58a1f',4:'#e0611c',3:'#d33a2c',2:'#ad1f3a',1:'#c98bb0'};
 const band=v=>BAND[Math.max(1,Math.min(10,Math.round(v)))];
 const TIERC={S:'#ff7a6b',A:'#ffb35c',B:'#f2d24b',C:'#9fd36b',D:'#7cb9e8',F:'#b9a3e3'};
+const REPORT=/*REPORT*/null;
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const CRIT={food:'Food',culture:'Culture',untouched:'Untouched',pretty:'Pretty',activities:'Activities',nature:'Nature',arch:'Architecture',history:'History'};
 let st={cat:'travel',view:0,q:'',month:'',sort:'rank',bands:new Set()};
 try{const s=JSON.parse(localStorage.getItem('alvin-recs2')||'{}');if(s.cat)st.cat=s.cat;if(s.view)st.view=s.view;if(s.theme)document.documentElement.dataset.theme=s.theme}catch(e){}
 {const h=location.hash.slice(1);if(CATS.some(c=>c.id===h)){st.cat=h;st.view=0}}
 $('#taste').textContent=TASTE;
+$('#report').innerHTML='<table class="rep"><tr><th></th><th>Match</th><th>Typical miss</th><th>8+ in its top fifth</th><th>8+ overall</th></tr>'+[['board','Board games'],['games','Video games'],['movies','Movies'],['tv','TV']].map(([k,l])=>{const r=REPORT[k];return `<tr><td>${l}</td><td>${r.match.toFixed(2)}</td><td>±${r.typical_miss.toFixed(1)}</td><td>${Math.round(r.top_fifth_8plus*100)}%</td><td>${Math.round(r.all_8plus*100)}%</td></tr>`}).join('')+'</table>';
 const save=()=>{try{localStorage.setItem('alvin-recs2',JSON.stringify({cat:st.cat,view:st.view,theme:document.documentElement.dataset.theme||''}))}catch(e){}};
 const themeBtn=()=>{const d=document.documentElement.dataset.theme==='dark';$('#theme').innerHTML=(d?'☀︎ Light':'☾ Dark')};themeBtn();
 $('#theme').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme==='dark'?'':'dark';themeBtn();save()};
@@ -325,24 +337,25 @@ const match=(t,q)=>!q||t.toLowerCase().includes(q);
 function hasAward(p){if(p.hon)return p.hon.some(h=>h[2]==='W');const m=cache[p.wiki];return !!(m&&m.aw&&m.aw.some(a=>a[2]==='W'))}
 function shortTag(p){return String(p.tag||'').split(' · ').filter(s=>!/^also |^Weight |since |version|only$/i.test(s)).join(' · ')}
 function pillsFor(p,i){
- let s='';if(i<3)s+='<span class="pill p-top">Top pick</span>';
+ let s='';if(p.group==='Wildcard')s+='<span class="pill p-wild">Wildcard</span>';
  if(hasAward(p))s+='<span class="pill p-award">Award</span>';
  (p.badges||[]).forEach(b=>s+=`<span class="pill ${b==='wishlist'?'p-wish':'p-stretch'}">${b==='wishlist'?'Wishlist':'Stretch'}</span>`);
  return s;
 }
 function pickCard(p){
  const i=p._rank;
- return `<button class="card" data-p="${i}"><span class="rk">${i+1}</span><span class="cb"><span class="ct">${esc(p.t)}</span><span class="cm"><span>${p.y?p.y+' · ':''}${esc(shortTag(p))}</span>${pillsFor(p,i)}</span></span><span class="sc"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><small>${p.lo.toFixed(1)}–${p.hi.toFixed(1)}</small></span><span class="chev">›</span></button>`;
+ return `<button class="card" data-p="${i}"><span class="cb"><span class="ct">${esc(p.t)}</span><span class="cm"><span>${p.y?p.y+' · ':''}${esc(shortTag(p))}</span>${pillsFor(p,i)}</span></span><span class="sc"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><small>${p.p8}% for 8+</small></span><span class="chev">›</span></button>`;
 }
 function travelCard(p){
  const i=p._rank;
- return `<button class="card" data-p="${i}"><span class="rk">${i+1}</span><span class="cb"><span class="ct">${esc(p.t)}</span><span class="cm"><span>${esc(p.line)}</span><span class="t">Best ${esc(p.months)}</span></span></span><span class="sc"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b><small>${p.score.toFixed(2)}</small></span><span class="chev">›</span></button>`;
+ return `<button class="card" data-p="${i}"><span class="cb"><span class="ct">${esc(p.t)}</span><span class="cm"><span>${esc(p.line)}</span><span class="t">Best ${esc(p.months)}</span></span></span><span class="sc"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b><small>${p.score.toFixed(2)}</small></span><span class="chev">›</span></button>`;
 }
 function sortRows(rows){
  const s=st.sort;
  if(s==='az')rows.sort((a,b)=>a.t.localeCompare(b.t));
  else if(s==='year')rows.sort((a,b)=>(b.y||0)-(a.y||0));
- else if(s==='sure')rows.sort((a,b)=>(a.hi-a.lo)-(b.hi-b.lo));
+ else if(s==='quality')rows.sort((a,b)=>b.q-a.q);
+ else if(s==='fit')rows.sort((a,b)=>b.fit-a.fit);
  return rows;
 }
 function header(title,sub,views){
@@ -350,13 +363,17 @@ function header(title,sub,views){
 }
 function skipBlock(key){
  const s=DATA.skip[key];if(!s||!s.length)return '';
- return `<div class="skip"><h3>Hyped, but probably not for you</h3><ul>${s.map(x=>`<li><b>${esc(x.t)}</b>: predicted ${x.pred!=null?x.pred.toFixed(1):'tier '+x.tier}. ${esc(x.why)}</li>`).join('')}</ul></div>`;
+ return `<div class="skip"><h3>Hyped, but probably not for you</h3><ul>${s.map(x=>`<li><b>${esc(x.t)}</b>: the formula says ${x.pred!=null?x.pred.toFixed(1):'tier '+x.tier}, but: ${esc(x.why)}</li>`).join('')}</ul></div>`;
+}
+const GNOTE={'Best bets':'Start here','Strong':'','Worth a look':'','Wildcard':'Picked at random from below the top 50, to test what the ranking misses'};
+function grouped(rows,card){ // groups, not exact ranks: the order inside a group is close to a coin flip
+ return Object.keys(GNOTE).map(g=>{const r=rows.filter(p=>p.group===g);return r.length?`<div class="grp"><h3>${g==='Wildcard'?'Wildcards':g}</h3><span>${r.length}${GNOTE[g]?' · '+GNOTE[g]:''}</span></div><div class="grid">${r.map(card).join('')}</div>`:''}).join('');
 }
 function recs(){
  const c=cat();const q=st.q.toLowerCase();
  let rows=DATA[c.id].map((p,i)=>(p._rank=i,p)).filter(p=>match([p.t,p.tag,p.why].join(' '),q));
  rows=sortRows(rows.slice());
- return header(c.sec,`${DATA[c.id].length} picks`,c.views)+(rows.length?`<div class="grid">${rows.map(pickCard).join('')}</div>`:'<p class="empty">Nothing matches that search.</p>')+(q?'':skipBlock(SKIPKEY[c.id]));
+ return header(c.sec,`top ${DATA[c.id].filter(p=>p.group!=='Wildcard').length}, plus wildcards`,c.views)+(rows.length?(st.sort==='rank'?grouped(rows,pickCard):`<div class="grid">${rows.map(pickCard).join('')}</div>`):'<p class="empty">Nothing matches that search.</p>')+(q?'':skipBlock(SKIPKEY[c.id]));
 }
 function travelRows(){
  const q=st.q.toLowerCase();
@@ -368,13 +385,13 @@ function travelRows(){
 function monthFilter(n){return `<div class="filter"><label for="month">Best time to go</label><select id="month"><option value="">All months (${DATA.travel.length})</option>${MON.map((m,i)=>`<option value="${i}" ${String(i)===st.month?'selected':''}>${m} (${DATA.travel.filter(p=>monthsOf(p.months).has(i)).length})</option>`).join('')}</select></div>`}
 function travel(){
  const rows=travelRows();
- return header('Travel Recs · Top 50','none visited yet',cat().views)+monthFilter()+(rows.length?`<div class="grid">${rows.map(travelCard).join('')}</div>`:'<p class="empty">No picks match.</p>')+(st.q||st.month!==''?'':skipBlock('travel'));
+ return header('Travel Recs · Top 50','none visited yet',cat().views)+monthFilter()+(rows.length?(st.sort==='rank'?grouped(rows,travelCard):`<div class="grid">${rows.map(travelCard).join('')}</div>`):'<p class="empty">No picks match.</p>')+(st.q||st.month!==''?'':skipBlock('travel'));
 }
 function map(){
  const W=1000,H=430,top=84,bot=-58;const P=(lon,lat)=>[(lon+180)/360*W,(top-lat)/(top-bot)*H];
  const [x0,y0]=P(-112,52),[x1,y1]=P(146,-24);
  const rows=travelRows();
- const pins=rows.slice().reverse().map(p=>{const [x,y]=P(p.lon,p.lat);return `<g class="pin" data-p="${p._rank}" tabindex="0" role="button" aria-label="${esc(p._rank+1+'. '+p.t)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="10"/><text x="${x.toFixed(1)}" y="${y.toFixed(1)}">${p._rank+1}</text></g>`}).join('');
+ const pins=rows.slice().reverse().map(p=>{const [x,y]=P(p.lon,p.lat);return `<g class="pin" data-p="${p._rank}" tabindex="0" role="button" aria-label="${esc(p.t)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="10"/><text x="${x.toFixed(1)}" y="${y.toFixed(1)}">${p.tier}</text></g>`}).join('');
  return header('Travel Recs · World Map',`${rows.length} picks`,cat().views)+monthFilter()+`<p class="hint">Tap a pin for details.</p><div class="map" id="mapbox"><svg viewBox="${x0.toFixed(0)} ${y0.toFixed(0)} ${(x1-x0).toFixed(0)} ${(y1-y0).toFixed(0)}" role="img" aria-label="World map of travel picks"><path class="land" d="${LAND}"/>${pins}</svg></div>`;
 }
 function tierList(){
@@ -402,9 +419,9 @@ function myRatings(){
 }
 function sortOptions(){
  const s=$('#sort');let o;
- if(st.cat==='travel')o=st.view===2?[]:[['rank','Sort: Rank'],['az','Sort: A–Z']];
+ if(st.cat==='travel')o=st.view===2?[]:[['rank','Sort: Best match'],['az','Sort: A–Z']];
  else if(st.view===1)o=[['rank','Sort: Rating']];
- else o=[['rank','Sort: Rank'],['sure','Sort: Most certain'],['year','Sort: Newest'],['az','Sort: A–Z']];
+ else o=[['rank','Sort: Best match'],['quality','Sort: Public quality'],['fit','Sort: Fits your taste'],['year','Sort: Newest'],['az','Sort: A–Z']];
  s.hidden=!o.length;if(!o.some(x=>x[0]===st.sort))st.sort='rank';
  s.innerHTML=o.map(([v,l])=>`<option value="${v}" ${v===st.sort?'selected':''}>${l}</option>`).join('');
 }
@@ -445,23 +462,32 @@ function msgs(p){
  const verb=c.id==='movies'||c.id==='tv'?'watched':'played';
  return [[`I ${verb} it`,`I ${verb} ${p.t} and rate it [score]/10. Take it off my ${list} list, add it to my ratings, and backfill it.`],['Swap it out',`Swap ${p.t} out of my ${list} recs and backfill it.`],['Tell me more',`Tell me more about ${p.t} and why it fits my taste.`]];
 }
+function qualityHTML(p){ // the two parts of the score
+ const u=p.pub||{},k=n=>n>=1000?Math.round(n/1000)+'k':n,b=[];const a=(h,t)=>`<a href="${h}" target="_blank" rel="noopener">${t}</a>`;
+ if(u.critic)b.push(`<em>Critics ${u.critic}</em>`);
+ if(u.bgg)b.push(a('https://boardgamegeek.com/boardgame/'+u.id,`BGG ${u.bgg[0].toFixed(1)} · ${k(u.bgg[1])} ratings`));
+ if(u.steam)b.push(a('https://store.steampowered.com/app/'+u.steam[2],`Steam ${u.steam[0]}% · ${k(u.steam[1])} reviews`));
+ if('imdb_z' in u)b.push(a('https://www.imdb.com/find/?q='+encodeURIComponent(p.t+(p.y?' '+p.y:'')),'IMDb ↗'));
+ const f=p.fit,w=Math.abs(f)<.05?'Neither raises nor lowers it':f>0?'Closer to things you like more than most people do':'Closer to things you like less than most people do';
+ return `<dt>Quality</dt><dd class="split"><b class="n">${p.q.toFixed(1)}</b>${b.join('')}<small>${b.length?'Where public scores alone would put it on your scale':'No public score found, so it starts at your average'}</small></dd><dt>Your taste</dt><dd class="split"><b class="n">${f>0?'+':f<0?'−':'±'}${Math.abs(f).toFixed(1)}</b><small>${w}</small></dd>`;
+}
 function modalHTML(p){
  const c=cat();const i=p._rank;const m=p.wiki&&!Array.isArray(p.wiki)?cache[p.wiki]:null;
  const ik='img:'+[].concat(p.wiki||[]).join('|');const imgs=cache[ik]||cache[ik+':tmp']||(m&&m.img?[m.img]:null);
  let h=carousel(p,allPics(p,imgs),!p._done);
- h+=`<div class="mtags"><span class="t">${esc(c.id==='travel'?'Travel Recs':c.sec)} · #${i+1}</span>${pillsFor(p,i).replace('<span class="pill p-top">Top pick</span>','')}</div>`;
+ h+=`<div class="mtags"><span class="t">${esc(c.id==='travel'?'Travel Recs':c.sec)} · ${esc(p.group)}</span>${pillsFor(p,i)}</div>`;
  h+=`<h2>${esc(p.t)}</h2>`;
  if(c.id==='travel'){
   h+=`<div class="msub">${esc(p.country)} · ${esc(p.line)}</div><p>${esc(p.why)}</p>`;
-  h+=`<dl class="kv"><dt>Predicted</dt><dd class="pred"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b><span>score ${p.score.toFixed(2)} on your S-to-F scale</span></dd><dt>Best time</dt><dd>${esc(p.months)}</dd><dt>Eat</dt><dd>${esc(p.eat)}</dd><dt>Most like</dt><dd>${esc(p.comp)} (your ${Object.entries(TIERS).find(([t,cs])=>cs.includes(p.comp))?.[0]||'?'} tier)</dd></dl>`;
+  h+=`<dl class="kv"><dt>Predicted</dt><dd class="pred"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b><span>Of the 15 cities you've visited that score closest, you gave ${p.sa} an S or A</span></dd><dt>Best time</dt><dd>${esc(p.months)}</dd><dt>Eat</dt><dd>${esc(p.eat)}</dd><dt>Most like</dt><dd>${esc(p.comp)} (your ${Object.entries(TIERS).find(([t,cs])=>cs.includes(p.comp))?.[0]||'?'} tier)</dd></dl>`;
   h+=foodHTML(p);
   h+=`<div class="crit">${Object.entries(p.sub).map(([k,v])=>`<div><span>${CRIT[k]}${k==='food'?' ×2':''}</span><em><i style="width:${v*10}%"></i></em></div>`).join('')}</div>`;
  }else{
   const L=x=>((x-1)/9*100).toFixed(1);
   h+=`<div class="msub">${p.y?p.y+' · ':''}${esc(p.tag)}</div><p>${esc(p.why)}</p>`;
-  h+=`<dl class="kv"><dt>Predicted</dt><dd class="pred"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><span class="rng"><i style="left:${L(p.lo)}%;width:${(L(p.hi)-L(p.lo)).toFixed(1)}%"></i><u style="left:calc(${L(p.pred)}% - 1px)"></u></span><span style="font-size:12.5px;font-weight:800;color:var(--mute)">likely ${p.lo.toFixed(1)}–${p.hi.toFixed(1)}</span></dd>`;
-  h+=`<dt>Because you rated</dt><dd class="comps">${p.comps.map(x=>`<span>${esc(x.t)}<b style="background:${BAND[x.s]}">${x.s}</b></span>`).join('')}</dd>`;
-  if(p.model)h+=`<dt>Data model</dt><dd>${p.model.toFixed(1)}, from patterns across all your ${c.id==='movies'?'movie':'board game'} ratings</dd>`;
+  h+=`<dl class="kv"><dt>Predicted</dt><dd class="pred"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><span class="rng"><i style="left:${L(p.lo)}%;width:${(L(p.hi)-L(p.lo)).toFixed(1)}%"></i><u style="left:calc(${L(p.pred)}% - 1px)"></u></span><span style="font-size:12.5px;font-weight:800;color:var(--mute)">${p.lo.toFixed(1)}–${p.hi.toFixed(1)}</span></dd><dt>Chance</dt><dd>${p.p8}% you'd rate it 8 or higher</dd>`;
+  h+=qualityHTML(p);
+  h+=`<dt>Closest you've rated</dt><dd class="comps">${p.comps.map(x=>`<span>${esc(x.t)}<b style="background:${BAND[x.s]}">${x.s}</b></span>`).join('')}</dd>`;
   if(p.risk)h+=`<dt>Watch out</dt><dd>${esc(p.risk)}</dd>`;
   h+=`</dl>`;
   h+=awardsHTML(p);

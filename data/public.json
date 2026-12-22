@@ -1,0 +1,9108 @@
+{
+"games": {
+"Celeste": {
+"critic": 92,
+"steam": [
+97,
+135783,
+504230
+],
+"imdb_z": 0.69
+},
+"Hades": {
+"critic": 93,
+"steam": [
+97,
+289325,
+1145360
+],
+"imdb_z": 0.96
+},
+"Hollow Knight": {
+"critic": 89,
+"steam": [
+96,
+514036,
+367520
+],
+"imdb_z": 1.1
+},
+"Hollow Knight: Silksong": {
+"critic": 91,
+"steam": [
+90,
+412486,
+1030300
+],
+"imdb_z": 1.27
+},
+"Outer Wilds": {
+"critic": 85,
+"steam": [
+95,
+92610,
+753640
+],
+"imdb_z": 0.91
+},
+"Return of the Obra Dinn": {
+"critic": 89,
+"steam": [
+96,
+33200,
+653530
+],
+"imdb_z": 0.59
+},
+"Slay the Spire": {
+"critic": 89,
+"steam": [
+97,
+194331,
+646570
+],
+"imdb_z": -0.11
+},
+"Binding of Isaac: Rebirth": {
+"critic": 87,
+"steam": [
+96,
+434016,
+250900
+],
+"imdb_z": -0.01
+},
+"Zelda: Ocarina of Time": {
+"critic": 96,
+"imdb_z": 1.79
+},
+"Zelda: Twilight Princess": {
+"imdb_z": 1.22
+},
+"Undertale": {
+"critic": 92,
+"steam": [
+96,
+316287,
+391540
+],
+"imdb_z": 0.98
+},
+"A Hat in Time": {
+"critic": 78,
+"steam": [
+97,
+43124,
+253230
+],
+"imdb_z": -0.1
+},
+"Animal Crossing: New Horizons": {
+"critic": 90,
+"imdb_z": 0.11
+},
+"Deltarune": {
+"steam": [
+98,
+133954,
+1671210
+],
+"imdb_z": 0.79
+},
+"Hades II": {
+"critic": 94,
+"steam": [
+95,
+117533,
+1145350
+],
+"imdb_z": 1.05
+},
+"Inscryption": {
+"critic": 86,
+"steam": [
+96,
+137439,
+1092790
+],
+"imdb_z": 0.52
+},
+"Lorelei and the Laser Eyes": {
+"critic": 87,
+"steam": [
+93,
+3273,
+2008920
+],
+"imdb_z": 0.02
+},
+"Neon White": {
+"critic": 89,
+"steam": [
+97,
+17549,
+1533420
+],
+"imdb_z": -0.31
+},
+"Rocket League": {
+"critic": 87,
+"steam": [
+88,
+432071,
+252950
+],
+"imdb_z": -0.5
+},
+"Spiritfarer": {
+"critic": 84,
+"steam": [
+94,
+48004,
+972660
+],
+"imdb_z": 0.08
+},
+"Super Mario 64": {
+"critic": 94,
+"imdb_z": 1.35
+},
+"Super Paper Mario": {
+"imdb_z": -0.21
+},
+"The Case of the Golden Idol": {
+"critic": 87,
+"steam": [
+97,
+10029,
+1677770
+],
+"imdb_z": -0.22
+},
+"Skyrim": {
+"critic": 94,
+"steam": [
+94,
+226588,
+489830
+],
+"imdb_z": 1.63
+},
+"The Last of Us": {
+"critic": 95,
+"steam": [
+85,
+69194,
+1888930
+],
+"imdb_z": 2.14
+},
+"Zelda: Wind Waker": {
+"imdb_z": 1.2
+},
+"Tunic": {
+"critic": 85,
+"steam": [
+91,
+17159,
+553420
+],
+"imdb_z": -0.37
+},
+"Animal Crossing": {
+"imdb_z": -0.01
+},
+"Animal Well": {
+"critic": 89,
+"steam": [
+95,
+23238,
+813230
+],
+"imdb_z": -0.15
+},
+"Baba Is You": {
+"critic": 84,
+"steam": [
+97,
+21289,
+736260
+],
+"imdb_z": -0.06
+},
+"Balatro": {
+"critic": 92,
+"steam": [
+97,
+164309,
+2379780
+],
+"imdb_z": 0.32
+},
+"Cadence of Hyrule": {
+"critic": 86,
+"imdb_z": -0.2
+},
+"Chants of Sennaar": {
+"critic": 82,
+"steam": [
+98,
+32558,
+1931770
+],
+"imdb_z": 0.06
+},
+"Crypt of the NecroDancer": {
+"critic": 87,
+"steam": [
+95,
+23734,
+247080
+],
+"imdb_z": -0.59
+},
+"Cult of the Lamb": {
+"critic": 89,
+"steam": [
+95,
+115426,
+1313140
+],
+"imdb_z": -0.31
+},
+"Cuphead": {
+"critic": 88,
+"steam": [
+96,
+202923,
+268910
+],
+"imdb_z": 0.73
+},
+"Inside": {
+"critic": 91,
+"steam": [
+97,
+70801,
+304430
+],
+"imdb_z": 0.85
+},
+"Into the Breach": {
+"critic": 88,
+"steam": [
+93,
+19264,
+590380
+],
+"imdb_z": -0.07
+},
+"Monster Train": {
+"critic": 83,
+"steam": [
+95,
+20016,
+1102190
+],
+"imdb_z": -0.51
+},
+"Ori and the Blind Forest": {
+"critic": 90,
+"steam": [
+93,
+51429,
+261570
+],
+"imdb_z": 0.59
+},
+"Ori and the Will of the Wisps": {
+"critic": 90,
+"steam": [
+96,
+144767,
+1057090
+],
+"imdb_z": 1.16
+},
+"Paper Mario: TTYD": {
+"imdb_z": 0.98
+},
+"Papers Please": {
+"steam": [
+97,
+74006,
+239030
+],
+"imdb_z": 0.11
+},
+"Pipistrello and the Cursed Yoyo": {
+"critic": 87,
+"steam": [
+97,
+2094,
+2870350
+],
+"imdb_z": 0.02
+},
+"Stray": {
+"critic": 83,
+"steam": [
+97,
+160302,
+1332010
+],
+"imdb_z": 0.24
+},
+"Super Mario Galaxy": {
+"critic": 97,
+"imdb_z": 1.35
+},
+"Super Mario Odyssey": {
+"critic": 97,
+"imdb_z": 1.23
+},
+"Zelda BotW": {
+"critic": 96,
+"imdb_z": 1.74
+},
+"Majora's Mask": {
+"critic": 95,
+"imdb_z": 1.21
+},
+"Skyward Sword": {
+"imdb_z": 0.23
+},
+"TotK": {
+"critic": 95,
+"imdb_z": 1.7
+},
+"The Rise of the Golden Idol": {
+"critic": 85,
+"steam": [
+92,
+3911,
+2716400
+],
+"imdb_z": -0.06
+},
+"The Talos Principle": {
+"critic": 87,
+"steam": [
+95,
+29467,
+257510
+],
+"imdb_z": 0.4
+},
+"Tinykin": {
+"critic": 82,
+"steam": [
+97,
+2968,
+1599020
+],
+"imdb_z": -0.06
+},
+"West of Loathing": {
+"critic": 85,
+"steam": [
+97,
+9771,
+597220
+],
+"imdb_z": -0.0
+},
+"Ball x Pit": {
+"critic": 86,
+"steam": [
+94,
+26246,
+2062430
+],
+"imdb_z": -0.37
+},
+"BioShock": {
+"critic": 96,
+"steam": [
+83,
+54214,
+409710
+],
+"imdb_z": 1.37
+},
+"Cat Quest II": {
+"critic": 75,
+"steam": [
+95,
+5926,
+914710
+],
+"imdb_z": -0.57
+},
+"Dave the Diver": {
+"critic": 90,
+"steam": [
+96,
+146733,
+1868140
+],
+"imdb_z": -0.01
+},
+"Death's Door": {
+"critic": 88,
+"steam": [
+92,
+21100,
+894020
+],
+"imdb_z": -0.28
+},
+"Gorogoa": {
+"critic": 84,
+"steam": [
+97,
+19631,
+557600
+],
+"imdb_z": -0.16
+},
+"Limbo": {
+"steam": [
+91,
+41275,
+48000
+],
+"imdb_z": 0.24
+},
+"Little Nightmares": {
+"critic": 79,
+"steam": [
+94,
+52613,
+424840
+],
+"imdb_z": 0.11
+},
+"Metroid Prime Remastered": {
+"critic": 95,
+"imdb_z": 0.54
+},
+"Overcooked 2": {
+"critic": 82,
+"steam": [
+90,
+63262,
+728880
+],
+"imdb_z": -0.31
+},
+"Paper Mario: Origami King": {
+"critic": 77,
+"imdb_z": -0.53
+},
+"Portal 2": {
+"critic": 95,
+"steam": [
+98,
+394119,
+620
+],
+"imdb_z": 1.75
+},
+"Sayonara Wild Hearts": {
+"critic": 84,
+"steam": [
+96,
+8067,
+1122720
+],
+"imdb_z": -0.21
+},
+"Spelunky 2": {
+"critic": 88,
+"steam": [
+93,
+19904,
+418530
+],
+"imdb_z": -0.21
+},
+"SteamWorld Heist": {
+"critic": 86,
+"steam": [
+93,
+4281,
+322190
+],
+"imdb_z": -0.1
+},
+"Strange Horticulture": {
+"critic": 84,
+"steam": [
+94,
+15225,
+1574580
+],
+"imdb_z": -0.14
+},
+"Super Mario Galaxy 2": {
+"critic": 97,
+"imdb_z": 1.2
+},
+"Super Mario Sunshine": {
+"imdb_z": 0.11
+},
+"Zelda: Link's Awakening": {
+"critic": 87,
+"imdb_z": 0.21
+},
+"The Stanley Parable": {
+"steam": [
+94,
+34746,
+1703340
+],
+"imdb_z": 0.47
+},
+"Yoku's Island Express": {
+"critic": 83,
+"steam": [
+95,
+3280,
+334940
+],
+"imdb_z": -0.25
+},
+"A Short Hike": {
+"critic": 87,
+"steam": [
+99,
+19644,
+1055540
+],
+"imdb_z": -0.19
+},
+"Bastion": {
+"critic": 90,
+"steam": [
+94,
+28294,
+107100
+],
+"imdb_z": -0.23
+},
+"Bug Fables": {
+"critic": 85,
+"steam": [
+97,
+5291,
+1082710
+],
+"imdb_z": -0.06
+},
+"Card Shark": {
+"critic": 81,
+"steam": [
+89,
+3048,
+1371720
+],
+"imdb_z": -0.48
+},
+"Cat Quest": {
+"critic": 76,
+"steam": [
+94,
+8493,
+593280
+],
+"imdb_z": -0.73
+},
+"Cobalt Core": {
+"critic": 89,
+"steam": [
+95,
+4175,
+2179850
+],
+"imdb_z": -0.05
+},
+"Dead Cells": {
+"critic": 89,
+"steam": [
+97,
+158232,
+588650
+],
+"imdb_z": -0.23
+},
+"Dicey Dungeons": {
+"critic": 82,
+"steam": [
+88,
+10518,
+861540
+],
+"imdb_z": -0.26
+},
+"Downwell": {
+"critic": 83,
+"steam": [
+96,
+7964,
+360740
+],
+"imdb_z": -0.57
+},
+"Hand of Fate 2": {
+"critic": 82,
+"steam": [
+84,
+5303,
+456670
+],
+"imdb_z": -0.35
+},
+"Hotline Miami": {
+"steam": [
+96,
+111916,
+219150
+],
+"imdb_z": 0.35
+},
+"Katana Zero": {
+"critic": 84,
+"steam": [
+97,
+66865,
+460950
+],
+"imdb_z": 0.2
+},
+"Moonlighter": {
+"critic": 82,
+"steam": [
+82,
+17472,
+606150
+],
+"imdb_z": -0.8
+},
+"Night in the Woods": {
+"critic": 86,
+"steam": [
+94,
+18080,
+481510
+],
+"imdb_z": -0.01
+},
+"Overboard!": {
+"critic": 88,
+"steam": [
+90,
+581,
+1546920
+],
+"imdb_z": -0.14
+},
+"Oxenfree": {
+"critic": 81,
+"steam": [
+91,
+9514,
+388880
+],
+"imdb_z": -0.23
+},
+"Persona 5 Royal": {
+"critic": 94,
+"steam": [
+96,
+95431,
+1687950
+],
+"imdb_z": 1.68
+},
+"Shogun Showdown": {
+"critic": 87,
+"steam": [
+95,
+6341,
+2084000
+],
+"imdb_z": -0.03
+},
+"Streets of Rogue": {
+"critic": 81,
+"steam": [
+96,
+17329,
+512900
+],
+"imdb_z": -0.1
+},
+"The Last Campfire": {
+"critic": 78,
+"steam": [
+97,
+18202,
+990630
+],
+"imdb_z": -0.2
+},
+"Unavowed": {
+"critic": 87,
+"steam": [
+95,
+2344,
+336140
+],
+"imdb_z": 0.11
+},
+"Untitled Goose Game": {
+"critic": 80,
+"steam": [
+95,
+23356,
+837470
+],
+"imdb_z": -0.76
+},
+"What Remains of Edith Finch": {
+"critic": 88,
+"steam": [
+95,
+48121,
+501300
+],
+"imdb_z": 0.73
+},
+"Wildermyth": {
+"critic": 84,
+"steam": [
+94,
+16423,
+763890
+],
+"imdb_z": -0.17
+},
+"Assassin's Creed Rebel Collection": {
+"critic": 79,
+"imdb_z": -0.13
+},
+"Disco Elysium": {
+"critic": 92,
+"steam": [
+92,
+120333,
+632470
+],
+"imdb_z": 1.17
+},
+"Don't Starve": {
+"steam": [
+96,
+97514,
+219740
+],
+"imdb_z": -0.79
+},
+"Dorfromantik": {
+"critic": 83,
+"steam": [
+96,
+27631,
+1455840
+],
+"imdb_z": -0.14
+},
+"Griftlands": {
+"critic": 87,
+"steam": [
+93,
+13506,
+601840
+]
+},
+"Gris": {
+"critic": 86,
+"steam": [
+96,
+84779,
+683320
+],
+"imdb_z": 0.11
+},
+"Helltaker": {
+"steam": [
+97,
+128623,
+1289310
+],
+"imdb_z": -0.84
+},
+"Hogwarts Legacy": {
+"critic": 86,
+"steam": [
+89,
+281604,
+990080
+],
+"imdb_z": 0.49
+},
+"Is This Seat Taken?": {
+"critic": 82,
+"steam": [
+97,
+9602,
+3035120
+],
+"imdb_z": -0.13
+},
+"Loop Hero": {
+"critic": 84,
+"steam": [
+92,
+33985,
+1282730
+],
+"imdb_z": -0.69
+},
+"Stardew Valley": {
+"critic": 88,
+"steam": [
+98,
+912354,
+413150
+],
+"imdb_z": 0.58
+},
+"Storyteller": {
+"critic": 70,
+"steam": [
+89,
+8680,
+1624540
+],
+"imdb_z": -0.32
+},
+"Super Mario Bros. Wonder": {
+"critic": 91,
+"imdb_z": 0.56
+},
+"Umurangi Generation": {
+"critic": 82,
+"steam": [
+91,
+1150,
+1223500
+],
+"imdb_z": -0.24
+},
+"Unpacking": {
+"critic": 82,
+"steam": [
+93,
+35676,
+1135690
+],
+"imdb_z": -0.75
+},
+"Vampire Survivors": {
+"critic": 88,
+"steam": [
+98,
+254925,
+1794680
+],
+"imdb_z": -0.31
+},
+"Venba": {
+"critic": 81,
+"steam": [
+93,
+2570,
+1491670
+],
+"imdb_z": -0.68
+},
+"We Love Katamari": {
+"imdb_z": 0.28
+},
+"Carrion": {
+"critic": 77,
+"steam": [
+94,
+34261,
+953490
+],
+"imdb_z": -0.57
+},
+"Cocoon": {
+"critic": 87,
+"steam": [
+94,
+8219,
+1497440
+],
+"imdb_z": -0.01
+},
+"Cook Serve Delicious 3": {
+"critic": 79,
+"steam": [
+93,
+1771,
+1000030
+],
+"imdb_z": -0.24
+},
+"Crow Country": {
+"critic": 82,
+"steam": [
+97,
+8139,
+1996010
+],
+"imdb_z": 0.11
+},
+"Dark Souls Remastered": {
+"critic": 85,
+"steam": [
+92,
+103909,
+570940
+],
+"imdb_z": 0.89
+},
+"Golf Story": {
+"critic": 81,
+"imdb_z": -0.22
+},
+"Mario + Rabbids Kingdom Battle": {
+"critic": 85,
+"imdb_z": -0.6
+},
+"Pizza Tower": {
+"critic": 91,
+"steam": [
+98,
+67176,
+2231450
+],
+"imdb_z": 0.16
+},
+"Soma": {
+"critic": 83,
+"steam": [
+95,
+47905,
+282140
+],
+"imdb_z": 0.47
+},
+"Superliminal": {
+"critic": 75,
+"steam": [
+94,
+28952,
+1049410
+],
+"imdb_z": -0.33
+},
+"The Witcher 3": {
+"critic": 93,
+"steam": [
+96,
+859800,
+292030
+],
+"imdb_z": 2.01
+},
+"Divinity: Original Sin II": {
+"critic": 93,
+"steam": [
+95,
+182753,
+435150
+],
+"imdb_z": 0.78
+},
+"PlateUp!": {
+"critic": 73,
+"steam": [
+94,
+19610,
+1599600
+],
+"imdb_z": -0.09
+},
+"Pentiment": {
+"critic": 86,
+"steam": [
+94,
+9587,
+1205520
+],
+"imdb_z": 0.35
+},
+"Blue Prince": {
+"critic": 89,
+"steam": [
+85,
+18477,
+1569580
+],
+"imdb_z": -0.18
+},
+"Enter the Gungeon": {
+"critic": 84,
+"steam": [
+95,
+79894,
+311690
+],
+"imdb_z": -0.69
+},
+"Okami HD": {
+"steam": [
+92,
+8344,
+587620
+],
+"imdb_z": -0.05
+},
+"OneShot: World Machine Edition": {
+"steam": [
+98,
+5727,
+2915460
+]
+},
+"Super Meat Boy": {
+"critic": 83,
+"steam": [
+93,
+30556,
+40800
+],
+"imdb_z": -0.8
+},
+"Risk of Rain 2": {
+"critic": 86,
+"steam": [
+93,
+244061,
+632360
+],
+"imdb_z": -0.34
+},
+"Bo: Path of the Teal Lotus": {
+"critic": 80,
+"steam": [
+82,
+1466,
+1614440
+],
+"imdb_z": -0.15
+},
+"EarthBound": {
+"imdb_z": 0.88
+},
+"The Legend of Zelda: A Link to the Past": {
+"imdb_z": 1.45
+},
+"Shovel Knight: Treasure Trove": {
+"critic": 89,
+"steam": [
+95,
+14322,
+250760
+]
+},
+"Metroid Dread": {
+"critic": 88,
+"imdb_z": 0.53
+},
+"The Messenger": {
+"critic": 86,
+"steam": [
+92,
+10883,
+764790
+],
+"imdb_z": -0.22
+},
+"Super Metroid": {
+"imdb_z": 1.29
+},
+"Fez": {
+"critic": 88,
+"steam": [
+93,
+11789,
+224760
+],
+"imdb_z": -0.31
+},
+"Mewgenics": {
+"critic": 89,
+"steam": [
+92,
+66978,
+686060
+],
+"imdb_z": -0.5
+},
+"Haiku, the Robot": {
+"steam": [
+90,
+2608,
+1231880
+],
+"imdb_z": -0.05
+},
+"Nuclear Throne": {
+"critic": 86,
+"steam": [
+96,
+15229,
+242680
+],
+"imdb_z": -0.16
+},
+"Super Smash Bros. Ultimate": {
+"critic": 92,
+"imdb_z": 0.97
+},
+"Omori": {
+"critic": 86,
+"steam": [
+97,
+80886,
+1150690
+],
+"imdb_z": 1.13
+},
+"Paradise Killer": {
+"critic": 81,
+"steam": [
+93,
+3345,
+1160220
+],
+"imdb_z": -0.44
+},
+"Invisible, Inc.": {
+"critic": 83,
+"steam": [
+91,
+5126,
+243970
+],
+"imdb_z": -0.44
+},
+"MIO: Memories in Orbit": {
+"critic": 82,
+"steam": [
+84,
+5536,
+1672810
+],
+"imdb_z": -0.11
+},
+"Monster Train 2": {
+"critic": 88,
+"steam": [
+95,
+8973,
+2742830
+],
+"imdb_z": -0.17
+},
+"Patrick's Parabox": {
+"critic": 84,
+"steam": [
+99,
+5086,
+1260520
+]
+},
+"Penny's Big Breakaway": {
+"critic": 78,
+"steam": [
+79,
+1087,
+1955230
+],
+"imdb_z": -0.33
+},
+"Wildfrost": {
+"critic": 78,
+"steam": [
+83,
+8240,
+1811990
+]
+},
+"There Is No Game: Wrong Dimension": {
+"critic": 87,
+"steam": [
+97,
+24436,
+1240210
+],
+"imdb_z": 0.24
+},
+"Metroid Fusion": {
+"imdb_z": 0.42
+},
+"Absolum": {
+"critic": 86,
+"steam": [
+91,
+9900,
+1904480
+],
+"imdb_z": -0.19
+},
+"N++": {
+"critic": 84,
+"steam": [
+95,
+2847,
+230270
+],
+"imdb_z": -0.07
+},
+"Gnosia": {
+"critic": 85,
+"steam": [
+93,
+4977,
+1608290
+],
+"imdb_z": 0.23
+},
+"Super Mario Bros. 3": {
+"imdb_z": 1.47
+},
+"Nine Sols": {
+"critic": 86,
+"steam": [
+94,
+41841,
+1809540
+],
+"imdb_z": 0.07
+},
+"Rift of the NecroDancer": {
+"critic": 80,
+"steam": [
+93,
+6462,
+2073250
+],
+"imdb_z": -0.08
+},
+"Donkey Kong Country: Tropical Freeze": {
+"critic": 84
+},
+"Guacamelee! 2": {
+"critic": 86,
+"steam": [
+91,
+2742,
+534550
+],
+"imdb_z": 0.06
+},
+"Yoshi's Island": {
+"imdb_z": 0.58
+},
+"The Legend of Zelda: The Minish Cap": {
+"imdb_z": 0.21
+},
+"Chicory: A Colorful Tale": {
+"critic": 88,
+"steam": [
+97,
+3445,
+1123450
+],
+"imdb_z": -0.2
+},
+"The Sexy Brutale": {
+"critic": 81,
+"steam": [
+90,
+2938,
+552590
+],
+"imdb_z": -0.24
+},
+"Prince of Persia: The Lost Crown": {
+"critic": 87,
+"steam": [
+83,
+7406,
+2751000
+],
+"imdb_z": -0.22
+},
+"Ender Magnolia: Bloom in the Mist": {
+"critic": 85,
+"steam": [
+95,
+17627,
+2725260
+],
+"imdb_z": -0.03
+},
+"Wandersong": {
+"critic": 84,
+"steam": [
+96,
+2193,
+530320
+],
+"imdb_z": 0.04
+},
+"OlliOlli World": {
+"critic": 86,
+"steam": [
+93,
+906,
+1190170
+],
+"imdb_z": -0.46
+},
+"Ghost Trick: Phantom Detective": {
+"critic": 86,
+"steam": [
+97,
+6664,
+1967430
+],
+"imdb_z": 0.13
+},
+"Rogue Legacy 2": {
+"critic": 89,
+"steam": [
+90,
+14320,
+1253920
+],
+"imdb_z": -0.2
+},
+"Phoenix Wright: Ace Attorney Trilogy": {
+"steam": [
+97,
+36513,
+787480
+],
+"imdb_z": 0.46
+},
+"Mario Kart 8 Deluxe": {
+"critic": 91,
+"imdb_z": 0.72
+},
+"ElecHead": {
+"critic": 82,
+"steam": [
+96,
+1446,
+1456880
+]
+},
+"Professor Layton and the New World of Steam": {
+"steam": [
+71,
+567,
+3384600
+]
+},
+"UFO 50": {
+"critic": 90,
+"steam": [
+94,
+7274,
+1147860
+],
+"imdb_z": -0.02
+},
+"Duck Detective: The Secret Salami": {
+"critic": 79,
+"steam": [
+94,
+6231,
+2637990
+],
+"imdb_z": -0.11
+},
+"SteamWorld Dig 2": {
+"critic": 88,
+"steam": [
+95,
+5786,
+571310
+],
+"imdb_z": -0.14
+},
+"The Séance of Blake Manor": {
+"critic": 89,
+"steam": [
+95,
+4068,
+1395520
+],
+"imdb_z": -0.0
+},
+"Super Mario 3D World + Bowser's Fury": {
+"critic": 89,
+"imdb_z": 0.54
+},
+"Kirby and the Forgotten Land": {
+"critic": 85,
+"imdb_z": 0.19
+},
+"Super Mario RPG": {
+"critic": 84,
+"imdb_z": -0.01
+},
+"It Takes Two": {
+"critic": 88,
+"steam": [
+95,
+225240,
+1426210
+],
+"imdb_z": 1.22
+},
+"Axiom Verge": {
+"critic": 85,
+"steam": [
+90,
+5904,
+332200
+],
+"imdb_z": -0.41
+},
+"Splatoon 3": {
+"critic": 83,
+"imdb_z": -0.17
+},
+"Hypnospace Outlaw": {
+"critic": 83,
+"steam": [
+96,
+4943,
+844590
+],
+"imdb_z": 0.12
+},
+"Astral Ascent": {
+"critic": 84,
+"steam": [
+94,
+5571,
+1280930
+],
+"imdb_z": -0.2
+},
+"Opus Magnum": {
+"steam": [
+97,
+6203,
+558990
+]
+},
+"BOXBOY! + BOXGIRL!": {
+"critic": 80
+},
+"Pikmin 4": {
+"critic": 88,
+"imdb_z": 0.38
+},
+"The Legend of Zelda: Echoes of Wisdom": {
+"critic": 85,
+"imdb_z": 0.17
+},
+"Split Fiction": {
+"critic": 91,
+"steam": [
+97,
+80628,
+2001120
+],
+"imdb_z": 1.17
+},
+"Mario Kart World": {
+"critic": 87,
+"imdb_z": -0.01
+},
+"Donkey Kong Bananza": {
+"critic": 91,
+"imdb_z": 0.81
+},
+"Pokémon Pokopia": {
+"critic": 89,
+"imdb_z": 0.18
+},
+"Skate Story": {
+"critic": 84,
+"steam": [
+96,
+3169,
+1263240
+],
+"imdb_z": -0.4
+},
+"Captain Toad: Treasure Tracker": {
+"critic": 82
+},
+"Snakebird Complete": {
+"steam": [
+94,
+917,
+357300
+]
+},
+"Mina the Hollower": {
+"critic": 91,
+"steam": [
+88,
+9465,
+1875580
+],
+"imdb_z": -0.16
+},
+"Strange Antiquities": {
+"critic": 84,
+"steam": [
+94,
+3491,
+2885870
+]
+},
+"Danganronpa: Trigger Happy Havoc": {
+"steam": [
+96,
+38220,
+413410
+],
+"imdb_z": 0.21
+},
+"Iris and the Giant": {
+"steam": [
+87,
+703,
+1127610
+]
+},
+"Rayman Legends": {
+"critic": 90,
+"steam": [
+89,
+11632,
+242550
+],
+"imdb_z": 0.23
+},
+"Tetris Effect: Connected": {
+"critic": 89,
+"steam": [
+94,
+8570,
+1003590
+]
+},
+"Frostpunk": {
+"critic": 86,
+"steam": [
+92,
+116099,
+323190
+],
+"imdb_z": -0.21
+},
+"Thumper": {
+"critic": 84,
+"steam": [
+91,
+4076,
+356400
+],
+"imdb_z": -0.69
+},
+"CrossCode": {
+"critic": 83,
+"steam": [
+91,
+16592,
+368340
+],
+"imdb_z": -0.22
+},
+"Minit": {
+"critic": 80,
+"steam": [
+90,
+1849,
+609490
+],
+"imdb_z": -0.55
+},
+"Skul: The Hero Slayer": {
+"critic": 82,
+"steam": [
+93,
+51093,
+1147560
+],
+"imdb_z": -0.49
+},
+"Planet of Lana": {
+"critic": 81,
+"steam": [
+93,
+10099,
+1608230
+],
+"imdb_z": -0.19
+},
+"Luigi's Mansion 3": {
+"critic": 85,
+"imdb_z": 0.22
+},
+"Dredge": {
+"critic": 82,
+"steam": [
+95,
+49161,
+1562430
+],
+"imdb_z": -0.3
+},
+"Return to Monkey Island": {
+"critic": 87,
+"steam": [
+91,
+8464,
+2060130
+],
+"imdb_z": -0.01
+},
+"Hyper Light Drifter": {
+"critic": 84,
+"steam": [
+93,
+15789,
+257850
+],
+"imdb_z": -0.08
+},
+"A Space for the Unbound": {
+"critic": 85,
+"steam": [
+97,
+7359,
+1201270
+],
+"imdb_z": -0.25
+},
+"Sea of Stars": {
+"critic": 89,
+"steam": [
+87,
+12420,
+1244090
+],
+"imdb_z": -0.09
+},
+"Subnautica": {
+"critic": 87,
+"steam": [
+97,
+345643,
+264710
+],
+"imdb_z": 0.47
+},
+"The Great Ace Attorney Chronicles": {
+"critic": 85,
+"steam": [
+93,
+5202,
+1158850
+],
+"imdb_z": 0.23
+},
+"Thank Goodness You're Here!": {
+"critic": 84,
+"steam": [
+96,
+8019,
+2366980
+],
+"imdb_z": 0.17
+},
+"What the Golf?": {
+"critic": 84,
+"steam": [
+93,
+4369,
+785790
+],
+"imdb_z": -0.24
+},
+"Shotgun King: The Final Checkmate": {
+"critic": 77,
+"steam": [
+92,
+6035,
+1972440
+]
+},
+"Ape Out": {
+"critic": 83,
+"steam": [
+94,
+3797,
+447150
+],
+"imdb_z": -0.39
+},
+"Cassette Beasts": {
+"critic": 85,
+"steam": [
+94,
+9163,
+1321440
+],
+"imdb_z": -0.31
+},
+"Superhot": {
+"critic": 83,
+"steam": [
+92,
+27970,
+322500
+],
+"imdb_z": -0.59
+},
+"Manifold Garden": {
+"critic": 82,
+"steam": [
+95,
+7876,
+473950
+],
+"imdb_z": -0.19
+},
+"Sonic Mania": {
+"critic": 87,
+"steam": [
+94,
+24743,
+584400
+],
+"imdb_z": 0.23
+},
+"Paranormasight: The Seven Mysteries of Honjo": {
+"critic": 82,
+"steam": [
+95,
+6388,
+2106840
+],
+"imdb_z": -0.1
+},
+"Detention": {
+"critic": 81,
+"steam": [
+95,
+10496,
+555220
+],
+"imdb_z": -0.05
+},
+"Metroid Prime 4: Beyond": {
+"critic": 80,
+"imdb_z": -0.7
+},
+"Against the Storm": {
+"critic": 89,
+"steam": [
+94,
+34185,
+1336490
+]
+},
+"Severed": {
+"critic": 84,
+"imdb_z": -0.01
+},
+"TOEM": {
+"critic": 80,
+"steam": [
+99,
+10629,
+1307580
+],
+"imdb_z": -0.32
+},
+"Little Kitty, Big City": {
+"critic": 76,
+"steam": [
+96,
+10762,
+1177980
+],
+"imdb_z": -0.47
+},
+"Neva": {
+"critic": 87,
+"steam": [
+93,
+9797,
+2420660
+],
+"imdb_z": -0.15
+},
+"Viewfinder": {
+"critic": 83,
+"steam": [
+94,
+12586,
+1382070
+],
+"imdb_z": -0.32
+},
+"The Roottrees Are Dead": {
+"critic": 86,
+"steam": [
+96,
+10336,
+2754380
+],
+"imdb_z": 0.01
+},
+"Immortality": {
+"critic": 88,
+"steam": [
+84,
+1806,
+1350200
+],
+"imdb_z": 0.09
+},
+"Shattered Pixel Dungeon": {
+"steam": [
+95,
+2242,
+1769170
+]
+},
+"Telling Lies": {
+"critic": 79,
+"steam": [
+62,
+1271,
+762830
+],
+"imdb_z": -1.4
+},
+"Imbroglio": {},
+"Hoplite": {},
+"The Past Within": {
+"critic": 69,
+"steam": [
+94,
+14868,
+1515210
+]
+},
+"FTL: Faster Than Light": {
+"steam": [
+94,
+63261,
+212680
+],
+"imdb_z": -0.01
+},
+"868-HACK": {
+"steam": [
+90,
+123,
+274700
+]
+},
+"Pirates Outlaws": {
+"critic": 75,
+"steam": [
+80,
+732,
+1046300
+]
+},
+"Her Story": {
+"critic": 85,
+"steam": [
+89,
+8440,
+368370
+],
+"imdb_z": -0.48
+},
+"The Room": {
+"critic": 86,
+"steam": [
+97,
+30633,
+288160
+],
+"imdb_z": -0.29
+},
+"Slice & Dice": {
+"steam": [
+96,
+2567,
+1775490
+]
+},
+"Solitairica": {
+"steam": [
+78,
+437,
+463980
+]
+},
+"Good Sudoku": {},
+"Desktop Dungeons": {
+"steam": [
+88,
+1140,
+226620
+]
+},
+"A Monster's Expedition": {
+"critic": 85,
+"steam": [
+94,
+1652,
+1052990
+]
+},
+"Device 6": {},
+"Knotwords": {
+"steam": [
+90,
+54,
+1963900
+]
+},
+"Lara Croft GO": {
+"critic": 83,
+"steam": [
+94,
+3337,
+540840
+],
+"imdb_z": -0.64
+},
+"Railbound": {
+"critic": 83,
+"steam": [
+94,
+1840,
+1967510
+]
+},
+"The Room Three": {
+"steam": [
+95,
+13140,
+456750
+],
+"imdb_z": -0.06
+},
+"Card Crawl Adventure": {
+"steam": [
+81,
+65,
+2190260
+]
+},
+"LOK Digital": {
+"critic": 82,
+"steam": [
+99,
+533,
+2207440
+]
+},
+"Hitman GO": {
+"critic": 75,
+"steam": [
+85,
+2145,
+427820
+],
+"imdb_z": -0.83
+},
+"Cosmic Express": {
+"steam": [
+90,
+482,
+583270
+]
+},
+"The Room: Old Sins": {
+"steam": [
+98,
+18019,
+1361320
+],
+"imdb_z": -0.04
+},
+"Agent A: A Puzzle in Disguise": {
+"critic": 81,
+"steam": [
+95,
+6013,
+801480
+]
+},
+"Blackbox": {},
+"Pocket Run Pool": {},
+"Year Walk": {
+"critic": 83,
+"steam": [
+92,
+1256,
+269050
+]
+},
+"Luck be a Landlord": {
+"critic": 72,
+"steam": [
+93,
+10292,
+1404850
+]
+},
+"Marvel Snap": {
+"critic": 86,
+"steam": [
+72,
+35753,
+1997040
+],
+"imdb_z": -0.47
+},
+"Meteorfall: Krumit's Tale": {
+"steam": [
+90,
+756,
+1073320
+]
+},
+"The Gardens Between": {
+"critic": 79,
+"steam": [
+93,
+2369,
+600990
+],
+"imdb_z": -0.81
+},
+"Machinarium": {
+"steam": [
+95,
+18831,
+40700
+],
+"imdb_z": 0.1
+},
+"Card of Darkness": {},
+"Dawncaster": {},
+"Mini Motorways": {
+"critic": 81,
+"steam": [
+96,
+23965,
+1127500
+],
+"imdb_z": -0.1
+},
+"Threes!": {},
+"Reigns": {
+"critic": 82,
+"steam": [
+87,
+7537,
+474750
+],
+"imdb_z": -0.45
+},
+"Mekorama": {
+"critic": 63
+},
+"Peglin": {
+"steam": [
+83,
+16870,
+1296610
+]
+},
+"Journey": {
+"critic": 92,
+"steam": [
+94,
+35355,
+638230
+],
+"imdb_z": 0.48
+},
+"Reigns: Her Majesty": {
+"critic": 81,
+"steam": [
+82,
+1144,
+717640
+],
+"imdb_z": -0.32
+},
+"Old Man's Journey": {
+"critic": 73,
+"steam": [
+87,
+2897,
+581270
+],
+"imdb_z": -0.48
+},
+"Monument Valley": {
+"critic": 89,
+"steam": [
+98,
+7863,
+1927720
+],
+"imdb_z": 0.18
+},
+"SpellTower+": {},
+"The White Door": {
+"steam": [
+93,
+6719,
+1145960
+]
+},
+"The Room Two": {
+"steam": [
+97,
+21223,
+425580
+],
+"imdb_z": -0.18
+},
+"The Witness": {
+"critic": 86,
+"steam": [
+85,
+17636,
+210970
+],
+"imdb_z": -0.32
+},
+"Rusty Lake: Roots": {
+"critic": 73,
+"steam": [
+97,
+8609,
+532110
+],
+"imdb_z": 0.23
+},
+"Framed": {
+"imdb_z": -0.33
+},
+"Super Hexagon": {
+"steam": [
+97,
+18474,
+221640
+],
+"imdb_z": -0.22
+},
+"Golf Peaks": {
+"critic": 75,
+"steam": [
+94,
+1111,
+923260
+]
+},
+"Card Thief": {},
+"Bad North": {
+"critic": 71,
+"steam": [
+93,
+12669,
+688420
+]
+},
+"Holedown": {
+"steam": [
+85,
+54,
+1268370
+]
+},
+"Samorost 3": {
+"critic": 78,
+"steam": [
+93,
+4463,
+421120
+],
+"imdb_z": -0.17
+},
+"Grindstone": {
+"critic": 86,
+"steam": [
+92,
+256,
+1818690
+]
+},
+"Plague Inc.": {
+"steam": [
+94,
+60795,
+246620
+],
+"imdb_z": -0.31
+},
+"Monument Valley 3": {
+"steam": [
+93,
+2288,
+3132930
+],
+"imdb_z": -0.22
+},
+"Sneaky Sasquatch": {
+"imdb_z": 0.17
+},
+"The Battle of Polytopia": {
+"critic": 71,
+"steam": [
+94,
+4870,
+874390
+],
+"imdb_z": -0.12
+},
+"Mini Metro": {
+"critic": 77,
+"steam": [
+95,
+12934,
+287980
+],
+"imdb_z": -0.46
+},
+"Florence": {
+"critic": 86,
+"steam": [
+93,
+15100,
+1102130
+],
+"imdb_z": -0.57
+},
+"Alto's Odyssey": {
+"imdb_z": -0.21
+},
+"Botanicula": {
+"steam": [
+95,
+4977,
+207690
+],
+"imdb_z": -0.39
+},
+"You Must Build a Boat": {
+"steam": [
+81,
+836,
+290890
+]
+},
+"Kathy Rain": {
+"critic": 81,
+"steam": [
+93,
+1877,
+370910
+],
+"imdb_z": 0.07
+},
+"Monument Valley 2": {
+"critic": 83,
+"steam": [
+93,
+3646,
+1927740
+],
+"imdb_z": -0.01
+},
+"Prune": {},
+"80 Days": {
+"critic": 82,
+"steam": [
+91,
+1187,
+381780
+],
+"imdb_z": -0.22
+},
+"XCOM 2 Collection": {
+"critic": 75,
+"steam": [
+84,
+80823,
+268500
+],
+"imdb_z": 0.02
+},
+"Hidden Folks": {
+"critic": 73,
+"steam": [
+97,
+7641,
+435400
+],
+"imdb_z": -0.4
+},
+"Pseudoregalia": {
+"steam": [
+96,
+17430,
+2365810
+],
+"imdb_z": -0.1
+},
+"Slay the Spire 2": {
+"steam": [
+66,
+220172,
+2868840
+],
+"imdb_z": -0.13
+},
+"Riven": {
+"critic": 85,
+"steam": [
+92,
+2823,
+1712350
+],
+"imdb_z": -0.13
+},
+"Pony Island": {
+"critic": 85,
+"steam": [
+94,
+14936,
+405640
+],
+"imdb_z": -0.58
+},
+"The Hex": {
+"steam": [
+94,
+4611,
+510420
+],
+"imdb_z": -0.16
+},
+"Returnal": {
+"critic": 86,
+"steam": [
+79,
+6781,
+1649240
+],
+"imdb_z": -0.12
+},
+"Psychonauts 2": {
+"critic": 89,
+"steam": [
+95,
+12509,
+607080
+],
+"imdb_z": 0.54
+},
+"Shadow of the Colossus": {
+"imdb_z": 0.47
+},
+"Shadows of Doubt": {
+"critic": 68,
+"steam": [
+82,
+14861,
+986130
+],
+"imdb_z": -0.12
+},
+"God of War": {
+"critic": 94,
+"steam": [
+95,
+132658,
+1593500
+],
+"imdb_z": 1.89
+},
+"Rematch": {
+"critic": 74,
+"steam": [
+71,
+44157,
+2138720
+],
+"imdb_z": -0.82
+},
+"Void Stranger": {
+"steam": [
+91,
+3432,
+2121980
+]
+},
+"The Last of Us Part II": {
+"critic": 94,
+"steam": [
+90,
+38040,
+2531310
+],
+"imdb_z": 1.0
+},
+"Rift Wizard": {
+"steam": [
+91,
+1011,
+1271280
+]
+},
+"Astro Bot": {
+"critic": 94,
+"imdb_z": 1.4
+},
+"Uncharted: The Lost Legacy": {
+"critic": 85,
+"imdb_z": 0.49
+},
+"Uncharted 4: A Thief's End": {
+"critic": 93,
+"imdb_z": 1.76
+},
+"God of War Ragnarök": {
+"critic": 94,
+"steam": [
+89,
+33954,
+2322010
+],
+"imdb_z": 1.75
+},
+"Lingo": {
+"steam": [
+93,
+815,
+1814170
+]
+},
+"Hexcells Infinite": {
+"steam": [
+96,
+4165,
+304410
+]
+},
+"Tametsi": {
+"steam": [
+96,
+1471,
+709920
+]
+},
+"Understand": {
+"steam": [
+90,
+836,
+1299400
+]
+},
+"Taiji": {
+"steam": [
+93,
+1159,
+1141580
+]
+},
+"The Last Guardian": {
+"critic": 81,
+"imdb_z": -0.12
+},
+"StarVaders": {
+"critic": 88,
+"steam": [
+97,
+3875,
+2097570
+]
+},
+"Hermit and Pig": {
+"critic": 89,
+"steam": [
+98,
+188,
+2408350
+]
+},
+"Deathloop": {
+"critic": 88,
+"steam": [
+76,
+20023,
+1252330
+],
+"imdb_z": -0.8
+},
+"Pyre": {
+"critic": 84,
+"steam": [
+90,
+8443,
+462770
+],
+"imdb_z": -0.07
+},
+"Tactical Breach Wizards": {
+"critic": 86,
+"steam": [
+97,
+11756,
+1043810
+]
+},
+"Hi-Fi Rush": {
+"critic": 89,
+"steam": [
+97,
+27729,
+1817230
+],
+"imdb_z": 0.21
+},
+"Ghost of Tsushima": {
+"critic": 83,
+"steam": [
+93,
+67870,
+2215430
+],
+"imdb_z": 1.5
+},
+"Astro's Playroom": {
+"critic": 84,
+"imdb_z": 0.47
+},
+"ZeroRanger": {
+"steam": [
+95,
+2088,
+809020
+]
+},
+"Can of Wormholes": {
+"steam": [
+98,
+573,
+1295320
+]
+},
+"Tearaway Unfolded": {
+"critic": 83,
+"imdb_z": -0.61
+},
+"The Looker": {
+"steam": [
+97,
+16280,
+1985690
+]
+},
+"Noita": {
+"critic": 79,
+"steam": [
+95,
+82454,
+881100
+],
+"imdb_z": -0.11
+},
+"Ratchet & Clank: Rift Apart": {
+"critic": 88,
+"steam": [
+90,
+11915,
+1895880
+],
+"imdb_z": 0.71
+},
+"Detroit: Become Human": {
+"critic": 79,
+"steam": [
+96,
+238045,
+1222140
+],
+"imdb_z": 1.38
+},
+"Titanfall 2": {
+"critic": 89,
+"steam": [
+95,
+259913,
+1237970
+],
+"imdb_z": 0.61
+},
+"Ultrakill": {
+"steam": [
+97,
+223142,
+1229490
+],
+"imdb_z": 0.47
+},
+"The Talos Principle 2": {
+"critic": 89,
+"steam": [
+94,
+13025,
+835960
+],
+"imdb_z": 0.28
+},
+"Sackboy: A Big Adventure": {
+"critic": 80,
+"steam": [
+82,
+2974,
+1599660
+],
+"imdb_z": -0.53
+},
+"Ghost of Yōtei": {
+"critic": 87,
+"imdb_z": 1.08
+},
+"Horizon Zero Dawn": {
+"critic": 89,
+"steam": [
+87,
+96047,
+1151640
+],
+"imdb_z": 1.0
+},
+"Marvel's Spider-Man 2": {
+"steam": [
+84,
+36273,
+2651280
+],
+"imdb_z": 1.24
+},
+"The Murder of Sonic the Hedgehog": {
+"critic": 82,
+"steam": [
+96,
+25397,
+2324650
+],
+"imdb_z": -0.64
+},
+"Clair Obscur: Expedition 33": {
+"critic": 92,
+"steam": [
+95,
+186749,
+1903340
+],
+"imdb_z": 1.86
+},
+"Islands of Insight": {
+"critic": 77,
+"steam": [
+75,
+1616,
+2071500
+]
+},
+"Metal Gear Solid V: The Phantom Pain": {
+"critic": 92,
+"steam": [
+91,
+74043,
+287700
+],
+"imdb_z": 0.86
+},
+"Recursed": {
+"steam": [
+96,
+642,
+497780
+]
+},
+"A Way Out": {
+"critic": 79,
+"steam": [
+87,
+79640,
+1222700
+],
+"imdb_z": -0.01
+},
+"Stephen's Sausage Roll": {
+"critic": 89,
+"steam": [
+96,
+1619,
+353540
+]
+},
+"The Swapper": {
+"critic": 85,
+"steam": [
+93,
+5092,
+231160
+],
+"imdb_z": -0.5
+},
+"Jusant": {
+"critic": 84,
+"steam": [
+93,
+4198,
+1977170
+],
+"imdb_z": -0.7
+},
+"Prey": {
+"critic": 81,
+"steam": [
+90,
+38179,
+480490
+],
+"imdb_z": -0.01
+},
+"Gunpoint": {
+"steam": [
+97,
+10292,
+206190
+],
+"imdb_z": -0.37
+},
+"Exapunks": {
+"steam": [
+96,
+1387,
+716490
+]
+},
+"Dishonored": {
+"critic": 78,
+"steam": [
+97,
+68441,
+205100
+],
+"imdb_z": 0.49
+},
+"Marvel's Spider-Man": {
+"steam": [
+96,
+106096,
+1817070
+],
+"imdb_z": 1.38
+},
+"The Pedestrian": {
+"critic": 79,
+"steam": [
+96,
+5255,
+466630
+],
+"imdb_z": -0.61
+},
+"Gravity Rush Remastered": {
+"critic": 79
+},
+"Mass Effect Legendary Edition": {
+"critic": 88,
+"steam": [
+91,
+64831,
+1328670
+],
+"imdb_z": 1.93
+},
+"Ballionaire": {
+"critic": 74,
+"steam": [
+85,
+2439,
+2667120
+]
+},
+"Half-Life 2": {
+"critic": 96,
+"steam": [
+97,
+206701,
+220
+],
+"imdb_z": 1.75
+},
+"Somerville": {
+"critic": 69,
+"steam": [
+70,
+1846,
+1671410
+],
+"imdb_z": -1.0
+},
+"Dishonored 2": {
+"critic": 87,
+"steam": [
+90,
+43414,
+403640
+],
+"imdb_z": 0.36
+},
+"Resogun": {
+"critic": 85,
+"imdb_z": -0.48
+},
+"Red Dead Redemption 2": {
+"critic": 95,
+"steam": [
+92,
+894500,
+1174180
+]
+},
+"Antichamber": {
+"steam": [
+95,
+13707,
+219890
+],
+"imdb_z": -0.35
+},
+"Baldur's Gate 3": {
+"steam": [
+96,
+772343,
+1086940
+],
+"critic": 96,
+"imdb_z": 1.98
+},
+"Elden Ring": {
+"steam": [
+93,
+843923,
+1245620
+],
+"critic": 95,
+"imdb_z": 1.75
+},
+"Mixtape": {
+"steam": [
+88,
+8282,
+2582320
+],
+"critic": 85,
+"imdb_z": -1.26
+}
+},
+"movies": {
+"City of God": {
+"imdb_z": 1.43
+},
+"Fight Club": {
+"imdb_z": 1.81
+},
+"Grave of the Fireflies": {
+"imdb_z": 1.24
+},
+"Memento": {
+"imdb_z": 1.05
+},
+"Memories of Murder": {
+"imdb_z": 0.48
+},
+"The Father": {
+"imdb_z": 0.67
+},
+"The Handmaiden": {
+"imdb_z": 0.48
+},
+"The Prestige": {
+"imdb_z": 1.24
+},
+"The Shawshank Redemption": {
+"imdb_z": 2.76
+},
+"American Girl": {
+"imdb_z": -0.56
+},
+"Dìdi": {
+"imdb_z": -0.87
+},
+"Lady Bird": {
+"imdb_z": -0.83
+},
+"Me and Earl and the Dying Girl": {
+"imdb_z": -0.26
+},
+"Parasite": {
+"imdb_z": 1.24
+},
+"Past Lives": {
+"imdb_z": -0.08
+},
+"Schindler's List": {
+"imdb_z": 2.19
+},
+"Slumdog Millionaire": {
+"imdb_z": 0.3
+},
+"Soulmate": {
+"imdb_z": -0.56
+},
+"The Perks of Being a Wallflower": {
+"imdb_z": 0.11
+},
+"The Real Bros of Simi Valley: The Movie": {
+"imdb_z": -0.46
+},
+"Us": {
+"imdb_z": -1.96
+},
+"12 Angry Men": {
+"imdb_z": 2.18
+},
+"12 Years a Slave": {
+"imdb_z": 0.49
+},
+"18x2 Beyond Youthful Days": {
+"imdb_z": -0.36
+},
+"1917": {
+"imdb_z": 0.68
+},
+"3 Idiots": {
+"imdb_z": 1.05
+},
+"500 Days of Summer": {
+"imdb_z": -0.46
+},
+"After Lucia": {
+"imdb_z": -1.0
+},
+"Better Days": {
+"imdb_z": -0.39
+},
+"BlacKkKlansman": {
+"imdb_z": -0.64
+},
+"Casablanca": {
+"imdb_z": 1.24
+},
+"Coco": {
+"imdb_z": 1.05
+},
+"Dredge": {
+"imdb_z": 0.0
+},
+"Farewell My Concubine": {
+"imdb_z": 0.45
+},
+"Finding Nemo": {
+"imdb_z": 0.68
+},
+"Forrest Gump": {
+"imdb_z": 1.81
+},
+"Get Out": {
+"imdb_z": -0.08
+},
+"Green Book": {
+"imdb_z": 0.67
+},
+"How to Make Millions Before Grandma Dies": {
+"imdb_z": 0.1
+},
+"Howl's Moving Castle": {
+"imdb_z": 0.67
+},
+"Inception": {
+"imdb_z": 1.81
+},
+"Isle of Dogs": {
+"imdb_z": -0.08
+},
+"Joker": {
+"imdb_z": 0.87
+},
+"La La Land": {
+"imdb_z": 0.3
+},
+"Left-Handed Girl": {
+"imdb_z": -0.8
+},
+"Les Misérables": {
+"imdb_z": -0.64
+},
+"Life Is Beautiful": {
+"imdb_z": 1.43
+},
+"Lion": {
+"imdb_z": 0.3
+},
+"Little Women": {
+"imdb_z": -0.27
+},
+"Love Simon": {
+"imdb_z": -0.63
+},
+"Marriage Story": {
+"imdb_z": 0.11
+},
+"Monster": {
+"imdb_z": -0.07
+},
+"Moonrise Kingdom": {
+"imdb_z": -0.27
+},
+"Mother": {
+"imdb_z": -0.26
+},
+"My Neighbor Totoro": {
+"imdb_z": 0.49
+},
+"Ordinary People": {
+"imdb_z": -0.27
+},
+"Princess Mononoke": {
+"imdb_z": 0.86
+},
+"Rental Family": {
+"imdb_z": -0.62
+},
+"Requiem for a Dream": {
+"imdb_z": 0.86
+},
+"Short Term 12": {
+"imdb_z": 0.11
+},
+"Shutter Island": {
+"imdb_z": 0.68
+},
+"Spirited Away": {
+"imdb_z": 1.43
+},
+"Superbad": {
+"imdb_z": -0.46
+},
+"The Boy in the Striped Pajamas": {
+"imdb_z": -0.27
+},
+"The Disaster Artist": {
+"imdb_z": -1.01
+},
+"The Grand Budapest Hotel": {
+"imdb_z": 0.49
+},
+"The Great Gatsby": {
+"imdb_z": -1.21
+},
+"The Intouchables": {
+"imdb_z": 1.24
+},
+"The Lives of Others": {
+"imdb_z": 1.05
+},
+"The Menu": {
+"imdb_z": -1.4
+},
+"The Odyssey": {
+"imdb_z": 0.86
+},
+"The Social Network": {
+"imdb_z": -0.08
+},
+"The Whale": {
+"imdb_z": -0.45
+},
+"The Wolf of Wall Street": {
+"imdb_z": 0.68
+},
+"The Worst Person in the World": {
+"imdb_z": -0.26
+},
+"This Place Rules": {
+"imdb_z": -0.85
+},
+"Us and Them": {
+"imdb_z": -0.58
+},
+"V for Vendetta": {
+"imdb_z": 0.49
+},
+"Your Name": {
+"imdb_z": 1.05
+},
+"21 Jump Street": {
+"imdb_z": -1.21
+},
+"22 Jump Street": {
+"imdb_z": -1.58
+},
+"50/50": {
+"imdb_z": -0.45
+},
+"A Beautiful Mind": {
+"imdb_z": 0.68
+},
+"A Separation": {
+"imdb_z": 0.86
+},
+"About Time": {
+"imdb_z": -0.08
+},
+"American Beauty": {
+"imdb_z": 0.86
+},
+"American Psycho": {
+"imdb_z": -0.46
+},
+"Amélie": {
+"imdb_z": 0.68
+},
+"Avatar": {
+"imdb_z": 0.11
+},
+"Black Swan": {
+"imdb_z": 0.3
+},
+"Call Me by Your Name": {
+"imdb_z": -0.08
+},
+"CODA": {
+"imdb_z": 0.3
+},
+"Dunkirk": {
+"imdb_z": -0.08
+},
+"Eighth Grade": {
+"imdb_z": -0.99
+},
+"Everything Everywhere All at Once": {
+"imdb_z": -0.27
+},
+"First They Killed My Father": {
+"imdb_z": -1.07
+},
+"Gone Girl": {
+"imdb_z": 0.49
+},
+"Gravity": {
+"imdb_z": -0.46
+},
+"HP Deathly Hallows 2": {
+"imdb_z": 0.49
+},
+"Her": {
+"imdb_z": 0.11
+},
+"Hidden Figures": {
+"imdb_z": -0.08
+},
+"I'm Still Here": {
+"imdb_z": 0.48
+},
+"Interstellar": {
+"imdb_z": 1.62
+},
+"Juno": {
+"imdb_z": -0.83
+},
+"Kiki's Delivery Service": {
+"imdb_z": -0.08
+},
+"King Richard": {
+"imdb_z": -0.64
+},
+"Licorice Pizza": {
+"imdb_z": -1.38
+},
+"Life of Pi": {
+"imdb_z": 0.11
+},
+"Manchester by the Sea": {
+"imdb_z": -0.08
+},
+"Marty Supreme": {
+"imdb_z": -0.64
+},
+"Minari": {
+"imdb_z": -0.82
+},
+"Moneyball": {
+"imdb_z": -0.45
+},
+"Moonlight": {
+"imdb_z": -0.83
+},
+"No Country for Old Men": {
+"imdb_z": 0.68
+},
+"No Other Choice": {
+"imdb_z": -0.62
+},
+"Okja": {
+"imdb_z": -1.0
+},
+"One Flew Over the Cuckoo's Nest": {
+"imdb_z": 1.43
+},
+"Oppenheimer": {
+"imdb_z": 0.68
+},
+"Pan's Labyrinth": {
+"imdb_z": 0.68
+},
+"Poor Things": {
+"imdb_z": -0.27
+},
+"Possible Love": {
+"imdb_z": -0.49
+},
+"Promising Young Woman": {
+"imdb_z": -0.64
+},
+"Room": {
+"imdb_z": 0.49
+},
+"Soul": {
+"imdb_z": 0.3
+},
+"Sound of Metal": {
+"imdb_z": -0.26
+},
+"Spotlight": {
+"imdb_z": 0.49
+},
+"The Big Short": {
+"imdb_z": -0.08
+},
+"The Blind Side": {
+"imdb_z": -0.45
+},
+"The Boy and the Heron": {
+"imdb_z": -1.01
+},
+"The Edge of Seventeen": {
+"imdb_z": -1.01
+},
+"The Green Mile": {
+"imdb_z": 1.43
+},
+"The Lighthouse": {
+"imdb_z": -1.02
+},
+"The Martian": {
+"imdb_z": 0.3
+},
+"The Notebook": {
+"imdb_z": -0.08
+},
+"The Shape of Water": {
+"imdb_z": -1.02
+},
+"Three Billboards": {
+"imdb_z": 0.49
+},
+"Up": {
+"imdb_z": 0.86
+},
+"When Marnie Was There": {
+"imdb_z": -0.43
+},
+"Whiplash": {
+"imdb_z": 1.24
+},
+"A Clockwork Orange": {
+"imdb_z": 0.68
+},
+"A Star Is Born": {
+"imdb_z": -0.45
+},
+"Crazy Rich Asians": {
+"imdb_z": -1.76
+},
+"Crazy Stupid Love": {
+"imdb_z": -0.83
+},
+"Dallas Buyers Club": {
+"imdb_z": 0.11
+},
+"Django Unchained": {
+"imdb_z": 1.24
+},
+"Eternal Sunshine": {
+"imdb_z": 0.86
+},
+"Ford v Ferrari": {
+"imdb_z": 0.49
+},
+"Gran Torino": {
+"imdb_z": 0.49
+},
+"Guardians of the Galaxy": {
+"imdb_z": 0.3
+},
+"Hachi": {
+"imdb_z": 0.48
+},
+"Hotel Mumbai": {
+"imdb_z": -0.44
+},
+"In the Heights": {
+"imdb_z": -1.15
+},
+"In the Mood for Love": {
+"imdb_z": 0.29
+},
+"Into the Wild": {
+"imdb_z": 0.3
+},
+"It Ends with Us": {
+"imdb_z": -2.84
+},
+"Jojo Rabbit": {
+"imdb_z": 0.11
+},
+"Nomadland": {
+"imdb_z": -1.01
+},
+"Pitch Perfect": {
+"imdb_z": -1.39
+},
+"Psycho": {
+"imdb_z": 1.24
+},
+"Pulp Fiction": {
+"imdb_z": 1.81
+},
+"Roma": {
+"imdb_z": -0.45
+},
+"Shoplifters": {
+"imdb_z": 0.11
+},
+"Silver Linings Playbook": {
+"imdb_z": -0.27
+},
+"Somewhere Winter": {
+"imdb_z": -0.19
+},
+"The Pianist": {
+"imdb_z": 1.24
+},
+"The Silence of the Lambs": {
+"imdb_z": 1.43
+},
+"Tigertail": {
+"imdb_z": -1.35
+},
+"To All the Boys I've Loved Before": {
+"imdb_z": -1.56
+},
+"Weathering with You": {
+"imdb_z": -0.62
+},
+"You Are the Apple of My Eye": {
+"imdb_z": -0.52
+},
+"Contagion": {
+"imdb_z": -1.95
+},
+"Drive My Car": {
+"imdb_z": -0.62
+},
+"Inglourious Basterds": {
+"imdb_z": 1.05
+},
+"Lost in Translation": {
+"imdb_z": -0.27
+},
+"Million Dollar Baby": {
+"imdb_z": 0.49
+},
+"Porco Rosso": {
+"imdb_z": -0.26
+},
+"Tenet": {
+"imdb_z": -1.02
+},
+"The Imitation Game": {
+"imdb_z": 0.3
+},
+"Warrior": {
+"imdb_z": 0.49
+},
+"Avengers: Endgame": {
+"imdb_z": 1.05
+},
+"Once Upon a Time in Hollywood": {
+"imdb_z": -0.46
+},
+"The Big Lebowski": {
+"imdb_z": 0.49
+},
+"The Man from U.N.C.L.E": {
+"imdb_z": -1.2
+},
+"This Is the End": {
+"imdb_z": -2.33
+},
+"West Side Story": {
+"imdb_z": -1.37
+},
+"Spider-Man: No Way Home": {
+"imdb_z": 0.49
+},
+"The Matrix": {
+"imdb_z": 1.62
+},
+"Infernal Affairs": {
+"imdb_z": 0.29
+},
+"The Usual Suspects": {
+"imdb_z": 1.24
+},
+"The Invisible Guest": {
+"imdb_z": 0.3
+},
+"Decision to Leave": {
+"imdb_z": -1.17
+},
+"Capernaum": {
+"imdb_z": 1.03
+},
+"Mirror Game": {
+"imdb_z": 1.65
+},
+"The Secret in Their Eyes": {
+"imdb_z": 0.67
+},
+"Oldboy": {
+"imdb_z": 0.86
+},
+"Mary and Max": {
+"imdb_z": 0.48
+},
+"Forgotten": {
+"imdb_z": -0.8
+},
+"The Guilty": {
+"imdb_z": -0.62
+},
+"Incendies": {
+"imdb_z": 0.86
+},
+"One Cut of the Dead": {
+"imdb_z": -0.42
+},
+"Drishyam": {
+"imdb_z": 0.66
+},
+"American History X": {
+"imdb_z": 1.24
+},
+"Confessions": {
+"imdb_z": -0.43
+},
+"The Sixth Sense": {
+"imdb_z": 0.68
+},
+"Portrait of a Lady on Fire": {
+"imdb_z": 0.29
+},
+"Seven": {
+"imdb_z": 1.43
+},
+"Good Will Hunting": {
+"imdb_z": 1.05
+},
+"Laapataa Ladies": {
+"imdb_z": 0.83
+},
+"My Life as a Zucchini": {
+"imdb_z": -0.07
+},
+"More Than Blue": {
+"imdb_z": -1.04
+},
+"Andhadhun": {
+"imdb_z": 0.66
+},
+"Knives Out": {
+"imdb_z": 0.11
+},
+"The Body": {
+"imdb_z": -0.62
+},
+"The Voice of Hind Rajab": {
+"imdb_z": 0.6
+},
+"I Want to Eat Your Pancreas": {
+"imdb_z": 0.45
+},
+"Tangerines": {
+"imdb_z": 0.46
+},
+"Castaway on the Moon": {
+"imdb_z": 0.1
+},
+"Nine Queens": {
+"imdb_z": 0.11
+},
+"Mystic River": {
+"imdb_z": 0.11
+},
+"Trainspotting": {
+"imdb_z": 0.49
+},
+"Léon: The Professional": {
+"imdb_z": 1.24
+},
+"A Silent Voice": {
+"imdb_z": 0.66
+},
+"Wild Tales": {
+"imdb_z": 0.48
+},
+"Gone Baby Gone": {
+"imdb_z": -0.45
+},
+"Stand by Me": {
+"imdb_z": 0.49
+},
+"The Teachers' Lounge": {
+"imdb_z": -0.76
+},
+"Perfect Strangers": {
+"imdb_z": -0.26
+},
+"Dead Poets Society": {
+"imdb_z": 0.49
+},
+"Dear Ex": {
+"imdb_z": -0.75
+},
+"It Was Just an Accident": {
+"imdb_z": -0.78
+},
+"The Way Way Back": {
+"imdb_z": -0.82
+},
+"Zodiac": {
+"imdb_z": -0.27
+},
+"Primal Fear": {
+"imdb_z": -0.27
+},
+"The Departed": {
+"imdb_z": 1.24
+},
+"Timecrimes": {
+"imdb_z": -1.35
+},
+"A Man Called Ove": {
+"imdb_z": -0.26
+},
+"Silenced": {
+"imdb_z": 0.27
+},
+"The Call": {
+"imdb_z": -1.33
+},
+"12th Fail": {
+"imdb_z": 1.41
+},
+"Prisoners": {
+"imdb_z": 0.68
+},
+"Mad World": {
+"imdb_z": -0.51
+},
+"Before Sunset": {
+"imdb_z": 0.48
+},
+"3-Iron": {
+"imdb_z": 0.11
+},
+"Ratsasan": {
+"imdb_z": 0.83
+},
+"A Simple Life": {
+"imdb_z": -0.45
+},
+"The Last Dance": {
+"imdb_z": -0.26
+},
+"A Taxi Driver": {
+"imdb_z": 0.1
+},
+"Bad Genius": {
+"imdb_z": -0.41
+},
+"Sing Street": {
+"imdb_z": 0.11
+},
+"Sentimental Value": {
+"imdb_z": -0.26
+},
+"The Farewell": {
+"imdb_z": -0.62
+},
+"Primer": {
+"imdb_z": -2.11
+},
+"The Hunt": {
+"imdb_z": 0.86
+},
+"Tokyo Godfathers": {
+"imdb_z": -0.07
+},
+"Millennium Actress": {
+"imdb_z": -0.07
+},
+"Little Miss Sunshine": {
+"imdb_z": -0.08
+},
+"Look Back": {
+"imdb_z": -0.07
+},
+"Arrival": {
+"imdb_z": 0.11
+},
+"Josee, the Tiger and the Fish": {
+"imdb_z": -0.22
+},
+"Beyond the Infinite Two Minutes": {
+"imdb_z": -0.97
+},
+"Kahaani": {
+"imdb_z": 0.47
+},
+"Central Station": {
+"imdb_z": 0.28
+},
+"Anatomy of a Fall": {
+"imdb_z": -0.45
+},
+"The Truman Show": {
+"imdb_z": 0.68
+},
+"Departures": {
+"imdb_z": 0.28
+},
+"Flow": {
+"imdb_z": -0.08
+},
+"Another Round": {
+"imdb_z": -0.26
+},
+"Your Name Engraved Herein": {
+"imdb_z": -0.8
+},
+"The Man from Earth": {
+"imdb_z": -0.08
+},
+"The Holdovers": {
+"imdb_z": 0.11
+},
+"Mid90s": {
+"imdb_z": -0.81
+},
+"Raise the Red Lantern": {
+"imdb_z": 0.45
+},
+"Coherence": {
+"imdb_z": -1.38
+},
+"Searching": {
+"imdb_z": -0.45
+},
+"A Moment to Remember": {
+"imdb_z": 0.44
+},
+"Moon": {
+"imdb_z": -0.08
+},
+"Before Sunrise": {
+"imdb_z": 0.48
+},
+"Miracle in Cell No. 7": {
+"imdb_z": 0.44
+},
+"Taare Zameen Par": {
+"imdb_z": 0.86
+},
+"Society of the Snow": {
+"imdb_z": -0.08
+},
+"Inside Out": {
+"imdb_z": 0.49
+},
+"About Elly": {
+"imdb_z": 0.11
+},
+"Petite Maman": {
+"imdb_z": -0.9
+},
+"20th Century Girl": {
+"imdb_z": -0.71
+},
+"The Lunchbox": {
+"imdb_z": -0.08
+},
+"Maquia: When the Promised Flower Blooms": {
+"imdb_z": -0.66
+},
+"In Bruges": {
+"imdb_z": 0.11
+},
+"A Sun": {
+"imdb_z": -0.36
+},
+"Comrades: Almost a Love Story": {
+"imdb_z": 0.37
+},
+"Wolf Children": {
+"imdb_z": 0.46
+},
+"1987: When the Day Comes": {
+"imdb_z": -0.2
+},
+"Perfect Blue": {
+"imdb_z": 0.29
+},
+"Cinema Paradiso": {
+"imdb_z": 1.23
+},
+"Flipped": {
+"imdb_z": -0.45
+},
+"Hi, Mom": {
+"imdb_z": -1.0
+},
+"Nightcrawler": {
+"imdb_z": -0.08
+},
+"Klaus": {
+"imdb_z": 0.67
+},
+"The Wild Robot": {
+"imdb_z": 0.48
+},
+"Chhichhore": {
+"imdb_z": 0.83
+},
+"WALL·E": {
+"imdb_z": 1.05
+},
+"The Girl Who Leapt Through Time": {
+"imdb_z": -0.44
+},
+"The Platform": {
+"imdb_z": -1.58
+},
+"Train to Busan": {
+"imdb_z": -0.45
+},
+"There's Still Tomorrow": {
+"imdb_z": -0.23
+},
+"The Salesman": {
+"imdb_z": -0.26
+},
+"Aftersun": {
+"imdb_z": -0.45
+},
+"Once": {
+"imdb_z": -0.08
+},
+"Hamnet": {
+"imdb_z": -0.08
+},
+"Dangal": {
+"imdb_z": 0.86
+},
+"The Iron Giant": {
+"imdb_z": 0.48
+},
+"Catch Me If You Can": {
+"imdb_z": 0.49
+},
+"Children of Men": {
+"imdb_z": 0.11
+},
+"Ex Machina": {
+"imdb_z": -0.27
+},
+"Palm Springs": {
+"imdb_z": -0.82
+},
+"Badhaai Ho": {
+"imdb_z": 0.1
+},
+"Dying to Survive": {
+"imdb_z": -0.06
+},
+"Like Father, Like Son": {
+"imdb_z": -0.07
+},
+"Begin Again": {
+"imdb_z": -0.82
+},
+"Captain Fantastic": {
+"imdb_z": -0.08
+},
+"5 Centimeters per Second": {
+"imdb_z": -0.8
+},
+"Chungking Express": {
+"imdb_z": 0.11
+},
+"KPop Demon Hunters": {
+"imdb_z": -0.82
+},
+"Summer Wars": {
+"imdb_z": -0.77
+},
+"Our Times": {
+"imdb_z": -0.58
+},
+"My Sassy Girl": {
+"imdb_z": 0.1
+},
+"Secret": {
+"imdb_z": -0.5
+},
+"Suzume": {
+"imdb_z": -0.44
+},
+"Still Walking": {
+"imdb_z": 0.1
+},
+"Happy Together": {
+"imdb_z": -0.42
+},
+"Perfect Days": {
+"imdb_z": 0.11
+},
+"All of a Sudden (2026)": {
+"imdb_z": -0.04
+},
+"Burning": {
+"imdb_z": -0.81
+}
+},
+"tv": {
+"1899": {
+"imdb_z": -1.83
+},
+"Atlanta": {
+"imdb_z": 0.59
+},
+"Black Mirror": {
+"imdb_z": 0.79
+},
+"BM: Fifteen Million Merits": {
+"imdb_z": -0.52
+},
+"BM: Smithereens": {
+"imdb_z": -1.42
+},
+"BM: White Christmas": {
+"imdb_z": 1.51
+},
+"BoJack Horseman": {
+"imdb_z": 0.97
+},
+"Dark": {
+"imdb_z": 0.79
+},
+"Freaks and Geeks": {
+"imdb_z": 0.78
+},
+"Lovesick": {
+"imdb_z": -0.49
+},
+"Nathan for You": {
+"imdb_z": 1.12
+},
+"Severance": {
+"imdb_z": 0.6
+},
+"Ted Lasso": {
+"imdb_z": 0.79
+},
+"The Pitt": {
+"imdb_z": 1.15
+},
+"The Real Bros of Simi Valley": {
+"imdb_z": 0.55
+},
+"The Rehearsal": {
+"imdb_z": 0.39
+},
+"American Vandal": {
+"imdb_z": -0.33
+},
+"At the Moment": {
+"imdb_z": -0.54
+},
+"Beef": {
+"imdb_z": -0.53
+},
+"BM: Beyond the Sea": {
+"imdb_z": -1.59
+},
+"BM: Loch Henry": {
+"imdb_z": -1.77
+},
+"BM: Men Against Fire": {
+"imdb_z": -1.42
+},
+"BM: Nosedive": {
+"imdb_z": 0.03
+},
+"BM: Striking Vipers": {
+"imdb_z": -2.7
+},
+"BM: White Bear": {
+"imdb_z": -0.7
+},
+"Broad City": {
+"imdb_z": 0.21
+},
+"Chernobyl": {
+"imdb_z": 1.92
+},
+"Crash Landing on You": {
+"imdb_z": 0.76
+},
+"Dead to Me": {
+"imdb_z": -0.71
+},
+"Master of None": {
+"imdb_z": -0.15
+},
+"More Than Blue: The Series": {
+"imdb_z": -0.04
+},
+"On My Block": {
+"imdb_z": -0.84
+},
+"One Day": {
+"imdb_z": -0.52
+},
+"Ramy": {
+"imdb_z": -0.48
+},
+"Skam": {
+"imdb_z": 0.39
+},
+"Skins": {
+"imdb_z": -0.15
+},
+"The End of the F***ing World": {
+"imdb_z": -0.53
+},
+"The Office": {
+"imdb_z": 1.35
+},
+"When Life Gives You Tangerines": {
+"imdb_z": 1.3
+},
+"You": {
+"imdb_z": -1.28
+},
+"Anthony Bourdain: No Reservations": {
+"imdb_z": 0.49
+},
+"Atypical": {
+"imdb_z": -0.15
+},
+"Barry": {
+"imdb_z": 0.03
+},
+"BM: The Entire History of You": {
+"imdb_z": 0.4
+},
+"Breaking Bad": {
+"imdb_z": 2.3
+},
+"Community": {
+"imdb_z": 0.41
+},
+"Derry Girls": {
+"imdb_z": 0.4
+},
+"Girl from Nowhere": {
+"imdb_z": -1.08
+},
+"It's a Sin": {
+"imdb_z": 0.57
+},
+"Itaewon Class": {
+"imdb_z": -0.32
+},
+"Jury Duty": {
+"imdb_z": -0.15
+},
+"My Mister": {
+"imdb_z": 1.21
+},
+"Only Murders in the Building": {
+"imdb_z": -0.53
+},
+"Parks and Rec": {
+"imdb_z": 0.6
+},
+"Players": {
+"imdb_z": -0.75
+},
+"Squid Game": {
+"imdb_z": -0.72
+},
+"Stranger Things": {
+"imdb_z": 0.6
+},
+"The Amazing Race": {
+"imdb_z": -0.81
+},
+"The Devil's Plan": {
+"imdb_z": 0.03
+},
+"The White Lotus": {
+"imdb_z": -0.53
+},
+"Unorthodox": {
+"imdb_z": -0.52
+},
+"As You Stood By": {
+"imdb_z": -1.04
+},
+"BM: Joan Is Awful": {
+"imdb_z": -1.6
+},
+"BM: San Junipero": {
+"imdb_z": 0.4
+},
+"Euphoria": {
+"imdb_z": -0.34
+},
+"How to Sell Drugs Online": {
+"imdb_z": -1.06
+},
+"It's Okay to Not Be Okay": {
+"imdb_z": 0.39
+},
+"Light the Night": {
+"imdb_z": -0.79
+},
+"Maid": {
+"imdb_z": 0.03
+},
+"Our Unwritten Seoul": {
+"imdb_z": -0.4
+},
+"Pachinko": {
+"imdb_z": 0.2
+},
+"Rick and Morty": {
+"imdb_z": 1.35
+},
+"Terrace House: Aloha State": {
+"imdb_z": -0.63
+},
+"The Bear": {
+"imdb_z": 0.41
+},
+"The Last Dance": {
+"imdb_z": 1.34
+},
+"The Queen's Gambit": {
+"imdb_z": 0.41
+},
+"This Is Us": {
+"imdb_z": 0.78
+},
+"BM: Mazey Day": {
+"imdb_z": -5.32
+},
+"Doctor Slump": {
+"imdb_z": -1.19
+},
+"Fleabag": {
+"imdb_z": 0.78
+},
+"Making a Murderer": {
+"imdb_z": 0.4
+},
+"BM: Demon 79": {
+"imdb_z": -2.81
+},
+"I Will Find You": {
+"imdb_z": -2.17
+},
+"Undone": {
+"imdb_z": -0.15
+},
+"Review": {
+"imdb_z": 0.17
+},
+"Utopia": {
+"imdb_z": 0.21
+},
+"How To with John Wilson": {
+"imdb_z": 0.71
+},
+"Bodies": {
+"imdb_z": -1.81
+},
+"Long Story Short": {
+"imdb_z": -0.88
+},
+"Scavengers Reign": {
+"imdb_z": 0.57
+},
+"This Country": {
+"imdb_z": 0.19
+},
+"Maniac": {
+"imdb_z": -1.26
+},
+"Starstruck": {
+"imdb_z": -1.22
+},
+"Signal": {
+"imdb_z": 0.19
+},
+"Pluto": {
+"imdb_z": -0.32
+},
+"Colin from Accounts": {
+"imdb_z": -0.31
+},
+"Flight of the Conchords": {
+"imdb_z": 0.4
+},
+"Paradise": {
+"imdb_z": -0.71
+},
+"The Chair Company": {
+"imdb_z": -1.69
+},
+"Joe Pera Talks with You": {
+"imdb_z": 0.79
+},
+"Counterpart": {
+"imdb_z": -0.51
+},
+"The OA": {
+"imdb_z": -0.9
+},
+"Somebody Somewhere": {
+"imdb_z": 0.03
+},
+"Dave": {
+"imdb_z": -0.15
+},
+"Reservation Dogs": {
+"imdb_z": 0.03
+},
+"Big Boys": {
+"imdb_z": 0.17
+},
+"Life on Mars": {
+"imdb_z": 0.03
+},
+"Silo": {
+"imdb_z": -0.34
+},
+"Common Side Effects": {
+"imdb_z": 0.38
+},
+"Steins;Gate": {
+"imdb_z": 0.96
+},
+"Erased": {
+"imdb_z": 0.22
+},
+"I Think You Should Leave": {
+"imdb_z": -0.32
+},
+"Station Eleven": {
+"imdb_z": -1.42
+},
+"Devs": {
+"imdb_z": -1.25
+},
+"Mo": {
+"imdb_z": -0.66
+},
+"Someday or One Day": {
+"imdb_z": 0.13
+},
+"Cunk on Earth": {
+"imdb_z": -0.33
+},
+"Detroiters": {
+"imdb_z": -0.13
+},
+"Reset": {
+"imdb_z": -0.2
+},
+"Carol & the End of the World": {
+"imdb_z": -1.62
+},
+"Unnatural": {
+"imdb_z": -0.21
+},
+"Tuca & Bertie": {
+"imdb_z": -1.38
+},
+"My So-Called Life": {
+"imdb_z": 0.2
+},
+"Mindhunter": {
+"imdb_z": 0.6
+},
+"Tear Along the Dotted Line": {
+"imdb_z": 0.37
+},
+"Young Royals": {
+"imdb_z": -0.15
+},
+"First Love": {
+"imdb_z": 0.17
+},
+"Twinkling Watermelon": {
+"imdb_z": 0.88
+},
+"The Curse": {
+"imdb_z": -2.02
+},
+"Flower of Evil": {
+"imdb_z": 0.37
+},
+"Pantheon": {
+"imdb_z": 0.38
+},
+"The Trauma Code: Heroes on Call": {
+"imdb_z": 0.03
+},
+"The Bad Kids": {
+"imdb_z": -0.08
+},
+"11.22.63": {
+"imdb_z": -0.53
+},
+"Over the Garden Wall": {
+"imdb_z": 0.77
+},
+"Shrinking": {
+"imdb_z": -0.15
+},
+"The Haunting of Hill House": {
+"imdb_z": 0.41
+},
+"Years and Years": {
+"imdb_z": -0.15
+},
+"Everything Sucks!": {
+"imdb_z": -1.55
+},
+"Rap Sh!t": {
+"imdb_z": -1.83
+},
+"Breathtaking": {
+"imdb_z": -0.62
+},
+"Russian Doll": {
+"imdb_z": -1.08
+},
+"Our Beloved Summer": {
+"imdb_z": -0.31
+},
+"Watchmen": {
+"imdb_z": -0.34
+},
+"Takopi's Original Sin": {
+"imdb_z": 0.74
+},
+"Odd Taxi": {
+"imdb_z": 0.03
+},
+"Extras": {
+"imdb_z": 0.03
+},
+"Band of Brothers": {
+"imdb_z": 2.1
+},
+"Dark Matter": {
+"imdb_z": -1.26
+},
+"Pluribus": {
+"imdb_z": -0.72
+},
+"Spaced": {
+"imdb_z": 0.4
+},
+"Stranger": {
+"imdb_z": 0.19
+},
+"Dept. Q": {
+"imdb_z": -0.34
+},
+"Ping Pong the Animation": {
+"imdb_z": 0.46
+},
+"Pen15": {
+"imdb_z": -0.31
+},
+"This Is Going to Hurt": {
+"imdb_z": 0.03
+},
+"Crashing (UK)": {
+"imdb_z": -1.21
+},
+"Sort Of": {
+"imdb_z": -1.08
+},
+"I Told Sunset About You": {
+"imdb_z": 0.56
+},
+"Move to Heaven": {
+"imdb_z": 0.36
+},
+"Black Bird": {
+"imdb_z": -0.34
+},
+"Adolescence": {
+"imdb_z": -0.34
+},
+"Detectorists": {
+"imdb_z": 0.56
+},
+"Light Shop": {
+"imdb_z": -0.88
+},
+"The Long Season": {
+"imdb_z": 0.46
+},
+"Paul T. Goldman": {
+"imdb_z": -1.1
+},
+"Arcane": {
+"imdb_z": 1.35
+},
+"Weightlifting Fairy Kim Bok-joo": {
+"imdb_z": 0.03
+},
+"Summer Time Rendering": {
+"imdb_z": -0.13
+},
+"After Life": {
+"imdb_z": 0.22
+},
+"Your Lie in April": {
+"imdb_z": 0.58
+},
+"Mare of Easttown": {
+"imdb_z": 0.22
+},
+"Bad Sisters": {
+"imdb_z": -0.15
+},
+"Overcompensating": {
+"imdb_z": -0.99
+},
+"The World Between Us": {
+"imdb_z": 0.61
+},
+"Frieren: Beyond Journey's End": {
+"imdb_z": 1.14
+},
+"Sharp Objects": {
+"imdb_z": -0.53
+},
+"Normal People": {
+"imdb_z": 0.22
+},
+"Death's Game": {
+"imdb_z": 0.21
+},
+"Navillera": {
+"imdb_z": 0.54
+},
+"Feel Good": {
+"imdb_z": -1.31
+},
+"When They See Us": {
+"imdb_z": 0.97
+},
+"Anne with an E": {
+"imdb_z": 0.59
+},
+"Heated Rivalry": {
+"imdb_z": 0.78
+},
+"Big Little Lies": {
+"imdb_z": 0.22
+},
+"Blue Eye Samurai": {
+"imdb_z": 0.77
+},
+"Pushing Daisies": {
+"imdb_z": 0.21
+},
+"Anohana: The Flower We Saw That Day": {
+"imdb_z": -0.31
+},
+"Mouse": {
+"imdb_z": 0.55
+},
+"Cowboy Bebop": {
+"imdb_z": 1.15
+},
+"Lovely Runner": {
+"imdb_z": 0.37
+},
+"The Midnight Gospel": {
+"imdb_z": -0.15
+},
+"The Inbetweeners": {
+"imdb_z": 0.22
+},
+"Extraordinary Attorney Woo": {
+"imdb_z": 0.39
+},
+"Party Down": {
+"imdb_z": -0.15
+},
+"Say Nothing": {
+"imdb_z": -0.31
+},
+"The Victims' Game": {
+"imdb_z": -1.02
+},
+"Wave Makers": {
+"imdb_z": -0.07
+},
+"Unbelievable": {
+"imdb_z": 0.03
+},
+"The Good Bad Mother": {
+"imdb_z": 0.18
+},
+"Street Food: Asia": {
+"imdb_z": -0.58
+},
+"Kaleidoscope": {
+"imdb_z": -3.05
+},
+"Fullmetal Alchemist: Brotherhood": {
+"imdb_z": 1.53
+},
+"Weak Hero Class 1": {
+"imdb_z": 0.21
+},
+"D.P.": {
+"imdb_z": -0.14
+},
+"Heartstopper": {
+"imdb_z": 0.22
+},
+"Poker Face": {
+"imdb_z": -1.07
+},
+"Death Note": {
+"imdb_z": 1.16
+},
+"Hometown Cha-Cha-Cha": {
+"imdb_z": 0.03
+},
+"The Leftovers": {
+"imdb_z": 0.03
+},
+"The Glory": {
+"imdb_z": -0.15
+},
+"Culinary Class Wars": {
+"imdb_z": 0.3
+},
+"Ripley": {
+"imdb_z": -0.34
+},
+"The Studio": {
+"imdb_z": -0.52
+},
+"Ugly Delicious": {
+"imdb_z": -0.73
+},
+"Twenty-Five Twenty-One": {
+"imdb_z": 0.38
+},
+"Monster (anime)": {
+"imdb_z": 0.95
+},
+"Dopesick": {
+"imdb_z": 0.59
+},
+"My Liberation Notes": {
+"imdb_z": -0.12
+},
+"Violet Evergarden": {
+"imdb_z": 0.21
+},
+"Wild Wild Country": {
+"imdb_z": -0.51
+},
+"Moving": {
+"imdb_z": 0.2
+},
+"Vincenzo": {
+"imdb_z": 0.21
+},
+"Fawlty Towers": {
+"imdb_z": 0.96
+},
+"Alice in Borderland": {
+"imdb_z": -0.9
+},
+"Taste the Nation": {
+"imdb_z": -0.1
+},
+"Queen of Tears": {
+"imdb_z": -0.15
+},
+"A Bite of China": {
+"imdb_z": -0.09
+},
+"Physical: 100": {
+"imdb_z": -0.96
+},
+"Juvenile Justice": {
+"imdb_z": -0.58
+},
+"Daily Dose of Sunshine": {
+"imdb_z": -0.27
+},
+"Salt Fat Acid Heat": {
+"imdb_z": -0.79
+},
+"Baby Reindeer": {
+"imdb_z": -1.09
+},
+"Mr. Sunshine": {
+"imdb_z": 0.69
+},
+"The Night Of": {
+"imdb_z": 0.22
+},
+"Street Food: Latin America": {
+"imdb_z": -0.52
+},
+"Goblin": {
+"imdb_z": 0.39
+},
+"Vinland Saga": {
+"imdb_z": 1.15
+},
+"Lessons in Chemistry": {
+"imdb_z": -0.15
+},
+"The Makanai: Cooking for the Maiko House": {
+"imdb_z": -0.47
+},
+"The Penguin": {
+"imdb_z": 0.41
+},
+"Flavorful Origins": {
+"imdb_z": -0.38
+},
+"Kingdom": {
+"imdb_z": 0.03
+},
+"The Jinx": {
+"imdb_z": 0.4
+},
+"A Knight of the Seven Kingdoms": {
+"imdb_z": 0.6
+},
+"Reply 1997": {
+"imdb_z": -0.54
+}
+},
+"board": {
+"Agemonia": {
+"bgg": [
+8.78,
+1591
+],
+"id": 270871
+},
+"Brass: Birmingham": {
+"bgg": [
+8.56,
+61499
+],
+"id": 224517
+},
+"Brass: Lancashire": {
+"bgg": [
+8.2,
+28198
+],
+"id": 28720
+},
+"Clank! Legacy 2 Darkest Magic": {
+"bgg": [
+8.46,
+1197
+],
+"id": 383010
+},
+"Clank! Legacy Acquisitions Inc": {
+"bgg": [
+8.48,
+11772
+],
+"id": 266507
+},
+"Codenames": {
+"bgg": [
+7.52,
+106906
+],
+"id": 178900
+},
+"Gloomhaven": {
+"bgg": [
+8.53,
+68149
+],
+"id": 174430
+},
+"Mansions of Madness 2e": {
+"bgg": [
+7.91,
+41170
+],
+"id": 205059
+},
+"Pandemic Legacy S1": {
+"bgg": [
+8.5,
+58151
+],
+"id": 161936
+},
+"Pax Pamir 2e": {
+"bgg": [
+8.11,
+18448
+],
+"id": 256960
+},
+"Pax Renaissance 2e": {
+"bgg": [
+8.37,
+3420
+],
+"id": 308119
+},
+"Through the Ages": {
+"bgg": [
+8.24,
+35424
+],
+"id": 182028
+},
+"Vantage": {
+"bgg": [
+8.13,
+8632
+],
+"id": 420033
+},
+"Zenith": {
+"bgg": [
+7.97,
+4768
+],
+"id": 424219
+},
+"Applejack": {
+"bgg": [
+6.75,
+1921
+],
+"id": 367662
+},
+"Arcs": {
+"bgg": [
+7.97,
+19669
+],
+"id": 359871
+},
+"Ark Nova": {
+"bgg": [
+8.54,
+64606
+],
+"id": 342942
+},
+"Azul": {
+"bgg": [
+7.71,
+112778
+],
+"id": 230802
+},
+"Betrayal at House on the Hill": {
+"bgg": [
+7.01,
+50590
+],
+"id": 10547
+},
+"Boggle": {
+"bgg": [
+6.26,
+9099
+],
+"id": 1293
+},
+"Cascadia": {
+"bgg": [
+7.88,
+58619
+],
+"id": 295947
+},
+"Catan": {
+"bgg": [
+7.09,
+146060
+],
+"id": 13
+},
+"Clank!": {
+"bgg": [
+7.76,
+48485
+],
+"id": 201808
+},
+"Cryptid": {
+"bgg": [
+7.42,
+17795
+],
+"id": 246784
+},
+"Darwin's Journey": {
+"bgg": [
+8.08,
+13216
+],
+"id": 322289
+},
+"Decrypto": {
+"bgg": [
+7.76,
+28647
+],
+"id": 225694
+},
+"Distilled": {
+"bgg": [
+7.74,
+9625
+],
+"id": 295895
+},
+"Dominion": {
+"bgg": [
+7.6,
+98020
+],
+"id": 36218
+},
+"Dominion: Guilds": {
+"id": 137166
+},
+"EXIT: Abandoned Cabin": {
+"bgg": [
+7.4,
+12339
+],
+"id": 203420
+},
+"Five Tribes": {
+"bgg": [
+7.76,
+46054
+],
+"id": 157354
+},
+"Fury of Dracula": {
+"bgg": [
+7.39,
+15754
+],
+"id": 181279
+},
+"Harmonies": {
+"bgg": [
+8.04,
+35552
+],
+"id": 414317
+},
+"Hellapagos": {
+"bgg": [
+6.55,
+4321
+],
+"id": 224272
+},
+"Lost Ruins of Arnak": {
+"bgg": [
+8.09,
+60091
+],
+"id": 312484
+},
+"Maracaibo": {
+"bgg": [
+7.93,
+19132
+],
+"id": 276025
+},
+"Monikers": {
+"bgg": [
+7.75,
+8131
+],
+"id": 156546
+},
+"Next Station: Paris": {
+"bgg": [
+7.34,
+1974
+],
+"id": 403116
+},
+"Quacks": {
+"bgg": [
+7.8,
+61065
+],
+"id": 244521
+},
+"Rising Sun": {
+"bgg": [
+7.75,
+23735
+],
+"id": 205896
+},
+"Sagrada": {
+"bgg": [
+7.47,
+49465
+],
+"id": 199561
+},
+"Sky Team": {
+"bgg": [
+8.1,
+36600
+],
+"id": 373106
+},
+"Sleeping Gods": {
+"bgg": [
+8.07,
+16654
+],
+"id": 255984
+},
+"Spirit Island": {
+"bgg": [
+8.34,
+65870
+],
+"id": 162886
+},
+"Tash-Kalar": {
+"bgg": [
+7.14,
+7527
+],
+"id": 146278
+},
+"Terraforming Mars": {
+"bgg": [
+8.33,
+116311
+],
+"id": 167791
+},
+"That's Pretty Clever": {
+"bgg": [
+7.55,
+28771
+],
+"id": 244522
+},
+"Castles of Burgundy": {
+"bgg": [
+8.16,
+71287
+],
+"id": 84876
+},
+"The Crew: Planet Nine": {
+"bgg": [
+7.74,
+50030
+],
+"id": 284083
+},
+"The Fox in the Forest": {
+"bgg": [
+7.04,
+18823
+],
+"id": 221965
+},
+"The King Is Dead 2e": {
+"bgg": [
+7.58,
+9060
+],
+"id": 319966
+},
+"The Search for Planet X": {
+"bgg": [
+7.88,
+16355
+],
+"id": 279537
+},
+"Voyages of Marco Polo": {
+"bgg": [
+7.76,
+26606
+],
+"id": 171623
+},
+"The White Castle": {
+"bgg": [
+7.97,
+25538
+],
+"id": 371942
+},
+"Tigris & Euphrates": {
+"bgg": [
+7.7,
+30286
+],
+"id": 42
+},
+"Watergate": {
+"bgg": [
+7.7,
+14858
+],
+"id": 274364
+},
+"Welcome To": {
+"bgg": [
+7.5,
+35569
+],
+"id": 233867
+},
+"Whitehall Mystery": {
+"bgg": [
+7.51,
+4839
+],
+"id": 190082
+},
+"Zombicide 2e": {
+"bgg": [
+7.87,
+5957
+],
+"id": 286751
+},
+"1846": {
+"bgg": [
+7.86,
+3316
+],
+"id": 17405
+},
+"7 Wonders": {
+"bgg": [
+7.66,
+114544
+],
+"id": 68448
+},
+"7 Wonders Duel": {
+"bgg": [
+8.07,
+111870
+],
+"id": 173346
+},
+"A Feast for Odin": {
+"bgg": [
+8.16,
+34642
+],
+"id": 177736
+},
+"Akropolis": {
+"bgg": [
+7.44,
+11163
+],
+"id": 357563
+},
+"Arkham Horror LCG": {
+"bgg": [
+8.11,
+48551
+],
+"id": 205637
+},
+"Barrage": {
+"bgg": [
+8.13,
+22670
+],
+"id": 251247
+},
+"Betrayal: Widow's Walk": {
+"id": 198452
+},
+"Beyond the Sun": {
+"bgg": [
+7.86,
+18122
+],
+"id": 317985
+},
+"Black Rose Wars": {
+"bgg": [
+7.88,
+4491
+],
+"id": 239942
+},
+"Catan: Cities & Knights": {
+"id": 926
+},
+"Caverna": {
+"bgg": [
+7.92,
+37798
+],
+"id": 102794
+},
+"Chess": {
+"bgg": [
+7.25,
+41421
+],
+"id": 171
+},
+"Concordia": {
+"bgg": [
+8.07,
+46945
+],
+"id": 124361
+},
+"Cosmoctopus": {
+"bgg": [
+7.15,
+2628
+],
+"id": 362020
+},
+"Daybreak": {
+"bgg": [
+7.66,
+7180
+],
+"id": 334986
+},
+"Dead Cells board game": {
+"bgg": [
+7.57,
+2320
+],
+"id": 380135
+},
+"Dominion: Adventures": {
+"id": 171915
+},
+"Empires": {
+"id": 192951
+},
+"Hinterlands": {
+"id": 104557
+},
+"Prosperity": {
+"id": 66690
+},
+"Seaside": {
+"id": 51811
+},
+"Duel for Cardia": {
+"bgg": [
+7.49,
+5660
+],
+"id": 447243
+},
+"Dutch Blitz": {
+"bgg": [
+6.81,
+5293
+],
+"id": 148203
+},
+"Earth": {
+"bgg": [
+7.61,
+22490
+],
+"id": 350184
+},
+"Everdell": {
+"bgg": [
+7.97,
+71253
+],
+"id": 199792
+},
+"Federation": {
+"bgg": [
+7.81,
+3548
+],
+"id": 345868
+},
+"Fire Tower": {
+"bgg": [
+7.06,
+3116
+],
+"id": 226605
+},
+"Gaia Project": {
+"bgg": [
+8.35,
+32225
+],
+"id": 220308
+},
+"Glory to Rome": {
+"bgg": [
+7.5,
+15055
+],
+"id": 19857
+},
+"Great Western Trail: El Paso": {
+"bgg": [
+7.07,
+2020
+],
+"id": 431305
+},
+"Hanabi": {
+"bgg": [
+7.03,
+53575
+],
+"id": 98778
+},
+"Inis": {
+"bgg": [
+7.82,
+23848
+],
+"id": 155821
+},
+"Jaipur": {
+"bgg": [
+7.48,
+59583
+],
+"id": 54043
+},
+"John Company 2e": {
+"bgg": [
+8.23,
+5981
+],
+"id": 332686
+},
+"Kemet: Blood and Sand": {
+"bgg": [
+7.89,
+6527
+],
+"id": 297562
+},
+"Kingdom Builder": {
+"bgg": [
+6.93,
+25219
+],
+"id": 107529
+},
+"Marco Polo II": {
+"bgg": [
+7.91,
+8598
+],
+"id": 283948
+},
+"Naishi": {
+"bgg": [
+7.58,
+1458
+],
+"id": 423648
+},
+"Nemesis": {
+"bgg": [
+8.24,
+38892
+],
+"id": 167355
+},
+"Next Station: Berlin": {
+"bgg": [
+7.0,
+350
+],
+"id": 464261
+},
+"Next Station: Tokyo": {
+"bgg": [
+7.14,
+2759
+],
+"id": 380165
+},
+"Nidavellir": {
+"bgg": [
+7.55,
+16760
+],
+"id": 293014
+},
+"Nova Luna": {
+"bgg": [
+7.25,
+10484
+],
+"id": 284435
+},
+"Nucleum": {
+"bgg": [
+8.11,
+9388
+],
+"id": 396790
+},
+"Number Drop": {
+"bgg": [
+6.14,
+659
+],
+"id": 337784
+},
+"Obsession": {
+"bgg": [
+8.06,
+19284
+],
+"id": 231733
+},
+"Onitama": {
+"bgg": [
+7.33,
+25536
+],
+"id": 160477
+},
+"Orléans": {
+"bgg": [
+8.05,
+36564
+],
+"id": 164928
+},
+"Patchwork": {
+"bgg": [
+7.57,
+75721
+],
+"id": 163412
+},
+"Planet Unknown": {
+"bgg": [
+7.75,
+15269
+],
+"id": 258779
+},
+"Praga Caput Regni": {
+"bgg": [
+7.82,
+10884
+],
+"id": 308765
+},
+"Revive": {
+"bgg": [
+8.04,
+13761
+],
+"id": 332772
+},
+"Roll for the Galaxy": {
+"bgg": [
+7.56,
+33971
+],
+"id": 132531
+},
+"Root": {
+"bgg": [
+8.07,
+67445
+],
+"id": 237182
+},
+"Russian Railroads": {
+"bgg": [
+7.72,
+19112
+],
+"id": 144733
+},
+"Sail": {
+"bgg": [
+7.24,
+5441
+],
+"id": 377470
+},
+"Schotten Totten": {
+"bgg": [
+7.35,
+14799
+],
+"id": 372
+},
+"Scythe": {
+"bgg": [
+8.09,
+95517
+],
+"id": 169786
+},
+"Sea Salt & Paper": {
+"bgg": [
+7.51,
+25621
+],
+"id": 367220
+},
+"Soothsayers": {
+"bgg": [
+7.48,
+851
+],
+"id": 441114
+},
+"Sushi Go!": {
+"bgg": [
+6.98,
+53702
+],
+"id": 133473
+},
+"Taboo": {
+"bgg": [
+6.32,
+14415
+],
+"id": 1111
+},
+"Tapestry": {
+"bgg": [
+7.43,
+23468
+],
+"id": 286096
+},
+"Tekhenu": {
+"bgg": [
+7.66,
+6890
+],
+"id": 297030
+},
+"The Great Dalmuti": {
+"bgg": [
+6.6,
+8841
+],
+"id": 929
+},
+"The Vale of Eternity": {
+"bgg": [
+7.59,
+10924
+],
+"id": 385529
+},
+"Ticket to Ride: Europe": {
+"bgg": [
+7.52,
+87397
+],
+"id": 14996
+},
+"Too Many Bones": {
+"bgg": [
+8.27,
+17805
+],
+"id": 192135
+},
+"Twilight Imperium 4": {
+"bgg": [
+8.55,
+29522
+],
+"id": 233078
+},
+"Twilight Struggle": {
+"bgg": [
+8.22,
+52746
+],
+"id": 12333
+},
+"Tzolk'in": {
+"bgg": [
+7.84,
+43175
+],
+"id": 126163
+},
+"War Chest": {
+"bgg": [
+7.82,
+13011
+],
+"id": 249259
+},
+"Wingspan: Oceania": {
+"id": 300580
+},
+"Yokohama": {
+"bgg": [
+7.78,
+14221
+],
+"id": 196340
+},
+"A Gest of Robin Hood": {
+"bgg": [
+7.63,
+2137
+],
+"id": 338376
+},
+"Above and Below": {
+"bgg": [
+7.34,
+17316
+],
+"id": 172818
+},
+"Adventure Games: The Dungeon": {
+"bgg": [
+6.9,
+2837
+],
+"id": 267813
+},
+"Anachrony": {
+"bgg": [
+8.03,
+22151
+],
+"id": 185343
+},
+"Apiary": {
+"bgg": [
+7.64,
+9980
+],
+"id": 400314
+},
+"Architects of the West Kingdom": {
+"bgg": [
+7.7,
+33308
+],
+"id": 236457
+},
+"Art Decko": {
+"bgg": [
+6.86,
+819
+],
+"id": 260316
+},
+"Bananagrams": {
+"bgg": [
+6.43,
+14001
+],
+"id": 27225
+},
+"Bandada": {
+"bgg": [
+6.18,
+579
+],
+"id": 306182
+},
+"BANG!": {
+"bgg": [
+6.49,
+35416
+],
+"id": 3955
+},
+"Blokus": {
+"bgg": [
+6.86,
+30194
+],
+"id": 2453
+},
+"Boomerang: Europe": {
+"bgg": [
+6.76,
+983
+],
+"id": 300367
+},
+"Bordeaux": {
+"bgg": [
+6.74,
+351
+],
+"id": 451034
+},
+"Break the Code": {
+"bgg": [
+7.04,
+2239
+],
+"id": 227466
+},
+"Bunny Kingdom": {
+"bgg": [
+7.4,
+15313
+],
+"id": 184921
+},
+"Bunny Kingdom Town": {
+"bgg": [
+6.93,
+634
+],
+"id": 457283
+},
+"Bärenpark": {
+"bgg": [
+7.27,
+21371
+],
+"id": 219513
+},
+"Ca$h 'n Guns": {
+"bgg": [
+6.8,
+16510
+],
+"id": 155362
+},
+"Calico": {
+"bgg": [
+7.47,
+24424
+],
+"id": 283155
+},
+"Canvas": {
+"bgg": [
+7.18,
+17149
+],
+"id": 290236
+},
+"Cartographers": {
+"bgg": [
+7.54,
+37530
+],
+"id": 263918
+},
+"Castle Combo": {
+"bgg": [
+7.67,
+17774
+],
+"id": 416851
+},
+"Catan 5-6": {
+"id": 2807
+},
+"Circle of Life": {
+"bgg": [
+6.68,
+226
+],
+"id": 184730
+},
+"Codenames: Duet": {
+"bgg": [
+7.4,
+27543
+],
+"id": 224037
+},
+"Copenhagen": {
+"bgg": [
+6.91,
+4590
+],
+"id": 269595
+},
+"CuBirds": {
+"bgg": [
+6.89,
+9414
+],
+"id": 245476
+},
+"Dead of Winter": {
+"bgg": [
+7.43,
+49338
+],
+"id": 150376
+},
+"Deception: Murder in Hong Kong": {
+"bgg": [
+7.41,
+25717
+],
+"id": 156129
+},
+"Dice Forge,": {
+"bgg": [
+7.21,
+25088
+],
+"id": 194594
+},
+"Dice Hospital": {
+"bgg": [
+7.09,
+7299
+],
+"id": 218121
+},
+"Dominion: Cornucopia": {
+"id": 90850
+},
+"Intrigue": {
+"bgg": [
+7.68,
+34950
+],
+"id": 40834
+},
+"Nocturne": {
+"id": 232452
+},
+"Dracula vs Van Helsing": {
+"bgg": [
+7.42,
+3547
+],
+"id": 381278
+},
+"Dune: Imperium": {
+"bgg": [
+8.4,
+60891
+],
+"id": 316554
+},
+"Eldritch Horror": {
+"bgg": [
+7.74,
+39615
+],
+"id": 146021
+},
+"Escape Room in a Box: Flashback": {
+"bgg": [
+7.07,
+270
+],
+"id": 279911
+},
+"Evergreen": {
+"bgg": [
+7.45,
+4642
+],
+"id": 363307
+},
+"EXIT: Mysterious Museum": {
+"bgg": [
+7.06,
+2924
+],
+"id": 244918
+},
+"Flamme Rouge": {
+"bgg": [
+7.47,
+20244
+],
+"id": 199478
+},
+"Forest Shuffle": {
+"bgg": [
+7.73,
+24186
+],
+"id": 391163
+},
+"Fromage": {
+"bgg": [
+7.67,
+7978
+],
+"id": 384213
+},
+"Ginkgopolis": {
+"bgg": [
+7.48,
+9092
+],
+"id": 128271
+},
+"Gizmos": {
+"bgg": [
+7.36,
+15339
+],
+"id": 246192
+},
+"Go": {
+"bgg": [
+7.66,
+18632
+],
+"id": 188
+},
+"Good Cop Bad Cop": {
+"bgg": [
+6.53,
+3470
+],
+"id": 153064
+},
+"Guillotine": {
+"bgg": [
+6.55,
+22664
+],
+"id": 116
+},
+"Haggis": {
+"bgg": [
+7.03,
+5099
+],
+"id": 37628
+},
+"Hanamikoji": {
+"bgg": [
+7.44,
+22004
+],
+"id": 158600
+},
+"Hardback": {
+"bgg": [
+7.1,
+4033
+],
+"id": 223750
+},
+"Hearts": {
+"bgg": [
+6.55,
+5154
+],
+"id": 6887
+},
+"Heat: Pedal to the Metal": {
+"bgg": [
+7.99,
+44820
+],
+"id": 366013
+},
+"Innovation": {
+"bgg": [
+7.33,
+21238
+],
+"id": 63888
+},
+"Kahuna": {
+"bgg": [
+6.61,
+10438
+],
+"id": 394
+},
+"Karvi": {
+"bgg": [
+7.23,
+1120
+],
+"id": 399806
+},
+"King of Tokyo": {
+"bgg": [
+7.11,
+77084
+],
+"id": 70323
+},
+"Kingdomino": {
+"bgg": [
+7.29,
+54277
+],
+"id": 204583
+},
+"Let's Go! To Japan": {
+"bgg": [
+7.55,
+8514
+],
+"id": 368173
+},
+"Living Forest": {
+"bgg": [
+7.21,
+8582
+],
+"id": 328479
+},
+"Love Letter": {
+"bgg": [
+7.23,
+72741
+],
+"id": 129622
+},
+"Mandala": {
+"bgg": [
+7.42,
+7363
+],
+"id": 264241
+},
+"Memoir '44": {
+"bgg": [
+7.53,
+32351
+],
+"id": 10630
+},
+"Mr. Jack": {
+"bgg": [
+6.96,
+19216
+],
+"id": 21763
+},
+"Next Station: London": {
+"bgg": [
+7.4,
+8078
+],
+"id": 353545
+},
+"Oath": {
+"bgg": [
+7.7,
+9922
+],
+"id": 291572
+},
+"Orapa Mine": {
+"bgg": [
+7.52,
+2270
+],
+"id": 424152
+},
+"Paladins of the West Kingdom": {
+"bgg": [
+7.95,
+21309
+],
+"id": 266810
+},
+"Pandemic": {
+"bgg": [
+7.51,
+137255
+],
+"id": 30549
+},
+"Parks": {
+"bgg": [
+7.6,
+31506
+],
+"id": 266524
+},
+"Potion Explosion": {
+"bgg": [
+7.12,
+22551
+],
+"id": 180974
+},
+"Power Grid": {
+"bgg": [
+7.8,
+70512
+],
+"id": 2651
+},
+"Puerto Rico": {
+"bgg": [
+7.9,
+75107
+],
+"id": 3076
+},
+"Railroad Ink Deep Blue": {
+"bgg": [
+7.14,
+15222
+],
+"id": 245654
+},
+"Red Notice": {
+"bgg": [
+7.35,
+341
+],
+"id": 457724
+},
+"Red Rising": {
+"bgg": [
+6.96,
+10026
+],
+"id": 329465
+},
+"Rumble Nation": {
+"bgg": [
+7.45,
+3869
+],
+"id": 266722
+},
+"Santorini": {
+"bgg": [
+7.33,
+42994
+],
+"id": 194655
+},
+"Secret Hitler": {
+"bgg": [
+7.48,
+36081
+],
+"id": 188834
+},
+"Sheriff of Nottingham": {
+"bgg": [
+7.04,
+38342
+],
+"id": 157969
+},
+"Sobek 2P": {
+"bgg": [
+7.13,
+3227
+],
+"id": 332944
+},
+"Sol: Last Days of a Star": {
+"bgg": [
+7.5,
+1932
+],
+"id": 174837
+},
+"Space Base": {
+"bgg": [
+7.54,
+24442
+],
+"id": 242302
+},
+"Splendor Duel": {
+"bgg": [
+7.88,
+21384
+],
+"id": 364073
+},
+"Steampunk Rally": {
+"bgg": [
+7.13,
+7244
+],
+"id": 162007
+},
+"Stockpile": {
+"bgg": [
+7.42,
+7921
+],
+"id": 161614
+},
+"Super Mega Lucky Box": {
+"bgg": [
+6.96,
+5196
+],
+"id": 341530
+},
+"Takenoko": {
+"bgg": [
+7.19,
+48787
+],
+"id": 70919
+},
+"Targi": {
+"bgg": [
+7.58,
+27352
+],
+"id": 118048
+},
+"Terra Mystica": {
+"bgg": [
+8.03,
+51693
+],
+"id": 120677
+},
+"Terraforming Mars Dice": {
+"bgg": [
+7.28,
+5149
+],
+"id": 296108
+},
+"That Time You Killed Me": {
+"bgg": [
+7.32,
+2805
+],
+"id": 344258
+},
+"The Builders: Middle Ages": {
+"bgg": [
+6.47,
+4829
+],
+"id": 144553
+},
+"The Isle of Cats": {
+"bgg": [
+7.6,
+25951
+],
+"id": 281259
+},
+"The Quest for El Dorado": {
+"bgg": [
+7.72,
+34353
+],
+"id": 217372
+},
+"Thrive": {
+"bgg": [
+6.53,
+373
+],
+"id": 250725
+},
+"Thurn and Taxis": {
+"bgg": [
+7.09,
+21094
+],
+"id": 21790
+},
+"Troyes": {
+"bgg": [
+7.7,
+25448
+],
+"id": 73439
+},
+"Troyes Dice": {
+"bgg": [
+6.96,
+2926
+],
+"id": 284584
+},
+"Turing Machine": {
+"bgg": [
+7.59,
+11268
+],
+"id": 356123
+},
+"Turncoats": {
+"bgg": [
+7.09,
+966
+],
+"id": 352238
+},
+"Unlock! Epic Adventures": {
+"bgg": [
+7.64,
+2968
+],
+"id": 294612
+},
+"Unlock! Tombstone Express": {
+"bgg": [
+6.65,
+1344
+],
+"id": 245353
+},
+"Verdant": {
+"bgg": [
+7.25,
+7788
+],
+"id": 334065
+},
+"Voyages": {
+"bgg": [
+7.33,
+2133
+],
+"id": 350736
+},
+"Windward": {
+"bgg": [
+6.89,
+1245
+],
+"id": 282922
+},
+"Wingspan": {
+"bgg": [
+7.99,
+117361
+],
+"id": 266192
+},
+"Wingspan Asia": {
+"bgg": [
+8.2,
+10954
+],
+"id": 366161
+},
+"Wingspan: European": {
+"id": 290448
+},
+"Yahtzee": {
+"bgg": [
+5.57,
+18187
+],
+"id": 2243
+},
+"Agricola": {
+"bgg": [
+7.85,
+77650
+],
+"id": 31260
+},
+"Ahoy": {
+"bgg": [
+7.22,
+3937
+],
+"id": 359402
+},
+"Anomia": {
+"bgg": [
+6.69,
+6171
+],
+"id": 67877
+},
+"Azul: Summer Pavilion": {
+"bgg": [
+7.55,
+20066
+],
+"id": 287954
+},
+"Bohnanza": {
+"bgg": [
+7.09,
+52573
+],
+"id": 11
+},
+"Bora Bora": {
+"bgg": [
+7.56,
+10801
+],
+"id": 127060
+},
+"Cacao": {
+"bgg": [
+7.07,
+12002
+],
+"id": 171499
+},
+"Carnegie": {
+"bgg": [
+7.94,
+12476
+],
+"id": 310873
+},
+"Cat in the Box": {
+"bgg": [
+7.42,
+13639
+],
+"id": 345972
+},
+"Catan: Seafarers": {
+"id": 325
+},
+"Century: Spice Road": {
+"bgg": [
+7.29,
+28168
+],
+"id": 209685
+},
+"Chocolate Factory": {
+"bgg": [
+7.04,
+2508
+],
+"id": 240567
+},
+"Chronicles of Crime": {
+"bgg": [
+7.52,
+25356
+],
+"id": 239188
+},
+"Cosmic Frog,": {
+"bgg": [
+7.19,
+2164
+],
+"id": 295905
+},
+"Coup": {
+"bgg": [
+6.98,
+53561
+],
+"id": 131357
+},
+"Cribbage": {
+"bgg": [
+7.12,
+11327
+],
+"id": 2398
+},
+"Cyclades": {
+"bgg": [
+7.48,
+23070
+],
+"id": 54998
+},
+"Deus": {
+"bgg": [
+7.26,
+9930
+],
+"id": 162082
+},
+"Dixit": {
+"bgg": [
+7.18,
+72831
+],
+"id": 39856
+},
+"Dominion: Dark Ages": {
+"id": 125403
+},
+"Downforce": {
+"bgg": [
+7.25,
+15510
+],
+"id": 215311
+},
+"DVONN": {
+"bgg": [
+7.45,
+5845
+],
+"id": 2346
+},
+"Envelopes of Cash": {
+"bgg": [
+6.52,
+209
+],
+"id": 355467
+},
+"Evolution": {
+"bgg": [
+7.0,
+18307
+],
+"id": 155703
+},
+"EXIT: Polar Station": {
+"bgg": [
+6.82,
+3992
+],
+"id": 215842
+},
+"Expedition: Northwest Passage": {
+"bgg": [
+6.95,
+2222
+],
+"id": 71074
+},
+"Exploding Kittens": {
+"bgg": [
+6.07,
+43324
+],
+"id": 172225
+},
+"Fleet": {
+"bgg": [
+6.81,
+5483
+],
+"id": 121297
+},
+"For-Ex": {
+"bgg": [
+6.26,
+432
+],
+"id": 227605
+},
+"Fort": {
+"bgg": [
+7.04,
+12236
+],
+"id": 296912
+},
+"Galactic Cruise": {
+"bgg": [
+8.28,
+8742
+],
+"id": 391137
+},
+"Galaxy Trucker": {
+"bgg": [
+7.32,
+36096
+],
+"id": 31481
+},
+"Goa": {
+"bgg": [
+7.53,
+12091
+],
+"id": 9216
+},
+"Great Western Trail": {
+"bgg": [
+8.14,
+44396
+],
+"id": 193738
+},
+"GWT 2e": {
+"bgg": [
+8.25,
+19121
+],
+"id": 341169
+},
+"Hadrian's Wall": {
+"bgg": [
+7.86,
+11110
+],
+"id": 304783
+},
+"Here to Slay": {
+"bgg": [
+6.87,
+9936
+],
+"id": 299252
+},
+"Herrlof": {
+"bgg": [
+6.6,
+584
+],
+"id": 286081
+},
+"Homeworlds": {
+"bgg": [
+7.49,
+811
+],
+"id": 14634
+},
+"Iberian Gauge": {
+"bgg": [
+7.24,
+2016
+],
+"id": 228372
+},
+"Isle of Skye": {
+"bgg": [
+7.38,
+27668
+],
+"id": 176494
+},
+"Isle of Trains": {
+"bgg": [
+6.89,
+1879
+],
+"id": 355224
+},
+"Kites": {
+"bgg": [
+6.83,
+4437
+],
+"id": 348096
+},
+"Kodama": {
+"bgg": [
+6.65,
+6277
+],
+"id": 181810
+},
+"La Isla": {
+"bgg": [
+6.87,
+5937
+],
+"id": 154246
+},
+"Legendary Inventors": {
+"bgg": [
+6.3,
+1729
+],
+"id": 200785
+},
+"Letter Tycoon": {
+"bgg": [
+6.75,
+1923
+],
+"id": 169147
+},
+"Lorenzo il Magnifico": {
+"bgg": [
+7.82,
+15846
+],
+"id": 203993
+},
+"Lost Cities": {
+"bgg": [
+7.26,
+51965
+],
+"id": 50
+},
+"Luxor": {
+"bgg": [
+7.2,
+5345
+],
+"id": 245643
+},
+"Mini Rogue": {
+"bgg": [
+7.26,
+3799
+],
+"id": 311715
+},
+"Monopoly Deal": {
+"bgg": [
+6.38,
+3328
+],
+"id": 164840
+},
+"Munchkin": {
+"bgg": [
+5.87,
+54186
+],
+"id": 1927
+},
+"My Shelfie": {
+"bgg": [
+6.53,
+3392
+],
+"id": 366456
+},
+"Omen": {
+"bgg": [
+7.26,
+1876
+],
+"id": 94104
+},
+"One Night Ultimate Werewolf": {
+"bgg": [
+7.03,
+31670
+],
+"id": 147949
+},
+"Onirim": {
+"bgg": [
+6.62,
+6808
+],
+"id": 71836
+},
+"Onirim 2e": {
+"bgg": [
+7.03,
+11363
+],
+"id": 156336
+},
+"Pacts": {
+"bgg": [
+7.72,
+539
+],
+"id": 439685
+},
+"Panda Spin": {
+"bgg": [
+7.1,
+2070
+],
+"id": 417323
+},
+"Pirates of Maracaibo": {
+"bgg": [
+7.92,
+5155
+],
+"id": 397385
+},
+"Pixies": {
+"bgg": [
+7.09,
+5035
+],
+"id": 411875
+},
+"Point City": {
+"bgg": [
+7.11,
+5458
+],
+"id": 368017
+},
+"Point Salad": {
+"bgg": [
+7.08,
+24043
+],
+"id": 274960
+},
+"Polis": {
+"bgg": [
+7.48,
+2467
+],
+"id": 69779
+},
+"Quantum": {
+"bgg": [
+7.22,
+8039
+],
+"id": 143519
+},
+"Race for the Galaxy": {
+"bgg": [
+7.74,
+59762
+],
+"id": 28143
+},
+"Railways of the World": {
+"bgg": [
+7.66,
+12665
+],
+"id": 17133
+},
+"Red7": {
+"bgg": [
+6.86,
+17659
+],
+"id": 161417
+},
+"Reign of Witches": {
+"bgg": [
+7.04,
+297
+],
+"id": 324150
+},
+"Robinson Crusoe": {
+"bgg": [
+7.71,
+47425
+],
+"id": 121921
+},
+"Scrabble": {
+"bgg": [
+6.28,
+36034
+],
+"id": 320
+},
+"Shifting Stones": {
+"bgg": [
+6.51,
+3136
+],
+"id": 302280
+},
+"Simplicity": {
+"bgg": [
+5.94,
+308
+],
+"id": 288254
+},
+"Small World": {
+"bgg": [
+7.19,
+75726
+],
+"id": 40692
+},
+"Sons of Anarchy": {
+"bgg": [
+7.22,
+3137
+],
+"id": 156091
+},
+"Spot it!": {
+"bgg": [
+6.52,
+23031
+],
+"id": 63268
+},
+"Star Realms": {
+"bgg": [
+7.55,
+48710
+],
+"id": 147020
+},
+"Stone Age": {
+"bgg": [
+7.51,
+56583
+],
+"id": 34635
+},
+"Super Fantasy Brawl": {
+"bgg": [
+7.52,
+2921
+],
+"id": 194517
+},
+"Tag Team": {
+"bgg": [
+7.58,
+5458
+],
+"id": 434906
+},
+"Take 5": {
+"bgg": [
+6.99,
+33490
+],
+"id": 432
+},
+"Terra Nova": {
+"bgg": [
+7.11,
+2772
+],
+"id": 364186
+},
+"The Estates": {
+"bgg": [
+7.42,
+4493
+],
+"id": 249381
+},
+"Isle of Cats Duel": {
+"bgg": [
+7.37,
+749
+],
+"id": 431718
+},
+"Oracle of Delphi": {
+"bgg": [
+7.3,
+5721
+],
+"id": 193558
+},
+"The Resistance": {
+"bgg": [
+7.18,
+43097
+],
+"id": 41114
+},
+"Tholos": {
+"bgg": [
+7.22,
+487
+],
+"id": 341753
+},
+"Ticket to Ride": {
+"bgg": [
+7.38,
+100361
+],
+"id": 9209
+},
+"Tokaido": {
+"bgg": [
+6.91,
+29310
+],
+"id": 123540
+},
+"Toy Battle": {
+"bgg": [
+7.84,
+9282
+],
+"id": 434654
+},
+"Tsuro of the Seas": {
+"bgg": [
+6.51,
+7057
+],
+"id": 124172
+},
+"Unmatched: Hell's Kitchen": {
+"bgg": [
+8.18,
+1532
+],
+"id": 326934
+},
+"Unstable Unicorns": {
+"bgg": [
+6.22,
+12297
+],
+"id": 234190
+},
+"Viticulture EE": {
+"bgg": [
+7.95,
+56551
+],
+"id": 183394
+},
+"Wabash Cannonball": {
+"bgg": [
+7.26,
+8787
+],
+"id": 31730
+},
+"Welcome to New Las Vegas": {
+"bgg": [
+6.68,
+2359
+],
+"id": 281075
+},
+"Wits & Wagers Party": {
+"bgg": [
+6.89,
+2699
+],
+"id": 123239
+},
+"Wizards of the Grimoire": {
+"bgg": [
+7.4,
+931
+],
+"id": 340541
+},
+"12 Chip Trick": {
+"bgg": [
+6.79,
+1853
+],
+"id": 358669
+},
+"7 Wonders: Architects": {
+"bgg": [
+7.03,
+14578
+],
+"id": 346703
+},
+"Abyss": {
+"bgg": [
+7.32,
+17164
+],
+"id": 155987
+},
+"Agent Avenue": {
+"bgg": [
+7.49,
+8610
+],
+"id": 422732
+},
+"Alhambra": {
+"bgg": [
+7.03,
+36109
+],
+"id": 6249
+},
+"Apples to Apples,": {
+"bgg": [
+5.74,
+20015
+],
+"id": 74
+},
+"Asteria": {
+"bgg": [
+6.24,
+132
+],
+"id": 392461
+},
+"Azul Duel": {
+"bgg": [
+6.97,
+3401
+],
+"id": 431038
+},
+"Bananagrams Party": {
+"bgg": [
+6.39,
+277
+],
+"id": 202477
+},
+"BATSU!": {},
+"Blood Rage": {
+"bgg": [
+7.89,
+52824
+],
+"id": 170216
+},
+"BuyWord": {
+"bgg": [
+6.2,
+990
+],
+"id": 8920
+},
+"Can't Stop": {
+"bgg": [
+6.95,
+22514
+],
+"id": 41
+},
+"Caper: Europe": {
+"bgg": [
+7.59,
+6341
+],
+"id": 328565
+},
+"Carcassonne": {
+"bgg": [
+7.42,
+142889
+],
+"id": 822
+},
+"Catan: Explorers & Pirates": {
+"id": 135378
+},
+"Connect Four": {
+"bgg": [
+5.04,
+10847
+],
+"id": 2719
+},
+"Crusader Kings": {
+"bgg": [
+6.82,
+951
+],
+"id": 253574
+},
+"Cubosaurs": {
+"bgg": [
+6.16,
+804
+],
+"id": 355881
+},
+"Dominion: Alchemy": {
+"id": 66098
+},
+"Flowers": {
+"bgg": [
+6.34,
+1278
+],
+"id": 404041
+},
+"Fluxx": {
+"bgg": [
+5.67,
+19029
+],
+"id": 258
+},
+"Forbidden Desert": {
+"bgg": [
+7.05,
+33203
+],
+"id": 136063
+},
+"Fugitive": {
+"bgg": [
+7.12,
+5888
+],
+"id": 197443
+},
+"Gravwell": {
+"bgg": [
+6.98,
+819
+],
+"id": 340834
+},
+"Grimm": {
+"bgg": [
+7.09,
+57
+],
+"id": 292464
+},
+"Haiclue": {
+"bgg": [
+6.05,
+567
+],
+"id": 286062
+},
+"Happy City": {
+"bgg": [
+6.56,
+2925
+],
+"id": 319793
+},
+"Happy Salmon": {
+"bgg": [
+6.63,
+7259
+],
+"id": 194626
+},
+"Leaders": {
+"bgg": [
+7.31,
+1284
+],
+"id": 432716
+},
+"Look at the Stars": {
+"bgg": [
+6.2,
+527
+],
+"id": 365453
+},
+"Lords of Vegas": {
+"bgg": [
+7.35,
+8243
+],
+"id": 20437
+},
+"Lost Seas": {
+"bgg": [
+6.77,
+880
+],
+"id": 353543
+},
+"MLEM: Space Agency": {
+"bgg": [
+7.14,
+6782
+],
+"id": 387378
+},
+"My City": {
+"bgg": [
+7.56,
+13882
+],
+"id": 295486
+},
+"Nautilus": {
+"bgg": [
+6.08,
+305
+],
+"id": 131616
+},
+"New York Zoo": {
+"bgg": [
+6.99,
+10499
+],
+"id": 300877
+},
+"One Night Ultimate Alien": {
+"bgg": [
+6.89,
+1503
+],
+"id": 204431
+},
+"ONUW: Daybreak": {
+"bgg": [
+7.28,
+6626
+],
+"id": 163166
+},
+"Othello": {
+"bgg": [
+6.17,
+9492
+],
+"id": 2389
+},
+"Oxono": {
+"bgg": [
+6.1,
+323
+],
+"id": 398388
+},
+"Phase 10": {
+"bgg": [
+5.29,
+12522
+],
+"id": 1258
+},
+"Poker": {
+"bgg": [
+6.72,
+12401
+],
+"id": 1115
+},
+"Postcards": {
+"bgg": [
+6.8,
+587
+],
+"id": 429423
+},
+"Rap Godz": {
+"bgg": [
+6.84,
+204
+],
+"id": 258561
+},
+"Skip-Bo": {
+"bgg": [
+5.67,
+10409
+],
+"id": 1269
+},
+"Splendor": {
+"bgg": [
+7.42,
+92641
+],
+"id": 148228
+},
+"Survive: Escape from Atlantis": {
+"bgg": [
+7.3,
+28258
+],
+"id": 2653
+},
+"T.I.M.E Stories": {
+"bgg": [
+7.33,
+28984
+],
+"id": 146508
+},
+"The Chameleon": {
+"bgg": [
+6.49,
+7067
+],
+"id": 227072
+},
+"The Game of Things": {
+"bgg": [
+6.08,
+2583
+],
+"id": 10934
+},
+"Through the Desert": {
+"bgg": [
+7.2,
+17286
+],
+"id": 503
+},
+"Toxic Potato": {},
+"Unlock!: Squeek & Sausage": {
+"bgg": [
+7.14,
+3132
+],
+"id": 216092
+},
+"Villagers": {
+"bgg": [
+7.09,
+8450
+],
+"id": 241724
+},
+"Watson & Holmes": {
+"bgg": [
+7.23,
+2750
+],
+"id": 182694
+},
+"Backgammon": {
+"bgg": [
+6.59,
+15599
+],
+"id": 2397
+},
+"boop": {
+"bgg": [
+7.03,
+5557
+],
+"id": 355433
+},
+"Carcassonne: Hunters & Gatherers": {
+"bgg": [
+7.13,
+13914
+],
+"id": 4390
+},
+"Conspiracy: Abyss Universe": {
+"bgg": [
+7.17,
+3937
+],
+"id": 276042
+},
+"Digit Code": {
+"bgg": [
+6.35,
+705
+],
+"id": 437781
+},
+"Dingo's Dreams": {
+"bgg": [
+6.02,
+1144
+],
+"id": 182116
+},
+"Glass Road": {
+"bgg": [
+7.4,
+12955
+],
+"id": 143693
+},
+"Imperial Settlers": {
+"bgg": [
+7.28,
+25670
+],
+"id": 154203
+},
+"Irish Gauge": {
+"bgg": [
+7.14,
+4093
+],
+"id": 161882
+},
+"It's a Wonderful World": {
+"bgg": [
+7.62,
+24130
+],
+"id": 271324
+},
+"Jenga": {
+"bgg": [
+5.67,
+17846
+],
+"id": 2452
+},
+"Kelp": {
+"bgg": [
+7.43,
+3932
+],
+"id": 374595
+},
+"Loco Momo": {
+"bgg": [
+6.37,
+1329
+],
+"id": 317299
+},
+"Machi Koro": {
+"bgg": [
+6.59,
+36517
+],
+"id": 143884
+},
+"Magic: The Gathering": {
+"bgg": [
+7.6,
+43888
+],
+"id": 463
+},
+"Mountain Goats": {
+"bgg": [
+6.86,
+6464
+],
+"id": 63975
+},
+"One Deck Dungeon": {
+"bgg": [
+6.93,
+13191
+],
+"id": 179275
+},
+"Res Arcana": {
+"bgg": [
+7.6,
+26450
+],
+"id": 262712
+},
+"Saint Petersburg": {
+"bgg": [
+7.26,
+16725
+],
+"id": 9217
+},
+"Small Islands": {
+"bgg": [
+6.59,
+1598
+],
+"id": 236248
+},
+"Spades": {
+"bgg": [
+6.81,
+2812
+],
+"id": 592
+},
+"Tiny Farms": {
+"bgg": [
+5.6,
+212
+],
+"id": 305841
+},
+"Tokaido Duo": {
+"bgg": [
+7.33,
+2400
+],
+"id": 363183
+},
+"51st State": {
+"bgg": [
+6.77,
+3115
+],
+"id": 73369
+},
+"Beer & Bread": {
+"bgg": [
+7.29,
+7531
+],
+"id": 369880
+},
+"Boom-O": {
+"bgg": [
+5.37,
+716
+],
+"id": 1333
+},
+"Cards Against Humanity": {
+"bgg": [
+5.69,
+31204
+],
+"id": 50381
+},
+"Chinese Checkers": {
+"bgg": [
+5.23,
+5634
+],
+"id": 2386
+},
+"Cockroach Poker": {
+"bgg": [
+6.8,
+17033
+],
+"id": 11971
+},
+"Jekyll vs. Hyde": {
+"bgg": [
+7.16,
+5789
+],
+"id": 297129
+},
+"Joking Hazard": {
+"bgg": [
+6.2,
+6822
+],
+"id": 193621
+},
+"Kalah": {
+"bgg": [
+6.02,
+8235
+],
+"id": 2448
+},
+"Monopoly": {
+"bgg": [
+4.37,
+40812
+],
+"id": 1406
+},
+"The Game of Life": {
+"bgg": [
+4.37,
+14527
+],
+"id": 2921
+},
+"The Massive-Verse Fighting Card Game": {
+"bgg": [
+6.46,
+190
+],
+"id": 396706
+},
+"Checkers": {
+"bgg": [
+4.95,
+9827
+],
+"id": 2083
+},
+"Eyetoons": {
+"id": 192971
+},
+"Sorry!": {
+"bgg": [
+4.56,
+7617
+],
+"id": 2407
+},
+"UNO": {
+"bgg": [
+5.49,
+35148
+],
+"id": 2223
+},
+"Bingo": {
+"bgg": [
+3.12,
+3079
+],
+"id": 7316
+},
+"Jenga: Tetris": {
+"bgg": [
+4.93,
+245
+],
+"id": 145259
+},
+"We're Doomed!": {
+"bgg": [
+6.37,
+1356
+],
+"id": 264806
+},
+"Arydia: The Paths We Dare Tread": {
+"bgg": [
+8.95,
+2705
+],
+"id": 219650
+},
+"Frosthaven": {
+"bgg": [
+8.71,
+10823
+],
+"id": 295770
+},
+"Oathsworn: Into the Deepwood": {
+"bgg": [
+8.72,
+7207
+],
+"id": 251661
+},
+"Aeon Trespass: Odyssey": {
+"bgg": [
+8.97,
+2831
+],
+"id": 242705
+},
+"Ticket to Ride Legacy: Legends of the West": {
+"bgg": [
+8.59,
+7561
+],
+"id": 390092
+},
+"The Elder Scrolls: Betrayal of the Second Era": {
+"bgg": [
+8.95,
+4909
+],
+"id": 356080
+},
+"Clank! Catacombs": {
+"bgg": [
+8.23,
+16291
+],
+"id": 365717
+},
+"ISS Vanguard": {
+"bgg": [
+8.3,
+7385
+],
+"id": 325494
+},
+"Gloomhaven: Jaws of the Lion": {
+"bgg": [
+8.34,
+42564
+],
+"id": 291457
+},
+"Endeavor: Deep Sea": {
+"bgg": [
+8.2,
+12651
+],
+"id": 367966
+},
+"Kinfire Chronicles: Night's Fall": {
+"bgg": [
+8.29,
+1630
+],
+"id": 364655
+},
+"SETI: Search for Extraterrestrial Intelligence": {
+"bgg": [
+8.41,
+23776
+],
+"id": 418059
+},
+"War of the Ring: Second Edition": {
+"bgg": [
+8.55,
+25893
+],
+"id": 115746
+},
+"Roll Player Adventures": {
+"bgg": [
+8.08,
+2556
+],
+"id": 254708
+},
+"The 7th Citadel": {
+"bgg": [
+8.29,
+2630
+],
+"id": 286063
+},
+"Slay the Spire: The Board Game": {
+"bgg": [
+8.6,
+15449
+],
+"id": 338960
+},
+"Civolution": {
+"bgg": [
+8.16,
+7172
+],
+"id": 400602
+},
+"Unsettled": {
+"bgg": [
+8.04,
+4084
+],
+"id": 290484
+},
+"Nemesis: Retaliation": {
+"bgg": [
+8.61,
+4966
+],
+"id": 381248
+},
+"Undaunted: Stalingrad": {
+"bgg": [
+8.51,
+2201
+],
+"id": 354570
+},
+"Pandemic Legacy: Season 0": {
+"bgg": [
+8.32,
+9894
+],
+"id": 314040
+},
+"Dune: War for Arrakis": {
+"bgg": [
+8.48,
+4649
+],
+"id": 367150
+},
+"Sleeping Gods: Distant Skies": {
+"bgg": [
+8.28,
+2294
+],
+"id": 358320
+},
+"Return to Dark Tower": {
+"bgg": [
+8.18,
+6242
+],
+"id": 256680
+},
+"Earthborne Rangers": {
+"bgg": [
+8.02,
+4828
+],
+"id": 342900
+},
+"The Anarchy": {
+"bgg": [
+8.37,
+1697
+],
+"id": 408637
+},
+"The Lord of the Rings: Duel for Middle-earth": {
+"bgg": [
+8.35,
+23699
+],
+"id": 421006
+},
+"Bomb Busters": {
+"bgg": [
+8.02,
+17204
+],
+"id": 413246
+},
+"Cthulhu: Death May Die": {
+"bgg": [
+8.17,
+17784
+],
+"id": 253344
+},
+"Tainted Grail: The Fall of Avalon": {
+"bgg": [
+8.01,
+14387
+],
+"id": 264220
+},
+"Eternal Decks": {
+"bgg": [
+8.17,
+4192
+],
+"id": 424981
+},
+"Speakeasy": {
+"bgg": [
+8.4,
+5023
+],
+"id": 375459
+},
+"Pandemic Legacy: Season 2": {
+"bgg": [
+8.01,
+18597
+],
+"id": 221107
+},
+"Detective: City of Angels": {
+"bgg": [
+7.84,
+3688
+],
+"id": 218074
+},
+"Star Wars: Rebellion": {
+"bgg": [
+8.42,
+37221
+],
+"id": 187645
+},
+"MicroMacro: Crime City – All In": {
+"bgg": [
+7.77,
+1803
+],
+"id": 364766
+},
+"Grand Austria Hotel": {
+"bgg": [
+7.96,
+26041
+],
+"id": 182874
+},
+"The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game": {
+"bgg": [
+7.98,
+12572
+],
+"id": 429293
+},
+"Alchemists": {
+"bgg": [
+7.64,
+24819
+],
+"id": 161970
+},
+"Tiletum": {
+"bgg": [
+7.85,
+7356
+],
+"id": 351913
+},
+"Final Girl": {
+"bgg": [
+8.2,
+12445
+],
+"id": 277659
+},
+"Betrayal Legacy": {
+"bgg": [
+7.64,
+5474
+],
+"id": 240196
+},
+"So Clover!": {
+"bgg": [
+7.59,
+13211
+],
+"id": 329839
+},
+"Imperial Struggle": {
+"bgg": [
+8.2,
+3535
+],
+"id": 206480
+},
+"Radlands": {
+"bgg": [
+7.73,
+15065
+],
+"id": 329082
+},
+"Eclipse: Second Dawn for the Galaxy": {
+"bgg": [
+8.38,
+18217
+],
+"id": 246900
+},
+"Food Chain Magnate": {
+"bgg": [
+8.03,
+23848
+],
+"id": 175914
+},
+"The Lord of the Rings: Fate of the Fellowship": {
+"bgg": [
+8.34,
+13572
+],
+"id": 436217
+},
+"MicroMacro: Crime City": {
+"bgg": [
+7.43,
+20567
+],
+"id": 318977
+},
+"Blood on the Clocktower": {
+"bgg": [
+8.3,
+13175
+],
+"id": 240980
+},
+"Voidfall": {
+"bgg": [
+8.49,
+7739
+],
+"id": 337627
+},
+"Underwater Cities": {
+"bgg": [
+8.04,
+23737
+],
+"id": 247763
+},
+"Tyrants of the Underdark": {
+"bgg": [
+7.91,
+11138
+],
+"id": 189932
+},
+"Wonderland's War": {
+"bgg": [
+8.02,
+11305
+],
+"id": 227935
+},
+"Pictomania": {
+"bgg": [
+7.56,
+2831
+],
+"id": 252526
+},
+"Mage Knight Board Game": {
+"bgg": [
+8.08,
+35604
+],
+"id": 96848
+},
+"Scholars of the South Tigris": {
+"bgg": [
+8.01,
+4036
+],
+"id": 367041
+},
+"Unlock!: Game Adventures": {
+"bgg": [
+7.84,
+1985
+],
+"id": 350636
+},
+"Horizons of Spirit Island": {
+"bgg": [
+8.11,
+3760
+],
+"id": 367498
+},
+"Clank! In! Space!": {
+"bgg": [
+7.75,
+16463
+],
+"id": 233371
+},
+"The 7th Continent": {
+"bgg": [
+7.71,
+23354
+],
+"id": 180263
+},
+"Lands of Galzyr": {
+"bgg": [
+7.93,
+2410
+],
+"id": 281474
+},
+"Coimbra": {
+"bgg": [
+7.59,
+13198
+],
+"id": 245638
+},
+"Under Falling Skies": {
+"bgg": [
+7.58,
+14496
+],
+"id": 306735
+},
+"Rebirth": {
+"bgg": [
+7.76,
+8987
+],
+"id": 417197
+},
+"Shackleton Base: A Journey to the Moon": {
+"bgg": [
+8.01,
+5051
+],
+"id": 408180
+},
+"On Mars": {
+"bgg": [
+8.16,
+15529
+],
+"id": 184267
+},
+"The Shipwreck Arcana": {
+"bgg": [
+7.4,
+4762
+],
+"id": 220517
+},
+"Kanban EV": {
+"bgg": [
+8.37,
+10897
+],
+"id": 284378
+},
+"Kronologic: Paris 1920": {
+"bgg": [
+7.47,
+2387
+],
+"id": 402111
+},
+"Mechs vs. Minions": {
+"bgg": [
+7.94,
+18644
+],
+"id": 209010
+},
+"Clans of Caledonia": {
+"bgg": [
+7.94,
+23479
+],
+"id": 216132
+},
+"Twice as Clever": {
+"bgg": [
+7.41,
+10505
+],
+"id": 269210
+},
+"Crokinole": {
+"bgg": [
+8.07,
+21806
+],
+"id": 521
+},
+"Dune: Imperium – Uprising": {
+"bgg": [
+8.7,
+21685
+],
+"id": 397598
+},
+"Aeon's End": {
+"bgg": [
+7.86,
+24671
+],
+"id": 191189
+},
+"Marvel Champions: The Card Game": {
+"bgg": [
+8.1,
+28691
+],
+"id": 285774
+},
+"Dwellings of Eldervale": {
+"bgg": [
+8.09,
+9870
+],
+"id": 271055
+},
+"Battlestar Galactica: The Board Game": {
+"bgg": [
+7.73,
+37906
+],
+"id": 37111
+},
+"Letters from Whitechapel": {
+"bgg": [
+7.33,
+17242
+],
+"id": 59959
+},
+"The Red Cathedral": {
+"bgg": [
+7.65,
+16210
+],
+"id": 227224
+},
+"The Search for Lost Species": {
+"bgg": [
+7.74,
+2166
+],
+"id": 358557
+},
+"Mind MGMT": {
+"bgg": [
+7.76,
+7695
+],
+"id": 284653
+},
+"Hansa Teutonica": {
+"bgg": [
+7.76,
+17772
+],
+"id": 43015
+},
+"The Gallerist": {
+"bgg": [
+8.0,
+16902
+],
+"id": 125153
+},
+"Lisboa": {
+"bgg": [
+8.16,
+13297
+],
+"id": 161533
+},
+"Mysterium": {
+"bgg": [
+7.19,
+50327
+],
+"id": 181304
+},
+"Chronicles of Crime: 1900": {
+"bgg": [
+7.88,
+2422
+],
+"id": 302098
+},
+"Kutná Hora: The City of Silver": {
+"bgg": [
+7.74,
+5817
+],
+"id": 385610
+},
+"El Grande": {
+"bgg": [
+7.77,
+34021
+],
+"id": 93
+},
+"The King's Dilemma": {
+"bgg": [
+7.66,
+7444
+],
+"id": 245655
+},
+"Near and Far": {
+"bgg": [
+7.63,
+11313
+],
+"id": 195421
+},
+"Frostpunk: The Board Game": {
+"bgg": [
+8.11,
+4902
+],
+"id": 311988
+},
+"Undaunted: Normandy": {
+"bgg": [
+7.75,
+14753
+],
+"id": 268864
+},
+"Detective: A Modern Crime Board Game": {
+"bgg": [
+7.59,
+11636
+],
+"id": 223321
+},
+"Sherlock Holmes Consulting Detective": {
+"bgg": [
+7.6,
+23109
+],
+"id": 2511
+},
+"Teotihuacan: City of Gods": {
+"bgg": [
+7.83,
+22487
+],
+"id": 229853
+},
+"Wavelength": {
+"bgg": [
+7.18,
+19689
+],
+"id": 262543
+},
+"1960: The Making of the President": {
+"bgg": [
+7.61,
+9561
+],
+"id": 27708
+},
+"Ankh: Gods of Egypt": {
+"bgg": [
+7.71,
+12051
+],
+"id": 285967
+},
+"Air, Land & Sea": {
+"bgg": [
+7.43,
+11246
+],
+"id": 247367
+},
+"Telestrations": {
+"bgg": [
+7.38,
+21326
+],
+"id": 46213
+},
+"SCOUT": {
+"bgg": [
+7.76,
+30465
+],
+"id": 291453
+},
+"Specter Ops": {
+"bgg": [
+7.14,
+6657
+],
+"id": 155624
+},
+"Molly House": {
+"bgg": [
+7.29,
+1858
+],
+"id": 349750
+},
+"Unfathomable": {
+"bgg": [
+7.45,
+7687
+],
+"id": 340466
+},
+"Votes for Women": {
+"bgg": [
+7.43,
+1298
+],
+"id": 311900
+},
+"Risk Legacy": {
+"bgg": [
+7.35,
+8959
+],
+"id": 105134
+},
+"Nations": {
+"bgg": [
+7.59,
+12754
+],
+"id": 126042
+},
+"A Fake Artist Goes to New York": {
+"bgg": [
+7.09,
+11069
+],
+"id": 135779
+},
+"Riftforce": {
+"bgg": [
+7.14,
+3682
+],
+"id": 291859
+},
+"Cosmic Encounter": {
+"bgg": [
+7.5,
+35408
+],
+"id": 39463
+},
+"The Crew: Mission Deep Sea": {
+"bgg": [
+8.03,
+27338
+],
+"id": 324856
+},
+"Welcome to the Moon": {
+"bgg": [
+7.83,
+10070
+],
+"id": 339789
+},
+"The White Castle Duel": {
+"bgg": [
+7.8,
+1560
+],
+"id": 438936
+},
+"Fate: Defenders of Grimheim": {
+"bgg": [
+8.02,
+1277
+],
+"id": 399822
+},
+"Shallow Sea": {
+"bgg": [
+7.87,
+2086
+],
+"id": 428440
+},
+"Pagan: Fate of Roanoke": {
+"bgg": [
+7.83,
+5367
+],
+"id": 319910
+},
+"Andromeda's Edge": {
+"bgg": [
+8.22,
+7014
+],
+"id": 358661
+},
+"Take Time": {
+"bgg": [
+7.71,
+6047
+],
+"id": 440540
+},
+"Hegemony: Lead Your Class to Victory": {
+"bgg": [
+8.34,
+13438
+],
+"id": 321608
+},
+"For Northwood!": {
+"bgg": [
+7.74,
+5970
+],
+"id": 334590
+},
+"The Guild of Merchant Explorers": {
+"bgg": [
+7.61,
+8873
+],
+"id": 350933
+},
+"Regicide": {
+"bgg": [
+7.39,
+9913
+],
+"id": 307002
+},
+"Azul: Stained Glass of Sintra": {
+"bgg": [
+7.28,
+15440
+],
+"id": 256226
+},
+"Keyflower": {
+"bgg": [
+7.71,
+24982
+],
+"id": 122515
+},
+"Tobago": {
+"bgg": [
+7.1,
+12974
+],
+"id": 42215
+},
+"Tichu": {
+"bgg": [
+7.57,
+17181
+],
+"id": 215
+},
+"Maquis": {
+"bgg": [
+7.45,
+4648
+],
+"id": 148729
+},
+"Japanese (Riichi) Mahjong": {
+"bgg": [
+8.32,
+898
+],
+"id": 108018
+},
+"Wondrous Creatures": {
+"bgg": [
+8.02,
+8335
+],
+"id": 400366
+},
+"Deliverance": {
+"bgg": [
+8.27,
+927
+],
+"id": 273814
+},
+"Age of Innovation": {
+"bgg": [
+8.41,
+9235
+],
+"id": 383179
+},
+"Just One": {
+"bgg": [
+7.59,
+36534
+],
+"id": 254640
+},
+"The Fox in the Forest Duet": {
+"bgg": [
+6.96,
+4589
+],
+"id": 288169
+},
+"Newton": {
+"bgg": [
+7.49,
+8224
+],
+"id": 244711
+},
+"Expeditions": {
+"bgg": [
+7.62,
+9240
+],
+"id": 379078
+},
+"Nippon": {
+"bgg": [
+7.6,
+5435
+],
+"id": 154809
+},
+"Tiny Towns": {
+"bgg": [
+7.17,
+23047
+],
+"id": 265736
+},
+"Faraway": {
+"bgg": [
+7.53,
+20698
+],
+"id": 385761
+},
+"Luthier": {
+"bgg": [
+8.12,
+3994
+],
+"id": 371330
+},
+"Stonespine Architects": {
+"bgg": [
+7.43,
+3295
+],
+"id": 387514
+},
+"Bus": {
+"bgg": [
+7.71,
+5898
+],
+"id": 552
+},
+"In the Year of the Dragon": {
+"bgg": [
+7.29,
+12749
+],
+"id": 31594
+},
+"Libertalia: Winds of Galecrest": {
+"bgg": [
+7.43,
+9193
+],
+"id": 356033
+},
+"Azul: Queen's Garden": {
+"bgg": [
+7.4,
+6829
+],
+"id": 346965
+},
+"Awkward Guests: The Walton Case": {
+"bgg": [
+7.51,
+10008
+],
+"id": 188866
+},
+"La Granja": {
+"bgg": [
+7.58,
+12134
+],
+"id": 146886
+},
+"River of Gold": {
+"bgg": [
+7.55,
+4920
+],
+"id": 399941
+},
+"Incan Gold": {
+"bgg": [
+6.85,
+24851
+],
+"id": 15512
+},
+"Bonsai": {
+"bgg": [
+7.15,
+4200
+],
+"id": 366994
+},
+"Ultimate Railroads": {
+"id": 329591
+},
+"Mythic Battles: Ragnarök": {
+"bgg": [
+8.36,
+700
+],
+"id": 331398
+},
+"Burgle Bros.": {
+"bgg": [
+7.4,
+12891
+],
+"id": 172081
+},
+"Champions of Midgard": {
+"bgg": [
+7.7,
+19049
+],
+"id": 172287
+},
+"Skull King": {
+"bgg": [
+7.53,
+16901
+],
+"id": 150145
+},
+"Challengers!": {
+"bgg": [
+7.04,
+8854
+],
+"id": 359970
+},
+"Lords of Xidit": {
+"bgg": [
+7.07,
+6586
+],
+"id": 156566
+},
+"Trio": {
+"bgg": [
+7.38,
+13207
+],
+"id": 352515
+},
+"Castles of Mad King Ludwig": {
+"bgg": [
+7.5,
+28321
+],
+"id": 155426
+},
+"The LOOP": {
+"bgg": [
+7.68,
+6042
+],
+"id": 316412
+},
+"Dragon Castle": {
+"bgg": [
+7.09,
+8426
+],
+"id": 232219
+},
+"Lewis & Clark": {
+"bgg": [
+7.43,
+16766
+],
+"id": 140620
+},
+"Stella: Dixit Universe": {
+"bgg": [
+7.27,
+5001
+],
+"id": 329845
+},
+"Seasons": {
+"bgg": [
+7.33,
+26816
+],
+"id": 108745
+},
+"Knarr": {
+"bgg": [
+7.47,
+9172
+],
+"id": 379629
+},
+"Hive": {
+"bgg": [
+7.31,
+41090
+],
+"id": 2655
+},
+"Rats of Wistar": {
+"bgg": [
+7.45,
+4196
+],
+"id": 387780
+},
+"Rebel Princess": {
+"bgg": [
+7.4,
+4170
+],
+"id": 381249
+},
+"Schadenfreude": {
+"bgg": [
+7.61,
+2850
+],
+"id": 324711
+},
+"The Gang": {
+"bgg": [
+7.54,
+11562
+],
+"id": 411567
+},
+"Dungeon Twister": {
+"bgg": [
+6.8,
+6148
+],
+"id": 12995
+},
+"Pickomino": {
+"bgg": [
+6.59,
+13320
+],
+"id": 15818
+},
+"Sushi Go Party!": {
+"bgg": [
+7.37,
+41389
+],
+"id": 192291
+},
+"Caylus": {
+"bgg": [
+7.7,
+30069
+],
+"id": 18602
+},
+"Captain Flip": {
+"bgg": [
+7.16,
+8114
+],
+"id": 393325
+},
+"Wizard": {
+"bgg": [
+7.01,
+14149
+],
+"id": 1465
+},
+"DinoGenics": {
+"bgg": [
+7.53,
+3074
+],
+"id": 210296
+},
+"Lucky Numbers": {
+"bgg": [
+6.41,
+4725
+],
+"id": 118247
+},
+"YINSH": {
+"bgg": [
+7.7,
+10228
+],
+"id": 7854
+},
+"Codex Naturalis": {
+"bgg": [
+7.2,
+6858
+],
+"id": 314503
+},
+"Space Empires: 4X": {
+"bgg": [
+7.73,
+4438
+],
+"id": 84419
+},
+"Draftosaurus": {
+"bgg": [
+7.08,
+17449
+],
+"id": 264055
+},
+"Flip 7": {
+"bgg": [
+7.19,
+28516
+],
+"id": 420087
+},
+"Signorie": {
+"bgg": [
+7.36,
+3335
+],
+"id": 177678
+},
+"Arboretum": {
+"bgg": [
+7.23,
+24426
+],
+"id": 140934
+},
+"Coloretto": {
+"bgg": [
+6.98,
+23081
+],
+"id": 5782
+},
+"No Thanks!": {
+"bgg": [
+7.08,
+31340
+],
+"id": 12942
+},
+"Abalone": {
+"bgg": [
+6.49,
+8509
+],
+"id": 526
+},
+"For Sale": {
+"bgg": [
+7.27,
+35087
+],
+"id": 172
+},
+"Quoridor": {
+"bgg": [
+6.63,
+10020
+],
+"id": 624
+},
+"Hey, That's My Fish!": {
+"bgg": [
+6.7,
+23057
+],
+"id": 8203
+},
+"Marrakech": {
+"bgg": [
+6.71,
+6364
+],
+"id": 29223
+},
+"Skull": {
+"bgg": [
+7.16,
+29749
+],
+"id": 92415
+},
+"Saboteur": {
+"bgg": [
+6.54,
+37258
+],
+"id": 9220
+},
+"Living Forest Duel": {
+"bgg": [
+6.25,
+474
+],
+"id": 427260
+},
+"Sherlock 13": {
+"bgg": [
+6.31,
+1196
+],
+"id": 149869
+},
+"Battle Sheep": {
+"bgg": [
+6.6,
+5881
+],
+"id": 54137
+},
+"Dragonheart": {
+"bgg": [
+6.49,
+3829
+],
+"id": 66171
+}
+},
+"_imdb_ref": {
+"games": [
+8.007,
+0.789,
+200
+],
+"movies": [
+7.842,
+0.529,
+3000
+],
+"tv": [
+8.283,
+0.529,
+2000
+]
+}
+}

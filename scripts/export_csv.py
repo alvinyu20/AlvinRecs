@@ -14,9 +14,15 @@ NAMES = {"travel": "Travel", "switch": "Games: Switch", "ios": "Games: iOS", "ot
 CRIT = ["food", "culture", "untouched", "pretty", "activities", "nature", "arch", "history"]
 LAB = {"W": "Won", "N": "Nominated", "R": "Recommended"}
 wurl = lambda t: "https://en.wikipedia.org/wiki/" + urllib.parse.quote(t.replace(" ", "_"))
-cols = ["category", "list", "rank", "title", "year", "country", "platforms_tags", "predicted_score", "likely_low", "likely_high",
-        "predicted_tier", "travel_score", "best_months", "because_you_rated", "data_model_score", "why", "watch_out", "eat", "criteria_scores",
+cols = ["category", "list", "rank", "title", "year", "country", "platforms_tags", "group", "predicted_score", "range_low", "range_high", "chance_8plus_pct",
+        "quality_part", "taste_part", "public_scores",
+        "predicted_tier", "travel_score", "similar_cities_you_gave_s_or_a", "best_months", "closest_you_rated", "why", "watch_out", "eat", "criteria_scores",
         "awards", "wikipedia", "boardgamegeek", "updated"]
+def pubtxt(u):     # IMDb is used in the score, but its numbers aren't republished
+    b = [f"Critics {u['critic']}"] if "critic" in u else []
+    if "bgg" in u: b.append(f"BGG {u['bgg'][0]} ({u['bgg'][1]} ratings)")
+    if "steam" in u: b.append(f"Steam {u['steam'][0]}% ({u['steam'][1]} reviews)")
+    return "; ".join(b)
 rows = []
 upd = __import__("datetime").date.today().isoformat()
 # "Probably not for you" titles: which list each game belongs in (platforms checked Dec 21, 2026), and release years
@@ -30,21 +36,21 @@ for sk, lst in data["skip"].items():
         k = SKIP_LIST[s["t"]] if sk == "games" else sk   # KeyError here = a new skip game needs a platform list
         merged[k].append(dict(s, _list="Probably not for you", tag=SKIP_TAG.get(s["t"], ""), y=SKIP_YEAR.get(s["t"], "")))
 for k in ["travel", "switch", "ios", "other", "board", "bga", "movies", "tv"]:
-    key = "score" if k == "travel" else "pred"
-    merged[k].sort(key=lambda p: -p[key])      # stable sort, so ties keep the website's order
-    assert [p["t"] for p in merged[k][:TOP]] == [p["t"] for p in data[k]], f"{k}: top 50 differs from the website"
+    # the website's top 50 first, then everything else by score, "probably not for you" titles included
+    merged[k].sort(key=lambda p: (p["_list"] != "Top 50", -p.get("exact", p.get("score", 0))))
+    assert [p["t"] for p in merged[k][:TOP]] == [p["t"] for p in data[k][:TOP]], f"{k}: top 50 differs from the website"
     for i, p in enumerate(merged[k], 1):
-        r = dict(category=NAMES[k], list=p["_list"], rank=i, title=p["t"], updated=upd, why=p["why"])
+        r = dict(category=NAMES[k], list=p["_list"], rank=i, title=p["t"], updated=upd, why=p["why"], group=p.get("group", p["_list"]))
         if k == "travel":
             r.update(country=p["country"], predicted_tier=p["tier"], travel_score=p["score"])
             if "sub" in p:
-                r.update(best_months=p["months"], because_you_rated=f"{p['comp']} ({tier_of.get(p['comp'], '?')} tier)",
+                r.update(best_months=p["months"], similar_cities_you_gave_s_or_a=f"{p['sa']} of 15", closest_you_rated=f"{p['comp']} ({tier_of.get(p['comp'], '?')} tier)",
                          eat=travel_extra.EXTRA[p["t"]][1], platforms_tags=travel_extra.EXTRA[p["t"]][0],
                          criteria_scores="; ".join(f"{c} {p['sub'][c]}" for c in CRIT),
                          wikipedia=" | ".join(wurl(w) for w in wiki.WIKI_TRAVEL[p["t"]]))
         else:
-            r.update(year=p.get("y") or "", platforms_tags=p.get("tag", ""), predicted_score=p["pred"], likely_low=p["lo"], likely_high=p["hi"],
-                     because_you_rated="; ".join(f"{c['t']} ({c['s']})" for c in p["comps"]), watch_out=p.get("risk", ""), data_model_score=p.get("model", ""))
+            r.update(year=p.get("y") or "", platforms_tags=p.get("tag", ""), predicted_score=p["pred"], range_low=p["lo"], range_high=p["hi"],
+                     chance_8plus_pct=p["p8"], quality_part=p["q"], taste_part=p["fit"], public_scores=pubtxt(p["pub"]), closest_you_rated="; ".join(f"{c['t']} ({c['s']})" for c in p["comps"]), watch_out=p.get("risk", ""))
             if p["t"] in bgg.BGG:
                 bid, hon = bgg.BGG[p["t"]]
                 r["boardgamegeek"] = f"https://boardgamegeek.com/boardgame/{bid}"

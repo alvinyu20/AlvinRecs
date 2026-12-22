@@ -40,5 +40,6 @@ html=html.replace('/*RATINGS*/null',open('../data/ratings.json').read().replace(
 html=html.replace('/*LAND*/',open('land.txt').read())
 html=html.replace('/*TIERS*/null',json.dumps(tiers,ensure_ascii=False))
 html=html.replace('/*TASTE*/""',json.dumps(taste,ensure_ascii=False))
+html=html.replace('/*REPORT*/null',open('../data/model_report.json').read())
 open('../index.html','w').write(html)
 print(len(html), sum(len(v) for v in tiers.values()))

@@ -29,3 +29,19 @@ The cloud sandbox can't reach these. With Claude in Chrome, run `fetch` from a t
 - **Wikidata**: `query.wikidata.org/sparql` for games by platform (P400) with review scores (P444), and cities (Q515) by sitelinks.
 - **BGA**: open `boardgamearena.com/gamepanel?game=hive`; the page source holds the whole catalog (`display_name_en`, `status` public or beta, `games_played`).
 - **Wikipedia API**: `action=query&prop=description` to confirm titles, and the infobox `platforms` field to confirm platforms.
+
+## Public scores (`data/public.json`)
+One entry per rated title and per candidate, under `games`, `movies`, `tv` or `board`. Refresh every quarter, and check name and year on every match.
+
+| Field | Source | How |
+|---|---|---|
+| `bgg` `[average, ratings]`, `id` | BGG ranks file on GitHub (`pool/cache/rank-*.csv`) | Works without a browser |
+| `steam` `[% positive, reviews, app id]` | `api.steampowered.com/IStoreBrowseService/GetItems/v1?input_json=` with `{"ids":[{"appid":1}],"context":{"language":"english","country_code":"US"},"data_request":{"include_reviews":true}}`; read `reviews.summary_filtered`. Up to about 80 games a call. | Chrome, from a store.steampowered.com tab. Don't use `/appreviews/`: it rate-limits quickly. |
+| `critic` | Wikidata P444 reviewed by (P447) Metacritic Q150248, or OpenCritic Q21039459 if missing. Ask for labels in both `en` and `mul`: most game names moved to `mul`. | Chrome |
+| `imdb_z` | IMDb's daily files at datasets.imdbws.com (`title.ratings`, `title.basics`) | Chrome |
+
+**IMDb numbers must not be committed.** The licence allows personal use but not republishing, and this repo is public. Store only our standardized number: `((n*r + k*mu)/(n+k) - mu)/sd`, with `mu`, `sd` and `k` from `_imdb_ref` in the same file (`r` is the rating, `n` the votes).
+
+How well each source matches his ratings: BGG 0.59 (all 439 matched games). Games: critics 0.41, IMDb 0.34, Steam 0.17. IMDb for TV 0.22, for movies 0.18.
+
+`board_pool.py` is now only a prescreen. Its scores in `data/model_scores.json` no longer feed the site.

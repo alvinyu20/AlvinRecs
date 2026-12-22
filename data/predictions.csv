@@ -897,17 +897,17 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,travel,Mérida & Yucatán,7.34,,,,,,A,Strong
 2026-12-21,v2,travel,Guangzhou & Shunde,7.23,,,,,,A,Strong
 2026-12-21,v2,travel,Cusco & Sacred Valley,7.23,,,,,,A,Strong
-2026-12-21,v2,travel,Kolkata,7.17,,,,,,A,Strong
-2026-12-21,v2,travel,Bukittinggi & Padang,7.17,,,,,,A,Strong
-2026-12-21,v2,travel,Belém,7.13,,,,,,A,Strong
-2026-12-21,v2,travel,Mumbai,7.12,,,,,,A,Strong
-2026-12-21,v2,travel,Beirut,7.12,,,,,,A,Strong
-2026-12-21,v2,travel,Isfahan,7.09,,,,,,A,Strong
-2026-12-21,v2,travel,Kuching,7.09,,,,,,A,Strong
-2026-12-21,v2,travel,Kashgar,7.08,,,,,,A,Strong
-2026-12-21,v2,travel,Yogyakarta,7.07,,,,,,A,Strong
-2026-12-21,v2,travel,Ahmedabad & Kutch,7.06,,,,,,A,Strong
-2026-12-21,v2,travel,Kochi & Kerala,7.05,,,,,,A,Strong
+2026-12-21,v2,travel,Kolkata,7.17,,,,,,A,Worth a look
+2026-12-21,v2,travel,Bukittinggi & Padang,7.17,,,,,,A,Worth a look
+2026-12-21,v2,travel,Belém,7.13,,,,,,A,Worth a look
+2026-12-21,v2,travel,Mumbai,7.12,,,,,,A,Worth a look
+2026-12-21,v2,travel,Beirut,7.12,,,,,,A,Worth a look
+2026-12-21,v2,travel,Isfahan,7.09,,,,,,A,Worth a look
+2026-12-21,v2,travel,Kuching,7.09,,,,,,A,Worth a look
+2026-12-21,v2,travel,Kashgar,7.08,,,,,,A,Worth a look
+2026-12-21,v2,travel,Yogyakarta,7.07,,,,,,A,Worth a look
+2026-12-21,v2,travel,Ahmedabad & Kutch,7.06,,,,,,A,Worth a look
+2026-12-21,v2,travel,Kochi & Kerala,7.05,,,,,,A,Worth a look
 2026-12-21,v2,travel,Nanjing,7.04,,,,,,A,Worth a look
 2026-12-21,v2,travel,Srinagar,7.03,,,,,,A,Worth a look
 2026-12-21,v2,travel,Hangzhou & Suzhou,7.03,,,,,,A,Worth a look
@@ -987,8 +987,8 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,switch,Super Mario Bros. 3,7.744,5.6,9.9,57,8.0,-0.3,,Best bets
 2026-12-21,v2,switch,Split Fiction,7.676,5.6,9.9,57,7.6,0.1,,Best bets
 2026-12-21,v2,switch,Super Smash Bros. Ultimate,7.668,5.6,9.9,57,7.6,0.1,,Best bets
-2026-12-21,v2,switch,Donkey Kong Bananza,7.594,5.5,9.8,55,7.4,0.2,,Best bets
-2026-12-21,v2,switch,It Takes Two,7.522,5.4,9.7,55,7.3,0.2,,Best bets
+2026-12-21,v2,switch,Donkey Kong Bananza,7.594,5.5,9.8,55,7.4,0.2,,Strong
+2026-12-21,v2,switch,It Takes Two,7.522,5.4,9.7,55,7.3,0.2,,Strong
 2026-12-21,v2,switch,The Legend of Zelda: The Minish Cap,7.479,5.4,9.7,53,6.9,0.6,,Strong
 2026-12-21,v2,switch,Fez,7.468,5.4,9.6,52,6.7,0.8,,Strong
 2026-12-21,v2,switch,Phoenix Wright: Ace Attorney Trilogy,7.457,5.3,9.6,52,7.2,0.3,,Strong
@@ -1004,11 +1004,11 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,switch,Mario Kart 8 Deluxe,7.189,5.1,9.4,42,7.4,-0.2,,Strong
 2026-12-21,v2,switch,UFO 50,7.185,5.1,9.4,42,7.0,0.2,,Strong
 2026-12-21,v2,switch,Metroid Fusion,7.164,5.1,9.3,42,7.1,0.1,,Strong
-2026-12-21,v2,switch,SteamWorld Dig 2,7.14,5.0,9.3,41,6.8,0.3,,Strong
-2026-12-21,v2,switch,Patrick's Parabox,7.113,5.0,9.3,40,6.8,0.3,,Strong
-2026-12-21,v2,switch,Strange Antiquities,7.11,5.0,9.3,40,6.4,0.7,,Strong
-2026-12-21,v2,switch,Chicory: A Colorful Tale,7.075,5.0,9.3,39,6.9,0.2,,Strong
-2026-12-21,v2,switch,Shovel Knight: Treasure Trove,7.048,4.9,9.2,39,7.1,-0.1,,Strong
+2026-12-21,v2,switch,SteamWorld Dig 2,7.14,5.0,9.3,41,6.8,0.3,,Worth a look
+2026-12-21,v2,switch,Patrick's Parabox,7.113,5.0,9.3,40,6.8,0.3,,Worth a look
+2026-12-21,v2,switch,Strange Antiquities,7.11,5.0,9.3,40,6.4,0.7,,Worth a look
+2026-12-21,v2,switch,Chicory: A Colorful Tale,7.075,5.0,9.3,39,6.9,0.2,,Worth a look
+2026-12-21,v2,switch,Shovel Knight: Treasure Trove,7.048,4.9,9.2,39,7.1,-0.1,,Worth a look
 2026-12-21,v2,switch,Mina the Hollower,7.001,4.9,9.2,39,6.7,0.3,,Worth a look
 2026-12-21,v2,switch,Yoshi's Island,6.96,4.9,9.1,38,7.2,-0.2,,Worth a look
 2026-12-21,v2,switch,Tetris Effect: Connected,6.929,4.8,9.1,38,7.0,-0.1,,Worth a look
@@ -1098,7 +1098,7 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,ios,Machinarium,7.191,5.1,9.4,42,6.8,0.4,,Best bets
 2026-12-21,v2,ios,The Room,7.162,5.1,9.3,42,6.7,0.5,,Best bets
 2026-12-21,v2,ios,Imbroglio,7.153,5.0,9.3,41,6.7,0.5,,Best bets
-2026-12-21,v2,ios,Hoplite,7.107,5.0,9.3,40,6.7,0.4,,Best bets
+2026-12-21,v2,ios,Hoplite,7.107,5.0,9.3,40,6.7,0.4,,Strong
 2026-12-21,v2,ios,Card Thief,7.021,4.9,9.2,39,6.7,0.3,,Strong
 2026-12-21,v2,ios,Device 6,6.97,4.9,9.2,38,6.7,0.3,,Strong
 2026-12-21,v2,ios,Dawncaster,6.957,4.8,9.1,38,6.7,0.3,,Strong
@@ -1113,12 +1113,12 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,ios,Her Story,6.827,4.7,9.0,37,6.2,0.6,,Strong
 2026-12-21,v2,ios,FTL: Faster Than Light,6.784,4.7,9.0,36,6.7,0.1,,Strong
 2026-12-21,v2,ios,Journey,6.761,4.7,8.9,36,7.3,-0.5,,Strong
-2026-12-21,v2,ios,Shattered Pixel Dungeon,6.725,4.6,8.9,33,6.9,-0.2,,Strong
-2026-12-21,v2,ios,Threes!,6.681,4.6,8.9,33,6.7,0.0,,Strong
-2026-12-21,v2,ios,Framed,6.678,4.6,8.9,33,6.4,0.3,,Strong
-2026-12-21,v2,ios,SpellTower+,6.663,4.6,8.8,33,6.7,0.0,,Strong
-2026-12-21,v2,ios,Super Hexagon,6.655,4.5,8.8,32,6.8,-0.1,,Strong
-2026-12-21,v2,ios,Pocket Run Pool,6.649,4.5,8.8,32,6.7,-0.1,,Strong
+2026-12-21,v2,ios,Shattered Pixel Dungeon,6.725,4.6,8.9,33,6.9,-0.2,,Worth a look
+2026-12-21,v2,ios,Threes!,6.681,4.6,8.9,33,6.7,0.0,,Worth a look
+2026-12-21,v2,ios,Framed,6.678,4.6,8.9,33,6.4,0.3,,Worth a look
+2026-12-21,v2,ios,SpellTower+,6.663,4.6,8.8,33,6.7,0.0,,Worth a look
+2026-12-21,v2,ios,Super Hexagon,6.655,4.5,8.8,32,6.8,-0.1,,Worth a look
+2026-12-21,v2,ios,Pocket Run Pool,6.649,4.5,8.8,32,6.7,-0.1,,Worth a look
 2026-12-21,v2,ios,Agent A: A Puzzle in Disguise,6.603,4.5,8.8,30,6.1,0.5,,Worth a look
 2026-12-21,v2,ios,Prune,6.546,4.4,8.7,29,6.7,-0.2,,Worth a look
 2026-12-21,v2,ios,Lara Croft GO,6.449,4.3,8.6,26,6.2,0.2,,Worth a look
@@ -1172,8 +1172,8 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,other,Half-Life 2,7.623,5.5,9.8,55,8.1,-0.5,,Best bets
 2026-12-21,v2,other,Can of Wormholes,7.592,5.5,9.8,55,7.5,0.1,,Best bets
 2026-12-21,v2,other,Uncharted 4: A Thief's End,7.477,5.4,9.7,53,8.0,-0.5,,Best bets
-2026-12-21,v2,other,Stephen's Sausage Roll,7.39,5.3,9.6,51,7.1,0.3,,Best bets
-2026-12-21,v2,other,Exapunks,7.334,5.2,9.5,49,7.1,0.2,,Best bets
+2026-12-21,v2,other,Stephen's Sausage Roll,7.39,5.3,9.6,51,7.1,0.3,,Strong
+2026-12-21,v2,other,Exapunks,7.334,5.2,9.5,49,7.1,0.2,,Strong
 2026-12-21,v2,other,The Hex,7.313,5.2,9.5,48,6.6,0.7,,Strong
 2026-12-21,v2,other,Psychonauts 2,7.299,5.2,9.5,48,7.1,0.2,,Strong
 2026-12-21,v2,other,God of War,7.296,5.2,9.5,48,7.9,-0.6,,Strong
@@ -1191,9 +1191,9 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,other,Titanfall 2,7.062,5.0,9.2,39,7.1,0.0,,Strong
 2026-12-21,v2,other,Antichamber,7.022,4.9,9.2,39,6.6,0.4,,Strong
 2026-12-21,v2,other,Hermit and Pig,6.957,4.8,9.1,38,7.2,-0.2,,Strong
-2026-12-21,v2,other,God of War Ragnarök,6.918,4.8,9.1,38,7.6,-0.7,,Strong
-2026-12-21,v2,other,Pony Island,6.86,4.8,9.0,37,6.4,0.5,,Strong
-2026-12-21,v2,other,Metal Gear Solid V: The Phantom Pain,6.85,4.7,9.0,37,7.2,-0.3,,Strong
+2026-12-21,v2,other,God of War Ragnarök,6.918,4.8,9.1,38,7.6,-0.7,,Worth a look
+2026-12-21,v2,other,Pony Island,6.86,4.8,9.0,37,6.4,0.5,,Worth a look
+2026-12-21,v2,other,Metal Gear Solid V: The Phantom Pain,6.85,4.7,9.0,37,7.2,-0.3,,Worth a look
 2026-12-21,v2,other,Ultrakill,6.802,4.7,9.0,36,7.2,-0.4,,Worth a look
 2026-12-21,v2,other,ZeroRanger,6.755,4.6,8.9,36,6.9,-0.1,,Worth a look
 2026-12-21,v2,other,Astro's Playroom,6.727,4.6,8.9,33,6.7,0.0,,Worth a look
@@ -1241,9 +1241,9 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,movies,Capernaum,8.087,6.5,9.5,70,7.4,0.7,,Best bets
 2026-12-21,v2,movies,Incendies,8.036,6.5,9.5,69,7.3,0.7,,Best bets
 2026-12-21,v2,movies,Sing Street,7.963,6.4,9.4,67,7.2,0.8,,Best bets
-2026-12-21,v2,movies,Mary and Max,7.948,6.4,9.4,67,7.2,0.7,,Best bets
-2026-12-21,v2,movies,I Want to Eat Your Pancreas,7.933,6.4,9.4,67,7.2,0.7,,Best bets
-2026-12-21,v2,movies,A Silent Voice,7.904,6.3,9.4,66,7.3,0.6,,Best bets
+2026-12-21,v2,movies,Mary and Max,7.948,6.4,9.4,67,7.2,0.7,,Strong
+2026-12-21,v2,movies,I Want to Eat Your Pancreas,7.933,6.4,9.4,67,7.2,0.7,,Strong
+2026-12-21,v2,movies,A Silent Voice,7.904,6.3,9.4,66,7.3,0.6,,Strong
 2026-12-21,v2,movies,WALL·E,7.88,6.3,9.3,65,7.4,0.5,,Strong
 2026-12-21,v2,movies,Drishyam,7.858,6.3,9.3,64,7.3,0.6,,Strong
 2026-12-21,v2,movies,Good Will Hunting,7.84,6.3,9.3,62,7.4,0.4,,Strong
@@ -1255,15 +1255,15 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,movies,Inside Out,7.759,6.2,9.2,58,7.2,0.6,,Strong
 2026-12-21,v2,movies,Dead Poets Society,7.758,6.2,9.2,58,7.2,0.6,,Strong
 2026-12-21,v2,movies,Cinema Paradiso,7.756,6.2,9.2,58,7.4,0.4,,Strong
-2026-12-21,v2,movies,Before Sunset,7.746,6.2,9.2,58,7.2,0.5,,Strong
-2026-12-21,v2,movies,Children of Men,7.707,6.1,9.2,57,7.2,0.5,,Strong
-2026-12-21,v2,movies,The Way Way Back,7.686,6.1,9.1,57,6.9,0.8,,Strong
-2026-12-21,v2,movies,Portrait of a Lady on Fire,7.683,6.1,9.1,57,7.2,0.5,,Strong
-2026-12-21,v2,movies,Perfect Blue,7.678,6.1,9.1,57,7.2,0.5,,Strong
-2026-12-21,v2,movies,Castaway on the Moon,7.669,6.1,9.1,57,7.1,0.6,,Strong
-2026-12-21,v2,movies,Ex Machina,7.66,6.1,9.1,57,7.1,0.6,,Strong
-2026-12-21,v2,movies,Dear Ex,7.611,6.1,9.1,56,6.9,0.7,,Strong
-2026-12-21,v2,movies,Flow,7.598,6.0,9.1,56,7.1,0.5,,Strong
+2026-12-21,v2,movies,Before Sunset,7.746,6.2,9.2,58,7.2,0.5,,Worth a look
+2026-12-21,v2,movies,Children of Men,7.707,6.1,9.2,57,7.2,0.5,,Worth a look
+2026-12-21,v2,movies,The Way Way Back,7.686,6.1,9.1,57,6.9,0.8,,Worth a look
+2026-12-21,v2,movies,Portrait of a Lady on Fire,7.683,6.1,9.1,57,7.2,0.5,,Worth a look
+2026-12-21,v2,movies,Perfect Blue,7.678,6.1,9.1,57,7.2,0.5,,Worth a look
+2026-12-21,v2,movies,Castaway on the Moon,7.669,6.1,9.1,57,7.1,0.6,,Worth a look
+2026-12-21,v2,movies,Ex Machina,7.66,6.1,9.1,57,7.1,0.6,,Worth a look
+2026-12-21,v2,movies,Dear Ex,7.611,6.1,9.1,56,6.9,0.7,,Worth a look
+2026-12-21,v2,movies,Flow,7.598,6.0,9.1,56,7.1,0.5,,Worth a look
 2026-12-21,v2,movies,12th Fail,7.592,6.0,9.0,56,7.5,0.1,,Worth a look
 2026-12-21,v2,movies,Laapataa Ladies,7.589,6.0,9.0,56,7.3,0.3,,Worth a look
 2026-12-21,v2,movies,Little Miss Sunshine,7.589,6.0,9.0,56,7.1,0.5,,Worth a look
@@ -1401,11 +1401,11 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,tv,The Midnight Gospel,8.589,7.0,10.0,81,8.1,0.5,,Strong
 2026-12-21,v2,tv,Detectorists,8.576,7.0,10.0,81,8.3,0.3,,Strong
 2026-12-21,v2,tv,My So-Called Life,8.566,7.0,9.9,81,8.2,0.4,,Strong
-2026-12-21,v2,tv,Mo,8.532,6.9,9.9,80,8.0,0.5,,Strong
-2026-12-21,v2,tv,Big Boys,8.521,6.9,9.9,80,8.2,0.3,,Strong
-2026-12-21,v2,tv,Years and Years,8.512,6.9,9.9,80,8.1,0.4,,Strong
-2026-12-21,v2,tv,Pluto,8.509,6.9,9.9,78,8.1,0.4,,Strong
-2026-12-21,v2,tv,Pantheon,8.508,6.9,9.9,78,8.3,0.2,,Strong
+2026-12-21,v2,tv,Mo,8.532,6.9,9.9,80,8.0,0.5,,Worth a look
+2026-12-21,v2,tv,Big Boys,8.521,6.9,9.9,80,8.2,0.3,,Worth a look
+2026-12-21,v2,tv,Years and Years,8.512,6.9,9.9,80,8.1,0.4,,Worth a look
+2026-12-21,v2,tv,Pluto,8.509,6.9,9.9,78,8.1,0.4,,Worth a look
+2026-12-21,v2,tv,Pantheon,8.508,6.9,9.9,78,8.3,0.2,,Worth a look
 2026-12-21,v2,tv,Carol & the End of the World,8.507,6.9,9.9,78,7.8,0.7,,Worth a look
 2026-12-21,v2,tv,Devs,8.491,6.9,9.9,78,7.9,0.6,,Worth a look
 2026-12-21,v2,tv,Over the Garden Wall,8.483,6.9,9.9,78,8.4,0.1,,Worth a look
@@ -1545,8 +1545,8 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,board,Oathsworn: Into the Deepwood,8.936,7.1,10,82,8.7,0.2,,Best bets
 2026-12-21,v2,board,Dune: Imperium – Uprising,8.869,7.0,10,82,8.7,0.2,,Best bets
 2026-12-21,v2,board,Slay the Spire: The Board Game,8.681,6.8,10,80,8.6,0.1,,Best bets
-2026-12-21,v2,board,Gloomhaven: Jaws of the Lion,8.597,6.7,10,79,8.2,0.4,,Best bets
-2026-12-21,v2,board,War of the Ring: Second Edition,8.586,6.7,10,79,8.5,0.1,,Best bets
+2026-12-21,v2,board,Gloomhaven: Jaws of the Lion,8.597,6.7,10,79,8.2,0.4,,Strong
+2026-12-21,v2,board,War of the Ring: Second Edition,8.586,6.7,10,79,8.5,0.1,,Strong
 2026-12-21,v2,board,SETI: Search for Extraterrestrial Intelligence,8.56,6.7,10,79,8.3,0.3,,Strong
 2026-12-21,v2,board,Clank! Catacombs,8.523,6.7,10,78,8.1,0.4,,Strong
 2026-12-21,v2,board,The Lord of the Rings: Duel for Middle-earth,8.508,6.6,10,78,8.2,0.3,,Strong
@@ -1560,13 +1560,13 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,board,Pandemic Legacy: Season 0,8.264,6.4,9.9,76,8.2,0.1,,Strong
 2026-12-21,v2,board,Eclipse: Second Dawn for the Galaxy,8.262,6.4,9.9,76,8.3,0.0,,Strong
 2026-12-21,v2,board,Voidfall,8.259,6.4,9.9,76,8.4,-0.1,,Strong
-2026-12-21,v2,board,Eternal Decks,8.206,6.3,9.8,74,7.9,0.3,,Strong
-2026-12-21,v2,board,Mage Knight Board Game,8.205,6.3,9.8,74,7.9,0.3,,Strong
-2026-12-21,v2,board,The 7th Citadel,8.205,6.3,9.8,74,8.0,0.2,,Strong
-2026-12-21,v2,board,Cthulhu: Death May Die,8.18,6.3,9.8,73,8.0,0.2,,Strong
-2026-12-21,v2,board,Dune: War for Arrakis,8.175,6.3,9.8,73,8.3,-0.1,,Strong
-2026-12-21,v2,board,The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game,8.154,6.3,9.8,73,7.7,0.5,,Strong
-2026-12-21,v2,board,Kinfire Chronicles: Night's Fall,8.148,6.3,9.8,73,7.9,0.2,,Strong
+2026-12-21,v2,board,Eternal Decks,8.206,6.3,9.8,74,7.9,0.3,,Worth a look
+2026-12-21,v2,board,Mage Knight Board Game,8.205,6.3,9.8,74,7.9,0.3,,Worth a look
+2026-12-21,v2,board,The 7th Citadel,8.205,6.3,9.8,74,8.0,0.2,,Worth a look
+2026-12-21,v2,board,Cthulhu: Death May Die,8.18,6.3,9.8,73,8.0,0.2,,Worth a look
+2026-12-21,v2,board,Dune: War for Arrakis,8.175,6.3,9.8,73,8.3,-0.1,,Worth a look
+2026-12-21,v2,board,The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game,8.154,6.3,9.8,73,7.7,0.5,,Worth a look
+2026-12-21,v2,board,Kinfire Chronicles: Night's Fall,8.148,6.3,9.8,73,7.9,0.2,,Worth a look
 2026-12-21,v2,board,The Anarchy,8.137,6.3,9.8,73,8.1,0.0,,Worth a look
 2026-12-21,v2,board,Bomb Busters,8.131,6.3,9.7,72,7.8,0.3,,Worth a look
 2026-12-21,v2,board,Earthborne Rangers,8.109,6.2,9.7,72,7.7,0.4,,Worth a look
@@ -1657,8 +1657,8 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,bga,The Crew: Mission Deep Sea,7.929,6.1,9.5,65,7.8,0.1,,Best bets
 2026-12-21,v2,bga,Deliverance,7.907,6.0,9.5,65,7.8,0.1,,Best bets
 2026-12-21,v2,bga,Fate: Defenders of Grimheim,7.855,6.0,9.5,63,7.6,0.3,,Best bets
-2026-12-21,v2,bga,Shallow Sea,7.841,6.0,9.5,63,7.5,0.3,,Best bets
-2026-12-21,v2,bga,Andromeda's Edge,7.835,6.0,9.4,63,8.0,-0.2,,Best bets
+2026-12-21,v2,bga,Shallow Sea,7.841,6.0,9.5,63,7.5,0.3,,Strong
+2026-12-21,v2,bga,Andromeda's Edge,7.835,6.0,9.4,63,8.0,-0.2,,Strong
 2026-12-21,v2,bga,Mind MGMT,7.797,5.9,9.4,62,7.4,0.4,,Strong
 2026-12-21,v2,bga,Teotihuacan: City of Gods,7.797,5.9,9.4,62,7.5,0.3,,Strong
 2026-12-21,v2,bga,Wondrous Creatures,7.755,5.9,9.4,61,7.8,0.0,,Strong
@@ -1668,17 +1668,17 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-21,v2,bga,Japanese (Riichi) Mahjong,7.625,5.8,9.2,55,7.8,-0.2,,Strong
 2026-12-21,v2,bga,For Northwood!,7.579,5.7,9.2,55,7.4,0.2,,Strong
 2026-12-21,v2,bga,Take Time,7.563,5.7,9.2,55,7.3,0.3,,Strong
-2026-12-21,v2,bga,Mythic Battles: Ragnarök,7.419,5.6,9.0,50,7.8,-0.4,,Strong
-2026-12-21,v2,bga,Welcome to the Moon,7.417,5.6,9.0,50,7.5,-0.1,,Strong
-2026-12-21,v2,bga,Clans of Caledonia,7.397,5.5,9.0,49,7.7,-0.3,,Strong
-2026-12-21,v2,bga,The Guild of Merchant Explorers,7.396,5.5,9.0,49,7.2,0.2,,Strong
-2026-12-21,v2,bga,Keyflower,7.387,5.5,9.0,49,7.4,0.0,,Strong
-2026-12-21,v2,bga,The LOOP,7.38,5.5,9.0,49,7.3,0.1,,Strong
-2026-12-21,v2,bga,Tichu,7.324,5.5,8.9,45,7.2,0.1,,Strong
-2026-12-21,v2,bga,Alchemists,7.289,5.4,8.9,45,7.3,0.0,,Strong
-2026-12-21,v2,bga,Skull King,7.278,5.4,8.9,45,7.1,0.2,,Strong
-2026-12-21,v2,bga,The White Castle Duel,7.265,5.4,8.9,45,7.4,-0.1,,Strong
-2026-12-21,v2,bga,The Gang,7.247,5.4,8.9,45,7.1,0.1,,Strong
+2026-12-21,v2,bga,Mythic Battles: Ragnarök,7.419,5.6,9.0,50,7.8,-0.4,,Worth a look
+2026-12-21,v2,bga,Welcome to the Moon,7.417,5.6,9.0,50,7.5,-0.1,,Worth a look
+2026-12-21,v2,bga,Clans of Caledonia,7.397,5.5,9.0,49,7.7,-0.3,,Worth a look
+2026-12-21,v2,bga,The Guild of Merchant Explorers,7.396,5.5,9.0,49,7.2,0.2,,Worth a look
+2026-12-21,v2,bga,Keyflower,7.387,5.5,9.0,49,7.4,0.0,,Worth a look
+2026-12-21,v2,bga,The LOOP,7.38,5.5,9.0,49,7.3,0.1,,Worth a look
+2026-12-21,v2,bga,Tichu,7.324,5.5,8.9,45,7.2,0.1,,Worth a look
+2026-12-21,v2,bga,Alchemists,7.289,5.4,8.9,45,7.3,0.0,,Worth a look
+2026-12-21,v2,bga,Skull King,7.278,5.4,8.9,45,7.1,0.2,,Worth a look
+2026-12-21,v2,bga,The White Castle Duel,7.265,5.4,8.9,45,7.4,-0.1,,Worth a look
+2026-12-21,v2,bga,The Gang,7.247,5.4,8.9,45,7.1,0.1,,Worth a look
 2026-12-21,v2,bga,Pagan: Fate of Roanoke,7.19,5.3,8.8,40,7.5,-0.3,,Worth a look
 2026-12-21,v2,bga,Rats of Wistar,7.178,5.3,8.8,40,7.0,0.2,,Worth a look
 2026-12-21,v2,bga,Nippon,7.172,5.3,8.8,39,7.2,0.0,,Worth a look

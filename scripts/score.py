@@ -137,12 +137,19 @@ for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
 print("travel candidates:", len(out["travel"]))
 out["travel"] = out["travel"][:TOP]
 trav = out["travel"]
-# Groups instead of exact ranks: inside a group the order is close to a coin flip.
-GROUPS = [(10, "Best bets"), (30, "Strong"), (TOP, "Worth a look")]
+# Groups instead of exact ranks, relative to the rest of the same top 50 (Alvin's rule: not a fixed top 10):
+# Best bets = at least one standard deviation above the list's average, Strong = above average, Worth a look = the rest.
+# Uses the score as shown, so titles with the same score are never split.
+def group_cuts(rows):
+    v = [r.get("pred", r["score"] if "score" in r else 0) for r in rows[:TOP]]; m = statistics.mean(v)
+    return m + statistics.pstdev(v), m
+import statistics
 import datetime, random
 TODAY = datetime.date.today(); QUARTER = f"{TODAY.year}Q{(TODAY.month + 2) // 3}"
 for k in FULL:
-    for i, r in enumerate(FULL[k]): r["group"] = next((g for n, g in GROUPS if i < n), "Below top 50")
+    best, avg = group_cuts(FULL[k])
+    for i, r in enumerate(FULL[k]):
+        v = r.get("pred", r.get("score")); r["group"] = "Below top 50" if i >= TOP else "Best bets" if v >= best else "Strong" if v >= avg else "Worth a look"
     # 3 random titles from below the top 50. Rating them shows whether the ranking misses things he'd love.
     wild = random.Random(QUARTER + k).sample(FULL[k][TOP:], min(3, len(FULL[k][TOP:])))
     for r in wild: r["group"] = "Wildcard"

@@ -39,15 +39,22 @@ header .sp{flex:1}
 .seg{display:inline-flex;border:2px solid var(--c);flex:none;border-radius:999px;overflow:hidden;background:var(--card)}
 .seg button{border:0;background:transparent;padding:6px 14px;font-weight:900;font-size:14px;color:var(--ct);min-height:36px}
 .seg button[aria-pressed=true]{background:var(--c);color:#fff}
-.filter{display:flex;align-items:center;gap:10px;margin:0 0 12px}
-.filter label{color:var(--ct);font-weight:900;font-size:14px;white-space:nowrap}
-.filter select{flex:1;border:2px solid var(--c);border-radius:12px;padding:0 10px;min-height:42px;background:var(--card);font-weight:800;font-size:15px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 @media(max-width:640px){.grid{grid-template-columns:1fr}}
 .card{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 12px;text-align:left;width:100%;min-height:58px;box-shadow:var(--shadow)}
 .card:hover{border-color:color-mix(in srgb,var(--c) 45%,var(--line))}
-.grp{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:16px 0 8px}.grp:first-of-type{margin-top:2px}
-.grp h3{margin:0;font-size:15px;font-weight:900;color:var(--ct)}.grp span{color:var(--mute);font-size:12.5px;font-weight:700}
+.g{margin-bottom:16px}
+/* tiers are shown by the look of the card, not by headings */
+.g1 .card{border:2px solid var(--c);background:color-mix(in srgb,var(--c) 9%,var(--card));padding:14px 13px}.g1 .ct{font-size:18px}.g1 .sc b{font-size:21px;padding:5px 0}.g1 .sc{min-width:54px}
+.g2 .card{border-left:5px solid var(--c)}
+.g3 .card{padding:7px 12px;min-height:50px;box-shadow:none}.g3 .ct{font-size:15px;font-weight:800}.g3 .sc b{font-size:15px;padding:2px 0}
+.g4 .card{border:2px dashed #7c3aed;background:none;box-shadow:none}
+.em{font-size:14px;line-height:1.2}
+.vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;margin:0}
+.odds{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:5px;overflow:hidden}.odds i{display:block;height:100%;border-radius:2px;background:var(--mute)}
+.lv{display:inline-flex;gap:3px;align-items:flex-end}.lv i{width:5px;border-radius:2px;background:var(--line)}.lv i:nth-child(1){height:7px}.lv i:nth-child(2){height:11px}.lv i:nth-child(3){height:15px}.lv i.on{background:var(--c)}
+.moB{position:relative;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 11px;min-height:38px;font-weight:900;font-size:13.5px;box-shadow:var(--shadow);flex:none}
+.moB select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}.moB.on{border:2px solid var(--c);color:var(--ct)}.moB:focus-within{outline:2px solid var(--ct);outline-offset:2px}
 .split{display:flex;flex-wrap:wrap;gap:5px 6px;align-items:center}.split b.n{font-weight:900}
 .split a,.split em{font-style:normal;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-weight:700;font-size:13px}.split small{color:var(--mute);font-weight:700;font-size:12.5px;flex-basis:100%}
 .cb{flex:1;min-width:0}
@@ -166,10 +173,8 @@ details.method ol,details.method ul{padding-left:18px}
  .cats{display:flex;overflow-x:auto;scrollbar-width:none;position:sticky;top:0;z-index:5;background:var(--bg);margin:0 -14px 6px;padding:6px 14px 8px;scroll-padding:0 40px}
  .cats::-webkit-scrollbar{display:none}.cats button{flex:none;padding:7px 14px;min-height:40px}
  .cats.stuck{box-shadow:0 1px 0 var(--line)}
- .sh{flex-wrap:nowrap;margin:0 0 8px;gap:8px}.sh .sub{display:none}.sh h2{font-size:17px;min-width:0}
+ .sh{flex-wrap:nowrap;margin:0 0 8px;gap:8px}.moB{min-height:38px;padding:0 10px}.sh h2{font-size:17px;min-width:0}
  .seg button{padding:4px 11px;font-size:13px;min-height:34px;white-space:nowrap}
- .filter{margin:0 0 8px}.filter label{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.filter select{flex:none;border:1px solid var(--line);min-height:38px;font-size:14px}
- .grp{margin-top:12px}.grp:first-of-type{margin-top:0}
 }
 /* popup: score first, details folded */
 .hero{display:flex;gap:12px;align-items:center;margin:12px 0 8px}
@@ -196,7 +201,8 @@ details.math[open] summary::after{rotate:90deg}details.math .kv{margin:2px 0 12p
 .pin.sel circle,.pin:focus-visible circle{stroke:#1f5fd6;stroke-width:4}.pin:hover circle{filter:brightness(1.07)}
 .mz{position:absolute;right:8px;top:8px;display:grid;gap:6px;z-index:2}.mz button{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-weight:900;font-size:18px;box-shadow:0 1px 4px rgba(20,24,31,.18);display:grid;place-items:center;padding:0}
 .mz button[hidden]{display:none}
-.lgd{display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 2px;font-size:12.5px;font-weight:700;color:var(--mute)}.lgd i{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;font-style:normal;font-weight:900;font-size:10.5px;color:#14181f;margin-right:5px}
+.lgd{position:absolute;left:8px;bottom:8px;display:flex;gap:3px;margin:0;pointer-events:none;font-size:12.5px;font-weight:700;color:var(--mute)}.lgd i{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;font-style:normal;font-weight:900;font-size:10.5px;color:#14181f;}
+#mprev{margin-top:10px}
 .mcard{display:flex;gap:12px;align-items:stretch;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:0;overflow:hidden;box-shadow:var(--shadow);min-height:104px}
 .mcard .im{flex:none;width:118px;background:var(--soft) center/cover;position:relative}.mcard .im b{position:absolute;left:8px;top:8px;min-width:30px;text-align:center;border-radius:8px;padding:2px 6px;font-weight:900;color:#14181f;box-shadow:0 1px 4px rgba(20,24,31,.35)}.mcard .tx{flex:1;min-width:0;padding:10px 0}.mcard .chev{align-self:center;padding-right:12px}
 [data-theme=dark] .aw h4,[data-theme=dark] .aw .N,[data-theme=dark] .aw .R,[data-theme=dark] .aw .more{color:#e5ab57;border-color:#e5ab57}
@@ -219,7 +225,7 @@ details.math[open] summary::after{rotate:90deg}details.math .kv{margin:2px 0 12p
 <h3>How good is it?</h3>
 <p>Tested on ratings it hadn't seen. A match of 1 is perfect and 0 is random.</p>
 <div id="report"></div>
-<p>The range under "See the math" in each popup is wide on purpose: it should contain your real rating about 8 times in 10. Order inside a group is close to a coin flip. Every prediction is saved with its date and graded once you rate the title.</p>
+<p>The range under "See the math" in each popup is wide on purpose: it should contain your real rating about 8 times in 10. 🏆 marks a major award and 🎲 a wildcard. Within a list, highlighted cards score well above that list's average, cards with a colored edge are above average, and wildcards are random picks that test what the ranking misses. The thin line under a score is your chance of rating it 8+. Order among similar scores is close to a coin flip. Every prediction is saved with its date and graded once you rate the title.</p>
 <h3>Rules</h3>
 <p>DLC and board game expansions are never eligible (standalone sequels are). Nothing you've already rated appears. TV shows with more than three seasons already out are excluded, and every TV pick shows its season count. Player count and streaming service are ignored.</p>
 <h3>Where the candidates come from</h3>
@@ -378,18 +384,18 @@ const match=(t,q)=>!q||t.toLowerCase().includes(q);
 function hasAward(p){if(p.hon)return p.hon.some(h=>h[2]==='W');const m=cache[p.wiki];return !!(m&&m.aw&&m.aw.some(a=>a[2]==='W'))}
 function shortTag(p){return String(p.tag||'').split(' · ').filter(s=>!/^also |^Weight |since |version|only$/i.test(s)).join(' · ')}
 function pillsFor(p,i){
- let s='';if(p.group==='Wildcard')s+='<span class="pill p-wild">Wildcard</span>';
- if(hasAward(p))s+='<span class="pill p-award">Award</span>';
+ let s='';if(p.group==='Wildcard')s+='<span class="em" role="img" aria-label="Wildcard" title="Wildcard">🎲</span>';
+ if(hasAward(p))s+='<span class="em" role="img" aria-label="Award" title="Award">🏆</span>';
  (p.badges||[]).forEach(b=>s+=`<span class="pill ${b==='wishlist'?'p-wish':'p-stretch'}">${b==='wishlist'?'Wishlist':'Stretch'}</span>`);
  return s;
 }
 function pickCard(p){
  const i=p._rank;
- return `<button class="card" data-p="${i}"><span class="cb"><span class="ct">${esc(p.t)}</span><span class="cm"><span>${p.y?p.y+' · ':''}${esc(shortTag(p))}</span>${pillsFor(p,i)}</span></span><span class="sc"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><small>${p.p8}% for 8+</small></span><span class="chev">›</span></button>`;
+ return `<button class="card" data-p="${i}"><span class="cb"><span class="ct">${esc(p.t)}</span><span class="cm"><span>${p.y?p.y+' · ':''}${esc(shortTag(p))}</span>${pillsFor(p,i)}</span></span><span class="sc"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><span class="odds" role="img" aria-label="${p.p8}% chance of 8 or higher" title="${p.p8}% chance of 8+"><i style="width:${p.p8}%"></i></span></span><span class="chev">›</span></button>`;
 }
 function travelCard(p){
  const i=p._rank;
- return `<button class="card" data-p="${i}"><span class="cb"><span class="ct">${esc(p.t)}</span><span class="cm"><span>${esc(p.line)}</span><span class="t">Best ${esc(p.months)}</span></span></span><span class="sc"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b><small>${p.score.toFixed(2)}</small></span><span class="chev">›</span></button>`;
+ return `<button class="card" data-p="${i}"><span class="cb"><span class="ct">${esc(p.t)}</span><span class="cm"><span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span></span></span><span class="sc"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b></span><span class="chev">›</span></button>`;
 }
 function sortRows(rows){
  const s=st.sort;
@@ -399,23 +405,23 @@ function sortRows(rows){
  else if(s==='fit')rows.sort((a,b)=>b.fit-a.fit);
  return rows;
 }
-const countText=rows=>{const w=rows.filter(p=>p.group==='Wildcard').length,n=rows.length-w;return `${n} pick${n===1?'':'s'}${w?`, plus ${w} wildcard${w===1?'':'s'}`:''}`};
-function header(title,sub,views){
- return `<div class="sh"><h2>${title}</h2><span class="sub">${sub}</span><span class="sp"></span><div class="seg">${views.map((v,i)=>`<button data-v="${i}" aria-pressed="${i===st.view}">${v}</button>`).join('')}</div></div>`;
+function header(title,views,extra=''){
+ return `<div class="sh"><h2>${title}</h2><span class="sp"></span>${extra}<div class="seg">${views.map((v,i)=>`<button data-v="${i}" aria-pressed="${i===st.view}">${v}</button>`).join('')}</div></div>`;
 }
 function skipBlock(key){
  const s=DATA.skip[key];if(!s||!s.length)return '';
  return `<div class="skip"><h3>Hyped, but probably not for you</h3><ul>${s.map(x=>`<li><b>${esc(x.t)}</b>: the formula says ${x.pred!=null?x.pred.toFixed(1):'tier '+x.tier}, but: ${esc(x.why)}</li>`).join('')}</ul></div>`;
 }
-const GNOTE={'Best bets':'Start here','Strong':'','Worth a look':'','Wildcard':'Picked at random from below the top 50, to test what the ranking misses'};
-function grouped(rows,card){ // groups, not exact ranks: the order inside a group is close to a coin flip
- return Object.keys(GNOTE).map(g=>{const r=rows.filter(p=>p.group===g);return r.length?`<div class="grp"><h3>${g==='Wildcard'?'Wildcards':g}</h3><span>${r.length}${GNOTE[g]?' · '+GNOTE[g]:''}</span></div><div class="grid">${r.map(card).join('')}</div>`:''}).join('');
+const GROUPS=['Best bets','Strong','Worth a look','Wildcard'];
+function grouped(rows,card){ // headings are for screen readers only; the card style shows the tier
+ return GROUPS.map((g,i)=>{const r=rows.filter(p=>p.group===g);return r.length?`<section class="g g${i+1}"><h3 class="vh">${g}</h3><div class="grid">${r.map(card).join('')}</div></section>`:''}).join('');
 }
+const levelHTML=p=>{const n=3-GROUPS.indexOf(p.group);return n<1?'':`<span class="lv" role="img" aria-label="${esc(p.group)}" title="${esc(p.group)}">${[1,2,3].map(k=>`<i class="${k<=n?'on':''}"></i>`).join('')}</span>`};
 function recs(){
  const c=cat();const q=st.q.toLowerCase();
  let rows=DATA[c.id].map((p,i)=>(p._rank=i,p)).filter(p=>match([p.t,p.tag,p.why].join(' '),q));
  rows=sortRows(rows.slice());
- return header(c.sec,countText(DATA[c.id]),c.views)+(rows.length?(st.sort==='rank'?grouped(rows,pickCard):`<div class="grid">${rows.map(pickCard).join('')}</div>`):'<p class="empty">Nothing matches that search.</p>')+(q?'':skipBlock(SKIPKEY[c.id]));
+ return header(c.sec,c.views)+(rows.length?(st.sort==='rank'?grouped(rows,pickCard):`<div class="grid">${rows.map(pickCard).join('')}</div>`):'<p class="empty">Nothing matches that search.</p>')+(q?'':skipBlock(SKIPKEY[c.id]));
 }
 function travelRows(){
  const q=st.q.toLowerCase();
@@ -424,17 +430,17 @@ function travelRows(){
  if(st.sort==='az')rows=rows.slice().sort((a,b)=>a.t.localeCompare(b.t));
  return rows;
 }
-function monthFilter(n){return `<div class="filter"><label for="month">Best time to go</label><select id="month"><option value="">Any month</option>${MON.map((m,i)=>`<option value="${i}" ${String(i)===st.month?'selected':''}>${m} (${DATA.travel.filter(p=>monthsOf(p.months).has(i)).length})</option>`).join('')}</select></div>`}
+function monthFilter(){const on=st.month!=='';return `<label class="moB ${on?'on':''}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 2.5v5M16 2.5v5"/></svg>${on?MON[+st.month]:''}<select id="month" aria-label="Best month to go"><option value="">Any month</option>${MON.map((m,i)=>`<option value="${i}" ${String(i)===st.month?'selected':''}>${m} (${DATA.travel.filter(p=>monthsOf(p.months).has(i)).length})</option>`).join('')}</select></label>`}
 function travel(){
  const rows=travelRows();
- return header('Travel',countText(rows),cat().views)+monthFilter()+(rows.length?(st.sort==='rank'?grouped(rows,travelCard):`<div class="grid">${rows.map(travelCard).join('')}</div>`):'<p class="empty">No picks match.</p>')+(st.q||st.month!==''?'':skipBlock('travel'));
+ return header('Travel',cat().views,monthFilter())+(rows.length?(st.sort==='rank'?grouped(rows,travelCard):`<div class="grid">${rows.map(travelCard).join('')}</div>`):'<p class="empty">No picks match.</p>')+(st.q||st.month!==''?'':skipBlock('travel'));
 }
 const MP=(lon,lat)=>[(lon+180)/360*1000,(84-lat)/142*430];
 let mv=null,mapSel=null; // current map window {x,y,w} and the previewed place
 const MINW=14;
 function map(){
  const rows=travelRows();const ts=[...new Set(rows.map(p=>p.tier))].sort((a,b)=>'SABCDF'.indexOf(a)-'SABCDF'.indexOf(b));
- return header('Travel',countText(rows),cat().views)+monthFilter()+`<div class="map" id="mapbox"><svg role="group" aria-label="World map of travel picks"><path class="land" d="${LAND}"/><g id="pins"></g></svg><div class="mz"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="all" aria-label="Show everything"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button></div></div><div class="lgd">${ts.map(t=>`<span><i style="background:${TIERC[t]}">${t}</i>Predicted ${t}</span>`).join('')}<span><i style="background:var(--ink);color:var(--bg)">3</i>Several places, tap to zoom</span></div><div id="mprev"></div>`;
+ return header('Travel',cat().views,monthFilter())+`<div class="map" id="mapbox"><svg role="group" aria-label="World map of travel picks"><path class="land" d="${LAND}"/><g id="pins"></g></svg><div class="mz"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="all" aria-label="Show everything"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button></div><div class="lgd">${ts.map(t=>`<span><i style="background:${TIERC[t]}">${t}</i></span>`).join('')}</div></div><div id="mprev"></div>`;
 }
 function mapBox(){const r=$('#mapbox').getBoundingClientRect();return {W:r.width||1,H:r.height||1}}
 function fitTo(pts,pad){ // smallest window that shows these points
@@ -462,9 +468,9 @@ function flyTo(v){const a={...mv},b=clampView({...v}),t0=performance.now(),run=+
 function zoomBy(f,cx=.5,cy=.5){const {W,H}=mapBox(),w=Math.min(Math.max(mv.w*f,MINW),homeView().w);return {x:mv.x+(mv.w-w)*cx,y:mv.y+(mv.w-w)*H/W*cy,w}}
 function mapCard(p){
  const pic=storedPics(p)[0];
- return `<button class="mcard" data-p="${p._rank}"><span class="im" ${pic?`style="background-image:url('${esc(pic.u.replace('width=1000','width=500'))}')"`:''}><b style="background:${TIERC[p.tier]}">${p.tier}</b></span><span class="tx"><span class="ct">${esc(p.t)}</span><span class="cm"><span>${esc(p.country)} · ${esc(p.line)}</span><span class="t">Best ${esc(p.months)}</span>${pillsFor(p)}</span></span><span class="chev">›</span></button>`;
+ return `<button class="mcard" data-p="${p._rank}"><span class="im" ${pic?`style="background-image:url('${esc(pic.u.replace('width=1000','width=500'))}')"`:''}><b style="background:${TIERC[p.tier]}">${p.tier}</b></span><span class="tx"><span class="ct">${esc(p.t)}</span><span class="cm"><span>${esc(p.country)} · ${esc(p.line)}</span><span class="t">${esc(p.months)}</span>${pillsFor(p)}</span></span><span class="chev">›</span></button>`;
 }
-function showPrev(ps){const e=$('#mprev');if(e)e.innerHTML=ps.length?`<div class="grid">${ps.map(mapCard).join('')}</div>`:'<p class="hint">Tap a pin for a preview.</p>'}
+function showPrev(ps){const e=$('#mprev');if(e)e.innerHTML=ps.length?`<div class="grid">${ps.map(mapCard).join('')}</div>`:''}
 function pinTap(g){
  const ps=g.dataset.m.split(',').map(i=>DATA.travel[+i]);
  if(ps.length===1){mapSel=ps[0].t;showPrev(ps);drawMap();return}
@@ -490,7 +496,7 @@ function startMap(){
 addEventListener('resize',()=>{if($('#mapbox')){if(mv)clampView(mv);drawMap()}});
 function tierList(){
  const n=Object.values(TIERS).reduce((a,c)=>a+c.length,0);
- return header('Travel',`${n} cities visited`,cat().views)+`<p class="hint">S is best, F is skip. Travel picks are predicted on this scale.</p>`+
+ return header('Travel',cat().views)+
   Object.entries(TIERS).map(([t,cs])=>`<div class="tier"><b style="background:${TIERC[t]}">${t}</b><div>${cs.map(c=>`<span>${esc(c)}</span>`).join('')}</div></div>`).join('');
 }
 function myRatings(){
@@ -498,7 +504,7 @@ function myRatings(){
  const all=Object.entries(R);const avg=(all.reduce((a,[,v])=>a+v,0)/all.length).toFixed(2);
  const counts={};all.forEach(([,v])=>counts[v]=(counts[v]||0)+1);
  const name={games:'Games',board:'Board games',movies:'Movies',tv:'TV'}[c.rk];
- let h=header(name,`${all.length} rated`,c.views);
+ let h=header(name,c.views);
  h+=`<div class="tiles"><div><b>${all.length}</b><span>Rated</span></div><div><b>${avg}</b><span>Average</span></div><div><b>${(counts[9]||0)+(counts[10]||0)}</b><span>9s & 10s</span></div></div>`;
  h+=`<div class="bands">${[10,9,8,7,6,5,4,3,2,1].map(v=>`<button data-b="${v}" style="background:${BAND[v]}" aria-pressed="${!st.bands.size||st.bands.has(v)}">${v} × ${counts[v]||0}</button>`).join('')}</div>`;
  const max=Math.max(...Object.values(counts));
@@ -562,7 +568,7 @@ function mathHTML(inner){return `<details class="math" ${mathOpen?'open':''}><su
 const L10=x=>(Math.min(Math.max(x,1),10)-1)/9*100;
 function mixHTML(p){ // one bar: public quality, then what your taste adds or takes away
  const f=p.fit,flat=Math.abs(f)<.05,q=L10(p.q),e=L10(p.q+f);
- return `<div class="mix"><div class="tr" role="img" aria-label="Public quality ${p.q.toFixed(1)}, your taste ${f>0?'plus':'minus'} ${Math.abs(f).toFixed(1)}"><i class="q" style="width:${(f<0?e:q).toFixed(1)}%"></i>${flat?'':`<i class="${f>0?'up':'dn'}" style="left:${Math.min(q,e).toFixed(1)}%;width:${Math.abs(q-e).toFixed(1)}%"></i>`}</div><div class="lg"><span><i style="background:color-mix(in srgb,var(--ct) 60%,var(--card))"></i>Public quality <b>${p.q.toFixed(1)}</b></span><span><i style="background:${flat?'var(--line)':f>0?'#2a9d4e':'#d33a2c'}"></i>Your taste <b>${flat?'±0':(f>0?'+':'−')+Math.abs(f).toFixed(1)}</b></span></div></div>`;
+ return `<div class="mix"><div class="tr" role="img" aria-label="Public quality ${p.q.toFixed(1)}, your taste ${f>0?'plus':'minus'} ${Math.abs(f).toFixed(1)}"><i class="q" style="width:${(f<0?e:q).toFixed(1)}%"></i>${flat?'':`<i class="${f>0?'up':'dn'}" style="left:${Math.min(q,e).toFixed(1)}%;width:${Math.abs(q-e).toFixed(1)}%"></i>`}</div><div class="lg"><span><i style="background:color-mix(in srgb,var(--ct) 60%,var(--card))"></i>Quality <b>${p.q.toFixed(1)}</b></span><span><i style="background:${flat?'var(--line)':f>0?'#2a9d4e':'#d33a2c'}"></i>Taste <b>${flat?'±0':(f>0?'+':'−')+Math.abs(f).toFixed(1)}</b></span></div></div>`;
 }
 function mathRows(p){
  const u=p.pub||{},k=n=>n>=1000?Math.round(n/1000)+'k':n,b=[];const a=(h,t)=>`<a href="${h}" target="_blank" rel="noopener">${t}</a>`;
@@ -577,17 +583,17 @@ function modalHTML(p){
  const c=cat();const i=p._rank;const m=p.wiki&&!Array.isArray(p.wiki)?cache[p.wiki]:null;
  const ik='img:'+[].concat(p.wiki||[]).join('|');const imgs=cache[ik]||cache[ik+':tmp']||(m&&m.img?[m.img]:null);
  let h=carousel(p,allPics(p,imgs),!p._done);
- h+=`<div class="mtags"><span class="t">${esc(c.id==='travel'?'Travel Recs':c.sec)} · ${esc(p.group)}</span>${pillsFor(p,i)}</div>`;
+ h+=`<div class="mtags"><span class="t">${esc(c.id==='travel'?'Travel':c.sec)}</span>${levelHTML(p)}${pillsFor(p,i)}</div>`;
  h+=`<h2>${esc(p.t)}</h2>`;
  if(c.id==='travel'){
   h+=`<div class="msub">${esc(p.country)} · ${esc(p.line)}</div>`;
-  h+=`<div class="hero"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b><div><strong>Predicted ${p.tier} tier</strong><br><span>You gave an S or A to ${p.sa} of the 15 visited cities that score closest</span></div></div><p>${esc(p.why)}</p>`;
+  h+=`<div class="hero"><b style="background:${TIERC[p.tier]};color:#14181f">${p.tier}</b><div><strong>${p.sa} of 15</strong> similar cities got an S or A from you</div></div><p>${esc(p.why)}</p>`;
   h+=`<dl class="kv"><dt>Best time</dt><dd>${esc(p.months)}</dd><dt>Eat</dt><dd>${esc(p.eat)}</dd></dl>`;
   h+=foodHTML(p);
   h+=mathHTML(`<div class="crit">${Object.entries(p.sub).map(([k,v])=>`<div><span>${CRIT[k]}${k==='food'?' ×2':''}</span><em><i style="width:${v*10}%"></i></em></div>`).join('')}</div><dl class="kv"><dt>Score</dt><dd>${p.score.toFixed(2)} out of 10, with food counted double</dd><dt>Most like</dt><dd>${esc(p.comp)} (your ${Object.entries(TIERS).find(([t,cs])=>cs.includes(p.comp))?.[0]||'?'} tier)</dd></dl>`);
  }else{
   h+=`<div class="msub">${p.y?p.y+' · ':''}${esc(p.tag)}</div>`;
-  h+=`<div class="hero"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><div><strong>${p.p8}% chance</strong> you'd rate it 8 or higher</div></div><p>${esc(p.why)}</p>`;
+  h+=`<div class="hero"><b style="background:${band(p.pred)}">${p.pred.toFixed(1)}</b><div><strong>${p.p8}% chance</strong> of an 8+</div></div><p>${esc(p.why)}</p>`;
   h+=mixHTML(p);
   if(p.risk)h+=`<p class="wo"><b>Watch out:</b> ${esc(p.risk)}</p>`;
   h+=mathHTML(mathRows(p));

@@ -15929,6 +15929,53 @@
 "group": "Best bets"
 },
 {
+"t": "Kishkindha Kaandam",
+"y": 2024,
+"tag": "India · family mystery",
+"why": "A forest officer's new wife looks into his father's missing gun and his missing son. Each answer changes what you thought the film was about.",
+"risk": "Quiet for the first half hour, and it's in Malayalam.",
+"pred": 8.1,
+"exact": 8.125,
+"lo": 6.6,
+"hi": 9.6,
+"p8": 72,
+"q": 7.2,
+"fit": 0.9,
+"pub": {
+"imdb_z": 0.26
+},
+"judged": true,
+"comps": [
+{
+"t": "The Father",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Mother",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Monster",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Memories of Murder",
+"s": 10,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Best bets"
+},
+{
 "t": "American History X",
 "y": 1998,
 "tag": "US · drama",
@@ -16117,6 +16164,53 @@
 "group": "Best bets"
 },
 {
+"t": "The Remarkable Life of Ibelin",
+"y": 2024,
+"tag": "Norway · documentary",
+"why": "A disabled gamer dies at 25, and his parents discover he'd had a whole life and real friends inside World of Warcraft. It won the directing and audience awards at Sundance.",
+"risk": "You'll cry. Some of it plays out as game animation.",
+"pred": 8.0,
+"exact": 7.988,
+"lo": 6.4,
+"hi": 9.4,
+"p8": 68,
+"q": 7.2,
+"fit": 0.8,
+"pub": {
+"imdb_z": 0.41
+},
+"judged": true,
+"comps": [
+{
+"t": "Me and Earl and the Dying Girl",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "The Intouchables",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Her",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Perks of Being a Wallflower",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Coco",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Best bets"
+},
+{
 "t": "Sing Street",
 "y": 2016,
 "tag": "Ireland · coming of age",
@@ -16198,6 +16292,53 @@
 },
 {
 "t": "The Intouchables",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Perks of Being a Wallflower",
+"s": 9,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Memoir of a Snail",
+"y": 2024,
+"tag": "Australia · stop-motion tragicomedy",
+"why": "From the maker of Mary and Max: a lonely snail collector looks back on being separated from her twin brother. Funny and very sad.",
+"risk": "For adults only, and bleak for long stretches.",
+"pred": 7.9,
+"exact": 7.939,
+"lo": 6.4,
+"hi": 9.4,
+"p8": 67,
+"q": 7.1,
+"fit": 0.8,
+"pub": {
+"imdb_z": -0.07
+},
+"judged": true,
+"comps": [
+{
+"t": "Me and Earl and the Dying Girl",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Amélie",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Whale",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Isle of Dogs",
 "s": 8,
 "cat": "movies"
 },
@@ -16297,6 +16438,53 @@
 },
 {
 "t": "CODA",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Minding the Gap",
+"y": 2018,
+"tag": "US · skateboarding documentary",
+"why": "Three friends film themselves skating as teenagers, and the footage slowly turns into a film about growing up around violence at home.",
+"risk": "Deals directly with domestic abuse.",
+"pred": 7.9,
+"exact": 7.886,
+"lo": 6.3,
+"hi": 9.3,
+"p8": 65,
+"q": 7.2,
+"fit": 0.7,
+"pub": {
+"imdb_z": 0.24
+},
+"judged": true,
+"comps": [
+{
+"t": "Short Term 12",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Moonlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Dìdi",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Lady Bird",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Minari",
 "s": 7,
 "cat": "movies"
 }
@@ -16443,7 +16631,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "The Usual Suspects",
@@ -16490,7 +16678,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "Nine Queens",
@@ -16537,7 +16725,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "The Hunt",
@@ -16584,7 +16772,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "Look Back",
@@ -16631,7 +16819,54 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
+},
+{
+"t": "Kneecap",
+"y": 2024,
+"tag": "Ireland · music comedy",
+"why": "A Belfast rap trio play themselves in a wild, drug-fueled version of how they started rapping in Irish.",
+"risk": "Loud and crude, and you'll want subtitles.",
+"pred": 7.8,
+"exact": 7.802,
+"lo": 6.2,
+"hi": 9.3,
+"p8": 59,
+"q": 7.0,
+"fit": 0.8,
+"pub": {
+"imdb_z": -0.41
+},
+"judged": true,
+"comps": [
+{
+"t": "BlacKkKlansman",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Superbad",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Fight Club",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "City of God",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "The Wolf of Wall Street",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
 },
 {
 "t": "Wolf Children",
@@ -16678,7 +16913,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "Inside Out",
@@ -16725,7 +16960,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "Dead Poets Society",
@@ -16772,7 +17007,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "Cinema Paradiso",
@@ -16819,7 +17054,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "Before Sunset",
@@ -16862,6 +17097,53 @@
 {
 "t": "500 Days of Summer",
 "s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Waltz with Bashir",
+"y": 2008,
+"tag": "Israel · animated documentary",
+"why": "A director can't remember his part in the 1982 Lebanon war, so he interviews old army friends to piece it together.",
+"risk": "The ending switches to real footage of a massacre.",
+"pred": 7.7,
+"exact": 7.737,
+"lo": 6.2,
+"hi": 9.2,
+"p8": 58,
+"q": 7.2,
+"fit": 0.5,
+"pub": {
+"imdb_z": 0.29
+},
+"judged": true,
+"comps": [
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "1917",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "The Pianist",
+"s": 6,
 "cat": "movies"
 }
 ],
@@ -16916,6 +17198,100 @@
 "group": "Worth a look"
 },
 {
+"t": "Flee",
+"y": 2021,
+"tag": "Denmark · animated documentary",
+"why": "A man tells a friend, for the first time, how he really escaped Afghanistan as a boy. Animated to protect who he is.",
+"risk": "Heavy, though it ends gently.",
+"pred": 7.7,
+"exact": 7.734,
+"lo": 6.2,
+"hi": 9.2,
+"p8": 58,
+"q": 7.1,
+"fit": 0.6,
+"pub": {
+"imdb_z": 0.1
+},
+"judged": true,
+"comps": [
+{
+"t": "Lion",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Moonlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Call Me by Your Name",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Dear Zachary",
+"y": 2008,
+"tag": "US · true crime documentary",
+"why": "A filmmaker starts a tribute to his murdered best friend, made for the friend's baby son. Don't read anything about it first.",
+"risk": "One of the most upsetting films there is.",
+"pred": 7.7,
+"exact": 7.717,
+"lo": 6.2,
+"hi": 9.2,
+"p8": 58,
+"q": 7.4,
+"fit": 0.3,
+"pub": {
+"imdb_z": 1.17
+},
+"judged": true,
+"comps": [
+{
+"t": "Manchester by the Sea",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Room",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "After Lucia",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Three Billboards",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Lion",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Children of Men",
 "y": 2006,
 "tag": "UK · dystopian thriller",
@@ -16956,6 +17332,100 @@
 {
 "t": "City of God",
 "s": 10,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Maharaja",
+"y": 2024,
+"tag": "India · revenge thriller",
+"why": "A barber walks into a police station to report a stolen dustbin and won't leave. The timeline is a puzzle that clicks at the end.",
+"risk": "Brutal, including sexual violence.",
+"pred": 7.7,
+"exact": 7.698,
+"lo": 6.1,
+"hi": 9.2,
+"p8": 57,
+"q": 7.3,
+"fit": 0.4,
+"pub": {
+"imdb_z": 0.84
+},
+"judged": true,
+"comps": [
+{
+"t": "Mother",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Pulp Fiction",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Memories of Murder",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Promising Young Woman",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Homebound",
+"y": 2025,
+"tag": "India · friendship drama",
+"why": "Two childhood friends, one Muslim and one Dalit, chase police jobs to earn some respect. Based on a true story from the pandemic.",
+"risk": "Heartbreaking from the midpoint on.",
+"pred": 7.7,
+"exact": 7.692,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 57,
+"q": 7.1,
+"fit": 0.6,
+"pub": {
+"imdb_z": 0.09
+},
+"judged": true,
+"comps": [
+{
+"t": "Slumdog Millionaire",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Moonlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Shoplifters",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Soulmate",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Ordinary People",
+"s": 8,
 "cat": "movies"
 }
 ],
@@ -17057,6 +17527,53 @@
 "group": "Worth a look"
 },
 {
+"t": "For Sama",
+"y": 2019,
+"tag": "UK/Syria · war documentary",
+"why": "A young mother films five years of war in Aleppo as a letter to her baby daughter.",
+"risk": "Real footage of wounded and dying children.",
+"pred": 7.7,
+"exact": 7.683,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 57,
+"q": 7.4,
+"fit": 0.3,
+"pub": {
+"imdb_z": 1.02
+},
+"judged": true,
+"comps": [
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Life Is Beautiful",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Room",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Pianist",
+"s": 6,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Perfect Blue",
 "y": 1997,
 "tag": "Japan · anime psychological thriller",
@@ -17151,6 +17668,100 @@
 "group": "Worth a look"
 },
 {
+"t": "Searching for Sugar Man",
+"y": 2012,
+"tag": "Sweden/UK · music documentary mystery",
+"why": "A Detroit singer flopped at home and never knew he was a superstar in South Africa, where fans believed he was dead. It won the documentary Oscar.",
+"risk": "It leaves out that he was also popular in Australia.",
+"pred": 7.7,
+"exact": 7.669,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 57,
+"q": 7.3,
+"fit": 0.4,
+"pub": {
+"imdb_z": 0.65
+},
+"judged": true,
+"comps": [
+{
+"t": "Coco",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "A Star Is Born",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Lion",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Slumdog Millionaire",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Green Book",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Wildwood",
+"y": 2026,
+"tag": "US · stop-motion fantasy",
+"why": "A girl goes into a magical forest outside Portland to get her baby brother back. From Laika, the studio behind Coraline and Kubo.",
+"risk": "A fairly familiar quest story.",
+"pred": 7.7,
+"exact": 7.665,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 57,
+"q": 7.4,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.99
+},
+"judged": true,
+"comps": [
+{
+"t": "Isle of Dogs",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Spirited Away",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Pan's Labyrinth",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Moonrise Kingdom",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Princess Mononoke",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Ex Machina",
 "y": 2014,
 "tag": "UK · AI thriller",
@@ -17191,6 +17802,100 @@
 {
 "t": "The Handmaiden",
 "s": 10,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Exit Through the Gift Shop",
+"y": 2010,
+"tag": "UK · documentary comedy",
+"why": "A shopkeeper films street artists until Banksy turns the camera around on him. People still argue over whether it's a prank.",
+"risk": "If you don't care about street art, it starts slowly.",
+"pred": 7.6,
+"exact": 7.649,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 56,
+"q": 7.2,
+"fit": 0.4,
+"pub": {
+"imdb_z": 0.11
+},
+"judged": true,
+"comps": [
+{
+"t": "The Disaster Artist",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Fight Club",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "This Place Rules",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Big Short",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Marty Supreme",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "O.J.: Made in America",
+"y": 2016,
+"tag": "US · true crime documentary",
+"why": "The O.J. Simpson story as a history of race, fame and Los Angeles. It won the documentary Oscar.",
+"risk": "Nearly eight hours. Watch it in its five parts.",
+"pred": 7.6,
+"exact": 7.629,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 56,
+"q": 7.6,
+"fit": 0.0,
+"pub": {
+"imdb_z": 1.78
+},
+"judged": true,
+"comps": [
+{
+"t": "BlacKkKlansman",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "12 Angry Men",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Spotlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "King Richard",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "This Place Rules",
+"s": 8,
 "cat": "movies"
 }
 ],
@@ -17435,6 +18140,147 @@
 "group": "Worth a look"
 },
 {
+"t": "Meiyazhagan",
+"y": 2024,
+"tag": "India · drama",
+"why": "A man goes back to his hometown for one night, and a talkative relative he can't place becomes the best company he's had in years.",
+"risk": "Slow, and mostly two men talking. The Netflix cut is shorter.",
+"pred": 7.6,
+"exact": 7.58,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 54,
+"q": 7.4,
+"fit": 0.2,
+"pub": {
+"imdb_z": 1.11
+},
+"judged": true,
+"comps": [
+{
+"t": "Past Lives",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Drive My Car",
+"s": 5,
+"cat": "movies"
+},
+{
+"t": "Lost in Translation",
+"s": 5,
+"cat": "movies"
+},
+{
+"t": "Rental Family",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Us and Them",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "20 Days in Mariupol",
+"y": 2023,
+"tag": "Ukraine · war documentary",
+"why": "The last international journalists in the city film the start of the siege. It won the documentary Oscar.",
+"risk": "Very graphic, and there's no relief.",
+"pred": 7.6,
+"exact": 7.579,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 54,
+"q": 7.4,
+"fit": 0.2,
+"pub": {
+"imdb_z": 1.19
+},
+"judged": true,
+"comps": [
+{
+"t": "Hotel Mumbai",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Schindler's List",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "1917",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Contagion",
+"s": 5,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Won't You Be My Neighbor?",
+"y": 2018,
+"tag": "US · biographical documentary",
+"why": "The life of children's TV host Mister Rogers, and how seriously he took kids' feelings.",
+"risk": "Gentle, without much conflict.",
+"pred": 7.6,
+"exact": 7.577,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 54,
+"q": 7.3,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.78
+},
+"judged": true,
+"comps": [
+{
+"t": "Up",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Soul",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Intouchables",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Green Book",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Forrest Gump",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
 "t": "Seven",
 "y": 1995,
 "tag": "US · thriller",
@@ -17481,7 +18327,7 @@
 "dupe": [
 "The Edge of Seventeen"
 ],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "The Voice of Hind Rajab",
@@ -17528,7 +18374,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Maquia: When the Promised Flower Blooms",
@@ -17575,7 +18421,54 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
+},
+{
+"t": "The Act of Killing",
+"y": 2012,
+"tag": "Denmark/Indonesia · crime documentary",
+"why": "Men who carried out Indonesia's 1960s mass killings reenact them in the style of their favorite movies, and one starts to crack.",
+"risk": "Deeply disturbing.",
+"pred": 7.6,
+"exact": 7.558,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 54,
+"q": 7.3,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.63
+},
+"judged": true,
+"comps": [
+{
+"t": "A Clockwork Orange",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Schindler's List",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "City of God",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "The Lives of Others",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
 },
 {
 "t": "The Iron Giant",
@@ -17622,7 +18515,54 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
+},
+{
+"t": "The Count of Monte Cristo",
+"y": 2024,
+"tag": "France · revenge drama",
+"why": "A framed sailor escapes prison, finds a fortune and patiently ruins the men who put him there. Lavish and quick for its length.",
+"risk": "Three hours long.",
+"pred": 7.6,
+"exact": 7.553,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 54,
+"q": 7.0,
+"fit": 0.6,
+"pub": {
+"imdb_z": -0.43
+},
+"judged": true,
+"comps": [
+{
+"t": "The Shawshank Redemption",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Les Misérables",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Prestige",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "V for Vendetta",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Odyssey",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
 },
 {
 "t": "The Farewell",
@@ -17671,7 +18611,7 @@
 "dupe": [
 "Farewell My Concubine"
 ],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "The Holdovers",
@@ -17718,7 +18658,54 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Wildcard"
+},
+{
+"t": "Life Itself",
+"y": 2014,
+"tag": "US · biographical documentary",
+"why": "Film critic Roger Ebert in his last months, looking back with his wife. By the director of Hoop Dreams.",
+"risk": "Hospital scenes are shown plainly.",
+"pred": 7.5,
+"exact": 7.542,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 54,
+"q": 7.1,
+"fit": 0.4,
+"pub": {
+"imdb_z": -0.07
+},
+"judged": true,
+"comps": [
+{
+"t": "50/50",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Whale",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Father",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "The Intouchables",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Soul",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
 },
 {
 "t": "Sentimental Value",
@@ -17765,7 +18752,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Mirror Game",
@@ -17812,7 +18799,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Klaus",
@@ -17859,7 +18846,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "The Sixth Sense",
@@ -17906,7 +18893,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Forgotten",
@@ -17953,7 +18940,101 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
+},
+{
+"t": "Tourist Family",
+"y": 2025,
+"tag": "India · family comedy-drama",
+"why": "A Sri Lankan family hides where they're from after slipping into India, and wins over a cold neighborhood one person at a time.",
+"risk": "Sweet to the point of sentimental.",
+"pred": 7.5,
+"exact": 7.508,
+"lo": 5.9,
+"hi": 9.0,
+"p8": 53,
+"q": 7.2,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.41
+},
+"judged": true,
+"comps": [
+{
+"t": "Minari",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Intouchables",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Rental Family",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "3 Idiots",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Jojo Rabbit",
+"s": 6,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Superboys of Malegaon",
+"y": 2024,
+"tag": "India · comedy-drama",
+"why": "Friends in a small town shoot their own zero-budget version of a Bollywood classic. Based on real amateur filmmakers.",
+"risk": "The later years get more conventional.",
+"pred": 7.5,
+"exact": 7.497,
+"lo": 5.9,
+"hi": 9.0,
+"p8": 52,
+"q": 7.1,
+"fit": 0.4,
+"pub": {
+"imdb_z": -0.2
+},
+"judged": true,
+"comps": [
+{
+"t": "The Disaster Artist",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "3 Idiots",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Me and Earl and the Dying Girl",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Slumdog Millionaire",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Once Upon a Time in Hollywood",
+"s": 4,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
 },
 {
 "t": "Mid90s",
@@ -18000,7 +19081,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Chhichhore",
@@ -18047,7 +19128,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Taare Zameen Par",
@@ -18094,7 +19175,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Bad Genius",
@@ -18141,7 +19222,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Wildcard"
 },
 {
 "t": "Comrades: Almost a Love Story",
@@ -18188,7 +19269,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Before Sunrise",
@@ -18231,6 +19312,53 @@
 {
 "t": "About Time",
 "s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Club Kid",
+"y": 2026,
+"tag": "US · comedy-drama",
+"why": "A New York party promoter finds out he has a son he never knew about. The National Board of Review put it in its top ten of 2026.",
+"risk": "A familiar setup, with a lot of drugs and sex early on.",
+"pred": 7.5,
+"exact": 7.48,
+"lo": 5.9,
+"hi": 8.9,
+"p8": 52,
+"q": 7.2,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.36
+},
+"judged": true,
+"comps": [
+{
+"t": "Rental Family",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Juno",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Silver Linings Playbook",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "The Worst Person in the World",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Left-Handed Girl",
+"s": 8,
 "cat": "movies"
 }
 ],
@@ -18332,6 +19460,147 @@
 "group": "Below top 50"
 },
 {
+"t": "I Was a Stranger",
+"y": 2024,
+"tag": "US · refugee drama",
+"why": "Five people, from a Syrian doctor to a Greek coast guard captain, meet over one night at sea. Told in overlapping chapters.",
+"risk": "Critics found it heavy-handed in places.",
+"pred": 7.5,
+"exact": 7.471,
+"lo": 5.9,
+"hi": 8.9,
+"p8": 52,
+"q": 7.2,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.25
+},
+"judged": true,
+"comps": [
+{
+"t": "Hotel Mumbai",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Lion",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "1917",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "City of God",
+"s": 10,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "I Swear",
+"y": 2025,
+"tag": "UK · biographical drama",
+"why": "A Scottish boy grows up with severe Tourette's when nobody knows what it is. Robert Aramayo won the BAFTA for best actor.",
+"risk": "A fairly traditional feel-good shape.",
+"pred": 7.5,
+"exact": 7.459,
+"lo": 5.9,
+"hi": 8.9,
+"p8": 52,
+"q": 7.3,
+"fit": 0.2,
+"pub": {
+"imdb_z": 0.83
+},
+"judged": true,
+"comps": [
+{
+"t": "CODA",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Silver Linings Playbook",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "The Intouchables",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Sound of Metal",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "A Beautiful Mind",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "The King of Kong",
+"y": 2007,
+"tag": "US · documentary comedy",
+"why": "A mild science teacher tries to take the Donkey Kong record from a smug champion. A tiny rivalry with a perfect villain.",
+"risk": "It bends some of the facts to make him one.",
+"pred": 7.4,
+"exact": 7.444,
+"lo": 5.9,
+"hi": 8.9,
+"p8": 51,
+"q": 7.2,
+"fit": 0.2,
+"pub": {
+"imdb_z": 0.28
+},
+"judged": true,
+"comps": [
+{
+"t": "Marty Supreme",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Moneyball",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Social Network",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Disaster Artist",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Big Short",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
 "t": "Departures",
 "y": 2008,
 "tag": "Japan · drama",
@@ -18372,6 +19641,53 @@
 {
 "t": "Shoplifters",
 "s": 6,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Young Hearts",
+"y": 2024,
+"tag": "Belgium · coming-of-age romance",
+"why": "A boy in the countryside falls for the new boy next door and panics. Warm, with parents and a grandfather who help.",
+"risk": "Small and low-key.",
+"pred": 7.4,
+"exact": 7.436,
+"lo": 5.9,
+"hi": 8.9,
+"p8": 51,
+"q": 7.1,
+"fit": 0.3,
+"pub": {
+"imdb_z": -0.06
+},
+"judged": true,
+"comps": [
+{
+"t": "Love Simon",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Call Me by Your Name",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Monster",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Moonlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Eighth Grade",
+"s": 7,
 "cat": "movies"
 }
 ],
@@ -18423,7 +19739,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "The Wild Robot",
@@ -18466,6 +19782,53 @@
 {
 "t": "Kiki's Delivery Service",
 "s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "The Cove",
+"y": 2009,
+"tag": "US · documentary thriller",
+"why": "Activists sneak hidden cameras into a Japanese bay to film a dolphin hunt. Built like a heist, and it won the documentary Oscar.",
+"risk": "It argues one side, and the hunt itself is hard to watch.",
+"pred": 7.4,
+"exact": 7.433,
+"lo": 5.9,
+"hi": 8.9,
+"p8": 51,
+"q": 7.4,
+"fit": 0.0,
+"pub": {
+"imdb_z": 1.0
+},
+"judged": true,
+"comps": [
+{
+"t": "Okja",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Spotlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Avatar",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Finding Nemo",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "BlacKkKlansman",
+"s": 8,
 "cat": "movies"
 }
 ],
@@ -18519,6 +19882,53 @@
 "dupe": [
 "The Father"
 ],
+"group": "Below top 50"
+},
+{
+"t": "Lucky Baskhar",
+"y": 2024,
+"tag": "India · heist drama",
+"why": "An underpaid Bombay bank clerk learns to skim the system during a 1990s stock boom, and explains it to camera.",
+"risk": "The banking schemes fly by fast.",
+"pred": 7.4,
+"exact": 7.427,
+"lo": 5.9,
+"hi": 8.9,
+"p8": 50,
+"q": 7.2,
+"fit": 0.2,
+"pub": {
+"imdb_z": 0.28
+},
+"judged": true,
+"comps": [
+{
+"t": "The Wolf of Wall Street",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Big Short",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Slumdog Millionaire",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Parasite",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Marty Supreme",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
 "group": "Below top 50"
 },
 {
@@ -18613,6 +20023,100 @@
 }
 ],
 "dupe": [],
+"group": "Wildcard"
+},
+{
+"t": "Amar Singh Chamkila",
+"y": 2024,
+"tag": "India · music drama",
+"why": "The true story of Punjab's best-selling singer, loved and threatened for his filthy lyrics, and murdered at 27.",
+"risk": "Lots of songs, and the crime was never solved.",
+"pred": 7.4,
+"exact": 7.421,
+"lo": 5.9,
+"hi": 8.9,
+"p8": 50,
+"q": 7.1,
+"fit": 0.3,
+"pub": {
+"imdb_z": -0.07
+},
+"judged": true,
+"comps": [
+{
+"t": "A Star Is Born",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Slumdog Millionaire",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Farewell My Concubine",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "La La Land",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Les Misérables",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "The President's Cake",
+"y": 2025,
+"tag": "Iraq · drama",
+"why": "In 1990s Iraq, a nine-year-old is ordered to bake a cake for Saddam Hussein's birthday when nobody can find eggs or flour. It won Cannes' prize for best first film.",
+"risk": "Sad, and simple in shape.",
+"pred": 7.4,
+"exact": 7.414,
+"lo": 5.9,
+"hi": 8.9,
+"p8": 50,
+"q": 7.0,
+"fit": 0.4,
+"pub": {
+"imdb_z": -0.43
+},
+"judged": true,
+"comps": [
+{
+"t": "Life Is Beautiful",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Jojo Rabbit",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Slumdog Millionaire",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "The Boy in the Striped Pajamas",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
 "group": "Below top 50"
 },
 {
@@ -18655,6 +20159,100 @@
 },
 {
 "t": "The Shape of Water",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "They Shall Not Grow Old",
+"y": 2018,
+"tag": "UK · war documentary",
+"why": "Peter Jackson restored and colored First World War footage and set it to veterans' own voices. The change to color is startling.",
+"risk": "No characters to follow, only voices.",
+"pred": 7.4,
+"exact": 7.398,
+"lo": 5.8,
+"hi": 8.9,
+"p8": 50,
+"q": 7.3,
+"fit": 0.1,
+"pub": {
+"imdb_z": 0.63
+},
+"judged": true,
+"comps": [
+{
+"t": "1917",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Dunkirk",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Pianist",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Schindler's List",
+"s": 9,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Three Identical Strangers",
+"y": 2018,
+"tag": "US · documentary mystery",
+"why": "Triplets separated at birth find each other by accident at 19. Then they learn why they were split up.",
+"risk": "The first half is better than the second.",
+"pred": 7.4,
+"exact": 7.397,
+"lo": 5.8,
+"hi": 8.9,
+"p8": 50,
+"q": 7.0,
+"fit": 0.4,
+"pub": {
+"imdb_z": -0.43
+},
+"judged": true,
+"comps": [
+{
+"t": "Lion",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Spotlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Shutter Island",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Prestige",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Room",
 "s": 7,
 "cat": "movies"
 }
@@ -18707,7 +20305,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Trainspotting",
@@ -18948,6 +20546,53 @@
 "group": "Below top 50"
 },
 {
+"t": "Bugonia",
+"y": 2025,
+"tag": "US · dark comedy thriller",
+"why": "Two conspiracy believers kidnap a CEO they're sure is an alien. Yorgos Lanthimos and Emma Stone again, remaking a Korean cult film.",
+"risk": "Cruel, with violent bursts.",
+"pred": 7.3,
+"exact": 7.333,
+"lo": 5.8,
+"hi": 8.8,
+"p8": 47,
+"q": 6.9,
+"fit": 0.4,
+"pub": {
+"imdb_z": -0.83
+},
+"judged": true,
+"comps": [
+{
+"t": "Poor Things",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "No Other Choice",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Menu",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Parasite",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Get Out",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
 "t": "Millennium Actress",
 "y": 2001,
 "tag": "Japan · anime",
@@ -19044,6 +20689,194 @@
 "group": "Below top 50"
 },
 {
+"t": "Still: A Michael J. Fox Movie",
+"y": 2023,
+"tag": "US · biographical documentary",
+"why": "Michael J. Fox tells his own story, from sitcom fame to Parkinson's, with clips from his films acting it out.",
+"risk": "Mostly one man's voice.",
+"pred": 7.3,
+"exact": 7.315,
+"lo": 5.8,
+"hi": 8.8,
+"p8": 47,
+"q": 7.2,
+"fit": 0.1,
+"pub": {
+"imdb_z": 0.42
+},
+"judged": true,
+"comps": [
+{
+"t": "Sound of Metal",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "50/50",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Intouchables",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Silver Linings Playbook",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Forrest Gump",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Nirvanna the Band the Show the Movie",
+"y": 2025,
+"tag": "Canada · mockumentary time-travel comedy",
+"why": "Two friends will do anything to play one Toronto bar, including accidentally traveling back to 2008. Partly shot with real people on the street.",
+"risk": "Very silly, and based on a show you may not know.",
+"pred": 7.3,
+"exact": 7.313,
+"lo": 5.8,
+"hi": 8.8,
+"p8": 47,
+"q": 7.0,
+"fit": 0.3,
+"pub": {
+"imdb_z": -0.38
+},
+"judged": true,
+"comps": [
+{
+"t": "The Disaster Artist",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "This Is the End",
+"s": 4,
+"cat": "movies"
+},
+{
+"t": "Superbad",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Real Bros of Simi Valley: The Movie",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "About Time",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Man on Wire",
+"y": 2008,
+"tag": "UK · documentary heist",
+"why": "How a Frenchman and his friends secretly strung a wire between the Twin Towers and he walked across it. It won the documentary Oscar.",
+"risk": "You know from the start that he makes it.",
+"pred": 7.3,
+"exact": 7.31,
+"lo": 5.8,
+"hi": 8.8,
+"p8": 47,
+"q": 7.1,
+"fit": 0.2,
+"pub": {
+"imdb_z": -0.26
+},
+"judged": true,
+"comps": [
+{
+"t": "The Prestige",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Inception",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Amélie",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Into the Wild",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Whiplash",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "The Look of Silence",
+"y": 2014,
+"tag": "Denmark/Indonesia · crime documentary",
+"why": "An optician tests the eyesight of the men who killed his brother in Indonesia, and asks them about it. A companion to The Act of Killing.",
+"risk": "Quiet and tense. See The Act of Killing first.",
+"pred": 7.3,
+"exact": 7.307,
+"lo": 5.7,
+"hi": 8.8,
+"p8": 47,
+"q": 7.3,
+"fit": 0.0,
+"pub": {
+"imdb_z": 0.57
+},
+"judged": true,
+"comps": [
+{
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "I'm Still Here",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Lives of Others",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Schindler's List",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "A Separation",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
 "t": "5 Centimeters per Second",
 "y": 2007,
 "tag": "Japan · anime romance",
@@ -19135,6 +20968,55 @@
 }
 ],
 "dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Little Amélie or the Character of Rain",
+"y": 2025,
+"tag": "France · animation",
+"why": "A Belgian toddler in 1960s Japan discovers the world and is sure she's a god. Only 78 minutes, and Oscar-nominated.",
+"risk": "Light on story.",
+"pred": 7.3,
+"exact": 7.302,
+"lo": 5.7,
+"hi": 8.8,
+"p8": 46,
+"q": 7.0,
+"fit": 0.3,
+"pub": {
+"imdb_z": -0.44
+},
+"judged": true,
+"comps": [
+{
+"t": "My Neighbor Totoro",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "When Marnie Was There",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Kiki's Delivery Service",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Boy and the Heron",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Up",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [
+"Amélie"
+],
 "group": "Below top 50"
 },
 {
@@ -19279,6 +21161,147 @@
 "group": "Below top 50"
 },
 {
+"t": "American Movie",
+"y": 1999,
+"tag": "US · documentary comedy",
+"why": "A broke Wisconsin man spends years making a short horror film with his mom and his stoner friend. Funny, and kinder than it sounds.",
+"risk": "Rough 1990s video look.",
+"pred": 7.3,
+"exact": 7.282,
+"lo": 5.7,
+"hi": 8.7,
+"p8": 45,
+"q": 7.1,
+"fit": 0.2,
+"pub": {
+"imdb_z": -0.07
+},
+"judged": true,
+"comps": [
+{
+"t": "The Disaster Artist",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Me and Earl and the Dying Girl",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "The Big Lebowski",
+"s": 4,
+"cat": "movies"
+},
+{
+"t": "Marty Supreme",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Real Bros of Simi Valley: The Movie",
+"s": 9,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "The Ballad of Wallis Island",
+"y": 2025,
+"tag": "UK · comedy-drama",
+"why": "A lonely lottery winner hires his favorite folk duo to reunite for an audience of one.",
+"risk": "Gentle and predictable.",
+"pred": 7.3,
+"exact": 7.276,
+"lo": 5.7,
+"hi": 8.7,
+"p8": 45,
+"q": 6.9,
+"fit": 0.4,
+"pub": {
+"imdb_z": -0.75
+},
+"judged": true,
+"comps": [
+{
+"t": "Rental Family",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "About Time",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Past Lives",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "La La Land",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Lost in Translation",
+"s": 5,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Hoop Dreams",
+"y": 1994,
+"tag": "US · sports documentary",
+"why": "Two Chicago boys chase the NBA through five years of high school, money trouble and injuries.",
+"risk": "Nearly three hours.",
+"pred": 7.3,
+"exact": 7.275,
+"lo": 5.7,
+"hi": 8.7,
+"p8": 45,
+"q": 7.3,
+"fit": 0.0,
+"pub": {
+"imdb_z": 0.79
+},
+"judged": true,
+"comps": [
+{
+"t": "King Richard",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Blind Side",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Moonlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Million Dollar Baby",
+"s": 5,
+"cat": "movies"
+},
+{
+"t": "Slumdog Millionaire",
+"s": 9,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
 "t": "One Cut of the Dead",
 "y": 2017,
 "tag": "Japan · comedy",
@@ -19373,6 +21396,53 @@
 "group": "Below top 50"
 },
 {
+"t": "Obsession",
+"y": 2025,
+"tag": "US · horror comedy",
+"why": "A shy clerk wishes for his friend to love him, and gets exactly that. Made for $750,000, it became one of 2026's biggest hits.",
+"risk": "It's horror, which you usually don't go for.",
+"pred": 7.3,
+"exact": 7.267,
+"lo": 5.7,
+"hi": 8.7,
+"p8": 44,
+"q": 7.1,
+"fit": 0.2,
+"pub": {
+"imdb_z": -0.08
+},
+"judged": true,
+"comps": [
+{
+"t": "Get Out",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Us",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Gone Girl",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Menu",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Promising Young Woman",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
 "t": "Kahaani",
 "y": 2012,
 "tag": "India · mystery thriller",
@@ -19413,6 +21483,53 @@
 {
 "t": "Promising Young Woman",
 "s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Paris Is Burning",
+"y": 1990,
+"tag": "US · documentary",
+"why": "The drag balls of 1980s New York, told by the people who competed in them.",
+"risk": "Only 76 minutes, and more a portrait than a story.",
+"pred": 7.3,
+"exact": 7.262,
+"lo": 5.7,
+"hi": 8.7,
+"p8": 43,
+"q": 7.3,
+"fit": 0.0,
+"pub": {
+"imdb_z": 0.6
+},
+"judged": true,
+"comps": [
+{
+"t": "Moonlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Dallas Buyers Club",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "In the Heights",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Farewell My Concubine",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Left-Handed Girl",
+"s": 8,
 "cat": "movies"
 }
 ],
@@ -19467,6 +21584,53 @@
 "group": "Below top 50"
 },
 {
+"t": "Paradise Lost",
+"y": 1996,
+"tag": "US · true crime documentary",
+"why": "Three Arkansas teenagers go on trial for murder largely because they liked metal and wore black. The film helped start a movement to free them.",
+"risk": "Opens with real crime scene footage.",
+"pred": 7.3,
+"exact": 7.261,
+"lo": 5.7,
+"hi": 8.7,
+"p8": 43,
+"q": 7.3,
+"fit": 0.0,
+"pub": {
+"imdb_z": 0.59
+},
+"judged": true,
+"comps": [
+{
+"t": "Memories of Murder",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "12 Angry Men",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Three Billboards",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Gone Girl",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Spotlight",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
 "t": "Hi, Mom",
 "y": 2021,
 "tag": "China · comedy-drama",
@@ -19507,6 +21671,53 @@
 {
 "t": "How to Make Millions Before Grandma Dies",
 "s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Sinners",
+"y": 2025,
+"tag": "US · horror drama",
+"why": "Twin brothers open a blues club in 1932 Mississippi, and vampires turn up on opening night. The music scene in the middle is the highlight.",
+"risk": "The last act is a vampire shootout.",
+"pred": 7.3,
+"exact": 7.257,
+"lo": 5.7,
+"hi": 8.7,
+"p8": 43,
+"q": 7.0,
+"fit": 0.3,
+"pub": {
+"imdb_z": -0.64
+},
+"judged": true,
+"comps": [
+{
+"t": "Get Out",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Django Unchained",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Us",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "BlacKkKlansman",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Shape of Water",
+"s": 7,
 "cat": "movies"
 }
 ],
@@ -19600,6 +21811,53 @@
 },
 {
 "t": "Black Swan",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Souleymane's Story",
+"y": 2024,
+"tag": "France · drama",
+"why": "A delivery cyclist in Paris has two days to memorize a made-up story for his asylum interview.",
+"risk": "Stressful throughout.",
+"pred": 7.3,
+"exact": 7.254,
+"lo": 5.7,
+"hi": 8.7,
+"p8": 43,
+"q": 7.0,
+"fit": 0.3,
+"pub": {
+"imdb_z": -0.34
+},
+"judged": true,
+"comps": [
+{
+"t": "Ordinary People",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Shoplifters",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Left-Handed Girl",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Moonlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Sound of Metal",
 "s": 7,
 "cat": "movies"
 }
@@ -19745,6 +22003,53 @@
 {
 "t": "Rental Family",
 "s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Project Hail Mary",
+"y": 2026,
+"tag": "US · sci-fi adventure",
+"why": "A teacher wakes up alone on a spaceship with no memory, and makes an unlikely friend. The National Board of Review's best film of 2026.",
+"risk": "Long, and closer to a crowd-pleaser than your usual favorites.",
+"pred": 7.2,
+"exact": 7.229,
+"lo": 5.7,
+"hi": 8.7,
+"p8": 42,
+"q": 7.3,
+"fit": -0.1,
+"pub": {
+"imdb_z": 0.67
+},
+"judged": true,
+"comps": [
+{
+"t": "The Martian",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Interstellar",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Gravity",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Guardians of the Galaxy",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Up",
+"s": 7,
 "cat": "movies"
 }
 ],
@@ -21819,7 +24124,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Tangerines",

@@ -3840,87 +3840,136 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-22,v4,other,Somerville,4.151,1.9,6.3,0,5.1,-0.9,,Wildcard
 2026-12-22,v4,movies,Oldboy,8.287,6.7,9.7,75,7.3,1.0,,Best bets
 2026-12-22,v4,movies,Stand by Me,8.234,6.7,9.7,75,7.2,1.0,,Best bets
+2026-12-22,v4,movies,Kishkindha Kaandam,8.125,6.6,9.6,72,7.2,0.9,,Best bets
 2026-12-22,v4,movies,American History X,8.122,6.6,9.6,72,7.4,0.7,,Best bets
 2026-12-22,v4,movies,The Secret in Their Eyes,8.117,6.6,9.6,72,7.3,0.8,,Best bets
 2026-12-22,v4,movies,Capernaum,8.087,6.5,9.5,70,7.4,0.7,,Best bets
 2026-12-22,v4,movies,Incendies,8.036,6.5,9.5,69,7.3,0.7,,Best bets
+2026-12-22,v4,movies,The Remarkable Life of Ibelin,7.988,6.4,9.4,68,7.2,0.8,,Best bets
 2026-12-22,v4,movies,Sing Street,7.963,6.4,9.4,67,7.2,0.8,,Best bets
 2026-12-22,v4,movies,Mary and Max,7.948,6.4,9.4,67,7.2,0.7,,Strong
+2026-12-22,v4,movies,Memoir of a Snail,7.939,6.4,9.4,67,7.1,0.8,,Strong
 2026-12-22,v4,movies,I Want to Eat Your Pancreas,7.933,6.4,9.4,67,7.2,0.7,,Strong
 2026-12-22,v4,movies,A Silent Voice,7.904,6.3,9.4,66,7.3,0.6,,Strong
+2026-12-22,v4,movies,Minding the Gap,7.886,6.3,9.3,65,7.2,0.7,,Strong
 2026-12-22,v4,movies,WALL·E,7.88,6.3,9.3,65,7.4,0.5,,Strong
 2026-12-22,v4,movies,Drishyam,7.858,6.3,9.3,64,7.3,0.6,,Strong
-2026-12-22,v4,movies,Good Will Hunting,7.84,6.3,9.3,62,7.4,0.4,,Strong
-2026-12-22,v4,movies,The Usual Suspects,7.832,6.3,9.3,62,7.4,0.4,,Strong
-2026-12-22,v4,movies,Nine Queens,7.831,6.3,9.3,62,7.2,0.6,,Strong
-2026-12-22,v4,movies,The Hunt,7.827,6.3,9.3,61,7.3,0.5,,Strong
-2026-12-22,v4,movies,Look Back,7.826,6.3,9.3,61,7.1,0.7,,Strong
-2026-12-22,v4,movies,Wolf Children,7.78,6.2,9.2,59,7.2,0.6,,Strong
-2026-12-22,v4,movies,Inside Out,7.759,6.2,9.2,58,7.2,0.6,,Strong
-2026-12-22,v4,movies,Dead Poets Society,7.758,6.2,9.2,58,7.2,0.6,,Strong
-2026-12-22,v4,movies,Cinema Paradiso,7.756,6.2,9.2,58,7.4,0.4,,Strong
+2026-12-22,v4,movies,Good Will Hunting,7.84,6.3,9.3,62,7.4,0.4,,Worth a look
+2026-12-22,v4,movies,The Usual Suspects,7.832,6.3,9.3,62,7.4,0.4,,Worth a look
+2026-12-22,v4,movies,Nine Queens,7.831,6.3,9.3,62,7.2,0.6,,Worth a look
+2026-12-22,v4,movies,The Hunt,7.827,6.3,9.3,61,7.3,0.5,,Worth a look
+2026-12-22,v4,movies,Look Back,7.826,6.3,9.3,61,7.1,0.7,,Worth a look
+2026-12-22,v4,movies,Kneecap,7.802,6.2,9.3,59,7.0,0.8,,Worth a look
+2026-12-22,v4,movies,Wolf Children,7.78,6.2,9.2,59,7.2,0.6,,Worth a look
+2026-12-22,v4,movies,Inside Out,7.759,6.2,9.2,58,7.2,0.6,,Worth a look
+2026-12-22,v4,movies,Dead Poets Society,7.758,6.2,9.2,58,7.2,0.6,,Worth a look
+2026-12-22,v4,movies,Cinema Paradiso,7.756,6.2,9.2,58,7.4,0.4,,Worth a look
 2026-12-22,v4,movies,Before Sunset,7.746,6.2,9.2,58,7.2,0.5,,Worth a look
+2026-12-22,v4,movies,Waltz with Bashir,7.737,6.2,9.2,58,7.2,0.5,,Worth a look
 2026-12-22,v4,movies,You Can See Everything,7.736,6.2,9.2,58,7.5,0.2,,Worth a look
+2026-12-22,v4,movies,Flee,7.734,6.2,9.2,58,7.1,0.6,,Worth a look
+2026-12-22,v4,movies,Dear Zachary,7.717,6.2,9.2,58,7.4,0.3,,Worth a look
 2026-12-22,v4,movies,Children of Men,7.707,6.1,9.2,57,7.2,0.5,,Worth a look
+2026-12-22,v4,movies,Maharaja,7.698,6.1,9.2,57,7.3,0.4,,Worth a look
+2026-12-22,v4,movies,Homebound,7.692,6.1,9.1,57,7.1,0.6,,Worth a look
 2026-12-22,v4,movies,The Way Way Back,7.686,6.1,9.1,57,6.9,0.8,,Worth a look
 2026-12-22,v4,movies,Portrait of a Lady on Fire,7.683,6.1,9.1,57,7.2,0.5,,Worth a look
+2026-12-22,v4,movies,For Sama,7.683,6.1,9.1,57,7.4,0.3,,Worth a look
 2026-12-22,v4,movies,Perfect Blue,7.678,6.1,9.1,57,7.2,0.5,,Worth a look
 2026-12-22,v4,movies,Castaway on the Moon,7.669,6.1,9.1,57,7.1,0.6,,Worth a look
+2026-12-22,v4,movies,Searching for Sugar Man,7.669,6.1,9.1,57,7.3,0.4,,Worth a look
+2026-12-22,v4,movies,Wildwood,7.665,6.1,9.1,57,7.4,0.3,,Worth a look
 2026-12-22,v4,movies,Ex Machina,7.66,6.1,9.1,57,7.1,0.6,,Worth a look
+2026-12-22,v4,movies,Exit Through the Gift Shop,7.649,6.1,9.1,56,7.2,0.4,,Worth a look
+2026-12-22,v4,movies,O.J.: Made in America,7.629,6.1,9.1,56,7.6,0.0,,Worth a look
 2026-12-22,v4,movies,Dear Ex,7.611,6.1,9.1,56,6.9,0.7,,Worth a look
 2026-12-22,v4,movies,Flow,7.598,6.0,9.1,56,7.1,0.5,,Worth a look
 2026-12-22,v4,movies,12th Fail,7.592,6.0,9.0,56,7.5,0.1,,Worth a look
 2026-12-22,v4,movies,Laapataa Ladies,7.589,6.0,9.0,56,7.3,0.3,,Worth a look
 2026-12-22,v4,movies,Little Miss Sunshine,7.589,6.0,9.0,56,7.1,0.5,,Worth a look
-2026-12-22,v4,movies,Seven,7.575,6.0,9.0,54,7.5,0.1,,Worth a look
-2026-12-22,v4,movies,The Voice of Hind Rajab,7.575,6.0,9.0,54,7.3,0.3,,Worth a look
-2026-12-22,v4,movies,Maquia: When the Promised Flower Blooms,7.564,6.0,9.0,54,7.0,0.6,,Worth a look
-2026-12-22,v4,movies,The Iron Giant,7.554,6.0,9.0,54,7.2,0.4,,Worth a look
-2026-12-22,v4,movies,The Farewell,7.552,6.0,9.0,54,7.0,0.6,,Worth a look
-2026-12-22,v4,movies,The Holdovers,7.544,6.0,9.0,54,7.2,0.3,,Worth a look
-2026-12-22,v4,movies,Sentimental Value,7.541,6.0,9.0,54,7.1,0.4,,Worth a look
-2026-12-22,v4,movies,Mirror Game,7.526,6.0,9.0,53,7.5,0.0,,Worth a look
-2026-12-22,v4,movies,Klaus,7.526,6.0,9.0,53,7.3,0.2,,Worth a look
-2026-12-22,v4,movies,The Sixth Sense,7.525,6.0,9.0,53,7.3,0.2,,Worth a look
-2026-12-22,v4,movies,Forgotten,7.51,6.0,9.0,53,6.9,0.6,,Worth a look
-2026-12-22,v4,movies,Mid90s,7.493,5.9,8.9,52,6.9,0.6,,Worth a look
-2026-12-22,v4,movies,Chhichhore,7.492,5.9,8.9,52,7.3,0.2,,Worth a look
-2026-12-22,v4,movies,Taare Zameen Par,7.491,5.9,8.9,52,7.3,0.2,,Worth a look
-2026-12-22,v4,movies,Bad Genius,7.486,5.9,8.9,52,7.0,0.5,,Worth a look
-2026-12-22,v4,movies,Comrades: Almost a Love Story,7.485,5.9,8.9,52,7.2,0.3,,Worth a look
+2026-12-22,v4,movies,Meiyazhagan,7.58,6.0,9.0,54,7.4,0.2,,Worth a look
+2026-12-22,v4,movies,20 Days in Mariupol,7.579,6.0,9.0,54,7.4,0.2,,Below top 50
+2026-12-22,v4,movies,Won't You Be My Neighbor?,7.577,6.0,9.0,54,7.3,0.3,,Below top 50
+2026-12-22,v4,movies,Seven,7.575,6.0,9.0,54,7.5,0.1,,Below top 50
+2026-12-22,v4,movies,The Voice of Hind Rajab,7.575,6.0,9.0,54,7.3,0.3,,Below top 50
+2026-12-22,v4,movies,Maquia: When the Promised Flower Blooms,7.564,6.0,9.0,54,7.0,0.6,,Below top 50
+2026-12-22,v4,movies,The Act of Killing,7.558,6.0,9.0,54,7.3,0.3,,Below top 50
+2026-12-22,v4,movies,The Iron Giant,7.554,6.0,9.0,54,7.2,0.4,,Below top 50
+2026-12-22,v4,movies,The Count of Monte Cristo,7.553,6.0,9.0,54,7.0,0.6,,Below top 50
+2026-12-22,v4,movies,The Farewell,7.552,6.0,9.0,54,7.0,0.6,,Below top 50
+2026-12-22,v4,movies,The Holdovers,7.544,6.0,9.0,54,7.2,0.3,,Wildcard
+2026-12-22,v4,movies,Life Itself,7.542,6.0,9.0,54,7.1,0.4,,Below top 50
+2026-12-22,v4,movies,Sentimental Value,7.541,6.0,9.0,54,7.1,0.4,,Below top 50
+2026-12-22,v4,movies,Mirror Game,7.526,6.0,9.0,53,7.5,0.0,,Below top 50
+2026-12-22,v4,movies,Klaus,7.526,6.0,9.0,53,7.3,0.2,,Below top 50
+2026-12-22,v4,movies,The Sixth Sense,7.525,6.0,9.0,53,7.3,0.2,,Below top 50
+2026-12-22,v4,movies,Forgotten,7.51,6.0,9.0,53,6.9,0.6,,Below top 50
+2026-12-22,v4,movies,Tourist Family,7.508,5.9,9.0,53,7.2,0.3,,Below top 50
+2026-12-22,v4,movies,Superboys of Malegaon,7.497,5.9,9.0,52,7.1,0.4,,Below top 50
+2026-12-22,v4,movies,Mid90s,7.493,5.9,8.9,52,6.9,0.6,,Below top 50
+2026-12-22,v4,movies,Chhichhore,7.492,5.9,8.9,52,7.3,0.2,,Below top 50
+2026-12-22,v4,movies,Taare Zameen Par,7.491,5.9,8.9,52,7.3,0.2,,Below top 50
+2026-12-22,v4,movies,Bad Genius,7.486,5.9,8.9,52,7.0,0.5,,Wildcard
+2026-12-22,v4,movies,Comrades: Almost a Love Story,7.485,5.9,8.9,52,7.2,0.3,,Below top 50
 2026-12-22,v4,movies,Before Sunrise,7.484,5.9,8.9,52,7.2,0.3,,Below top 50
+2026-12-22,v4,movies,Club Kid,7.48,5.9,8.9,52,7.2,0.3,,Below top 50
 2026-12-22,v4,movies,Confessions,7.478,5.9,8.9,52,7.0,0.5,,Below top 50
 2026-12-22,v4,movies,Léon: The Professional,7.475,5.9,8.9,52,7.4,0.1,,Below top 50
+2026-12-22,v4,movies,I Was a Stranger,7.471,5.9,8.9,52,7.2,0.3,,Below top 50
+2026-12-22,v4,movies,I Swear,7.459,5.9,8.9,52,7.3,0.2,,Below top 50
+2026-12-22,v4,movies,The King of Kong,7.444,5.9,8.9,51,7.2,0.2,,Below top 50
 2026-12-22,v4,movies,Departures,7.44,5.9,8.9,51,7.2,0.2,,Below top 50
-2026-12-22,v4,movies,A Sun,7.434,5.9,8.9,51,7.0,0.4,,Wildcard
+2026-12-22,v4,movies,Young Hearts,7.436,5.9,8.9,51,7.1,0.3,,Below top 50
+2026-12-22,v4,movies,A Sun,7.434,5.9,8.9,51,7.0,0.4,,Below top 50
 2026-12-22,v4,movies,The Wild Robot,7.434,5.9,8.9,51,7.2,0.2,,Below top 50
+2026-12-22,v4,movies,The Cove,7.433,5.9,8.9,51,7.4,0.0,,Below top 50
 2026-12-22,v4,movies,Tokyo Godfathers,7.427,5.9,8.9,50,7.1,0.3,,Below top 50
+2026-12-22,v4,movies,Lucky Baskhar,7.427,5.9,8.9,50,7.2,0.2,,Below top 50
 2026-12-22,v4,movies,Prisoners,7.426,5.9,8.9,50,7.3,0.1,,Below top 50
-2026-12-22,v4,movies,Silenced,7.426,5.9,8.9,50,7.2,0.2,,Below top 50
+2026-12-22,v4,movies,Silenced,7.426,5.9,8.9,50,7.2,0.2,,Wildcard
+2026-12-22,v4,movies,Amar Singh Chamkila,7.421,5.9,8.9,50,7.1,0.3,,Below top 50
+2026-12-22,v4,movies,The President's Cake,7.414,5.9,8.9,50,7.0,0.4,,Below top 50
 2026-12-22,v4,movies,Arrival,7.398,5.8,8.9,50,7.2,0.2,,Below top 50
-2026-12-22,v4,movies,Dying to Survive,7.396,5.8,8.9,50,7.1,0.3,,Wildcard
+2026-12-22,v4,movies,They Shall Not Grow Old,7.398,5.8,8.9,50,7.3,0.1,,Below top 50
+2026-12-22,v4,movies,Three Identical Strangers,7.397,5.8,8.9,50,7.0,0.4,,Below top 50
+2026-12-22,v4,movies,Dying to Survive,7.396,5.8,8.9,50,7.1,0.3,,Below top 50
 2026-12-22,v4,movies,Trainspotting,7.389,5.8,8.8,50,7.2,0.2,,Below top 50
 2026-12-22,v4,movies,Mad World,7.354,5.8,8.8,47,7.0,0.4,,Below top 50
 2026-12-22,v4,movies,About Elly,7.351,5.8,8.8,47,7.2,0.2,,Below top 50
 2026-12-22,v4,movies,Once,7.349,5.8,8.8,47,7.1,0.2,,Below top 50
 2026-12-22,v4,movies,Wild Tales,7.348,5.8,8.8,47,7.2,0.1,,Below top 50
+2026-12-22,v4,movies,Bugonia,7.333,5.8,8.8,47,6.9,0.4,,Below top 50
 2026-12-22,v4,movies,Millennium Actress,7.324,5.8,8.8,47,7.1,0.2,,Below top 50
 2026-12-22,v4,movies,"Like Father, Like Son",7.317,5.8,8.8,47,7.1,0.2,,Below top 50
+2026-12-22,v4,movies,Still: A Michael J. Fox Movie,7.315,5.8,8.8,47,7.2,0.1,,Below top 50
+2026-12-22,v4,movies,Nirvanna the Band the Show the Movie,7.313,5.8,8.8,47,7.0,0.3,,Below top 50
+2026-12-22,v4,movies,Man on Wire,7.31,5.8,8.8,47,7.1,0.2,,Below top 50
+2026-12-22,v4,movies,The Look of Silence,7.307,5.7,8.8,47,7.3,0.0,,Below top 50
 2026-12-22,v4,movies,5 Centimeters per Second,7.304,5.7,8.8,46,6.9,0.4,,Below top 50
 2026-12-22,v4,movies,The Invisible Guest,7.302,5.7,8.8,46,7.2,0.1,,Below top 50
+2026-12-22,v4,movies,Little Amélie or the Character of Rain,7.302,5.7,8.8,46,7.0,0.3,,Below top 50
 2026-12-22,v4,movies,Aftersun,7.291,5.7,8.7,46,7.0,0.3,,Below top 50
 2026-12-22,v4,movies,The Platform,7.284,5.7,8.7,45,6.7,0.6,,Below top 50
 2026-12-22,v4,movies,Suzume,7.283,5.7,8.7,45,7.0,0.3,,Below top 50
+2026-12-22,v4,movies,American Movie,7.282,5.7,8.7,45,7.1,0.2,,Below top 50
+2026-12-22,v4,movies,The Ballad of Wallis Island,7.276,5.7,8.7,45,6.9,0.4,,Below top 50
+2026-12-22,v4,movies,Hoop Dreams,7.275,5.7,8.7,45,7.3,0.0,,Below top 50
 2026-12-22,v4,movies,One Cut of the Dead,7.271,5.7,8.7,45,7.0,0.3,,Below top 50
 2026-12-22,v4,movies,The Departed,7.271,5.7,8.7,45,7.4,-0.1,,Below top 50
+2026-12-22,v4,movies,Obsession,7.267,5.7,8.7,44,7.1,0.2,,Below top 50
 2026-12-22,v4,movies,Kahaani,7.263,5.7,8.7,43,7.2,0.1,,Below top 50
+2026-12-22,v4,movies,Paris Is Burning,7.262,5.7,8.7,43,7.3,0.0,,Below top 50
 2026-12-22,v4,movies,Petite Maman,7.261,5.7,8.7,43,6.9,0.4,,Below top 50
+2026-12-22,v4,movies,Paradise Lost,7.261,5.7,8.7,43,7.3,0.0,,Below top 50
 2026-12-22,v4,movies,"Hi, Mom",7.258,5.7,8.7,43,6.9,0.4,,Below top 50
+2026-12-22,v4,movies,Sinners,7.257,5.7,8.7,43,7.0,0.3,,Below top 50
 2026-12-22,v4,movies,My Life as a Zucchini,7.255,5.7,8.7,43,7.1,0.2,,Below top 50
 2026-12-22,v4,movies,Raise the Red Lantern,7.255,5.7,8.7,43,7.2,0.1,,Below top 50
+2026-12-22,v4,movies,Souleymane's Story,7.254,5.7,8.7,43,7.0,0.3,,Below top 50
 2026-12-22,v4,movies,Moon,7.252,5.7,8.7,43,7.1,0.2,,Below top 50
 2026-12-22,v4,movies,Captain Fantastic,7.24,5.7,8.7,42,7.1,0.1,,Below top 50
 2026-12-22,v4,movies,The Lunchbox,7.24,5.7,8.7,42,7.1,0.1,,Below top 50
+2026-12-22,v4,movies,Project Hail Mary,7.229,5.7,8.7,42,7.3,-0.1,,Below top 50
 2026-12-22,v4,movies,Andhadhun,7.222,5.7,8.7,42,7.3,-0.1,,Below top 50
 2026-12-22,v4,movies,Society of the Snow,7.217,5.7,8.7,42,7.1,0.1,,Below top 50
 2026-12-22,v4,movies,Decision to Leave,7.214,5.7,8.7,42,6.8,0.4,,Below top 50
@@ -3964,7 +4013,7 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-22,v4,movies,1987: When the Day Comes,6.937,5.4,8.4,34,7.1,-0.2,,Below top 50
 2026-12-22,v4,movies,Ratsasan,6.925,5.4,8.4,34,7.3,-0.4,,Below top 50
 2026-12-22,v4,movies,Zodiac,6.922,5.4,8.4,33,7.1,-0.2,,Below top 50
-2026-12-22,v4,movies,Badhaai Ho,6.921,5.4,8.4,33,7.1,-0.2,,Wildcard
+2026-12-22,v4,movies,Badhaai Ho,6.921,5.4,8.4,33,7.1,-0.2,,Below top 50
 2026-12-22,v4,movies,Tangerines,6.909,5.3,8.4,33,7.2,-0.3,,Below top 50
 2026-12-22,v4,movies,The Man from Earth,6.866,5.3,8.3,30,7.1,-0.2,,Below top 50
 2026-12-22,v4,movies,Dangal,6.861,5.3,8.3,30,7.3,-0.4,,Below top 50

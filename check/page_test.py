@@ -63,20 +63,56 @@ async def all_tabs(pg, cx):
         assert shown == 20 and total >= 50, f"{t}: starts with {shown} of {total} cards"; assert top == first, f"{t}: top card is {top}, best pick is {first}"; assert w <= 0, f"{t}: page is {w}px too wide"
         assert await count(pg, ".top .pic.in") == 1, f"{t}: top card has no picture"
         assert await pg.evaluate("[...document.querySelectorAll('#cats button')].filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.dataset.t).join()") == GROUP[t], f"{t}: wrong tab is lit"
-        small = await pg.evaluate("[...document.querySelectorAll('#cats button,#sub .seg button,#sub .chips button')].filter(b=>{const r=b.getBoundingClientRect(),i=-parseFloat(getComputedStyle(b,'::after').top)||0;return r.height+2*i<43.5||r.width<34}).map(b=>b.textContent)"); assert not PHONE_NOW(pg) or not small, f"{t}: too small to tap: {small}"
+        small = await pg.evaluate("[...document.querySelectorAll('#cats button,#sub .seg button,#sub .r2 button')].filter(b=>{const r=b.getBoundingClientRect(),i=-parseFloat(getComputedStyle(b,'::after').top)||0;return r.height+2*i<43.5||r.width<34}).map(b=>b.textContent)"); assert not PHONE_NOW(pg) or not small, f"{t}: too small to tap: {small}"
         assert await pg.evaluate("[...document.querySelectorAll('#sub .seg button')].every(b=>b.innerText.trim())"), f"{t}: a switch has no words"
+        bar = await pg.evaluate("(()=>{const r=document.querySelector('#cats').getBoundingClientRect();return [Math.round(innerHeight-r.bottom),Math.round(r.width-innerWidth)]})()"); assert not PHONE_NOW(pg) or bar == [0, 0], f"{t}: the tabs should fill the bottom edge {bar}"
         await show_all(pg); keys = await pg.evaluate("[...document.querySelectorAll('#out .card')].map(c=>c.dataset.k)"); assert len(keys) == len(set(keys)) == total, f"{t}: {len(keys)} of {total} cards after Show all"
-async def genres(pg, cx):
-    await go(pg, "board"); await show_all(pg); n = await count(pg); g = await pg.evaluate("[...document.querySelectorAll('.chips [data-g]')].map(e=>e.dataset.g).find(g=>g&&g!=='new')")
-    await pg.click(f'[data-g="{g}"]'); assert await count(pg) <= 25; await show_all(pg); m = await count(pg); assert 0 < m < n and m == await pg.evaluate("g=>DATA.board.filter(p=>p.g.includes(g)).length", g)
-    assert await pg.evaluate("g=>[...document.querySelectorAll('#out .card')].every(c=>DATA.board.find(p=>'board|'+p.t===c.dataset.k).g.includes(g))", g)
-    await pg.click('.chips [data-g=""]'); await show_all(pg); assert await count(pg) == n, "All doesn't bring everything back"
-    await pg.click(f'[data-g="{g}"]'); await pick_tab(pg, "switch"); await pg.wait_for_timeout(300); assert await pg.evaluate("document.querySelector('.chips [aria-pressed=true]').textContent==='All'"), "genre stayed on after changing tabs"
-async def search_sort(pg, cx):
-    await go(pg, "movies"); n = await pg.evaluate("DATA.movies.length"); await pg.click("#sBtn"); await pg.fill("#q", "korea"); await pg.wait_for_timeout(200); assert await count(pg) == await pg.evaluate("DATA.movies.filter(p=>[p.t,p.tag,p.why].join(' ').toLowerCase().includes('korea')).length") > 0
-    last = await pg.evaluate("DATA.movies.at(-1).t"); await pg.fill("#q", last); await pg.wait_for_timeout(200); assert await count(pg) >= 1, "search misses the bottom of the list"
-    await pg.click("#sBtn"); await pg.wait_for_timeout(200); assert await count(pg) == 20; await pg.select_option("#sort2", "az"); await pg.wait_for_timeout(150)
-    a = await pg.evaluate("[...document.querySelectorAll('#out .ct')].map(e=>e.textContent.trim())"); assert await count(pg, ".top") == 0 and len(a) == n
+    await pg.evaluate("scrollTo(0,1e6)"); await pg.wait_for_timeout(300); assert not PHONE_NOW(pg) or await pg.evaluate("document.querySelector('.method').getBoundingClientRect().bottom<=document.querySelector('#cats').getBoundingClientRect().top"), "the bottom tabs cover the end of the page"
+filopen = lambda pg: pg.evaluate("document.querySelector('#fil').open")
+async def open_filter(pg): await pg.click("[data-fil]"); await pg.wait_for_timeout(350); assert await filopen(pg), "filter sheet didn't open"
+async def close_filter(pg): await pg.click("#fl [data-close]"); await pg.wait_for_timeout(400); assert not await filopen(pg), "filter sheet didn't close"
+async def filters(pg, cx):
+    K = "[...document.querySelectorAll('#out .card')].map(c=>c.dataset.k.split('|')[1]).sort()"
+    async def expect(js, what): await show_all(pg); got, want = await pg.evaluate(K), await pg.evaluate(f"{js}.map(p=>p.t).sort()"); assert got == want and got, f"{what}: {len(got)} cards, {len(want)} expected"
+    await go(pg, "movies"); await open_filter(pg); await pg.click('[data-f="g|Drama"]'); await pg.click('[data-f="g|Comedy"]'); n = int((await pg.inner_text(".ff .pri")).split()[-1]); await close_filter(pg)
+    await expect("DATA.movies.filter(p=>p.g.includes('Drama')||p.g.includes('Comedy'))", "two genres"); assert n == await count(pg), "the button promised a different number"
+    await open_filter(pg); await pg.click('[data-f="len|Under 1h40"]'); await pg.click('[data-f="y|2010s"]'); await pg.click('[data-f="min|7+"]'); await pg.click('[data-f="min|7.5+"]'); await close_filter(pg)
+    await expect("DATA.movies.filter(p=>(p.g.includes('Drama')||p.g.includes('Comedy'))&&p.len<100&&p.y>=2010&&p.y<=2019&&p.pred>=7.5)", "genre, length, year and score together"); assert await count(pg, ".r2 [data-off]") == 6, "every choice, plus Clear, should show above the list"
+    await pg.click('.r2 [data-off="g|Comedy"]'); await expect("DATA.movies.filter(p=>p.g.includes('Drama')&&p.len<100&&p.y>=2010&&p.y<=2019&&p.pred>=7.5)", "after taking Comedy off")
+    await pg.click('.r2 [data-off="all"]'); await expect("DATA.movies", "after Clear"); await open_filter(pg); await pg.click('[data-f="g|Drama"]'); await close_filter(pg); await pick_tab(pg, "tv"); await expect("DATA.tv", "filters must not follow him to another list")
+    await open_filter(pg); await pg.click('[data-f="sea|1 season"]'); await close_filter(pg); await expect("DATA.tv.filter(p=>/ 1 (season|series)/.test(p.tag))", "one season")
+    await go(pg, "travel"); await open_filter(pg); await pg.click('[data-f="month|May"]'); await pg.click('[data-f="tier|S"]'); await pg.click('[data-f="tier|A"]'); await close_filter(pg); await show_all(pg)
+    assert await count(pg) > 3 and await pg.evaluate("[...document.querySelectorAll('#out .card')].every(c=>'SA'.includes(DATA.travel.find(p=>'travel|'+p.t===c.dataset.k).tier))"); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(400); assert await count(pg, ".pin") > 0 and await count(pg, ".r2 [data-off]") == 4, "the map should keep the filters"
+async def filter_closing(pg, cx):
+    await go(pg, "movies")
+    await open_filter(pg); await pg.touchscreen.tap(195, 40); await pg.wait_for_timeout(400); assert not await filopen(pg), "tap above"
+    await open_filter(pg); await pg.locator("#fil .x").tap(); await pg.wait_for_timeout(400); assert not await filopen(pg), "X"
+    await open_filter(pg); await pg.go_back(); await pg.wait_for_timeout(400); assert not await filopen(pg), "back button"; assert await count(pg) == 20, "back left the page"
+    await open_filter(pg); await finger(pg, cx, 195, 150, 195, 330); assert not await filopen(pg), "swipe down"
+    await open_filter(pg); await finger(pg, cx, 195, 600, 195, 300); assert await filopen(pg) and await pg.evaluate("document.querySelector('#fl').scrollTop") > 50, "the sheet doesn't scroll"
+async def search_all(pg, cx):
+    R = "[...document.querySelectorAll('#out [data-k]')].map(c=>c.dataset.k)"
+    async def look(q): await pg.fill("#q", q); await pg.wait_for_timeout(200); return await pg.evaluate(R)
+    await go(pg, "travel")
+    if PHONE_NOW(pg): await pg.click("#sBtn")
+    assert "tv|Twin Peaks" in await look("twin peaks"), "a TV show can't be found from Travel"; assert "movies|Little Amélie or the Character of Rain" in await look("AMELIE"), "accents get in the way"
+    miss = await pg.evaluate("""async()=>{const bad=[],q=document.querySelector('#q'),L=['travel','switch','ios','other','board','bga','movies','tv'];for(const c of L)for(const p of [DATA[c][0],DATA[c][60],DATA[c].at(-1)]){q.value=p.t;q.dispatchEvent(new Event('input'));if(![...document.querySelectorAll('#out .card')].some(e=>e.dataset.k===c+'|'+p.t))bad.push(c+'|'+p.t)}return bad}"""); assert not miss, f"search can't find {miss}"
+    mine = await pg.evaluate("Object.keys(RATINGS.board)[0]"); await look(mine); assert mine in await pg.inner_text("#out"), "his own ratings aren't searched"; await look("zzzq"); assert await count(pg, ".empty") == 1
+    await look("japan"); await pg.click("[data-all]"); await pg.wait_for_timeout(200); a = await pg.evaluate(R); await pg.click("#out [data-k] >> nth=0"); await pg.wait_for_timeout(500); assert await pg.evaluate(TITLE) == a[0].split("|")[1]; await close(pg); await pg.wait_for_timeout(300); assert await pg.evaluate(R) == a, "the results were gone after closing a pick"
+    await pg.evaluate("document.querySelector('#q').blur()"); await pg.click('[data-t="watch"]'); await pg.wait_for_timeout(300); assert await pg.input_value("#q") == "" and await count(pg) == 20, "a tab should leave the search"
+async def sorting(pg, cx):
+    await go(pg, "movies"); n = await pg.evaluate("DATA.movies.length"); await open_filter(pg); await pg.click('[data-s="az"]'); await close_filter(pg); a = await pg.evaluate("[...document.querySelectorAll('#out .ct')].map(e=>e.textContent.trim())"); assert await count(pg, ".top") == 0 and len(a) == n and a[0] < a[-1]
+    await pg.click('[data-off="sort"]'); await pg.wait_for_timeout(200); assert await count(pg, ".top") == 1
+async def swipe_lists(pg, cx):
+    H = "document.querySelector('#out .card').dataset.k.split('|')[0]"; seen = []; await go(pg, "travel")
+    for _ in range(7): await finger(pg, cx, 330, 600, 120, 606); seen.append(await pg.evaluate(H))
+    assert seen == TABS[1:], f"swiping left went {seen}"; await finger(pg, cx, 330, 600, 120, 606); assert await pg.evaluate(H) == "tv", "it should stop at the last list"
+    await finger(pg, cx, 80, 600, 300, 604); assert await pg.evaluate(H) == "movies", "swiping right goes back"; await finger(pg, cx, 300, 600, 262, 602); await pg.wait_for_timeout(700); assert await pg.evaluate(H) == "movies" and not await isopen(pg), "a small sideways move must do nothing"
+    await finger(pg, cx, 300, 700, 250, 300); assert await pg.evaluate(H) == "movies" and await pg.evaluate("scrollY") > 100, "scrolling must not change the list"; await pg.evaluate("scrollTo(0,0)"); await pg.wait_for_timeout(400); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); await finger(pg, cx, 330, 600, 120, 606); assert await pg.evaluate("location.hash") == "#tv" and await count(pg, ".rcard") > 0, "his movie ratings should lead to his TV ratings"
+    await go(pg, "travel"); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); await finger(pg, cx, 300, 350, 100, 352); assert await count(pg, "#mapbox") == 1, "moving the map must not change the list"
+async def tap_again(pg, cx):
+    await go(pg, "switch"); await open_filter(pg); await pg.click('[data-f="y|2020–23"]'); await close_filter(pg); await pg.evaluate("scrollTo(0,1400)"); await pg.wait_for_timeout(300); await pg.click('[data-t="games"]'); await pg.wait_for_timeout(1200)
+    assert await pg.evaluate("scrollY") < 150 and await count(pg, '[data-off="y|2020–23"]') == 1, "tapping the tab again should go to the top and keep his filters"
 async def ratings(pg, cx):
     await go(pg, "board"); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); await pg.click("button.rcard >> nth=0"); await pg.wait_for_timeout(400); assert await count(pg, "#md .card") > 0, "no closest picks"
     await pg.click("#md .card >> nth=0"); await pg.wait_for_timeout(400); await pg.click(".back"); await pg.wait_for_timeout(250); assert await count(pg, "#md .card") > 0; await close(pg)
@@ -94,7 +130,7 @@ async def popup_closing(pg, cx):
         for k in range(1, 11): await ev("touchMove", y0 + (y1 - y0) * k / 10); await pg.wait_for_timeout(16)
         await ev("touchEnd"); await pg.wait_for_timeout(350)
     await show(); await pg.touchscreen.tap(195, 40); await pg.wait_for_timeout(300); assert not await isopen(pg), "tap above"
-    await show(); await pg.locator(".x").tap(); await pg.wait_for_timeout(300); assert not await isopen(pg), "X"
+    await show(); await pg.locator("#dlg .x").tap(); await pg.wait_for_timeout(300); assert not await isopen(pg), "X"
     await show(); await pg.go_back(); await pg.wait_for_timeout(300); assert not await isopen(pg), "back button"
     await show(); await swipe(300, 470); assert not await isopen(pg), "swipe down"
     await show(); await swipe(300, 335); assert await isopen(pg), "a small drag must not close it"; await swipe(600, 300); assert await pg.evaluate("document.querySelector('#md').scrollTop") > 50, "popup doesn't scroll"
@@ -113,10 +149,10 @@ async def arrow_keys(pg, cx):
     await go(pg, "tv", 700); order = await pg.evaluate(KEYS); await pg.click("#out .card >> nth=2"); await pg.wait_for_timeout(500); await pg.keyboard.press("ArrowRight"); await pg.wait_for_timeout(300); assert await pg.evaluate(TITLE) == order[3], "right arrow"
     await pg.keyboard.press("ArrowLeft"); await pg.keyboard.press("ArrowLeft"); await pg.wait_for_timeout(300); assert await pg.evaluate(TITLE) == order[1], "left arrow"; await pg.keyboard.press("Escape"); await pg.wait_for_timeout(400); assert not await isopen(pg)
 async def filters_return(pg, cx):
-    V = "(()=>{const b=document.querySelector('#sub'),r=b.getBoundingClientRect();return getComputedStyle(b).visibility==='visible'&&r.top>=40&&r.top<60})()"; await go(pg, "switch"); assert await pg.evaluate("getComputedStyle(document.querySelector('#sub')).visibility") == "visible"
-    await finger(pg, cx, 195, 700, 195, 200); await finger(pg, cx, 195, 700, 195, 200); await pg.wait_for_timeout(900); assert not await pg.evaluate(V), "filters should get out of the way going down"; assert await pg.evaluate("document.querySelector('#cats').getBoundingClientRect().top") == 0, "tabs must stay"
+    V = "(()=>{const b=document.querySelector('#sub'),r=b.getBoundingClientRect();return getComputedStyle(b).visibility==='visible'&&r.top>=-1&&r.top<20})()"; await go(pg, "switch"); assert await pg.evaluate("getComputedStyle(document.querySelector('#sub')).visibility") == "visible"
+    await finger(pg, cx, 195, 700, 195, 200); await finger(pg, cx, 195, 700, 195, 200); await pg.wait_for_timeout(900); assert not await pg.evaluate(V), "filters should get out of the way going down"; assert await pg.evaluate("Math.round(innerHeight-document.querySelector('#cats').getBoundingClientRect().bottom)") == 0, "tabs must stay"
     await finger(pg, cx, 195, 300, 195, 420); await pg.wait_for_timeout(600); assert await pg.evaluate(V), "filters should come back going up"
-    await pg.locator("#sub .chips button >> nth=2").tap(); await pg.wait_for_timeout(500); assert await pg.evaluate(V) and await pg.evaluate("(()=>{const a=document.querySelector('#sub').getBoundingClientRect(),c=document.querySelector('#out .card').getBoundingClientRect();return c.top>=a.bottom-1&&c.top<a.bottom+30})()"), "a new filter must start at its top pick, not hidden under the filters"
+    await open_filter(pg); await pg.locator("#fl [data-f] >> nth=1").tap(); await close_filter(pg); assert await pg.evaluate(V) and await pg.evaluate("(()=>{const a=document.querySelector('#sub').getBoundingClientRect(),c=document.querySelector('#out .card').getBoundingClientRect();return c.top>=a.bottom-1&&c.top<a.bottom+30})()"), "a new filter must start at its top pick, not hidden under the filters"
 async def remembers(pg, cx):
     await go(pg, "tv"); await pick_tab(pg, "bga"); await pg.click('[data-t="watch"]'); await pg.wait_for_timeout(200); assert await pg.evaluate("location.hash") == "#tv", "Watch should reopen the list he used last"
     await pg.goto("about:blank"); await pg.goto(URL); await pg.wait_for_timeout(300); await pg.click('[data-t="board"]'); await pg.wait_for_timeout(200); assert await pg.evaluate("location.hash") == "#bga", "the last list was forgotten after closing the page"
@@ -148,7 +184,8 @@ async def main():
     async with async_playwright() as p:
         exe = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser"); b = await p.chromium.launch(**({"executable_path": exe} if exe else {}))
         await test("every tab, phone", all_tabs, b); await test("every tab, computer", all_tabs, b, phone=False); await test("every tab, small phone", all_tabs, b, size=(340, 640))
-        await test("genres, phone", genres, b); await test("genres, computer", genres, b, phone=False); await test("search and sort", search_sort, b); await test("my ratings to picks", ratings, b)
+        await test("filters, phone", filters, b); await test("filters, computer", filters, b, phone=False); await test("closing the filters", filter_closing, b); await test("search everything, phone", search_all, b); await test("search everything, computer", search_all, b, phone=False); await test("sorting", sorting, b)
+        await test("swiping between lists", swipe_lists, b); await test("tapping a tab again", tap_again, b); await test("tapping a tab again, computer", tap_again, b, phone=False); await test("my ratings to picks", ratings, b)
         await test("saved picks", saved, b); await test("closing the popup", popup_closing, b); await test("one photo at a time", photos, b); await test("swiping to the next pick", next_pick, b); await test("arrow keys, computer", arrow_keys, b, phone=False); await test("filters come back on the way up", filters_return, b); await test("each tab reopens the last list", remembers, b); await test("slow pictures", slow, b, delay=700)
         await test("no internet", offline, b, net=False); await test("every place is reachable on the map", the_map, b, net=False); await test("dark mode follows the phone", theme, b, net=False, scheme="dark"); await test("fast tapping", rapid, b, net=False)
         await b.close()

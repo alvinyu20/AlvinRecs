@@ -48,6 +48,11 @@ for k in ['switch','ios','other','movies','tv','board','bga','travel']:
 print('only Wikipedia pictures or none:',nopic)
 miss=[p['t'] for k in ['switch','ios','other','movies','tv'] for p in data[k] if 'wiki' not in p]
 print('no wiki page:',miss)
+# running times for the length filter (minutes, from Wikipedia)
+_len=json.load(open('../data/lengths.json'))
+for p in data['movies']:
+    if p['t'] in _len: p['len']=_len[p['t']]
+print('no running time, so the length filter skips them:',[p['t'] for p in data['movies'] if 'len' not in p])
 # genre chips, what changed since the last update, and the closest picks to each title he rated
 import genres,extras,predlog
 chips={}

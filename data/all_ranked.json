@@ -16869,6 +16869,53 @@
 "group": "Worth a look"
 },
 {
+"t": "You Can See Everything",
+"y": 2026,
+"tag": "US · documentary comedy",
+"why": "Nathan Fielder films Elizabeth Holmes at home in the weeks before prison, and it keeps getting stranger. You gave both of his shows a 10. New York's film critics named it the best film of 2026.",
+"risk": "Almost three hours of very awkward people.",
+"pred": 7.7,
+"exact": 7.736,
+"lo": 6.2,
+"hi": 9.2,
+"p8": 58,
+"q": 7.5,
+"fit": 0.2,
+"pub": {
+"imdb_z": 1.39
+},
+"judged": true,
+"comps": [
+{
+"t": "This Place Rules",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Disaster Artist",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Gone Girl",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Wolf of Wall Street",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Social Network",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Children of Men",
 "y": 2006,
 "tag": "UK · dystopian thriller",
@@ -18188,7 +18235,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Confessions",
@@ -18376,7 +18423,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "The Wild Robot",
@@ -18423,7 +18470,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Tokyo Godfathers",
@@ -18660,7 +18707,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Trainspotting",
@@ -18707,7 +18754,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Mad World",
@@ -21772,7 +21819,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Tangerines",
@@ -21819,7 +21866,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "The Man from Earth",

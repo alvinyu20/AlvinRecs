@@ -7,6 +7,8 @@ def M(t, y, tag, comps, adj, why, risk, extra=None):
     return d
 
 MOVIES = [
+ M("You Can See Everything", 2026, "US · documentary comedy", "This Place Rules:1", 0,
+   "Nathan Fielder films Elizabeth Holmes at home in the weeks before prison, and it keeps getting stranger. You gave both of his shows a 10. New York's film critics named it the best film of 2026.", "Almost three hours of very awkward people."),
  M("Decision to Leave", 2022, "Korea · romantic mystery", "The Handmaiden:2; Memories of Murder:1; Past Lives:0.5", -0.1,
    "Park Chan-wook's detective-falls-for-suspect noir. It won him Best Director at Cannes.", "Slow-burn, with a dense, puzzle-like plot."),
  M("Primer", 2004, "US · time-travel puzzle", "Memento:1.5; The Prestige:1.5; Inception:0.5", -0.4,

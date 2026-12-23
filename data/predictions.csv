@@ -3860,6 +3860,7 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-22,v4,movies,Dead Poets Society,7.758,6.2,9.2,58,7.2,0.6,,Strong
 2026-12-22,v4,movies,Cinema Paradiso,7.756,6.2,9.2,58,7.4,0.4,,Strong
 2026-12-22,v4,movies,Before Sunset,7.746,6.2,9.2,58,7.2,0.5,,Worth a look
+2026-12-22,v4,movies,You Can See Everything,7.736,6.2,9.2,58,7.5,0.2,,Worth a look
 2026-12-22,v4,movies,Children of Men,7.707,6.1,9.2,57,7.2,0.5,,Worth a look
 2026-12-22,v4,movies,The Way Way Back,7.686,6.1,9.1,57,6.9,0.8,,Worth a look
 2026-12-22,v4,movies,Portrait of a Lady on Fire,7.683,6.1,9.1,57,7.2,0.5,,Worth a look
@@ -3887,18 +3888,18 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-22,v4,movies,Taare Zameen Par,7.491,5.9,8.9,52,7.3,0.2,,Worth a look
 2026-12-22,v4,movies,Bad Genius,7.486,5.9,8.9,52,7.0,0.5,,Worth a look
 2026-12-22,v4,movies,Comrades: Almost a Love Story,7.485,5.9,8.9,52,7.2,0.3,,Worth a look
-2026-12-22,v4,movies,Before Sunrise,7.484,5.9,8.9,52,7.2,0.3,,Worth a look
+2026-12-22,v4,movies,Before Sunrise,7.484,5.9,8.9,52,7.2,0.3,,Below top 50
 2026-12-22,v4,movies,Confessions,7.478,5.9,8.9,52,7.0,0.5,,Below top 50
 2026-12-22,v4,movies,Léon: The Professional,7.475,5.9,8.9,52,7.4,0.1,,Below top 50
 2026-12-22,v4,movies,Departures,7.44,5.9,8.9,51,7.2,0.2,,Below top 50
-2026-12-22,v4,movies,A Sun,7.434,5.9,8.9,51,7.0,0.4,,Below top 50
-2026-12-22,v4,movies,The Wild Robot,7.434,5.9,8.9,51,7.2,0.2,,Wildcard
+2026-12-22,v4,movies,A Sun,7.434,5.9,8.9,51,7.0,0.4,,Wildcard
+2026-12-22,v4,movies,The Wild Robot,7.434,5.9,8.9,51,7.2,0.2,,Below top 50
 2026-12-22,v4,movies,Tokyo Godfathers,7.427,5.9,8.9,50,7.1,0.3,,Below top 50
 2026-12-22,v4,movies,Prisoners,7.426,5.9,8.9,50,7.3,0.1,,Below top 50
 2026-12-22,v4,movies,Silenced,7.426,5.9,8.9,50,7.2,0.2,,Below top 50
 2026-12-22,v4,movies,Arrival,7.398,5.8,8.9,50,7.2,0.2,,Below top 50
-2026-12-22,v4,movies,Dying to Survive,7.396,5.8,8.9,50,7.1,0.3,,Below top 50
-2026-12-22,v4,movies,Trainspotting,7.389,5.8,8.8,50,7.2,0.2,,Wildcard
+2026-12-22,v4,movies,Dying to Survive,7.396,5.8,8.9,50,7.1,0.3,,Wildcard
+2026-12-22,v4,movies,Trainspotting,7.389,5.8,8.8,50,7.2,0.2,,Below top 50
 2026-12-22,v4,movies,Mad World,7.354,5.8,8.8,47,7.0,0.4,,Below top 50
 2026-12-22,v4,movies,About Elly,7.351,5.8,8.8,47,7.2,0.2,,Below top 50
 2026-12-22,v4,movies,Once,7.349,5.8,8.8,47,7.1,0.2,,Below top 50
@@ -3963,8 +3964,8 @@ logged,method,list,title,pred,low,high,chance_8plus,public_part,taste_part,tier,
 2026-12-22,v4,movies,1987: When the Day Comes,6.937,5.4,8.4,34,7.1,-0.2,,Below top 50
 2026-12-22,v4,movies,Ratsasan,6.925,5.4,8.4,34,7.3,-0.4,,Below top 50
 2026-12-22,v4,movies,Zodiac,6.922,5.4,8.4,33,7.1,-0.2,,Below top 50
-2026-12-22,v4,movies,Badhaai Ho,6.921,5.4,8.4,33,7.1,-0.2,,Below top 50
-2026-12-22,v4,movies,Tangerines,6.909,5.3,8.4,33,7.2,-0.3,,Wildcard
+2026-12-22,v4,movies,Badhaai Ho,6.921,5.4,8.4,33,7.1,-0.2,,Wildcard
+2026-12-22,v4,movies,Tangerines,6.909,5.3,8.4,33,7.2,-0.3,,Below top 50
 2026-12-22,v4,movies,The Man from Earth,6.866,5.3,8.3,30,7.1,-0.2,,Below top 50
 2026-12-22,v4,movies,Dangal,6.861,5.3,8.3,30,7.3,-0.4,,Below top 50
 2026-12-22,v4,movies,My Sassy Girl,6.826,5.3,8.3,29,7.1,-0.3,,Below top 50

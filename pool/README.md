@@ -19,6 +19,8 @@ Hard rules cut first: already rated or visited, DLC and expansions, more than 3 
 
 What cutting costs, tested on his own ratings: dropping the bottom 40% of board games would lose 5 of his 58 games rated 9–10. For movies it would lose 3 of 21. So the famous near misses always get a look by hand.
 
+**Known gaps in the December 2026 movie search:** Alvin noticed that *You Can See Everything* was missing. The search had returned nothing from 2026 and no documentary films from any year, even ones with huge audiences. The original filter code wasn't saved, so which step dropped them is unknown. Until those two groups are searched, treat the movie list as incomplete. Every quarter, list IMDb films from the last two years rated 7.4+ with 4,000+ votes, plus documentaries at 7.8+ with 15,000+, and judge each by hand. Also check what's new from people behind his 10s (Nathan Fielder, for example): the taste score compares films only with films, so it can't see that he loves a director's TV shows.
+
 ## Files
 - `board_pool.py`: downloads the newest BGG ranks from GitHub, retests the model, updates `data/model_scores.json`, writes `board_screened.csv`. The `on_a_list` column shows what has been fully analyzed.
 - `board_tag_adjust.json`: tag adjustments for 225 recent games that the 2022 details file lacks. Read from `boardgamegeek.com/api/geekitems?objectid=ID&objecttype=thing&nosession=1`.

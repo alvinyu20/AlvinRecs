@@ -9,10 +9,10 @@
 <meta name="theme-color" content="#f6f7f9">
 <script>{let m='';try{m=JSON.parse(localStorage.getItem('alvin-recs2')||'{}').theme||''}catch(e){}if(m==='dark'||(!m&&matchMedia('(prefers-color-scheme:dark)').matches))document.documentElement.dataset.theme='dark'}</script>
 <style>
-:root{color-scheme:light;--bg:#f6f7f9;--card:#fff;--ink:#14181f;--mute:#5d6673;--line:#e2e6eb;--soft:#eceff3;--shadow:0 1px 2px rgba(20,24,31,.05),0 3px 12px rgba(20,24,31,.05);--gold:#a8650a;--goldbg:#fff6e5;--c:#0e7c86;--ease:cubic-bezier(.2,.8,.2,1)}
+:root{color-scheme:light;--bg:#f6f7f9;--card:#fff;--ink:#14181f;--mute:#5d6673;--line:#e2e6eb;--soft:#eceff3;--shadow:0 1px 2px rgba(20,24,31,.05),0 3px 12px rgba(20,24,31,.05);--gold:#9a5c08;--goldbg:#fff6e5;--c:#0e7c86;--ease:cubic-bezier(.2,.8,.2,1)}
 [data-theme=dark]{color-scheme:dark;--bg:#060708;--card:#131519;--ink:#f0f2f5;--mute:#9ba2ad;--line:#272b31;--soft:#1e2126;--shadow:none;--goldbg:#211a0e}
 /* --c is the category colour. --a: accent, --on: text on it, --ct: accent text, --cs: tint */
-:root,.ctx{--a:var(--c);--on:#fff;--ct:color-mix(in srgb,var(--c) 86%,#000);--cs:color-mix(in srgb,var(--c) 11%,#fff)}
+:root,.ctx{--a:var(--c);--on:#fff;--ct:color-mix(in srgb,var(--c) 82%,#000);--cs:color-mix(in srgb,var(--c) 11%,#fff)}
 [data-theme=dark],[data-theme=dark] .ctx{--a:color-mix(in srgb,var(--c) 56%,#fff);--on:#0b0c0e;--ct:color-mix(in srgb,var(--c) 45%,#fff);--cs:color-mix(in srgb,var(--c) 20%,#131519)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -91,7 +91,7 @@ header .sp{flex:1}
 .cm{color:var(--mute);font-size:13px;font-weight:600;margin-top:2px;display:flex;flex-wrap:wrap;gap:3px 6px;align-items:center}
 .cm .t{background:color-mix(in srgb,var(--a) 15%,transparent);color:var(--ct);font-weight:900;font-size:12px;padding:1px 7px;border-radius:6px}
 .pill{font-weight:900;font-size:10.5px;letter-spacing:.04em;padding:2px 7px;border-radius:6px;color:#fff;text-transform:uppercase}
-.p-award{background:var(--gold)}.p-wish{background:#1491a8}.p-stretch{background:#7c3aed}.p-wild{background:#7c3aed}
+.p-award{background:var(--gold)}.p-wish{background:#107c91}.p-stretch{background:#7c3aed}.p-wild{background:#7c3aed}
 .skip{margin-top:18px;border-radius:16px;padding:14px 16px;background:var(--soft)}
 .skip h3{margin:0 0 6px;font-size:15px;font-weight:900}
 .skip ul{margin:0;padding-left:18px}.skip li{margin:4px 0;font-size:14px}
@@ -228,7 +228,7 @@ details.math[open] summary::after{rotate:90deg}details.math .split a,details.mat
 [data-theme=dark] .aw h4,[data-theme=dark] .aw .N,[data-theme=dark] .aw .R,[data-theme=dark] .aw .more{color:#e5ab57;border-color:#e5ab57}
 .guide{display:flex;align-items:center;gap:12px;background:var(--cs);border-radius:16px;padding:10px 12px;margin:0 0 12px}.guide ul{list-style:none;margin:0;padding:0;flex:1;display:grid;gap:7px;font-weight:800;font-size:13.5px}.guide li{display:flex;align-items:center;gap:8px}.guide li>.i,.guide li>.dotn{flex:none;width:18px;font-size:18px;color:var(--ct)}.guide li>.dotn{width:10px;height:10px;margin:0 4px}.guide .w{gap:6px}.guide .w .lv:not(:first-child){margin-left:6px}.guide .btn{flex:none;min-height:44px;background:var(--a);color:var(--on);box-shadow:none}.guide .ph1{display:none}@media(max-width:640px){.guide{position:relative}.guide .ph1{display:flex}.guide .pc1{display:none}.guide .btn{position:absolute;right:10px;top:10px}}
 .dotn{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--a);margin-left:7px;vertical-align:middle}
-.mv{font-weight:900;font-size:12.5px;white-space:nowrap}.mv.u{color:#17834a}.mv.d{color:#c2362a}[data-theme=dark] .mv.u{color:#5fd08d}[data-theme=dark] .mv.d{color:#ff8d80}
+.mv{font-weight:900;font-size:12.5px;white-space:nowrap}.mv.u{color:#147a44}.mv.d{color:#c2362a}[data-theme=dark] .mv.u{color:#5fd08d}[data-theme=dark] .mv.d{color:#ff8d80}
 .sec{display:flex;align-items:center;gap:8px;margin:16px 0 8px;font-size:15px;font-weight:900}.sec:first-of-type{margin-top:0}
 .gone{display:flex;flex-wrap:wrap;gap:6px}.gone button{cursor:pointer;min-height:34px;background:none}.gone span,.gone button{border:1px dashed var(--line);border-radius:999px;padding:3px 11px;font-weight:700;font-size:13px;color:var(--mute)}
 .bk{width:13px;height:13px;fill:var(--ct);flex:none}
@@ -247,7 +247,7 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
 .pg button{min-height:46px;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font-weight:900;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0;-webkit-tap-highlight-color:transparent}.pg [data-go]{font-size:24px;padding-bottom:4px}.pg button:disabled{opacity:.35;cursor:default}
 .pg .sv{background:var(--cs);color:var(--ct)}.pg .sv[aria-pressed=true]{background:var(--a);color:var(--on)}.pg.one{grid-template-columns:1fr}.pg.one [data-go]{display:none}
 .sv svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linejoin:round}.sv[aria-pressed=true] svg{fill:currentColor}
-.mtags .pos{margin-left:auto;color:var(--mute);font-weight:800;font-size:12.5px;font-variant-numeric:tabular-nums}
+.mtags .pos{margin-left:auto;color:color-mix(in srgb,var(--ink) 78%,transparent);font-weight:800;font-size:12.5px;font-variant-numeric:tabular-nums}
 .pgl{animation:slide .22s var(--ease)}
 .x:focus-visible{outline:3px solid #fff;outline-offset:-5px}.grab{display:none}
 @media(max-width:640px){ /* a sheet from the bottom: tap above it, swipe down, press x or go back to close */
@@ -270,6 +270,26 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
 .slide{animation:slide .26s var(--ease)}@keyframes slide{from{opacity:0;transform:translateX(var(--dx))}}
 @keyframes sheet{from{transform:translateY(90%)}}
 @media(prefers-reduced-motion:reduce){*,::before,::after,::backdrop,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
+/* phones: every target about 44px. ::after makes the tappable area taller than the button looks */
+.pin .hit,.pin.cl .hit{fill:transparent!important;stroke:none!important}
+.pill,.aw li em,.lgd i,.ch,.tiles span,.kv dt,.aw .src{font-size:12px}.aw li em{letter-spacing:0}
+.md,.fl{overflow:hidden auto}
+@media(max-width:640px){
+ .ic,#theme{width:44px;height:44px;min-height:44px}
+ .op button,details.math summary,.aw .more{min-height:44px}
+ .seg button{min-width:44px;justify-content:center}
+ .mz button{width:44px;height:44px}
+ .tier>div,.bands,.gone,.comps{gap:8px}
+ .tier button,.tier span,.bands button,.gone button,.gone span,.comps button,.comps span,.split a{position:relative;min-height:36px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
+ .tier button::after,.bands button::after,.gone button::after,.comps button::after,.split a::after{content:"";position:absolute;inset:-4px 0}
+ .gone button::after{inset:-5px 0}
+ .mtags .back{position:relative}.mtags .back::after{content:"";position:absolute;inset:-7px 0}
+ .car .nav::after{content:"";position:absolute;inset:-4px}
+ .links{gap:0 18px;margin-top:4px}.links a,.aw .src a{display:inline-flex;align-items:center;min-height:44px}.aw .src{margin-top:0}
+ .ch{padding:0 9px}.ch .n,.cap a{line-height:28px}.cap a{display:block}
+ /* a shorter photo, so the main buttons show without scrolling */
+ .car{height:min(324px,42dvh)}.ims img.tall{height:calc(100% - 118px)}
+}
 </style>
 </head>
 <body>
@@ -342,7 +362,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const CATS=[
  {id:'travel',label:'Travel',col:'#0e7c86',views:['Recs','Map','Tier List']},
  {id:'switch',label:'Switch',col:'#14855a',views:['Recs','My Ratings'],rk:'games',sec:'Games: Switch'},
- {id:'ios',label:'iOS',col:'#d9480f',views:['Recs','My Ratings'],rk:'games',sec:'Games: iOS'},
+ {id:'ios',label:'iOS',col:'#cc430e',views:['Recs','My Ratings'],rk:'games',sec:'Games: iOS'},
  {id:'other',label:'Other',col:'#7048e8',views:['Recs','My Ratings'],rk:'games',sec:'Games: PC & other'},
  {id:'board',label:'Board games',col:'#a0620f',views:['Recs','My Ratings'],rk:'board',sec:'Board games'},
  {id:'bga',label:'BGA',col:'#c2255c',views:['Recs','My Ratings'],rk:'board',sec:'Board Game Arena'},
@@ -355,6 +375,7 @@ const BY={}; // 'list|title' -> pick
 CATS.forEach(c=>(DATA[c.id]||[]).forEach((p,i)=>{p._c=c.id;p._rank=i;BY[c.id+'|'+p.t]=p}));
 const SKIPKEY={switch:'games',ios:'games',other:'games',movies:'movies',tv:'tv',travel:'travel'};
 const BAND={10:'#0b7a43',9:'#2a9d4e',8:'#6cae3c',7:'#a3b52a',6:'#d6a515',5:'#e58a1f',4:'#e0611c',3:'#d33a2c',2:'#ad1f3a',1:'#c98bb0'};
+const badge=v=>`${BAND[v]};color:${[1,4,5,6,7,8,9].includes(+v)?'#14181f':'#fff'}`; // background and the text colour that reads on it
 const band=v=>BAND[Math.max(1,Math.min(10,Math.round(v)))];
 const TIERC={S:'#ff7a6b',A:'#ffb35c',B:'#f2d24b',C:'#9fd36b',D:'#7cb9e8',F:'#b9a3e3'};
 const REPORT=/*REPORT*/null;
@@ -614,7 +635,7 @@ function found(){
   return {id,label,best:r.length?r[0][0]:9,here:id===tabOf(st.cat)[0],r:r.map(x=>x[1].p)}}).filter(g=>g.r.length).sort((a,b)=>(a.best>3)-(b.best>3)||b.here-a.here||a.best-b.best);
  const mine=[...Object.entries(RATINGS).flatMap(([rk,R])=>Object.entries(R).map(([t,v])=>[t,v,rk])),...Object.entries(TIERS).flatMap(([v,cs])=>cs.map(t=>[t,v,'travel']))].map(x=>[how(flat(x[0]),q),...x]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||String(a[1]).localeCompare(b[1]));
  const N=5,part=(id,label,all,html)=>{const full=st.open.has(id)||all.length<=N+1;return `<section class="fnd"><h3>${label}<span>${all.length}</span></h3><div class="grid">${(full?all:all.slice(0,N)).map(html).join('')}</div>${full?'':`<button class="more20" data-all="${id}">Show all ${all.length}</button>`}</section>`};
- const rated=mine.length?part('mine',"You've rated",mine,([,t,v,rk])=>{const l=(LIKE[rk]||{})[t],g=l?'button':'div';return `<${g} class="rcard"${l?` data-like="${esc(t)}" data-rk="${rk}"`:''}><b style="background:${rk==='travel'?TIERC[v]+';color:#14181f':BAND[v]}">${v}</b><span>${esc(t)}</span></${g}>`}):'',first=mine.length&&mine[0][0]<=1&&!out.some(g=>g.best<=1);
+ const rated=mine.length?part('mine',"You've rated",mine,([,t,v,rk])=>{const l=(LIKE[rk]||{})[t],g=l?'button':'div';return `<${g} class="rcard"${l?` data-like="${esc(t)}" data-rk="${rk}"`:''}><b style="background:${rk==='travel'?TIERC[v]+';color:#14181f':badge(v)}">${v}</b><span>${esc(t)}</span></${g}>`}):'',first=mine.length&&mine[0][0]<=1&&!out.some(g=>g.best<=1);
  return '<h2 class="vh">Search results</h2>'+((first?rated:'')+out.map(g=>part(g.id,g.label,g.r,p=>anyCard(p,tabOf(p._c)[2].length>1))).join('')+(first?'':rated)||`<p class="empty">Nothing matches “${esc(st.q)}”.</p>`);
 }
 function changesView(card){ // new picks, then the biggest moves, then what left
@@ -658,7 +679,7 @@ function travel(){
 }
 const MP=(lon,lat)=>[(lon+180)/360*1000,(84-lat)/142*430];
 let mv=null,mapSel=null; // current map window {x,y,w} and the previewed place
-const MINW=14;
+const TOUCH=matchMedia('(pointer:coarse)'),MINW=TOUCH.matches?8:14; // zoom in further on phones, where pins need more room
 function map(){
  const rows=travelRows();SEQ=inOrder(rows);const ts=[...new Set(rows.map(p=>p.tier))].sort((a,b)=>'SABCDF'.indexOf(a)-'SABCDF'.indexOf(b));
  return header('Travel',cat().views,filterRow(rows.length))+`<div class="map" id="mapbox"><svg role="group" aria-label="World map of travel picks"><path class="land" d="${LAND}"/><g id="pins"></g></svg><div class="mz"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="all" aria-label="Show everything"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button></div><div class="lgd">${ts.map(t=>`<span><i style="background:${TIERC[t]}">${t}</i></span>`).join('')}</div></div><div id="mprev"></div>`;
@@ -675,12 +696,12 @@ function drawMap(pinsToo=true){
  box.querySelector('svg').setAttribute('viewBox',`${mv.x} ${mv.y} ${mv.w} ${mv.w*H/W}`);
  const full=mv.w>=homeView().w*.99;box.classList.toggle('zoomed',!full);box.querySelector('[data-z=all]').hidden=box.querySelector('[data-z=out]').hidden=full;box.querySelector('[data-z=in]').disabled=mv.w<=MINW*1.01;
  if(!pinsToo)return;
- const s=mv.w/W,near=25*s,cl=[];
+ const s=mv.w/W,near=(TOUCH.matches?42:25)*s,cl=[];
  travelRows().forEach(p=>{const [x,y]=MP(p.lon,p.lat);const c=cl.find(c=>Math.hypot(c.x-x,c.y-y)<near);if(c){c.m.push(p);c.x+=(x-c.x)/c.m.length;c.y+=(y-c.y)/c.m.length}else cl.push({x,y,m:[p]})});
  for(let i=0;i<cl.length;i++)for(let j=cl.length-1;j>i;j--)if(Math.hypot(cl[i].x-cl[j].x,cl[i].y-cl[j].y)<near){const a=cl[i],b=cl[j],n=a.m.length+b.m.length;a.x=(a.x*a.m.length+b.x*b.m.length)/n;a.y=(a.y*a.m.length+b.y*b.m.length)/n;a.m.push(...b.m);cl.splice(j,1);j=cl.length}
  const f=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.m:null;
  $('#pins').innerHTML=cl.reverse().map(c=>{const n=c.m.length,one=c.m[0],id=c.m.map(p=>p._rank).join(','),r=(n>1?13:11)*s,sel=c.m.some(p=>p.t===mapSel);
-  return `<g class="pin ${n>1?'cl':''} ${sel?'sel':''}" data-m="${id}" tabindex="0" role="button" aria-label="${n>1?`${n} places, zoom in: ${esc(c.m.map(p=>p.t).join(', '))}`:esc(`${one.t}, predicted ${one.tier}`)}"><circle cx="${c.x}" cy="${c.y}" r="${r}" ${n>1?'':`style="fill:${TIERC[one.tier]}"`}/><text x="${c.x}" y="${c.y}" font-size="${11.5*s}">${n>1?n:one.tier}</text></g>`}).join('');
+  return `<g class="pin ${n>1?'cl':''} ${sel?'sel':''}" data-m="${id}" tabindex="0" role="button" aria-label="${n>1?`${n} places, zoom in: ${esc(c.m.map(p=>p.t).join(', '))}`:esc(`${one.t}, predicted ${one.tier}`)}">${TOUCH.matches?`<circle class="hit" cx="${c.x}" cy="${c.y}" r="${22*s}"/>`:''}<circle cx="${c.x}" cy="${c.y}" r="${r}" ${n>1?'':`style="fill:${TIERC[one.tier]}"`}/><text x="${c.x}" y="${c.y}" font-size="${11.5*s}">${n>1?n:one.tier}</text></g>`}).join('');
  if(f){const e=$('#pins').querySelector(`[data-m="${f}"]`);if(e)e.focus({preventScroll:true})}
 }
 let mapRun=0;
@@ -726,14 +747,14 @@ function myRatings(){
  const counts={};all.forEach(([,v])=>counts[v]=(counts[v]||0)+1);
   let h=header('Your ratings',c.views);
  h+=`<div class="tiles"><div><b>${all.length}</b><span>Rated</span></div><div><b>${avg}</b><span>Average</span></div><div><b>${(counts[9]||0)+(counts[10]||0)}</b><span>9s & 10s</span></div></div>`;
- h+=`<div class="bands">${[10,9,8,7,6,5,4,3,2,1].map(v=>`<button data-b="${v}" style="background:${BAND[v]}" aria-pressed="${!st.bands.size||st.bands.has(v)}">${v} × ${counts[v]||0}</button>`).join('')}</div>`;
+ h+=`<div class="bands">${[10,9,8,7,6,5,4,3,2,1].map(v=>`<button data-b="${v}" style="background:${badge(v)}" aria-pressed="${!st.bands.size||st.bands.has(v)}">${v} × ${counts[v]||0}</button>`).join('')}</div>`;
  const max=Math.max(...Object.values(counts));
  for(const v of [10,9,8,7,6,5,4,3,2,1]){
   if(st.bands.size&&!st.bands.has(v))continue;
   let items=all.filter(([t,s])=>s===v).map(([t])=>t);
   items.sort((a,b)=>a.localeCompare(b));
   if(!items.length)continue;
-  h+=`<div class="gh"><b style="background:${BAND[v]}">${v}</b><i><u style="width:${(counts[v]/max*100).toFixed(0)}%;background:${BAND[v]}"></u></i><span>${items.length} titles</span></div><div class="grid">${items.map(t=>{const l=(LIKE[c.rk]||{})[t],g=l?'button':'div';return `<${g} class="rcard"${l?` data-like="${esc(t)}" data-rk="${c.rk}"`:''}><b style="background:${BAND[v]}">${v}</b><span>${esc(t)}</span></${g}>`}).join('')}</div>`;
+  h+=`<div class="gh"><b style="background:${badge(v)}">${v}</b><i><u style="width:${(counts[v]/max*100).toFixed(0)}%;background:${BAND[v]}"></u></i><span>${items.length} titles</span></div><div class="grid">${items.map(t=>{const l=(LIKE[c.rk]||{})[t],g=l?'button':'div';return `<${g} class="rcard"${l?` data-like="${esc(t)}" data-rk="${c.rk}"`:''}><b style="background:${badge(v)}">${v}</b><span>${esc(t)}</span></${g}>`}).join('')}</div>`;
  }
  return h;
 }
@@ -817,7 +838,7 @@ function mathRows(p){
  if('pop' in u&&(p._c==='board'||p._c==='bga'||pcat(p).rk==='games')&&Math.abs(u.pop)>=.5)b.push(`<em>${u.pop>0?'Popular':'Little known'}</em>`);
  if('imdb_z' in u)b.push(a('https://www.imdb.com/find/?q='+encodeURIComponent(p.t+(p.y?' '+p.y:'')),'IMDb ↗'));
  const f=p.fit,w=Math.abs(f)<.05?'Your taste neither raises nor lowers it.':f>0?'It’s closer to things you like more than most people do.':'It’s closer to things you like less than most people do.';
- return `<dl class="kv"><dt>Range</dt><dd class="pred"><span class="rng"><i style="left:${L10(p.lo).toFixed(1)}%;width:${(L10(p.hi)-L10(p.lo)).toFixed(1)}%"></i><u style="left:calc(${L10(p.pred).toFixed(1)}% - 1px)"></u></span><span>${p.lo.toFixed(1)}–${p.hi.toFixed(1)}</span></dd><dt></dt><dd class="split"><small>Your real rating should land in here about 8 times in 10.</small></dd><dt>Quality</dt><dd class="split">${b.join('')}<small>${b.length?p.age?`Public scores put it at ${(p.q+p.age).toFixed(1)} on your scale, or ${p.q.toFixed(1)} after the older-game cut.`:`${yoursText(p)}This one starts at ${p.q.toFixed(1)} on your scale.`:`No public score found, so it starts at your average, ${p.q.toFixed(1)}.`}</small></dd>${p.age?`<dt>Older game</dt><dd class="split"><b class="n">−${p.age.toFixed(1)}</b><small>1 point per decade before 2010.</small></dd>`:''}<dt>Your taste</dt><dd class="split"><small>${w}</small></dd><dt>Closest you've rated</dt><dd class="comps">${p.comps.map(x=>{const k=pcat(p).rk,l=LIKE[k][x.t],g=l?'button':'span';return `<${g}${l?` data-like="${esc(x.t)}" data-rk="${k}"`:''}>${esc(x.t)}<b style="background:${BAND[x.s]}">${x.s}</b></${g}>`}).join('')}</dd></dl>`;
+ return `<dl class="kv"><dt>Range</dt><dd class="pred"><span class="rng"><i style="left:${L10(p.lo).toFixed(1)}%;width:${(L10(p.hi)-L10(p.lo)).toFixed(1)}%"></i><u style="left:calc(${L10(p.pred).toFixed(1)}% - 1px)"></u></span><span>${p.lo.toFixed(1)}–${p.hi.toFixed(1)}</span></dd><dt></dt><dd class="split"><small>Your real rating should land in here about 8 times in 10.</small></dd><dt>Quality</dt><dd class="split">${b.join('')}<small>${b.length?p.age?`Public scores put it at ${(p.q+p.age).toFixed(1)} on your scale, or ${p.q.toFixed(1)} after the older-game cut.`:`${yoursText(p)}This one starts at ${p.q.toFixed(1)} on your scale.`:`No public score found, so it starts at your average, ${p.q.toFixed(1)}.`}</small></dd>${p.age?`<dt>Older game</dt><dd class="split"><b class="n">−${p.age.toFixed(1)}</b><small>1 point per decade before 2010.</small></dd>`:''}<dt>Your taste</dt><dd class="split"><small>${w}</small></dd><dt>Closest you've rated</dt><dd class="comps">${p.comps.map(x=>{const k=pcat(p).rk,l=LIKE[k][x.t],g=l?'button':'span';return `<${g}${l?` data-like="${esc(x.t)}" data-rk="${k}"`:''}>${esc(x.t)}<b style="background:${badge(x.s)}">${x.s}</b></${g}>`}).join('')}</dd></dl>`;
 }
 function modalHTML(p){
  const c=pcat(p);const m=p.wiki&&!Array.isArray(p.wiki)?cache[p.wiki]:null;
@@ -870,7 +891,7 @@ function openLike(t,rk){ // the picks closest to something he rated
  const L=(LIKE[rk]||{})[t];if(!L)return;cur=null;from=null;saveBtn(null);ambient(null);const d=$('#dlg');
  const c=CATS.find(c=>c.id===st.cat&&(c.rk===rk||(rk==='travel'&&c.id==='travel')))||CATS.find(c=>rk==='travel'?c.id==='travel':c.rk===rk);d.style.setProperty('--c',c.col);
  const v=rk==='travel'?Object.entries(TIERS).find(([,cs])=>cs.includes(t))[0]:RATINGS[rk][t];
- $('#md').innerHTML=`<div class="lk"><h2><b style="background:${rk==='travel'?TIERC[v]+';color:#14181f':BAND[v]}">${v}</b>${esc(t)}</h2><h3 class="vh">Closest picks</h3><div class="grid">${L.map(k=>BY[k]).filter(Boolean).map(p=>anyCard(p)).join('')}</div></div>`;
+ $('#md').innerHTML=`<div class="lk"><h2><b style="background:${rk==='travel'?TIERC[v]+';color:#14181f':badge(v)}">${v}</b>${esc(t)}</h2><h3 class="vh">Closest picks</h3><div class="grid">${L.map(k=>BY[k]).filter(Boolean).map(p=>anyCard(p)).join('')}</div></div>`;
  likeOf={t,rk};pager();showDlg();wantCovers();
 }
 async function openPick(p,f,el){

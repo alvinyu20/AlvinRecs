@@ -205,6 +205,22 @@ async def guide(pg, cx):
 async def lengths(pg, cx):
     await go(pg, "movies"); t = await pg.evaluate("(()=>{const p=DATA.movies[3];return [document.querySelectorAll('#out .card')[3].textContent,Math.floor(p.len/60)+'h '+p.len%60+'m']})()"); assert t[1].replace(" 0m", "") in t[0], t
 
+async def accessible(pg, cx): # keyboard focus is never lost, popups take it, and screen readers get names, headings and news
+    A = "(()=>{const e=document.activeElement;return e===document.body?'':e.id==='dlg'||e.id==='fil'?e.id:[...e.attributes].filter(a=>/^data-(c|v|b|quick|off|fil|new|k|m)$/.test(a.name)).map(a=>a.name).join()||e.tagName})()"; k = pg.keyboard
+    async def press(sel, want, why): await pg.focus(sel); await k.press("Enter"); await pg.wait_for_timeout(350); a = await pg.evaluate(A); assert want in a and a, f"{why}: focus went to '{a or 'nothing'}'"
+    async def said(where, want): await pg.wait_for_timeout(750); t = await pg.evaluate(f"document.querySelector('{where}').textContent"); assert want in t, f"announced '{t}', expected '{want}'"
+    H = "[...document.querySelectorAll('%s :is(h1,h2,h3,h4)')].filter(e=>e.checkVisibility()).map(e=>+e.tagName[1])"
+    async def order(root, first): h = await pg.evaluate(H % root); assert h and h[0] == first and all(b <= a + 1 for a, b in zip(h, h[1:])), f"heading order in {root}: {h}"
+    await go(pg, "switch"); await press("[data-c=ios]", "data-c", "changing list"); await press('[data-v="1"]', "data-v", "changing view"); await order("body", 1); assert await count(pg, "#out h3") > 5, "ratings need a heading per score"
+    await press('[data-b="9"]', "data-b", "filtering by score"); await press('[data-v="0"]', "data-v", "changing view back"); await press("[data-quick]", "data-off", "a genre shortcut"); await said("#say", "pick"); await press("[data-off]", "data-quick", "removing a filter")
+    await pg.focus("[data-fil]"); await k.press("Enter"); await pg.wait_for_timeout(400); assert await pg.evaluate("document.querySelector('#fil').contains(document.activeElement)"), "the filter sheet didn't take the focus"; await order("#fil", 2); await k.press("Escape"); await pg.wait_for_timeout(500); assert "data-fil" in await pg.evaluate(A), "closing the filters lost the focus"
+    await go(pg, "bga", 700); await pg.locator("#out .card >> nth=3").click(); await pg.wait_for_timeout(700); assert await pg.evaluate("document.querySelector('#dlg').contains(document.activeElement)"), "the popup didn't take the focus"
+    await order("#dlg", 2); assert await pg.evaluate("document.getElementById(document.querySelector('#dlg').getAttribute('aria-labelledby')).textContent===document.querySelector('#md h2').textContent"), "the popup isn't named after its pick"
+    assert not await pg.evaluate("[...document.querySelectorAll('.car img')].filter(i=>!i.alt.trim()).length"), "a popup photo has no description"; await pg.click('[data-go="1"]'); await said("#sayD", "5 of"); await close(pg)
+    if PHONE_NOW(pg): await pg.click("#sBtn")
+    await pg.fill("#q", "zzzq"); await said("#say", "Nothing matches"); await go(pg, "travel"); await press('[data-v="1"]', "data-v", "opening the map"); await press(".pin.cl", "data-m", "zooming the map")
+    for _ in range(12): await k.press("Tab"); await pg.wait_for_timeout(40); assert await pg.evaluate("(()=>{const g=document.activeElement;if(!g.matches('.pin'))return true;const r=g.getBoundingClientRect(),b=document.querySelector('#mapbox').getBoundingClientRect();return r.right>b.left&&r.left<b.right&&r.bottom>b.top&&r.top<b.bottom&&r.top>=0&&r.bottom<=innerHeight})()"), "the focus is on a pin he can't see"
+
 async def main():
     async with async_playwright() as p:
         exe = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser"); b = await p.chromium.launch(**({"executable_path": exe} if exe else {}))
@@ -212,7 +228,7 @@ async def main():
         await test("filters, phone", filters, b); await test("filters, computer", filters, b, phone=False); await test("closing the filters", filter_closing, b); await test("search everything, phone", search_all, b); await test("search everything, computer", search_all, b, phone=False); await test("sorting", sorting, b)
         await test("swiping between lists", swipe_lists, b); await test("tapping a tab again", tap_again, b); await test("tapping a tab again, computer", tap_again, b, phone=False); await test("my ratings to picks", ratings, b)
         await test("saved picks", saved, b); await test("closing the popup", popup_closing, b); await test("one photo at a time", photos, b); await test("swiping to the next pick", next_pick, b); await test("arrow keys, computer", arrow_keys, b, phone=False); await test("filters come back on the way up", filters_return, b); await test("each tab reopens the last list", remembers, b); await test("slow pictures", slow, b, delay=700)
-        await test("main buttons, phone", do_next, b); await test("main buttons, computer", do_next, b, phone=False); await test("messages show over the popup", messages, b); await test("genre shortcuts", shortcuts, b); await test("one-time guide, phone", guide, b); await test("one-time guide, computer", guide, b, phone=False); await test("movie lengths", lengths, b)
+        await test("main buttons, phone", do_next, b); await test("main buttons, computer", do_next, b, phone=False); await test("messages show over the popup", messages, b); await test("genre shortcuts", shortcuts, b); await test("one-time guide, phone", guide, b); await test("one-time guide, computer", guide, b, phone=False); await test("movie lengths", lengths, b); await test("keyboard and screen readers, phone", accessible, b); await test("keyboard and screen readers, computer", accessible, b, phone=False)
         await test("no internet", offline, b, net=False); await test("every place is reachable on the map", the_map, b, net=False); await test("dark mode follows the phone", theme, b, net=False, scheme="dark"); await test("fast tapping", rapid, b, net=False)
         await b.close()
     n = sum(r[1] is None for r in results); print(f"\n{n} of {len(results)} page tests passed"); sys.exit(n < len(results))

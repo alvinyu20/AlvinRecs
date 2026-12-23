@@ -14,7 +14,7 @@ This repo is Alvin's personal recommendations site (https://alvinyu20.github.io/
 ## 2. Look for new candidates (prescreen first, analyze second)
 Alvin worried that good titles were missing, so every update checks the wider pool, not just the existing lists. Read `pool/README.md` first.
 - `cd pool && python3 board_pool.py` (needs pandas, scikit-learn, scipy). It retrains on his new ratings, refreshes `data/model_scores.json`, and writes `board_screened.csv`. Consider rows with a blank `on_a_list` and a score of about 7.5+, newest first. Skip editions and reimplementations of games he has rated.
-- **Movies:** follow "Do this every quarter for movies" in `pool/README.md`. The first search missed recent films and all documentaries.
+- **Movies:** follow "Do this every quarter for movies" in `pool/README.md`. The first search missed recent films and all documentaries. Do the same for TV.
 - For movies, TV and video games, look for well-reviewed releases since the last update (and anything the pool README lists as browser-only, if a browser is available). Without a browser, use web search, and say in the report that the full database pull was skipped.
 - BGA: check the catalog for newly added games if a browser is available.
 - `python3 check/facts.py` also shows games that have come to Switch since last time, and running shows to look at again.

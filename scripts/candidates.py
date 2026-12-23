@@ -381,8 +381,9 @@ import wide_games, wide_media, wide_travel
 _have = {k: {x["t"] for x in L} for k, L in dict(g=GAMES, m=MOVIES, t=TV, b=BOARD, a=BGA).items()}
 GAMES += [x for x in wide_games.GAMES if x["t"] not in _have["g"]]
 MOVIES += [x for x in wide_media.MOVIES if x["t"] not in _have["m"]]
-import sweep_movies
+import sweep_movies, sweep_tv
 MOVIES += sweep_movies.MOVIES
+TV += sweep_tv.TV
 TV += [x for x in wide_media.TV if x["t"] not in _have["t"]]
 BOARD += [x for x in wide_media.BOARD if x["t"] not in _have["b"]]
 BGA += [x for x in wide_media.BGA if x["t"] not in _have["a"]]

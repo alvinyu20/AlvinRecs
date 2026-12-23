@@ -29,6 +29,9 @@ for cat, (c, lists) in CATS.items():
             if not l.strip(): continue
             t, fit, near = l.rstrip("\n").split("\t"); t = names.get(strip(t), strip(t)); near = [strip(x) for x in near.split("|")]
             assert len(near) == 5 and all(x in names for x in near), f"{c}: closest titles must be copied from pool.txt: {l}"; assert 0 <= float(fit) <= 10
-            if t in rows: same.append(abs(float(rows[t][1]) - float(fit))); continue
-            add.append(f"{t}\t{float(fit)}\t{'|'.join(names[x] for x in near)}\n")
-        open(f"../blind/{c}.tsv", "a").writelines(add); print(c, "added", len(add), "rows;", f"repeats differ by {sum(same) / len(same):.1f} on average (under 1 is good)" if same else "no repeats")
+            if t in rows: same.append(float(fit) - float(rows[t][1])); continue
+            add.append((t, float(fit), "|".join(names[x] for x in near)))
+        # some judges are more generous than others, which would lift every new title, so new scores are moved back onto the old scale
+        shift = sum(same) / len(same) if len(same) >= 10 else 0; left = [abs(x - shift) for x in same]
+        open(f"../blind/{c}.tsv", "a").writelines(f"{t}\t{min(10, max(0, round(fit - shift, 1)))}\t{near}\n" for t, fit, near in add)
+        print(c, "added", len(add), "rows;", f"this judge scored repeats {shift:+.1f} compared with before (corrected), and after that they differ by {sum(left) / len(left):.1f} on average (under 1 is good)" if same else "no repeats, so generosity can't be corrected")

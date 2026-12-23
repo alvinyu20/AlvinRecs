@@ -41,13 +41,13 @@
   "match_public_only": 0.15,
   "typical_miss": 1.24,
   "guess_miss": 1.35,
-  "top_fifth_8plus": 0.59,
+  "top_fifth_8plus": 0.62,
   "all_8plus": 0.42,
   "low": -1.56,
   "high": 1.46,
   "yours": {},
   "balance": {
-   "start": 7.12,
+   "start": 7.13,
    "quality": 0.24,
    "similar": 0.58,
    "taste": 0.26,
@@ -76,11 +76,11 @@
   "guess_miss": 1.24,
   "top_fifth_8plus": 0.77,
   "all_8plus": 0.74,
-  "low": -1.61,
-  "high": 1.38,
+  "low": -1.6,
+  "high": 1.37,
   "yours": {},
   "balance": {
-   "start": 8.17,
+   "start": 8.16,
    "quality": 0.24,
    "similar": 0.58,
    "taste": 0.26,
@@ -89,14 +89,14 @@
   "chance_check": [
    [
     0.58,
-    0.65
+    0.61
    ],
    [
     0.72,
-    0.78
+    0.83
    ],
    [
-    0.87,
+    0.88,
     0.78
    ]
   ]

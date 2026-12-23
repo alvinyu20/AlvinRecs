@@ -8304,7 +8304,7 @@
 "why": "The other Park Chan-wook masterpiece. Its twist structure is in the same league as Memento and The Handmaiden.",
 "risk": "Brutal violence, and one infamous scene.",
 "pred": 8.3,
-"exact": 8.287,
+"exact": 8.279,
 "lo": 6.7,
 "hi": 9.7,
 "p8": 75,
@@ -8351,7 +8351,7 @@
 "why": "Four boys go looking for a body. The defining friendship film.",
 "risk": "Gentle by modern standards.",
 "pred": 8.2,
-"exact": 8.234,
+"exact": 8.226,
 "lo": 6.7,
 "hi": 9.7,
 "p8": 75,
@@ -8392,60 +8392,13 @@
 "group": "Best bets"
 },
 {
-"t": "Kishkindha Kaandam",
-"y": 2024,
-"tag": "India · family mystery",
-"why": "A forest officer's new wife looks into his father's missing gun and his missing son. Each answer changes what you thought the film was about.",
-"risk": "Quiet for the first half hour, and it's in Malayalam.",
-"pred": 8.1,
-"exact": 8.125,
-"lo": 6.6,
-"hi": 9.6,
-"p8": 72,
-"q": 7.2,
-"fit": 0.9,
-"pub": {
-"imdb_z": 0.26
-},
-"judged": true,
-"comps": [
-{
-"t": "The Father",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Mother",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Memento",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Monster",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Memories of Murder",
-"s": 10,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Best bets"
-},
-{
 "t": "American History X",
 "y": 1998,
 "tag": "US · drama",
 "why": "Edward Norton as a neo-Nazi trying to pull his brother back out.",
 "risk": "Brutal, and blunt about its message.",
 "pred": 8.1,
-"exact": 8.122,
+"exact": 8.115,
 "lo": 6.6,
 "hi": 9.6,
 "p8": 72,
@@ -8492,7 +8445,7 @@
 "why": "An Oscar-winning murder mystery and a love story told across 25 years.",
 "risk": "Slow first act.",
 "pred": 8.1,
-"exact": 8.117,
+"exact": 8.111,
 "lo": 6.6,
 "hi": 9.6,
 "p8": 72,
@@ -8539,7 +8492,7 @@
 "why": "A Beirut street kid sues his parents for giving him life.",
 "risk": "Devastating.",
 "pred": 8.1,
-"exact": 8.087,
+"exact": 8.082,
 "lo": 6.5,
 "hi": 9.5,
 "p8": 70,
@@ -8580,16 +8533,63 @@
 "group": "Best bets"
 },
 {
+"t": "Kishkindha Kaandam",
+"y": 2024,
+"tag": "India · family mystery",
+"why": "A forest officer's new wife looks into his father's missing gun and his missing son. Each answer changes what you thought the film was about.",
+"risk": "Quiet for the first half hour, and it's in Malayalam.",
+"pred": 8.1,
+"exact": 8.064,
+"lo": 6.5,
+"hi": 9.5,
+"p8": 70,
+"q": 7.2,
+"fit": 0.9,
+"pub": {
+"imdb_z": 0.26
+},
+"judged": true,
+"comps": [
+{
+"t": "The Father",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Mother",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Monster",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Memories of Murder",
+"s": 10,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Best bets"
+},
+{
 "t": "Incendies",
 "y": 2010,
 "tag": "Canada · drama mystery",
 "why": "Villeneuve's devastating mystery, built like a puzzle box with a reveal that floors people.",
 "risk": "Heavy subject matter (civil war).",
 "pred": 8.0,
-"exact": 8.036,
+"exact": 8.032,
 "lo": 6.5,
 "hi": 9.5,
-"p8": 69,
+"p8": 68,
 "q": 7.3,
 "fit": 0.7,
 "pub": {
@@ -8627,60 +8627,13 @@
 "group": "Best bets"
 },
 {
-"t": "The Remarkable Life of Ibelin",
-"y": 2024,
-"tag": "Norway · documentary",
-"why": "A disabled gamer dies at 25, and his parents discover he'd had a whole life and real friends inside World of Warcraft. It won the directing and audience awards at Sundance.",
-"risk": "You'll cry. Some of it plays out as game animation.",
-"pred": 8.0,
-"exact": 7.988,
-"lo": 6.4,
-"hi": 9.4,
-"p8": 68,
-"q": 7.2,
-"fit": 0.8,
-"pub": {
-"imdb_z": 0.41
-},
-"judged": true,
-"comps": [
-{
-"t": "Me and Earl and the Dying Girl",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "The Intouchables",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Her",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "The Perks of Being a Wallflower",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Coco",
-"s": 8,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Best bets"
-},
-{
 "t": "Sing Street",
 "y": 2016,
 "tag": "Ireland · coming of age",
 "why": "A Dublin teen starts a band in 1985 to impress a girl. Great original songs.",
 "risk": "A feel-good fantasy by the end.",
 "pred": 8.0,
-"exact": 7.963,
+"exact": 7.958,
 "lo": 6.4,
 "hi": 9.4,
 "p8": 67,
@@ -8727,7 +8680,7 @@
 "why": "A lonely Melbourne girl and a New Yorker with Asperger's write to each other for 20 years. Funny, then devastating.",
 "risk": "Much sadder than it looks.",
 "pred": 7.9,
-"exact": 7.948,
+"exact": 7.945,
 "lo": 6.4,
 "hi": 9.4,
 "p8": 67,
@@ -8768,20 +8721,20 @@
 "group": "Strong"
 },
 {
-"t": "Memoir of a Snail",
+"t": "The Remarkable Life of Ibelin",
 "y": 2024,
-"tag": "Australia · stop-motion tragicomedy",
-"why": "From the maker of Mary and Max: a lonely snail collector looks back on being separated from her twin brother. Funny and very sad.",
-"risk": "For adults only, and bleak for long stretches.",
+"tag": "Norway · documentary",
+"why": "A disabled gamer dies at 25, and his parents discover he'd had a whole life and real friends inside World of Warcraft. It won the directing and audience awards at Sundance.",
+"risk": "You'll cry. Some of it plays out as game animation.",
 "pred": 7.9,
-"exact": 7.939,
+"exact": 7.933,
 "lo": 6.4,
 "hi": 9.4,
 "p8": 67,
-"q": 7.1,
-"fit": 0.8,
+"q": 7.2,
+"fit": 0.7,
 "pub": {
-"imdb_z": -0.07
+"imdb_z": 0.41
 },
 "judged": true,
 "comps": [
@@ -8791,23 +8744,23 @@
 "cat": "movies"
 },
 {
-"t": "Amélie",
+"t": "The Intouchables",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Her",
 "s": 7,
-"cat": "movies"
-},
-{
-"t": "The Whale",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Isle of Dogs",
-"s": 8,
 "cat": "movies"
 },
 {
 "t": "The Perks of Being a Wallflower",
 "s": 9,
+"cat": "movies"
+},
+{
+"t": "Coco",
+"s": 8,
 "cat": "movies"
 }
 ],
@@ -8821,7 +8774,7 @@
 "why": "A quiet student befriends a classmate with a terminal illness. Designed to wreck you.",
 "risk": "A familiar sick-lit setup.",
 "pred": 7.9,
-"exact": 7.933,
+"exact": 7.929,
 "lo": 6.4,
 "hi": 9.4,
 "p8": 67,
@@ -8868,7 +8821,7 @@
 "why": "A redemption story about bullying and deafness, the most emotional modern anime outside Ghibli.",
 "risk": "Long (2h10m).",
 "pred": 7.9,
-"exact": 7.904,
+"exact": 7.902,
 "lo": 6.3,
 "hi": 9.4,
 "p8": 66,
@@ -8909,46 +8862,46 @@
 "group": "Strong"
 },
 {
-"t": "Minding the Gap",
-"y": 2018,
-"tag": "US · skateboarding documentary",
-"why": "Three friends film themselves skating as teenagers, and the footage slowly turns into a film about growing up around violence at home.",
-"risk": "Deals directly with domestic abuse.",
+"t": "Memoir of a Snail",
+"y": 2024,
+"tag": "Australia · stop-motion tragicomedy",
+"why": "From the maker of Mary and Max: a lonely snail collector looks back on being separated from her twin brother. Funny and very sad.",
+"risk": "For adults only, and bleak for long stretches.",
 "pred": 7.9,
-"exact": 7.886,
+"exact": 7.884,
 "lo": 6.3,
 "hi": 9.3,
 "p8": 65,
-"q": 7.2,
-"fit": 0.7,
+"q": 7.1,
+"fit": 0.8,
 "pub": {
-"imdb_z": 0.24
+"imdb_z": -0.07
 },
 "judged": true,
 "comps": [
 {
-"t": "Short Term 12",
+"t": "Me and Earl and the Dying Girl",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Amélie",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Whale",
 "s": 8,
 "cat": "movies"
 },
 {
-"t": "Moonlight",
-"s": 7,
+"t": "Isle of Dogs",
+"s": 8,
 "cat": "movies"
 },
 {
-"t": "Dìdi",
+"t": "The Perks of Being a Wallflower",
 "s": 9,
-"cat": "movies"
-},
-{
-"t": "Lady Bird",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Minari",
-"s": 7,
 "cat": "movies"
 }
 ],
@@ -9009,10 +8962,10 @@
 "why": "A cable operator outsmarts the police to protect his family. A clever twist thriller.",
 "risk": "Songs and a long runtime.",
 "pred": 7.9,
-"exact": 7.858,
+"exact": 7.851,
 "lo": 6.3,
 "hi": 9.3,
-"p8": 64,
+"p8": 63,
 "q": 7.3,
 "fit": 0.6,
 "pub": {
@@ -9056,7 +9009,7 @@
 "why": "Top-tier emotional impact and acting, and it isn't on your list.",
 "risk": "Some '90s sentimentality.",
 "pred": 7.8,
-"exact": 7.84,
+"exact": 7.838,
 "lo": 6.3,
 "hi": 9.3,
 "p8": 62,
@@ -9094,148 +9047,54 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Strong"
 },
 {
-"t": "The Usual Suspects",
-"y": 1995,
-"tag": "US · crime twist",
-"why": "One of the great twist endings, in the Fight Club and Prestige tradition.",
-"risk": "The twist is easy to have spoiled.",
+"t": "Minding the Gap",
+"y": 2018,
+"tag": "US · skateboarding documentary",
+"why": "Three friends film themselves skating as teenagers, and the footage slowly turns into a film about growing up around violence at home.",
+"risk": "Deals directly with domestic abuse.",
 "pred": 7.8,
-"exact": 7.832,
-"lo": 6.3,
-"hi": 9.3,
-"p8": 62,
-"q": 7.4,
-"fit": 0.4,
-"pub": {
-"imdb_z": 1.24
-},
-"judged": true,
-"comps": [
-{
-"t": "Pulp Fiction",
-"s": 6,
-"cat": "movies"
-},
-{
-"t": "The Prestige",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Memento",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Shutter Island",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Fight Club",
-"s": 10,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Nine Queens",
-"y": 2000,
-"tag": "Argentina · con artists",
-"why": "Two small-time swindlers stumble into one huge scam over a single day in Buenos Aires.",
-"risk": "Talky, and the final twist divides people.",
-"pred": 7.8,
-"exact": 7.831,
+"exact": 7.83,
 "lo": 6.3,
 "hi": 9.3,
 "p8": 62,
 "q": 7.2,
 "fit": 0.6,
 "pub": {
-"imdb_z": 0.11
+"imdb_z": 0.24
 },
 "judged": true,
 "comps": [
 {
-"t": "The Prestige",
-"s": 10,
+"t": "Short Term 12",
+"s": 8,
 "cat": "movies"
 },
 {
-"t": "The Handmaiden",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "The Big Short",
+"t": "Moonlight",
 "s": 7,
 "cat": "movies"
 },
 {
-"t": "Memento",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Parasite",
+"t": "Dìdi",
 "s": 9,
 "cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
 },
 {
-"t": "The Hunt",
-"y": 2012,
-"tag": "Denmark · drama",
-"why": "A teacher is falsely accused, and a small town turns on him. Mads Mikkelsen.",
-"risk": "Very hard to watch.",
-"pred": 7.8,
-"exact": 7.827,
-"lo": 6.3,
-"hi": 9.3,
-"p8": 61,
-"q": 7.3,
-"fit": 0.5,
-"pub": {
-"imdb_z": 0.86
-},
-"judged": true,
-"comps": [
-{
-"t": "After Lucia",
-"s": 8,
+"t": "Lady Bird",
+"s": 9,
 "cat": "movies"
 },
 {
-"t": "A Separation",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Monster",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Mother",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Manchester by the Sea",
+"t": "Minari",
 "s": 7,
 "cat": "movies"
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Strong"
 },
 {
 "t": "Look Back",
@@ -9244,7 +9103,7 @@
 "why": "An hour-long anime about two girls who draw manga. It's one of the most moving films of the decade, per minute.",
 "risk": "It's short, so watch it for impact, not scope.",
 "pred": 7.8,
-"exact": 7.826,
+"exact": 7.825,
 "lo": 6.3,
 "hi": 9.3,
 "p8": 61,
@@ -9282,33 +9141,43 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Strong"
 },
 {
-"t": "Kneecap",
-"y": 2024,
-"tag": "Ireland · music comedy",
-"why": "A Belfast rap trio play themselves in a wild, drug-fueled version of how they started rapping in Irish.",
-"risk": "Loud and crude, and you'll want subtitles.",
+"t": "The Usual Suspects",
+"y": 1995,
+"tag": "US · crime twist",
+"why": "One of the great twist endings, in the Fight Club and Prestige tradition.",
+"risk": "The twist is easy to have spoiled.",
 "pred": 7.8,
-"exact": 7.802,
-"lo": 6.2,
+"exact": 7.825,
+"lo": 6.3,
 "hi": 9.3,
-"p8": 59,
-"q": 7.0,
-"fit": 0.8,
+"p8": 61,
+"q": 7.4,
+"fit": 0.4,
 "pub": {
-"imdb_z": -0.41
+"imdb_z": 1.24
 },
 "judged": true,
 "comps": [
 {
-"t": "BlacKkKlansman",
-"s": 8,
+"t": "Pulp Fiction",
+"s": 6,
 "cat": "movies"
 },
 {
-"t": "Superbad",
+"t": "The Prestige",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Shutter Island",
 "s": 8,
 "cat": "movies"
 },
@@ -9316,20 +9185,104 @@
 "t": "Fight Club",
 "s": 10,
 "cat": "movies"
+}
+],
+"dupe": [],
+"group": "Strong"
 },
 {
-"t": "City of God",
-"s": 10,
+"t": "The Hunt",
+"y": 2012,
+"tag": "Denmark · drama",
+"why": "A teacher is falsely accused, and a small town turns on him. Mads Mikkelsen.",
+"risk": "Very hard to watch.",
+"pred": 7.8,
+"exact": 7.825,
+"lo": 6.3,
+"hi": 9.3,
+"p8": 61,
+"q": 7.3,
+"fit": 0.5,
+"pub": {
+"imdb_z": 0.86
+},
+"judged": true,
+"comps": [
+{
+"t": "After Lucia",
+"s": 8,
 "cat": "movies"
 },
 {
-"t": "The Wolf of Wall Street",
+"t": "A Separation",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Monster",
 "s": 8,
+"cat": "movies"
+},
+{
+"t": "Mother",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Manchester by the Sea",
+"s": 7,
 "cat": "movies"
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Strong"
+},
+{
+"t": "Nine Queens",
+"y": 2000,
+"tag": "Argentina · con artists",
+"why": "Two small-time swindlers stumble into one huge scam over a single day in Buenos Aires.",
+"risk": "Talky, and the final twist divides people.",
+"pred": 7.8,
+"exact": 7.822,
+"lo": 6.3,
+"hi": 9.3,
+"p8": 60,
+"q": 7.2,
+"fit": 0.6,
+"pub": {
+"imdb_z": 0.11
+},
+"judged": true,
+"comps": [
+{
+"t": "The Prestige",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "The Handmaiden",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "The Big Short",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Parasite",
+"s": 9,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Strong"
 },
 {
 "t": "Wolf Children",
@@ -9338,7 +9291,7 @@
 "why": "Hosoda's single-mother fable, and one of anime's biggest tearjerkers.",
 "risk": "Gentle pacing.",
 "pred": 7.8,
-"exact": 7.78,
+"exact": 7.781,
 "lo": 6.2,
 "hi": 9.2,
 "p8": 59,
@@ -9376,7 +9329,54 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Strong"
+},
+{
+"t": "You Can See Everything",
+"y": 2026,
+"tag": "US · documentary comedy",
+"why": "Nathan Fielder films Elizabeth Holmes at home in the weeks before prison, and it keeps getting stranger. You gave both of his shows a 10. New York's film critics named it the best film of 2026.",
+"risk": "Almost three hours of very awkward people.",
+"pred": 7.8,
+"exact": 7.77,
+"lo": 6.2,
+"hi": 9.2,
+"p8": 59,
+"q": 7.5,
+"fit": 0.3,
+"pub": {
+"imdb_z": 1.39
+},
+"judged": true,
+"comps": [
+{
+"t": "This Place Rules",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Disaster Artist",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Gone Girl",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Wolf of Wall Street",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Social Network",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Strong"
 },
 {
 "t": "Inside Out",
@@ -9385,7 +9385,7 @@
 "why": "The Pixar film with the most original premise, and it isn't in your ratings.",
 "risk": "Your Pixar ratings cap around 8.",
 "pred": 7.8,
-"exact": 7.759,
+"exact": 7.76,
 "lo": 6.2,
 "hi": 9.2,
 "p8": 58,
@@ -9423,7 +9423,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Strong"
 },
 {
 "t": "Dead Poets Society",
@@ -9432,7 +9432,7 @@
 "why": "A classic coming-of-age tearjerker, squarely the kind you rate 9 and up.",
 "risk": "Earnest to the point of cliché for some.",
 "pred": 7.8,
-"exact": 7.758,
+"exact": 7.755,
 "lo": 6.2,
 "hi": 9.2,
 "p8": 58,
@@ -9470,7 +9470,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Strong"
 },
 {
 "t": "Cinema Paradiso",
@@ -9479,7 +9479,7 @@
 "why": "A boy and a projectionist in a Sicilian village. Famous ending.",
 "risk": "Old-fashioned.",
 "pred": 7.8,
-"exact": 7.756,
+"exact": 7.754,
 "lo": 6.2,
 "hi": 9.2,
 "p8": 58,
@@ -9517,7 +9517,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Strong"
 },
 {
 "t": "Before Sunset",
@@ -9526,7 +9526,7 @@
 "why": "They meet again nine years later with 80 minutes to spare. The ending is perfect.",
 "risk": "See Before Sunrise first.",
 "pred": 7.7,
-"exact": 7.746,
+"exact": 7.744,
 "lo": 6.2,
 "hi": 9.2,
 "p8": 58,
@@ -9567,186 +9567,45 @@
 "group": "Worth a look"
 },
 {
-"t": "Waltz with Bashir",
-"y": 2008,
-"tag": "Israel · animated documentary",
-"why": "A director can't remember his part in the 1982 Lebanon war, so he interviews old army friends to piece it together.",
-"risk": "The ending switches to real footage of a massacre.",
+"t": "Kneecap",
+"y": 2024,
+"tag": "Ireland · music comedy",
+"why": "A Belfast rap trio play themselves in a wild, drug-fueled version of how they started rapping in Irish.",
+"risk": "Loud and crude, and you'll want subtitles.",
 "pred": 7.7,
-"exact": 7.737,
+"exact": 7.744,
 "lo": 6.2,
 "hi": 9.2,
 "p8": 58,
-"q": 7.2,
-"fit": 0.5,
+"q": 7.0,
+"fit": 0.7,
 "pub": {
-"imdb_z": 0.29
+"imdb_z": -0.41
 },
 "judged": true,
 "comps": [
 {
-"t": "Grave of the Fireflies",
+"t": "BlacKkKlansman",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Superbad",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Fight Club",
 "s": 10,
 "cat": "movies"
 },
 {
-"t": "First They Killed My Father",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "1917",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Memento",
+"t": "City of God",
 "s": 10,
-"cat": "movies"
-},
-{
-"t": "The Pianist",
-"s": 6,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "You Can See Everything",
-"y": 2026,
-"tag": "US · documentary comedy",
-"why": "Nathan Fielder films Elizabeth Holmes at home in the weeks before prison, and it keeps getting stranger. You gave both of his shows a 10. New York's film critics named it the best film of 2026.",
-"risk": "Almost three hours of very awkward people.",
-"pred": 7.7,
-"exact": 7.736,
-"lo": 6.2,
-"hi": 9.2,
-"p8": 58,
-"q": 7.5,
-"fit": 0.2,
-"pub": {
-"imdb_z": 1.39
-},
-"judged": true,
-"comps": [
-{
-"t": "This Place Rules",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "The Disaster Artist",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Gone Girl",
-"s": 7,
 "cat": "movies"
 },
 {
 "t": "The Wolf of Wall Street",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "The Social Network",
-"s": 8,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Flee",
-"y": 2021,
-"tag": "Denmark · animated documentary",
-"why": "A man tells a friend, for the first time, how he really escaped Afghanistan as a boy. Animated to protect who he is.",
-"risk": "Heavy, though it ends gently.",
-"pred": 7.7,
-"exact": 7.734,
-"lo": 6.2,
-"hi": 9.2,
-"p8": 58,
-"q": 7.1,
-"fit": 0.6,
-"pub": {
-"imdb_z": 0.1
-},
-"judged": true,
-"comps": [
-{
-"t": "Lion",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "First They Killed My Father",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Moonlight",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Grave of the Fireflies",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Call Me by Your Name",
-"s": 7,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Dear Zachary",
-"y": 2008,
-"tag": "US · true crime documentary",
-"why": "A filmmaker starts a tribute to his murdered best friend, made for the friend's baby son. Don't read anything about it first.",
-"risk": "One of the most upsetting films there is.",
-"pred": 7.7,
-"exact": 7.717,
-"lo": 6.2,
-"hi": 9.2,
-"p8": 58,
-"q": 7.4,
-"fit": 0.3,
-"pub": {
-"imdb_z": 1.17
-},
-"judged": true,
-"comps": [
-{
-"t": "Manchester by the Sea",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Room",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "After Lucia",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Three Billboards",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Lion",
 "s": 8,
 "cat": "movies"
 }
@@ -9761,7 +9620,7 @@
 "why": "Humanity can't have children, and one woman is pregnant. The long takes are famous for a reason.",
 "risk": "Relentlessly grim.",
 "pred": 7.7,
-"exact": 7.707,
+"exact": 7.705,
 "lo": 6.1,
 "hi": 9.2,
 "p8": 57,
@@ -9802,154 +9661,13 @@
 "group": "Worth a look"
 },
 {
-"t": "Maharaja",
-"y": 2024,
-"tag": "India · revenge thriller",
-"why": "A barber walks into a police station to report a stolen dustbin and won't leave. The timeline is a puzzle that clicks at the end.",
-"risk": "Brutal, including sexual violence.",
-"pred": 7.7,
-"exact": 7.698,
-"lo": 6.1,
-"hi": 9.2,
-"p8": 57,
-"q": 7.3,
-"fit": 0.4,
-"pub": {
-"imdb_z": 0.84
-},
-"judged": true,
-"comps": [
-{
-"t": "Mother",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Memento",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Pulp Fiction",
-"s": 6,
-"cat": "movies"
-},
-{
-"t": "Memories of Murder",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Promising Young Woman",
-"s": 7,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Homebound",
-"y": 2025,
-"tag": "India · friendship drama",
-"why": "Two childhood friends, one Muslim and one Dalit, chase police jobs to earn some respect. Based on a true story from the pandemic.",
-"risk": "Heartbreaking from the midpoint on.",
-"pred": 7.7,
-"exact": 7.692,
-"lo": 6.1,
-"hi": 9.1,
-"p8": 57,
-"q": 7.1,
-"fit": 0.6,
-"pub": {
-"imdb_z": 0.09
-},
-"judged": true,
-"comps": [
-{
-"t": "Slumdog Millionaire",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Moonlight",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Shoplifters",
-"s": 6,
-"cat": "movies"
-},
-{
-"t": "Soulmate",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Ordinary People",
-"s": 8,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "The Way Way Back",
-"y": 2013,
-"tag": "US · coming of age",
-"why": "An awkward teen finds a second family at a run-down water park.",
-"risk": "Familiar beats.",
-"pred": 7.7,
-"exact": 7.686,
-"lo": 6.1,
-"hi": 9.1,
-"p8": 57,
-"q": 6.9,
-"fit": 0.8,
-"pub": {
-"imdb_z": -0.82
-},
-"judged": true,
-"comps": [
-{
-"t": "Superbad",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "The Edge of Seventeen",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Lady Bird",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "The Perks of Being a Wallflower",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Dìdi",
-"s": 9,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Portrait of a Lady on Fire",
 "y": 2019,
 "tag": "France · period romance",
 "why": "A painter secretly studies the bride she must paint. The last shot is an all-timer.",
 "risk": "Deliberately slow first hour.",
 "pred": 7.7,
-"exact": 7.683,
+"exact": 7.681,
 "lo": 6.1,
 "hi": 9.1,
 "p8": 57,
@@ -9990,20 +9708,67 @@
 "group": "Worth a look"
 },
 {
-"t": "For Sama",
-"y": 2019,
-"tag": "UK/Syria · war documentary",
-"why": "A young mother films five years of war in Aleppo as a letter to her baby daughter.",
-"risk": "Real footage of wounded and dying children.",
+"t": "The Way Way Back",
+"y": 2013,
+"tag": "US · coming of age",
+"why": "An awkward teen finds a second family at a run-down water park.",
+"risk": "Familiar beats.",
 "pred": 7.7,
-"exact": 7.683,
+"exact": 7.681,
 "lo": 6.1,
 "hi": 9.1,
 "p8": 57,
-"q": 7.4,
-"fit": 0.3,
+"q": 6.9,
+"fit": 0.8,
 "pub": {
-"imdb_z": 1.02
+"imdb_z": -0.82
+},
+"judged": true,
+"comps": [
+{
+"t": "Superbad",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Edge of Seventeen",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Lady Bird",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "The Perks of Being a Wallflower",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Dìdi",
+"s": 9,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Waltz with Bashir",
+"y": 2008,
+"tag": "Israel · animated documentary",
+"why": "A director can't remember his part in the 1982 Lebanon war, so he interviews old army friends to piece it together.",
+"risk": "The ending switches to real footage of a massacre.",
+"pred": 7.7,
+"exact": 7.681,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 57,
+"q": 7.2,
+"fit": 0.5,
+"pub": {
+"imdb_z": 0.29
 },
 "judged": true,
 "comps": [
@@ -10013,13 +9778,50 @@
 "cat": "movies"
 },
 {
-"t": "Life Is Beautiful",
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "1917",
 "s": 8,
 "cat": "movies"
 },
 {
-"t": "Room",
-"s": 7,
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "The Pianist",
+"s": 6,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Flee",
+"y": 2021,
+"tag": "Denmark · animated documentary",
+"why": "A man tells a friend, for the first time, how he really escaped Afghanistan as a boy. Animated to protect who he is.",
+"risk": "Heavy, though it ends gently.",
+"pred": 7.7,
+"exact": 7.68,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 57,
+"q": 7.1,
+"fit": 0.6,
+"pub": {
+"imdb_z": 0.1
+},
+"judged": true,
+"comps": [
+{
+"t": "Lion",
+"s": 8,
 "cat": "movies"
 },
 {
@@ -10028,8 +9830,18 @@
 "cat": "movies"
 },
 {
-"t": "The Pianist",
-"s": 6,
+"t": "Moonlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Call Me by Your Name",
+"s": 7,
 "cat": "movies"
 }
 ],
@@ -10043,7 +9855,7 @@
 "why": "Satoshi Kon's idol-stalker thriller. Black Swan borrowed from it.",
 "risk": "Disturbing, and close to horror.",
 "pred": 7.7,
-"exact": 7.678,
+"exact": 7.675,
 "lo": 6.1,
 "hi": 9.1,
 "p8": 57,
@@ -10090,7 +9902,7 @@
 "why": "A man is stranded on an island in the middle of Seoul, and a recluse watches him by telephoto lens. Original, funny and moving.",
 "risk": "The quirky tone won't suit everyone.",
 "pred": 7.7,
-"exact": 7.669,
+"exact": 7.67,
 "lo": 6.1,
 "hi": 9.1,
 "p8": 57,
@@ -10131,18 +9943,253 @@
 "group": "Worth a look"
 },
 {
+"t": "Dear Zachary",
+"y": 2008,
+"tag": "US · true crime documentary",
+"why": "A filmmaker starts a tribute to his murdered best friend, made for the friend's baby son. Don't read anything about it first.",
+"risk": "One of the most upsetting films there is.",
+"pred": 7.7,
+"exact": 7.664,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 57,
+"q": 7.4,
+"fit": 0.3,
+"pub": {
+"imdb_z": 1.17
+},
+"judged": true,
+"comps": [
+{
+"t": "Manchester by the Sea",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Room",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "After Lucia",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Three Billboards",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Lion",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Ex Machina",
+"y": 2014,
+"tag": "UK · AI thriller",
+"why": "A programmer is asked to test whether a robot is conscious, and it plays him. Feels like a top Black Mirror episode.",
+"risk": "Cold.",
+"pred": 7.7,
+"exact": 7.656,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 56,
+"q": 7.1,
+"fit": 0.6,
+"pub": {
+"imdb_z": -0.27
+},
+"judged": true,
+"comps": [
+{
+"t": "Her",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Get Out",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Social Network",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Menu",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Handmaiden",
+"s": 10,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Maharaja",
+"y": 2024,
+"tag": "India · revenge thriller",
+"why": "A barber walks into a police station to report a stolen dustbin and won't leave. The timeline is a puzzle that clicks at the end.",
+"risk": "Brutal, including sexual violence.",
+"pred": 7.6,
+"exact": 7.641,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 56,
+"q": 7.3,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.84
+},
+"judged": true,
+"comps": [
+{
+"t": "Mother",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Pulp Fiction",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Memories of Murder",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Promising Young Woman",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Homebound",
+"y": 2025,
+"tag": "India · friendship drama",
+"why": "Two childhood friends, one Muslim and one Dalit, chase police jobs to earn some respect. Based on a true story from the pandemic.",
+"risk": "Heartbreaking from the midpoint on.",
+"pred": 7.6,
+"exact": 7.637,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 56,
+"q": 7.1,
+"fit": 0.5,
+"pub": {
+"imdb_z": 0.09
+},
+"judged": true,
+"comps": [
+{
+"t": "Slumdog Millionaire",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Moonlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Shoplifters",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Soulmate",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Ordinary People",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "For Sama",
+"y": 2019,
+"tag": "UK/Syria · war documentary",
+"why": "A young mother films five years of war in Aleppo as a letter to her baby daughter.",
+"risk": "Real footage of wounded and dying children.",
+"pred": 7.6,
+"exact": 7.629,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 56,
+"q": 7.4,
+"fit": 0.2,
+"pub": {
+"imdb_z": 1.02
+},
+"judged": true,
+"comps": [
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Life Is Beautiful",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Room",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Pianist",
+"s": 6,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Searching for Sugar Man",
 "y": 2012,
 "tag": "Sweden/UK · music documentary mystery",
 "why": "A Detroit singer flopped at home and never knew he was a superstar in South Africa, where fans believed he was dead. It won the documentary Oscar.",
 "risk": "It leaves out that he was also popular in Australia.",
-"pred": 7.7,
-"exact": 7.669,
+"pred": 7.6,
+"exact": 7.614,
 "lo": 6.1,
 "hi": 9.1,
-"p8": 57,
+"p8": 56,
 "q": 7.3,
-"fit": 0.4,
+"fit": 0.3,
 "pub": {
 "imdb_z": 0.65
 },
@@ -10183,13 +10230,13 @@
 "tag": "US · stop-motion fantasy",
 "why": "A girl goes into a magical forest outside Portland to get her baby brother back. From Laika, the studio behind Coraline and Kubo.",
 "risk": "A fairly familiar quest story.",
-"pred": 7.7,
-"exact": 7.665,
-"lo": 6.1,
+"pred": 7.6,
+"exact": 7.61,
+"lo": 6.0,
 "hi": 9.1,
-"p8": 57,
+"p8": 56,
 "q": 7.4,
-"fit": 0.3,
+"fit": 0.2,
 "pub": {
 "imdb_z": 0.99
 },
@@ -10225,155 +10272,14 @@
 "group": "Worth a look"
 },
 {
-"t": "Ex Machina",
-"y": 2014,
-"tag": "UK · AI thriller",
-"why": "A programmer is asked to test whether a robot is conscious, and it plays him. Feels like a top Black Mirror episode.",
-"risk": "Cold.",
-"pred": 7.7,
-"exact": 7.66,
-"lo": 6.1,
-"hi": 9.1,
-"p8": 57,
-"q": 7.1,
-"fit": 0.6,
-"pub": {
-"imdb_z": -0.27
-},
-"judged": true,
-"comps": [
-{
-"t": "Her",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Get Out",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "The Social Network",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "The Menu",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "The Handmaiden",
-"s": 10,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Exit Through the Gift Shop",
-"y": 2010,
-"tag": "UK · documentary comedy",
-"why": "A shopkeeper films street artists until Banksy turns the camera around on him. People still argue over whether it's a prank.",
-"risk": "If you don't care about street art, it starts slowly.",
-"pred": 7.6,
-"exact": 7.649,
-"lo": 6.1,
-"hi": 9.1,
-"p8": 56,
-"q": 7.2,
-"fit": 0.4,
-"pub": {
-"imdb_z": 0.11
-},
-"judged": true,
-"comps": [
-{
-"t": "The Disaster Artist",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Fight Club",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "This Place Rules",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "The Big Short",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Marty Supreme",
-"s": 7,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "O.J.: Made in America",
-"y": 2016,
-"tag": "US · true crime documentary",
-"why": "The O.J. Simpson story as a history of race, fame and Los Angeles. It won the documentary Oscar.",
-"risk": "Nearly eight hours. Watch it in its five parts.",
-"pred": 7.6,
-"exact": 7.629,
-"lo": 6.1,
-"hi": 9.1,
-"p8": 56,
-"q": 7.6,
-"fit": 0.0,
-"pub": {
-"imdb_z": 1.78
-},
-"judged": true,
-"comps": [
-{
-"t": "BlacKkKlansman",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "12 Angry Men",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Spotlight",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "King Richard",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "This Place Rules",
-"s": 8,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Dear Ex",
 "y": 2018,
 "tag": "Taiwan · family dramedy",
 "why": "A teenager moves in with the man his late father loved, while his mother fights over the insurance.",
 "risk": "Shifts tone a lot.",
 "pred": 7.6,
-"exact": 7.611,
-"lo": 6.1,
+"exact": 7.608,
+"lo": 6.0,
 "hi": 9.1,
 "p8": 56,
 "q": 6.9,
@@ -10419,7 +10325,7 @@
 "why": "A cat survives a flood with a boatful of animals, with no dialogue at all. It won the animation Oscar.",
 "risk": "No words and little plot.",
 "pred": 7.6,
-"exact": 7.598,
+"exact": 7.599,
 "lo": 6.0,
 "hi": 9.1,
 "p8": 56,
@@ -10462,13 +10368,60 @@
 "group": "Worth a look"
 },
 {
+"t": "Exit Through the Gift Shop",
+"y": 2010,
+"tag": "UK · documentary comedy",
+"why": "A shopkeeper films street artists until Banksy turns the camera around on him. People still argue over whether it's a prank.",
+"risk": "If you don't care about street art, it starts slowly.",
+"pred": 7.6,
+"exact": 7.594,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 56,
+"q": 7.2,
+"fit": 0.4,
+"pub": {
+"imdb_z": 0.11
+},
+"judged": true,
+"comps": [
+{
+"t": "The Disaster Artist",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Fight Club",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "This Place Rules",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Big Short",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Marty Supreme",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "12th Fail",
 "y": 2023,
 "tag": "India · underdog drama",
 "why": "A true story of a poor student's climb to the civil service. A beloved recent hit.",
 "risk": "Melodrama and songs.",
 "pred": 7.6,
-"exact": 7.592,
+"exact": 7.588,
 "lo": 6.0,
 "hi": 9.0,
 "p8": 56,
@@ -10509,60 +10462,13 @@
 "group": "Worth a look"
 },
 {
-"t": "Laapataa Ladies",
-"y": 2024,
-"tag": "India · comedy-drama",
-"why": "Two brides get swapped on a train. A warm, sharp village comedy.",
-"risk": "Gentle stakes.",
-"pred": 7.6,
-"exact": 7.589,
-"lo": 6.0,
-"hi": 9.0,
-"p8": 56,
-"q": 7.3,
-"fit": 0.3,
-"pub": {
-"imdb_z": 0.83
-},
-"judged": true,
-"comps": [
-{
-"t": "Little Women",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "3 Idiots",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Hidden Figures",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Slumdog Millionaire",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Amélie",
-"s": 7,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Little Miss Sunshine",
 "y": 2006,
 "tag": "US · family dramedy",
 "why": "A family falls apart, and back together, in a yellow van on the way to a child beauty pageant.",
 "risk": "Its quirky indie style has been copied a lot since.",
 "pred": 7.6,
-"exact": 7.589,
+"exact": 7.588,
 "lo": 6.0,
 "hi": 9.0,
 "p8": 56,
@@ -10603,45 +10509,141 @@
 "group": "Worth a look"
 },
 {
-"t": "Meiyazhagan",
+"t": "Laapataa Ladies",
 "y": 2024,
-"tag": "India · drama",
-"why": "A man goes back to his hometown for one night, and a talkative relative he can't place becomes the best company he's had in years.",
-"risk": "Slow, and mostly two men talking. The Netflix cut is shorter.",
+"tag": "India · comedy-drama",
+"why": "Two brides get swapped on a train. A warm, sharp village comedy.",
+"risk": "Gentle stakes.",
 "pred": 7.6,
-"exact": 7.58,
+"exact": 7.586,
 "lo": 6.0,
 "hi": 9.0,
-"p8": 54,
-"q": 7.4,
-"fit": 0.2,
+"p8": 56,
+"q": 7.3,
+"fit": 0.3,
 "pub": {
-"imdb_z": 1.11
+"imdb_z": 0.83
 },
 "judged": true,
 "comps": [
 {
-"t": "Past Lives",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Drive My Car",
-"s": 5,
-"cat": "movies"
-},
-{
-"t": "Lost in Translation",
-"s": 5,
-"cat": "movies"
-},
-{
-"t": "Rental Family",
+"t": "Little Women",
 "s": 8,
 "cat": "movies"
 },
 {
-"t": "Us and Them",
+"t": "3 Idiots",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Hidden Figures",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Slumdog Millionaire",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Amélie",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Seven",
+"y": 1995,
+"tag": "US · thriller",
+"why": "Fincher's serial-killer procedural with a famous ending. Fight Club 10 is the same director.",
+"risk": "Your Silence of the Lambs 6 is the warning sign.",
+"pred": 7.6,
+"exact": 7.573,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 54,
+"q": 7.5,
+"fit": 0.1,
+"pub": {
+"imdb_z": 1.43
+},
+"judged": true,
+"comps": [
+{
+"t": "The Silence of the Lambs",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Memories of Murder",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Shutter Island",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Gone Girl",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "No Country for Old Men",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [
+"The Edge of Seventeen"
+],
+"group": "Worth a look"
+},
+{
+"t": "The Voice of Hind Rajab",
+"y": 2025,
+"tag": "Tunisia · docudrama",
+"why": "Red Crescent workers in Ramallah try to save a five-year-old girl in Gaza. It uses the real call recordings.",
+"risk": "Devastating, and set entirely in a call center.",
+"pred": 7.6,
+"exact": 7.573,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 54,
+"q": 7.3,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.6
+},
+"judged": true,
+"comps": [
+{
+"t": "Hotel Mumbai",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "I'm Still Here",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "After Lucia",
 "s": 8,
 "cat": "movies"
 }
@@ -10650,46 +10652,46 @@
 "group": "Worth a look"
 },
 {
-"t": "The Holdovers",
+"t": "20 Days in Mariupol",
 "y": 2023,
-"tag": "US · dramedy",
-"why": "Warm, funny and sad. It's a modern Dead Poets in a snowbound boarding school.",
-"risk": "Low-key.",
+"tag": "Ukraine · war documentary",
+"why": "The last international journalists in the city film the start of the siege. It won the documentary Oscar.",
+"risk": "Very graphic, and there's no relief.",
 "pred": 7.5,
-"exact": 7.544,
+"exact": 7.524,
 "lo": 6.0,
 "hi": 9.0,
-"p8": 54,
-"q": 7.2,
-"fit": 0.3,
+"p8": 53,
+"q": 7.4,
+"fit": 0.1,
 "pub": {
-"imdb_z": 0.11
+"imdb_z": 1.19
 },
 "judged": true,
 "comps": [
 {
-"t": "Manchester by the Sea",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Rental Family",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "The Perks of Being a Wallflower",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Gran Torino",
+"t": "Hotel Mumbai",
 "s": 6,
 "cat": "movies"
 },
 {
-"t": "Green Book",
+"t": "Grave of the Fireflies",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Schindler's List",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "1917",
 "s": 8,
+"cat": "movies"
+},
+{
+"t": "Contagion",
+"s": 5,
 "cat": "movies"
 }
 ],
@@ -10703,7 +10705,7 @@
 "why": "A scholarship student runs a cheating ring, shot like a bank heist. It's about class as much as exams.",
 "risk": "The ending goes a bit moralistic.",
 "pred": 7.5,
-"exact": 7.486,
+"exact": 7.483,
 "lo": 5.9,
 "hi": 8.9,
 "p8": 52,
@@ -10744,46 +10746,46 @@
 "group": "Wildcard"
 },
 {
-"t": "Silenced",
-"y": 2011,
-"tag": "Korea · true-story drama",
-"why": "A teacher exposes abuse at a school for deaf children. The outcry after it changed Korean law.",
-"risk": "Extremely hard to watch.",
+"t": "Trainspotting",
+"y": 1996,
+"tag": "UK · dark comedy",
+"why": "Heroin addicts in Edinburgh, told with wild energy. Requiem for a Dream with jokes.",
+"risk": "Gross-out scenes and thick accents.",
 "pred": 7.4,
-"exact": 7.426,
-"lo": 5.9,
-"hi": 8.9,
-"p8": 50,
+"exact": 7.386,
+"lo": 5.8,
+"hi": 8.8,
+"p8": 49,
 "q": 7.2,
 "fit": 0.2,
 "pub": {
-"imdb_z": 0.27
+"imdb_z": 0.49
 },
 "judged": true,
 "comps": [
 {
-"t": "Spotlight",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "After Lucia",
+"t": "Requiem for a Dream",
 "s": 8,
 "cat": "movies"
 },
 {
-"t": "Better Days",
-"s": 8,
+"t": "Fight Club",
+"s": 10,
 "cat": "movies"
 },
 {
-"t": "Mother",
-"s": 8,
+"t": "A Clockwork Orange",
+"s": 6,
 "cat": "movies"
 },
 {
-"t": "Room",
-"s": 7,
+"t": "City of God",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Pulp Fiction",
+"s": 6,
 "cat": "movies"
 }
 ],
@@ -10799,7 +10801,7 @@
 "why": "Nathan Fielder produced it. Your two 10s in this exact lane make it the single safest pick on this list.",
 "risk": "It's essays more than gags.",
 "pred": 9.2,
-"exact": 9.199,
+"exact": 9.191,
 "lo": 7.6,
 "hi": 10,
 "p8": 91,
@@ -10846,7 +10848,7 @@
 "why": "Atlanta's mix of absurdism and grief, applied to Native teens in Oklahoma.",
 "risk": "Its loose plot structure.",
 "pred": 9.0,
-"exact": 9.0,
+"exact": 8.998,
 "lo": 7.4,
 "hi": 10,
 "p8": 88,
@@ -10887,46 +10889,46 @@
 "group": "Best bets"
 },
 {
-"t": "Tear Along the Dotted Line",
-"y": 2021,
-"tag": "Italy · animated dramedy · 1 season",
-"why": "A Rome cartoonist overthinks his whole life, with an armadillo as his conscience. Six short episodes that sneak up on you.",
-"risk": "Fast talking and dense subtitles.",
-"pred": 8.9,
-"exact": 8.928,
-"lo": 7.3,
+"t": "Twin Peaks",
+"y": 1990,
+"tag": "US · surreal mystery · 3 seasons",
+"why": "An FBI agent investigates a homecoming queen's murder in a town where everyone is strange. A lot of modern mystery TV comes from this.",
+"risk": "Season 2 sags in the middle, and season 3 came out 25 years later.",
+"pred": 9.0,
+"exact": 8.961,
+"lo": 7.4,
 "hi": 10,
 "p8": 88,
-"q": 8.3,
+"q": 8.4,
 "fit": 0.6,
 "pub": {
-"imdb_z": 0.37
+"imdb_z": 0.78
 },
 "judged": true,
 "comps": [
 {
-"t": "BoJack Horseman",
+"t": "Dark",
 "s": 10,
 "cat": "tv"
 },
 {
-"t": "Fleabag",
-"s": 6,
+"t": "Stranger Things",
+"s": 8,
 "cat": "tv"
 },
 {
-"t": "Master of None",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Lovesick",
+"t": "Severance",
 "s": 10,
 "cat": "tv"
 },
 {
-"t": "The End of the F***ing World",
-"s": 9,
+"t": "1899",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Atlanta",
+"s": 10,
 "cat": "tv"
 }
 ],
@@ -10940,7 +10942,7 @@
 "why": "A strange, bold sequel about race and masks in Tulsa. One season and done.",
 "risk": "It is a superhero show, and it helps to know the comic.",
 "pred": 8.9,
-"exact": 8.923,
+"exact": 8.937,
 "lo": 7.3,
 "hi": 10,
 "p8": 88,
@@ -10981,13 +10983,60 @@
 "group": "Best bets"
 },
 {
+"t": "Tear Along the Dotted Line",
+"y": 2021,
+"tag": "Italy · animated dramedy · 1 season",
+"why": "A Rome cartoonist overthinks his whole life, with an armadillo as his conscience. Six short episodes that sneak up on you.",
+"risk": "Fast talking and dense subtitles.",
+"pred": 8.9,
+"exact": 8.914,
+"lo": 7.3,
+"hi": 10,
+"p8": 88,
+"q": 8.3,
+"fit": 0.6,
+"pub": {
+"imdb_z": 0.37
+},
+"judged": true,
+"comps": [
+{
+"t": "BoJack Horseman",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Fleabag",
+"s": 6,
+"cat": "tv"
+},
+{
+"t": "Master of None",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Lovesick",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "The End of the F***ing World",
+"s": 9,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Best bets"
+},
+{
 "t": "Utopia",
 "y": 2013,
 "tag": "UK · conspiracy thriller · 2 seasons",
 "why": "Comic fans find a manuscript that predicts plagues, and killers come for it. Astonishing color and sound.",
 "risk": "Very violent, and cancelled on a cliffhanger.",
 "pred": 8.9,
-"exact": 8.857,
+"exact": 8.876,
 "lo": 7.3,
 "hi": 10,
 "p8": 88,
@@ -11033,13 +11082,13 @@
 "tag": "HBO · drama · 3 seasons",
 "why": "Two percent of humanity vanishes. It's about grief, and seasons 2 and 3 are all-timers.",
 "risk": "Season 1 is heavy and slow.",
-"pred": 8.8,
-"exact": 8.836,
-"lo": 7.2,
+"pred": 8.9,
+"exact": 8.869,
+"lo": 7.3,
 "hi": 10,
 "p8": 88,
 "q": 8.2,
-"fit": 0.6,
+"fit": 0.7,
 "pub": {
 "imdb_z": 0.03
 },
@@ -11075,13 +11124,154 @@
 "group": "Best bets"
 },
 {
+"t": "Scavengers Reign",
+"y": 2023,
+"tag": "Animated · sci-fi survival · 1 season",
+"why": "Stranded crew on a gorgeous, hostile alien planet. Critically adored.",
+"risk": "Slow, eerie and surreal.",
+"pred": 8.9,
+"exact": 8.864,
+"lo": 7.3,
+"hi": 10,
+"p8": 88,
+"q": 8.3,
+"fit": 0.6,
+"pub": {
+"imdb_z": 0.57
+},
+"judged": true,
+"comps": [
+{
+"t": "1899",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Dark",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Severance",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Rick and Morty",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "Chernobyl",
+"s": 9,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Best bets"
+},
+{
+"t": "Das Boot",
+"y": 1985,
+"tag": "Germany · war drama · 1 season",
+"why": "Life inside a German U-boat, mostly boredom and then terror. This is the long version of the classic film, cut as a series.",
+"risk": "Claustrophobic, and nearly five hours long.",
+"pred": 8.8,
+"exact": 8.838,
+"lo": 7.2,
+"hi": 10,
+"p8": 88,
+"q": 8.4,
+"fit": 0.4,
+"pub": {
+"imdb_z": 0.93
+},
+"judged": true,
+"comps": [
+{
+"t": "Chernobyl",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "1899",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "The Pitt",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Squid Game",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Dark",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Joe Pera Talks with You",
+"y": 2018,
+"tag": "Adult Swim · gentle comedy · 3 seasons",
+"why": "A soft-spoken choir teacher explains small joys in 11-minute episodes.",
+"risk": "Very low-key.",
+"pred": 8.8,
+"exact": 8.81,
+"lo": 7.2,
+"hi": 10,
+"p8": 88,
+"q": 8.4,
+"fit": 0.4,
+"pub": {
+"imdb_z": 0.79
+},
+"judged": true,
+"comps": [
+{
+"t": "Nathan for You",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Terrace House: Aloha State",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "Parks and Rec",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Master of None",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Ted Lasso",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Someday or One Day",
 "y": 2019,
 "tag": "Taiwan · time-slip mystery · 1 season",
 "why": "One of Taiwan's biggest dramas: a time-slip romance that's also a genuine mystery box.",
 "risk": "Romance comes first.",
 "pred": 8.8,
-"exact": 8.817,
+"exact": 8.803,
 "lo": 7.2,
 "hi": 10,
 "p8": 88,
@@ -11121,54 +11311,7 @@
 "dupe": [
 "One Day"
 ],
-"group": "Best bets"
-},
-{
-"t": "Joe Pera Talks with You",
-"y": 2018,
-"tag": "Adult Swim · gentle comedy · 3 seasons",
-"why": "A soft-spoken choir teacher explains small joys in 11-minute episodes.",
-"risk": "Very low-key.",
-"pred": 8.8,
-"exact": 8.812,
-"lo": 7.2,
-"hi": 10,
-"p8": 88,
-"q": 8.4,
-"fit": 0.4,
-"pub": {
-"imdb_z": 0.79
-},
-"judged": true,
-"comps": [
-{
-"t": "Nathan for You",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Terrace House: Aloha State",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "Parks and Rec",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Master of None",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Ted Lasso",
-"s": 10,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Best bets"
+"group": "Strong"
 },
 {
 "t": "First Love",
@@ -11177,7 +11320,7 @@
 "why": "A love story across 20 years, built around Utada Hikaru's songs.",
 "risk": "Slow and wistful.",
 "pred": 8.8,
-"exact": 8.797,
+"exact": 8.769,
 "lo": 7.2,
 "hi": 10,
 "p8": 88,
@@ -11215,28 +11358,28 @@
 }
 ],
 "dupe": [],
-"group": "Best bets"
+"group": "Strong"
 },
 {
-"t": "Scavengers Reign",
-"y": 2023,
-"tag": "Animated · sci-fi survival · 1 season",
-"why": "Stranded crew on a gorgeous, hostile alien planet. Critically adored.",
-"risk": "Slow, eerie and surreal.",
+"t": "Neon Genesis Evangelion",
+"y": 1995,
+"tag": "Japan · sci-fi anime · 1 season",
+"why": "Teenagers are made to pilot giant machines, but it's really about depression and being afraid of other people.",
+"risk": "The last two episodes confuse everyone. The film The End of Evangelion is the other ending.",
 "pred": 8.8,
-"exact": 8.787,
+"exact": 8.755,
 "lo": 7.2,
 "hi": 10,
-"p8": 88,
+"p8": 87,
 "q": 8.3,
 "fit": 0.5,
 "pub": {
-"imdb_z": 0.57
+"imdb_z": 0.4
 },
 "judged": true,
 "comps": [
 {
-"t": "1899",
+"t": "BoJack Horseman",
 "s": 10,
 "cat": "tv"
 },
@@ -11246,65 +11389,18 @@
 "cat": "tv"
 },
 {
+"t": "Euphoria",
+"s": 7,
+"cat": "tv"
+},
+{
 "t": "Severance",
 "s": 10,
 "cat": "tv"
 },
 {
-"t": "Rick and Morty",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "Chernobyl",
-"s": 9,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Best bets"
-},
-{
-"t": "Takopi's Original Sin",
-"y": 2025,
-"tag": "Japan · anime drama · 1 season",
-"why": "A cheerful alien tries to help a bullied girl and has no idea how bad things are. Six episodes.",
-"risk": "Child abuse and suicide. You haven't rated any anime series.",
-"pred": 8.7,
-"exact": 8.695,
-"lo": 7.1,
-"hi": 10,
-"p8": 86,
-"q": 8.4,
-"fit": 0.3,
-"pub": {
-"imdb_z": 0.74
-},
-"judged": true,
-"comps": [
-{
-"t": "Girl from Nowhere",
-"s": 8,
-"cat": "tv"
-},
-{
 "t": "The End of the F***ing World",
 "s": 9,
-"cat": "tv"
-},
-{
-"t": "Maid",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "BoJack Horseman",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "As You Stood By",
-"s": 7,
 "cat": "tv"
 }
 ],
@@ -11312,46 +11408,46 @@
 "group": "Strong"
 },
 {
-"t": "I Told Sunset About You",
-"y": 2020,
-"tag": "Thailand · coming-of-age romance · 2 seasons",
-"why": "Two former best friends reconnect in a Phuket language class. Shot like a film.",
-"risk": "The second part, set later, is weaker.",
+"t": "Avatar: The Last Airbender",
+"y": 2005,
+"tag": "US · animated fantasy adventure · 3 seasons",
+"why": "A boy who can control all four elements has to end a war. It starts as a kids' show and grows up fast, with a villain's redemption that people still talk about.",
+"risk": "The first half of season 1 is aimed at kids.",
 "pred": 8.7,
-"exact": 8.694,
+"exact": 8.742,
 "lo": 7.1,
 "hi": 10,
-"p8": 86,
-"q": 8.3,
-"fit": 0.4,
+"p8": 87,
+"q": 8.6,
+"fit": 0.1,
 "pub": {
-"imdb_z": 0.56
+"imdb_z": 1.91
 },
 "judged": true,
 "comps": [
 {
-"t": "Skam",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "One Day",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "At the Moment",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Our Unwritten Seoul",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "It's a Sin",
+"t": "Stranger Things",
 "s": 8,
+"cat": "tv"
+},
+{
+"t": "Ted Lasso",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Itaewon Class",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Community",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "BoJack Horseman",
+"s": 10,
 "cat": "tv"
 }
 ],
@@ -11365,12 +11461,12 @@
 "why": "A missing woman returns, with sight, years later. A divisive cult mystery from the 1899-era Netflix.",
 "risk": "Cancelled on a cliffhanger.",
 "pred": 8.7,
-"exact": 8.671,
+"exact": 8.739,
 "lo": 7.1,
 "hi": 10,
-"p8": 86,
-"q": 8.0,
-"fit": 0.7,
+"p8": 87,
+"q": 7.9,
+"fit": 0.8,
 "pub": {
 "imdb_z": -0.9
 },
@@ -11409,13 +11505,60 @@
 "group": "Strong"
 },
 {
+"t": "Takopi's Original Sin",
+"y": 2025,
+"tag": "Japan · anime drama · 1 season",
+"why": "A cheerful alien tries to help a bullied girl and has no idea how bad things are. Six episodes.",
+"risk": "Child abuse and suicide. You haven't rated any anime series.",
+"pred": 8.7,
+"exact": 8.7,
+"lo": 7.1,
+"hi": 10,
+"p8": 86,
+"q": 8.3,
+"fit": 0.4,
+"pub": {
+"imdb_z": 0.74
+},
+"judged": true,
+"comps": [
+{
+"t": "Girl from Nowhere",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "The End of the F***ing World",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Maid",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "BoJack Horseman",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "As You Stood By",
+"s": 7,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Undone",
 "y": 2019,
 "tag": "Amazon · animated drama · 2 seasons",
 "why": "From the BoJack creator: rotoscoped time-bending grief, a woman trying to save her late father.",
 "risk": "Short and ambiguous.",
 "pred": 8.7,
-"exact": 8.666,
+"exact": 8.685,
 "lo": 7.1,
 "hi": 10,
 "p8": 86,
@@ -11456,65 +11599,18 @@
 "group": "Strong"
 },
 {
-"t": "Dave",
-"y": 2020,
-"tag": "FXX · comedy · 3 seasons",
-"why": "Lil Dicky's semi-autobiographical show, close to Atlanta and Ramy but sillier. It finished at three seasons.",
-"risk": "Crude humor up front, and the heart comes later.",
-"pred": 8.7,
-"exact": 8.664,
-"lo": 7.1,
-"hi": 10,
-"p8": 86,
-"q": 8.1,
-"fit": 0.6,
-"pub": {
-"imdb_z": -0.15
-},
-"judged": true,
-"comps": [
-{
-"t": "Atlanta",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Ramy",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Broad City",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Master of None",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "The Real Bros of Simi Valley",
-"s": 10,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
 "t": "Cowboy Bebop",
 "y": 1998,
 "tag": "Anime · space noir · 1 season",
 "why": "Jazz-scored bounty hunters in space. One of the most influential anime ever.",
 "risk": "Episodic. (You haven't rated any anime series, so this is a less certain pick.)",
 "pred": 8.7,
-"exact": 8.66,
+"exact": 8.674,
 "lo": 7.1,
 "hi": 10,
 "p8": 86,
-"q": 8.5,
-"fit": 0.2,
+"q": 8.4,
+"fit": 0.3,
 "pub": {
 "imdb_z": 1.15
 },
@@ -11550,16 +11646,63 @@
 "group": "Strong"
 },
 {
+"t": "I Told Sunset About You",
+"y": 2020,
+"tag": "Thailand · coming-of-age romance · 2 seasons",
+"why": "Two former best friends reconnect in a Phuket language class. Shot like a film.",
+"risk": "The second part, set later, is weaker.",
+"pred": 8.7,
+"exact": 8.672,
+"lo": 7.1,
+"hi": 10,
+"p8": 86,
+"q": 8.3,
+"fit": 0.4,
+"pub": {
+"imdb_z": 0.56
+},
+"judged": true,
+"comps": [
+{
+"t": "Skam",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "One Day",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "At the Moment",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Our Unwritten Seoul",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "It's a Sin",
+"s": 8,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Odd Taxi",
 "y": 2021,
 "tag": "Anime · mystery · 1 season",
 "why": "An animal-cast noir where every overheard conversation becomes a clue.",
 "risk": "Its cartoon look.",
 "pred": 8.7,
-"exact": 8.65,
-"lo": 7.0,
+"exact": 8.662,
+"lo": 7.1,
 "hi": 10,
-"p8": 86,
+"p8": 84,
 "q": 8.2,
 "fit": 0.5,
 "pub": {
@@ -11603,10 +11746,10 @@
 "why": "From My Mister's writer: three siblings stuck in a dull commute look for release.",
 "risk": "Very slow, by design.",
 "pred": 8.7,
-"exact": 8.65,
-"lo": 7.0,
+"exact": 8.653,
+"lo": 7.1,
 "hi": 10,
-"p8": 86,
+"p8": 84,
 "q": 8.1,
 "fit": 0.6,
 "pub": {
@@ -11644,13 +11787,60 @@
 "group": "Strong"
 },
 {
+"t": "Dave",
+"y": 2020,
+"tag": "FXX · comedy · 3 seasons",
+"why": "Lil Dicky's semi-autobiographical show, close to Atlanta and Ramy but sillier. It finished at three seasons.",
+"risk": "Crude humor up front, and the heart comes later.",
+"pred": 8.7,
+"exact": 8.652,
+"lo": 7.1,
+"hi": 10,
+"p8": 84,
+"q": 8.1,
+"fit": 0.6,
+"pub": {
+"imdb_z": -0.15
+},
+"judged": true,
+"comps": [
+{
+"t": "Atlanta",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Ramy",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Broad City",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Master of None",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "The Real Bros of Simi Valley",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Review",
 "y": 2014,
 "tag": "Comedy Central · mockumentary · 3 seasons",
 "why": "A critic reviews life experiences (divorce, eating 15 pancakes) and it ruins his life. In Nathan for You's lane.",
 "risk": "It gets dark.",
 "pred": 8.6,
-"exact": 8.646,
+"exact": 8.64,
 "lo": 7.0,
 "hi": 10,
 "p8": 83,
@@ -11688,7 +11878,148 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
+},
+{
+"t": "Mr Inbetween",
+"y": 2018,
+"tag": "Australia · crime comedy-drama · 3 seasons",
+"why": "A hitman who's also a decent dad and a good friend. Short episodes, dry jokes and sudden violence.",
+"risk": "Low-key. Not much is explained.",
+"pred": 8.6,
+"exact": 8.639,
+"lo": 7.0,
+"hi": 10,
+"p8": 83,
+"q": 8.3,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.76
+},
+"judged": true,
+"comps": [
+{
+"t": "Barry",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Breaking Bad",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Atlanta",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Beef",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Ramy",
+"s": 9,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Dekalog",
+"y": 1989,
+"tag": "Poland · drama anthology · 1 season",
+"why": "Ten one-hour stories in one Warsaw housing block, each built on one of the Ten Commandments. Every one is a moral trap.",
+"risk": "Grey, slow and serious.",
+"pred": 8.6,
+"exact": 8.637,
+"lo": 7.0,
+"hi": 10,
+"p8": 83,
+"q": 8.4,
+"fit": 0.2,
+"pub": {
+"imdb_z": 1.1
+},
+"judged": true,
+"comps": [
+{
+"t": "My Mister",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Black Mirror",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Master of None",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "As You Stood By",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "Unorthodox",
+"s": 8,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Ping Pong the Animation",
+"y": 2014,
+"tag": "Anime · sports drama · 1 season",
+"why": "Two table-tennis friends and what talent costs. 11 episodes.",
+"risk": "Rough art style. (You haven't rated any anime series, so this is a less certain pick.)",
+"pred": 8.6,
+"exact": 8.625,
+"lo": 7.0,
+"hi": 10.0,
+"p8": 83,
+"q": 8.3,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.46
+},
+"judged": true,
+"comps": [
+{
+"t": "The Queen's Gambit",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "The Last Dance",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "Atlanta",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "BoJack Horseman",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Players",
+"s": 8,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
 },
 {
 "t": "Normal People",
@@ -11697,9 +12028,9 @@
 "why": "Sally Rooney's intimate first-love story, with the same ache as One Day.",
 "risk": "It's quiet and slow.",
 "pred": 8.6,
-"exact": 8.64,
+"exact": 8.615,
 "lo": 7.0,
-"hi": 10,
+"hi": 10.0,
 "p8": 83,
 "q": 8.2,
 "fit": 0.4,
@@ -11735,7 +12066,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "Frieren: Beyond Journey's End",
@@ -11744,12 +12075,12 @@
 "why": "An elf mage outlives her hero party and learns what the time meant. Gentle and moving.",
 "risk": "Slow, episodic fantasy. (You haven't rated any anime series, so this is a less certain pick.)",
 "pred": 8.6,
-"exact": 8.628,
+"exact": 8.612,
 "lo": 7.0,
-"hi": 10,
-"p8": 83,
-"q": 8.5,
-"fit": 0.1,
+"hi": 10.0,
+"p8": 81,
+"q": 8.4,
+"fit": 0.2,
 "pub": {
 "imdb_z": 1.14
 },
@@ -11782,54 +12113,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
-},
-{
-"t": "Ping Pong the Animation",
-"y": 2014,
-"tag": "Anime · sports drama · 1 season",
-"why": "Two table-tennis friends and what talent costs. 11 episodes.",
-"risk": "Rough art style. (You haven't rated any anime series, so this is a less certain pick.)",
-"pred": 8.6,
-"exact": 8.607,
-"lo": 7.0,
-"hi": 10.0,
-"p8": 81,
-"q": 8.3,
-"fit": 0.3,
-"pub": {
-"imdb_z": 0.46
-},
-"judged": true,
-"comps": [
-{
-"t": "The Queen's Gambit",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "The Last Dance",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "Atlanta",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "BoJack Horseman",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Players",
-"s": 8,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "The Midnight Gospel",
@@ -11838,7 +12122,7 @@
 "why": "Real conversations about life and death over wild animation. The last episode is unforgettable.",
 "risk": "The visuals and the talk compete.",
 "pred": 8.6,
-"exact": 8.589,
+"exact": 8.597,
 "lo": 7.0,
 "hi": 10.0,
 "p8": 81,
@@ -11876,7 +12160,54 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
+},
+{
+"t": "Pantheon",
+"y": 2022,
+"tag": "Animated · sci-fi · 2 seasons",
+"why": "Uploaded intelligence in Black Mirror's register, but serialized and emotional.",
+"risk": "Plain animation.",
+"pred": 8.6,
+"exact": 8.57,
+"lo": 7.0,
+"hi": 9.9,
+"p8": 80,
+"q": 8.3,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.38
+},
+"judged": true,
+"comps": [
+{
+"t": "Severance",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Black Mirror",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Dark",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Rick and Morty",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "Breaking Bad",
+"s": 8,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
 },
 {
 "t": "Detectorists",
@@ -11885,10 +12216,10 @@
 "why": "Gentle, perfectly written British comedy, with Lovesick's warmth.",
 "risk": "Very low stakes.",
 "pred": 8.6,
-"exact": 8.576,
+"exact": 8.568,
 "lo": 7.0,
-"hi": 10.0,
-"p8": 81,
+"hi": 9.9,
+"p8": 80,
 "q": 8.3,
 "fit": 0.3,
 "pub": {
@@ -11923,7 +12254,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "My So-Called Life",
@@ -11932,10 +12263,10 @@
 "why": "Claire Danes's one-season teen drama, Freaks and Geeks's older sibling.",
 "risk": "Very '90s.",
 "pred": 8.6,
-"exact": 8.566,
+"exact": 8.559,
 "lo": 7.0,
 "hi": 9.9,
-"p8": 81,
+"p8": 80,
 "q": 8.2,
 "fit": 0.4,
 "pub": {
@@ -11970,7 +12301,101 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
+},
+{
+"t": "Pluto",
+"y": 2023,
+"tag": "Anime · sci-fi mystery · 1 season",
+"why": "Naoki Urasawa's robot-murder mystery, eight hour-long episodes.",
+"risk": "Heavy. (You haven't rated any anime series, so this is a less certain pick.)",
+"pred": 8.6,
+"exact": 8.554,
+"lo": 7.0,
+"hi": 9.9,
+"p8": 80,
+"q": 8.1,
+"fit": 0.5,
+"pub": {
+"imdb_z": -0.32
+},
+"judged": true,
+"comps": [
+{
+"t": "Dark",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Severance",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Chernobyl",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Black Mirror",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Pachinko",
+"s": 7,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Devs",
+"y": 2020,
+"tag": "Hulu · sci-fi thriller · 1 season",
+"why": "Alex Garland's limited series about a tech company that can see the past.",
+"risk": "Slow, and the acting is very mannered.",
+"pred": 8.5,
+"exact": 8.538,
+"lo": 6.9,
+"hi": 9.9,
+"p8": 80,
+"q": 7.9,
+"fit": 0.6,
+"pub": {
+"imdb_z": -1.25
+},
+"judged": true,
+"comps": [
+{
+"t": "Severance",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Black Mirror",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Dark",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "1899",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Chernobyl",
+"s": 9,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
 },
 {
 "t": "Mo",
@@ -11979,7 +12404,7 @@
 "why": "A Palestinian refugee in Houston, made by Mo Amer with Ramy Youssef. It's the closest thing to Ramy (9), and it ended after two short seasons.",
 "risk": "Quieter than the shows it's compared to.",
 "pred": 8.5,
-"exact": 8.532,
+"exact": 8.536,
 "lo": 6.9,
 "hi": 9.9,
 "p8": 80,
@@ -12025,298 +12450,16 @@
 "group": "Worth a look"
 },
 {
-"t": "Big Boys",
-"y": 2022,
-"tag": "UK · college comedy-drama · 3 seasons",
-"why": "A shy gay fresher and his laddish roommate become best friends. Very funny, then quietly heartbreaking.",
-"risk": "Short, with a narrator throughout.",
-"pred": 8.5,
-"exact": 8.521,
-"lo": 6.9,
-"hi": 9.9,
-"p8": 80,
-"q": 8.2,
-"fit": 0.3,
-"pub": {
-"imdb_z": 0.17
-},
-"judged": true,
-"comps": [
-{
-"t": "Derry Girls",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Fleabag",
-"s": 6,
-"cat": "tv"
-},
-{
-"t": "Lovesick",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "It's a Sin",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Skins",
-"s": 9,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Years and Years",
-"y": 2019,
-"tag": "UK · near-future drama · 1 season",
-"why": "One Manchester family lives through 15 years of bad news. Black Mirror as a family drama, from the writer of It's a Sin.",
-"risk": "Stressful.",
-"pred": 8.5,
-"exact": 8.512,
-"lo": 6.9,
-"hi": 9.9,
-"p8": 80,
-"q": 8.1,
-"fit": 0.4,
-"pub": {
-"imdb_z": -0.15
-},
-"judged": true,
-"comps": [
-{
-"t": "Black Mirror",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "It's a Sin",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "This Is Us",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "Chernobyl",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "The Pitt",
-"s": 10,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Pluto",
-"y": 2023,
-"tag": "Anime · sci-fi mystery · 1 season",
-"why": "Naoki Urasawa's robot-murder mystery, eight hour-long episodes.",
-"risk": "Heavy. (You haven't rated any anime series, so this is a less certain pick.)",
-"pred": 8.5,
-"exact": 8.509,
-"lo": 6.9,
-"hi": 9.9,
-"p8": 78,
-"q": 8.1,
-"fit": 0.4,
-"pub": {
-"imdb_z": -0.32
-},
-"judged": true,
-"comps": [
-{
-"t": "Dark",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Severance",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Chernobyl",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Black Mirror",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Pachinko",
-"s": 7,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Pantheon",
-"y": 2022,
-"tag": "Animated · sci-fi · 2 seasons",
-"why": "Uploaded intelligence in Black Mirror's register, but serialized and emotional.",
-"risk": "Plain animation.",
-"pred": 8.5,
-"exact": 8.508,
-"lo": 6.9,
-"hi": 9.9,
-"p8": 78,
-"q": 8.3,
-"fit": 0.2,
-"pub": {
-"imdb_z": 0.38
-},
-"judged": true,
-"comps": [
-{
-"t": "Severance",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Black Mirror",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Dark",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Rick and Morty",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "Breaking Bad",
-"s": 8,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Carol & the End of the World",
-"y": 2023,
-"tag": "Netflix · animated dramedy · 1 season",
-"why": "Everyone goes wild as a planet approaches, and Carol goes to a boring office job.",
-"risk": "Very quiet.",
-"pred": 8.5,
-"exact": 8.507,
-"lo": 6.9,
-"hi": 9.9,
-"p8": 78,
-"q": 7.8,
-"fit": 0.7,
-"pub": {
-"imdb_z": -1.62
-},
-"judged": true,
-"comps": [
-{
-"t": "BoJack Horseman",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Severance",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Master of None",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "My Mister",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Atlanta",
-"s": 10,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Devs",
-"y": 2020,
-"tag": "Hulu · sci-fi thriller · 1 season",
-"why": "Alex Garland's limited series about a tech company that can see the past.",
-"risk": "Slow, and the acting is very mannered.",
-"pred": 8.5,
-"exact": 8.491,
-"lo": 6.9,
-"hi": 9.9,
-"p8": 78,
-"q": 7.9,
-"fit": 0.6,
-"pub": {
-"imdb_z": -1.25
-},
-"judged": true,
-"comps": [
-{
-"t": "Severance",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Black Mirror",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Dark",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "1899",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Chernobyl",
-"s": 9,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Over the Garden Wall",
 "y": 2014,
 "tag": "US · animated fairy tale · 1 season",
 "why": "Two brothers are lost in an autumn wood. Under two hours in total, and close to perfect.",
 "risk": "Aimed partly at kids.",
 "pred": 8.5,
-"exact": 8.483,
+"exact": 8.526,
 "lo": 6.9,
 "hi": 9.9,
-"p8": 78,
+"p8": 80,
 "q": 8.4,
 "fit": 0.1,
 "pub": {
@@ -12354,16 +12497,345 @@
 "group": "Worth a look"
 },
 {
+"t": "Carol & the End of the World",
+"y": 2023,
+"tag": "Netflix · animated dramedy · 1 season",
+"why": "Everyone goes wild as a planet approaches, and Carol goes to a boring office job.",
+"risk": "Very quiet.",
+"pred": 8.5,
+"exact": 8.518,
+"lo": 6.9,
+"hi": 9.9,
+"p8": 80,
+"q": 7.8,
+"fit": 0.7,
+"pub": {
+"imdb_z": -1.62
+},
+"judged": true,
+"comps": [
+{
+"t": "BoJack Horseman",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Severance",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Master of None",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "My Mister",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Atlanta",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Life on Mars",
+"y": 2006,
+"tag": "UK · time-slip cop show · 2 seasons",
+"why": "A modern detective wakes up in 1973 and can't tell if he's mad, in a coma or back in time.",
+"risk": "Case-of-the-week format, with period-typical bigotry.",
+"pred": 8.5,
+"exact": 8.506,
+"lo": 6.9,
+"hi": 9.9,
+"p8": 78,
+"q": 8.2,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.03
+},
+"judged": true,
+"comps": [
+{
+"t": "Dark",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "1899",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Severance",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Barry",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Only Murders in the Building",
+"s": 8,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Years and Years",
+"y": 2019,
+"tag": "UK · near-future drama · 1 season",
+"why": "One Manchester family lives through 15 years of bad news. Black Mirror as a family drama, from the writer of It's a Sin.",
+"risk": "Stressful.",
+"pred": 8.5,
+"exact": 8.502,
+"lo": 6.9,
+"hi": 9.9,
+"p8": 78,
+"q": 8.1,
+"fit": 0.4,
+"pub": {
+"imdb_z": -0.15
+},
+"judged": true,
+"comps": [
+{
+"t": "Black Mirror",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "It's a Sin",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "This Is Us",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "Chernobyl",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "The Pitt",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Big Boys",
+"y": 2022,
+"tag": "UK · college comedy-drama · 3 seasons",
+"why": "A shy gay fresher and his laddish roommate become best friends. Very funny, then quietly heartbreaking.",
+"risk": "Short, with a narrator throughout.",
+"pred": 8.5,
+"exact": 8.501,
+"lo": 6.9,
+"hi": 9.9,
+"p8": 78,
+"q": 8.2,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.17
+},
+"judged": true,
+"comps": [
+{
+"t": "Derry Girls",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Fleabag",
+"s": 6,
+"cat": "tv"
+},
+{
+"t": "Lovesick",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "It's a Sin",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Skins",
+"s": 9,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Win or Lose",
+"y": 2025,
+"tag": "US · Pixar animated comedy · 1 season",
+"why": "The week before a kids' softball final, told eight times by eight different people. Pixar's first original series.",
+"risk": "Short episodes, and aimed at families.",
+"pred": 8.5,
+"exact": 8.474,
+"lo": 6.9,
+"hi": 9.8,
+"p8": 78,
+"q": 8.1,
+"fit": 0.4,
+"pub": {
+"imdb_z": -0.4
+},
+"judged": true,
+"comps": [
+{
+"t": "Atypical",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Freaks and Geeks",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Ted Lasso",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "This Is Us",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "BoJack Horseman",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Pluribus",
+"y": 2025,
+"tag": "Apple · sci-fi · 1 season",
+"why": "Vince Gilligan's acclaimed original sci-fi, the obvious companion to Severance.",
+"risk": "Reviewers flag its slow pace.",
+"pred": 8.5,
+"exact": 8.468,
+"lo": 6.9,
+"hi": 9.8,
+"p8": 77,
+"q": 8.0,
+"fit": 0.5,
+"pub": {
+"imdb_z": -0.72
+},
+"judged": true,
+"comps": [
+{
+"t": "Severance",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Breaking Bad",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Black Mirror",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "The Rehearsal",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Fleabag",
+"s": 6,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Love on the Spectrum",
+"y": 2019,
+"tag": "Australia · dating documentary · 2 seasons",
+"why": "Autistic adults go on first dates. Funny and very sweet. This is the Australian original.",
+"risk": "Some viewers find the framing a bit cute.",
+"pred": 8.5,
+"exact": 8.463,
+"lo": 6.9,
+"hi": 9.8,
+"p8": 77,
+"q": 8.2,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.33
+},
+"judged": true,
+"comps": [
+{
+"t": "Atypical",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Terrace House: Aloha State",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "Jury Duty",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Lovesick",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Ted Lasso",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "After Life",
 "y": 2019,
 "tag": "UK · dark comedy · 3 seasons",
 "why": "A widower decides to say whatever he likes, and slowly gets better.",
 "risk": "Repeats itself.",
 "pred": 8.5,
-"exact": 8.481,
+"exact": 8.46,
 "lo": 6.9,
-"hi": 9.9,
-"p8": 78,
+"hi": 9.8,
+"p8": 77,
 "q": 8.2,
 "fit": 0.3,
 "pub": {
@@ -12407,10 +12879,10 @@
 "why": "Two adults play themselves at 13. It's Freaks and Geeks for the AIM era.",
 "risk": "Extreme cringe.",
 "pred": 8.5,
-"exact": 8.46,
+"exact": 8.454,
 "lo": 6.9,
 "hi": 9.8,
-"p8": 78,
+"p8": 77,
 "q": 8.1,
 "fit": 0.4,
 "pub": {
@@ -12448,46 +12920,46 @@
 "group": "Worth a look"
 },
 {
-"t": "Life on Mars",
-"y": 2006,
-"tag": "UK · time-slip cop show · 2 seasons",
-"why": "A modern detective wakes up in 1973 and can't tell if he's mad, in a coma or back in time.",
-"risk": "Case-of-the-week format, with period-typical bigotry.",
-"pred": 8.5,
-"exact": 8.454,
+"t": "Planet Earth II",
+"y": 2016,
+"tag": "UK · nature documentary · 1 season",
+"why": "David Attenborough and some of the best wildlife footage ever shot. The iguana being chased by snakes is famous for a reason.",
+"risk": "No ongoing story.",
+"pred": 8.4,
+"exact": 8.44,
 "lo": 6.8,
 "hi": 9.8,
 "p8": 77,
-"q": 8.2,
-"fit": 0.3,
+"q": 8.7,
+"fit": -0.3,
 "pub": {
-"imdb_z": 0.03
+"imdb_z": 2.09
 },
 "judged": true,
 "comps": [
 {
-"t": "Dark",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "1899",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Severance",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Barry",
+"t": "Anthony Bourdain: No Reservations",
 "s": 8,
 "cat": "tv"
 },
 {
-"t": "Only Murders in the Building",
+"t": "The Last Dance",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "The Amazing Race",
 "s": 8,
+"cat": "tv"
+},
+{
+"t": "Chernobyl",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "When Life Gives You Tangerines",
+"s": 9,
 "cat": "tv"
 }
 ],
@@ -12495,41 +12967,41 @@
 "group": "Worth a look"
 },
 {
-"t": "Pluribus",
-"y": 2025,
-"tag": "Apple · sci-fi · 1 season",
-"why": "Vince Gilligan's acclaimed original sci-fi, the obvious companion to Severance.",
-"risk": "Reviewers flag its slow pace.",
+"t": "My Mad Fat Diary",
+"y": 2013,
+"tag": "UK · teen comedy-drama · 3 seasons",
+"why": "A funny, music-obsessed girl in 1996 leaves a psychiatric hospital and tries to be normal around new friends.",
+"risk": "Deals directly with self-harm and eating problems.",
 "pred": 8.4,
-"exact": 8.447,
+"exact": 8.437,
 "lo": 6.8,
 "hi": 9.8,
 "p8": 77,
-"q": 8.0,
-"fit": 0.4,
+"q": 8.2,
+"fit": 0.2,
 "pub": {
-"imdb_z": -0.72
+"imdb_z": 0.2
 },
 "judged": true,
 "comps": [
 {
-"t": "Severance",
+"t": "Skins",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Skam",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Freaks and Geeks",
 "s": 10,
 "cat": "tv"
 },
 {
-"t": "Breaking Bad",
+"t": "Derry Girls",
 "s": 8,
-"cat": "tv"
-},
-{
-"t": "Black Mirror",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "The Rehearsal",
-"s": 10,
 "cat": "tv"
 },
 {
@@ -12548,7 +13020,7 @@
 "why": "Two clueless New Zealand musicians in New York, with very funny songs.",
 "risk": "The second season's songs are weaker.",
 "pred": 8.4,
-"exact": 8.438,
+"exact": 8.431,
 "lo": 6.8,
 "hi": 9.8,
 "p8": 77,
@@ -12595,10 +13067,10 @@
 "why": "Two strangers in a drug trial live out shared fantasy worlds. Emma Stone and Jonah Hill.",
 "risk": "Weird and uneven.",
 "pred": 8.4,
-"exact": 8.391,
+"exact": 8.428,
 "lo": 6.8,
 "hi": 9.8,
-"p8": 75,
+"p8": 77,
 "q": 7.9,
 "fit": 0.5,
 "pub": {
@@ -12636,157 +13108,16 @@
 "group": "Worth a look"
 },
 {
-"t": "The Jinx",
-"y": 2015,
-"tag": "HBO · true crime · 2 seasons",
-"why": "The Robert Durst case, with one of TV's most famous endings.",
-"risk": "Slow first episodes.",
-"pred": 8.4,
-"exact": 8.391,
-"lo": 6.8,
-"hi": 9.8,
-"p8": 75,
-"q": 8.3,
-"fit": 0.1,
-"pub": {
-"imdb_z": 0.4
-},
-"judged": true,
-"comps": [
-{
-"t": "Making a Murderer",
-"s": 6,
-"cat": "tv"
-},
-{
-"t": "The Rehearsal",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "American Vandal",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "You",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Chernobyl",
-"s": 9,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Extras",
-"y": 2005,
-"tag": "UK · showbiz comedy · 2 seasons",
-"why": "Ricky Gervais's follow-up to The Office, about a background actor. The finale is great.",
-"risk": "Relies on 2005 celebrities.",
-"pred": 8.4,
-"exact": 8.389,
-"lo": 6.8,
-"hi": 9.8,
-"p8": 75,
-"q": 8.2,
-"fit": 0.2,
-"pub": {
-"imdb_z": 0.03
-},
-"judged": true,
-"comps": [
-{
-"t": "The Office",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "BoJack Horseman",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Barry",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Nathan for You",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Master of None",
-"s": 9,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "The Curse",
-"y": 2023,
-"tag": "Showtime · cringe satire · 1 season",
-"why": "Nathan Fielder and Benny Safdie's scripted show, with the same awkward, can't-look-away energy as your two Fielder 10s.",
-"risk": "Deliberately uncomfortable and slow. Some people hate the ending.",
-"pred": 8.4,
-"exact": 8.379,
-"lo": 6.8,
-"hi": 9.8,
-"p8": 75,
-"q": 7.7,
-"fit": 0.7,
-"pub": {
-"imdb_z": -2.02
-},
-"judged": true,
-"comps": [
-{
-"t": "The Rehearsal",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Beef",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Nathan for You",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "The White Lotus",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Black Mirror",
-"s": 10,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Common Side Effects",
 "y": 2025,
 "tag": "Adult Swim · animated thriller · 1 season",
 "why": "A conspiracy comedy about a mushroom that cures everything.",
 "risk": "Shaggy plotting.",
 "pred": 8.4,
-"exact": 8.37,
+"exact": 8.424,
 "lo": 6.8,
 "hi": 9.8,
-"p8": 74,
+"p8": 77,
 "q": 8.3,
 "fit": 0.1,
 "pub": {
@@ -12824,208 +13155,20 @@
 "group": "Worth a look"
 },
 {
-"t": "Somebody Somewhere",
-"y": 2022,
-"tag": "US · small-town dramedy · 3 seasons",
-"why": "A grieving woman in Kansas finds her people through a secret choir night. Warm and very real.",
-"risk": "Low-key.",
-"pred": 8.4,
-"exact": 8.368,
-"lo": 6.8,
-"hi": 9.7,
-"p8": 74,
+"t": "Moving",
+"y": 2023,
+"tag": "Korea · superpowered family drama · 1 season",
+"why": "Teens with hidden powers and the spy parents protecting them. The parents' love stories are the best part.",
+"risk": "20 episodes, and superhero stories don't count in its favor for you.",
+"pred": 8.0,
+"exact": 8.035,
+"lo": 6.4,
+"hi": 9.4,
+"p8": 67,
 "q": 8.2,
-"fit": 0.2,
-"pub": {
-"imdb_z": 0.03
-},
-"judged": true,
-"comps": [
-{
-"t": "My Mister",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Our Unwritten Seoul",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "Master of None",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Atypical",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Ramy",
-"s": 9,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Feel Good",
-"y": 2020,
-"tag": "UK · romantic dramedy · 2 seasons",
-"why": "A recovering addict and comedian falls hard for a woman who has never dated one.",
-"risk": "Raw.",
-"pred": 8.4,
-"exact": 8.366,
-"lo": 6.8,
-"hi": 9.7,
-"p8": 74,
-"q": 7.9,
-"fit": 0.5,
-"pub": {
-"imdb_z": -1.31
-},
-"judged": true,
-"comps": [
-{
-"t": "Fleabag",
-"s": 6,
-"cat": "tv"
-},
-{
-"t": "Lovesick",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Master of None",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Ramy",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Dead to Me",
-"s": 9,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Russian Doll",
-"y": 2019,
-"tag": "Netflix · loop puzzle · 2 seasons",
-"why": "A time-loop puzzle that turns out to be about grief. Season 1 is great.",
-"risk": "Season 2 is weaker.",
-"pred": 8.4,
-"exact": 8.36,
-"lo": 6.8,
-"hi": 9.7,
-"p8": 74,
-"q": 7.9,
-"fit": 0.5,
-"pub": {
-"imdb_z": -1.08
-},
-"judged": true,
-"comps": [
-{
-"t": "Fleabag",
-"s": 6,
-"cat": "tv"
-},
-{
-"t": "Dead to Me",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "BoJack Horseman",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Broad City",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Severance",
-"s": 10,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Band of Brothers",
-"y": 2001,
-"tag": "HBO · limited war · 1 season",
-"why": "The definitive WWII miniseries, following one company from D-Day to the end.",
-"risk": "Slow first episodes, and a big cast.",
-"pred": 8.3,
-"exact": 8.339,
-"lo": 6.7,
-"hi": 9.7,
-"p8": 74,
-"q": 8.7,
-"fit": -0.4,
-"pub": {
-"imdb_z": 2.1
-},
-"judged": true,
-"comps": [
-{
-"t": "Chernobyl",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "The Last Dance",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "The Pitt",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Pachinko",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "It's a Sin",
-"s": 8,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Arcane",
-"y": 2021,
-"tag": "Netflix · animated drama · 2 seasons",
-"why": "Two sisters on opposite sides of a class war. Award-winning animation.",
-"risk": "Based on League of Legends (franchise).",
-"pred": 8.3,
-"exact": 8.336,
-"lo": 6.7,
-"hi": 9.7,
-"p8": 74,
-"q": 8.5,
 "fit": -0.2,
 "pub": {
-"imdb_z": 1.35
+"imdb_z": 0.2
 },
 "judged": true,
 "comps": [
@@ -13035,7 +13178,17 @@
 "cat": "tv"
 },
 {
-"t": "Beef",
+"t": "When Life Gives You Tangerines",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "This Is Us",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "Crash Landing on You",
 "s": 9,
 "cat": "tv"
 },
@@ -13043,130 +13196,73 @@
 "t": "Itaewon Class",
 "s": 8,
 "cat": "tv"
+}
+],
+"dupe": [],
+"group": "Wildcard"
 },
 {
-"t": "Euphoria",
-"s": 7,
-"cat": "tv"
+"t": "Alice in Borderland",
+"y": 2020,
+"tag": "Japan · survival games · 3 seasons",
+"why": "Tokyo empties out and survivors play deadly games. Squid Game's Japanese cousin.",
+"risk": "Violent, and season 3 is weaker.",
+"pred": 7.8,
+"exact": 7.796,
+"lo": 6.2,
+"hi": 9.2,
+"p8": 61,
+"q": 7.9,
+"fit": -0.1,
+"pub": {
+"imdb_z": -0.9
 },
+"judged": true,
+"comps": [
 {
-"t": "Breaking Bad",
+"t": "Squid Game",
 "s": 8,
 "cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
 },
 {
-"t": "Your Lie in April",
-"y": 2014,
-"tag": "Anime · music drama · 1 season",
-"why": "A piano prodigy and a free-spirited violinist. Famous tearjerker.",
-"risk": "Melodramatic. (You haven't rated any anime series, so this is a less certain pick.)",
-"pred": 8.3,
-"exact": 8.328,
-"lo": 6.7,
-"hi": 9.7,
-"p8": 74,
-"q": 8.3,
-"fit": 0.0,
-"pub": {
-"imdb_z": 0.58
-},
-"judged": true,
-"comps": [
-{
-"t": "More Than Blue: The Series",
-"s": 9,
+"t": "The Devil's Plan",
+"s": 8,
 "cat": "tv"
 },
 {
-"t": "One Day",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Our Unwritten Seoul",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "Doctor Slump",
-"s": 6,
-"cat": "tv"
-},
-{
-"t": "The Queen's Gambit",
-"s": 7,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "This Country",
-"y": 2017,
-"tag": "UK · mockumentary · 3 seasons",
-"why": "Two bored cousins in a Cotswolds village. The closest British relative of The Real Bros of Simi Valley (your 10).",
-"risk": "Very local accents and references.",
-"pred": 8.3,
-"exact": 8.325,
-"lo": 6.7,
-"hi": 9.7,
-"p8": 74,
-"q": 8.2,
-"fit": 0.1,
-"pub": {
-"imdb_z": 0.19
-},
-"judged": true,
-"comps": [
-{
-"t": "The Office",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "The Real Bros of Simi Valley",
+"t": "1899",
 "s": 10,
 "cat": "tv"
 },
 {
-"t": "Derry Girls",
-"s": 8,
+"t": "Black Mirror",
+"s": 10,
 "cat": "tv"
 },
 {
-"t": "American Vandal",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Parks and Rec",
+"t": "Stranger Things",
 "s": 8,
 "cat": "tv"
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Wildcard"
 },
 {
-"t": "Ugly Delicious",
-"y": 2018,
-"tag": "Netflix · food docuseries · 2 seasons",
-"why": "David Chang argues about pizza, tacos and fried rice around the world.",
-"risk": "Chang's ego.",
-"pred": 8.0,
-"exact": 7.97,
-"lo": 6.4,
-"hi": 9.4,
-"p8": 64,
-"q": 8.0,
-"fit": 0.0,
+"t": "Flavorful Origins",
+"y": 2019,
+"tag": "China · food documentary · 3 seasons",
+"why": "Twelve-minute films on Chaoshan, Yunnan and Gansu food. Good homework for your travel list.",
+"risk": "No host or story.",
+"pred": 7.5,
+"exact": 7.477,
+"lo": 5.9,
+"hi": 8.9,
+"p8": 51,
+"q": 8.1,
+"fit": -0.6,
 "pub": {
-"imdb_z": -0.73
+"imdb_z": -0.38
 },
 "judged": true,
 "comps": [
@@ -13176,60 +13272,13 @@
 "cat": "tv"
 },
 {
-"t": "Master of None",
-"s": 9,
-"cat": "tv"
-},
-{
 "t": "The Bear",
 "s": 7,
 "cat": "tv"
 },
 {
-"t": "Ramy",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Atlanta",
-"s": 10,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Wildcard"
-},
-{
-"t": "Say Nothing",
-"y": 2024,
-"tag": "FX · limited · 1 season",
-"why": "The Troubles through two IRA sisters, from the acclaimed book.",
-"risk": "Dense history.",
-"pred": 7.7,
-"exact": 7.665,
-"lo": 6.1,
-"hi": 9.0,
-"p8": 57,
-"q": 8.1,
-"fit": -0.4,
-"pub": {
-"imdb_z": -0.31
-},
-"judged": true,
-"comps": [
-{
-"t": "Chernobyl",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "It's a Sin",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Derry Girls",
-"s": 8,
+"t": "Terrace House: Aloha State",
+"s": 7,
 "cat": "tv"
 },
 {
@@ -13238,55 +13287,8 @@
 "cat": "tv"
 },
 {
-"t": "Making a Murderer",
-"s": 6,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Wildcard"
-},
-{
-"t": "Queen of Tears",
-"y": 2024,
-"tag": "Korea · marriage melodrama · 1 season",
-"why": "An heiress and her husband fall back in love during a health crisis. From the writer of Crash Landing on You.",
-"risk": "Gets over the top, as Reply 1988 did for you.",
-"pred": 7.4,
-"exact": 7.431,
-"lo": 5.8,
-"hi": 8.8,
-"p8": 49,
-"q": 8.1,
-"fit": -0.7,
-"pub": {
-"imdb_z": -0.15
-},
-"judged": true,
-"comps": [
-{
-"t": "Crash Landing on You",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "More Than Blue: The Series",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Doctor Slump",
-"s": 6,
-"cat": "tv"
-},
-{
-"t": "It's Okay to Not Be Okay",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "This Is Us",
-"s": 7,
+"t": "The Amazing Race",
+"s": 8,
 "cat": "tv"
 }
 ],
@@ -18987,10 +18989,10 @@
 "t": "Perfect Days",
 "why": "A meditative slow-cinema film; your pattern punishes this.",
 "pred": 6.9,
-"exact": 6.882,
+"exact": 6.887,
 "lo": 5.3,
 "hi": 8.3,
-"p8": 30,
+"p8": 31,
 "q": 7.2,
 "fit": -0.3,
 "pub": {
@@ -19029,7 +19031,7 @@
 "t": "All of a Sudden (2026)",
 "why": "A 2026 critics' favourite, but it's Hamaguchi, and Drive My Car got a 5.",
 "pred": 7.1,
-"exact": 7.077,
+"exact": 7.079,
 "lo": 5.5,
 "hi": 8.5,
 "p8": 38,
@@ -19071,7 +19073,7 @@
 "t": "Burning",
 "why": "An acclaimed, deliberately unresolved slow burn.",
 "pred": 7.2,
-"exact": 7.221,
+"exact": 7.219,
 "lo": 5.7,
 "hi": 8.7,
 "p8": 42,
@@ -19115,9 +19117,9 @@
 "t": "A Knight of the Seven Kingdoms",
 "why": "A Game of Thrones spinoff. Lighter, but you bounced off the parent show.",
 "pred": 7.9,
-"exact": 7.881,
+"exact": 7.875,
 "lo": 6.3,
-"hi": 9.3,
+"hi": 9.2,
 "p8": 64,
 "q": 8.3,
 "fit": -0.4,
@@ -19156,13 +19158,13 @@
 {
 "t": "Reply 1997",
 "why": "Same creators and style as Reply 1988, which felt over the top to you.",
-"pred": 8.3,
-"exact": 8.261,
-"lo": 6.7,
+"pred": 8.2,
+"exact": 8.241,
+"lo": 6.6,
 "hi": 9.6,
 "p8": 71,
 "q": 8.0,
-"fit": 0.3,
+"fit": 0.2,
 "pub": {
 "imdb_z": -0.54
 },

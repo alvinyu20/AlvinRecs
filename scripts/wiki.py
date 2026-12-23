@@ -163,6 +163,7 @@ import more_meta
 WIKI.update(more_meta.WIKI)
 import wide_meta, wide_travel
 WIKI.update({k: v for k, v in wide_meta.WIKI.items() if k not in WIKI})
-import sweep_movies
+import sweep_movies, sweep_tv
 WIKI.update(sweep_movies.WIKI)
+WIKI.update(sweep_tv.WIKI)
 WIKI_TRAVEL.update(wide_travel.WIKI_TRAVEL)

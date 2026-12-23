@@ -23,6 +23,10 @@ What cutting costs, tested on his own ratings: dropping the bottom 40% of board 
 
 **Do this every quarter for movies.** From IMDb's files (address below), list films from the last two years with a rating of 7.4+ and 4,000+ votes, plus any documentary at 7.6+ with 8,000+ votes. Drop what he has rated or what already has a blind row. **Blind-judge first, write up after:** public scores barely separate good films, so his taste decides. Save the filter in the repo. Also check what's new from people behind his 10s: the taste score compares films only with films, so it can't see that he loves a director's TV shows.
 
+**Same gap in TV, fixed December 22, 2026.** The first TV search had no 2026 shows, few documentary series and missed some older classics. 125 were judged by two blind judges and 38 at about 8.1+ were written up (`scripts/sweep_tv.py`). The others keep their rows in `blind/tv.tsv`. Every quarter, list shows from the last two years rated 7.6+ with 5,000+ votes, check seasons on TVmaze first (IMDb counts announced seasons too), then judge them the same way.
+
+**Judges differ in generosity.** Always mix in 20 titles that already have a row. The TV judges scored those 1.0 higher than the original judge, and a movie judge 0.4 higher, which would have lifted every new title. `blind/inputs.py merge` now measures and removes that shift.
+
 ## Files
 - `board_pool.py`: downloads the newest BGG ranks from GitHub, retests the model, updates `data/model_scores.json`, writes `board_screened.csv`. The `on_a_list` column shows what has been fully analyzed.
 - `board_tag_adjust.json`: tag adjustments for 225 recent games that the 2022 details file lacks. Read from `boardgamegeek.com/api/geekitems?objectid=ID&objecttype=thing&nosession=1`.

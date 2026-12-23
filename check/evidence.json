@@ -9166,6 +9166,16 @@
 "status": "Ended",
 "year": 2012
 },
+"A Sign of Affection": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Japan",
+"id": 73330,
+"name": "A Sign of Affection",
+"status": "Ended",
+"year": 2024
+},
 "Adolescence": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -9196,6 +9206,16 @@
 "status": "Ended",
 "year": 2020
 },
+"Andor": {
+"aired": 2,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "US",
+"id": 52341,
+"name": "Andor",
+"status": "Ended",
+"year": 2022
+},
 "Anne with an E": {
 "aired": 3,
 "checked": "2026-12-22",
@@ -9225,6 +9245,16 @@
 "name": "Arcane: League of Legends",
 "status": "Ended",
 "year": 2021
+},
+"Avatar: The Last Airbender": {
+"aired": 3,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "US",
+"id": 555,
+"name": "Avatar: The Last Airbender",
+"status": "Ended",
+"year": 2005
 },
 "Baby Reindeer": {
 "aired": 1,
@@ -9306,6 +9336,16 @@
 "status": "Ended",
 "year": 2023
 },
+"Boy Swallows Universe": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Australia",
+"id": 63872,
+"name": "Boy Swallows Universe",
+"status": "Ended",
+"year": 2024
+},
 "Breathtaking": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -9325,6 +9365,16 @@
 "name": "Carol & The End of the World",
 "status": "Ended",
 "year": 2023
+},
+"Chappelle's Show": {
+"aired": 3,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "US",
+"id": 4128,
+"name": "Chappelle's Show",
+"status": "Ended",
+"year": 2003
 },
 "Colin from Accounts": {
 "aired": 3,
@@ -9416,6 +9466,16 @@
 "status": "Ended",
 "year": 2023
 },
+"Dan Da Dan": {
+"aired": 2,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Japan",
+"id": 73023,
+"name": "Dan Da Dan",
+"status": "To Be Determined",
+"year": 2024
+},
 "Dark Matter": {
 "aired": 2,
 "checked": "2026-12-22",
@@ -9425,6 +9485,16 @@
 "name": "Dark Matter",
 "status": "To Be Determined",
 "year": 2024
+},
+"Das Boot": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Germany",
+"id": 8304,
+"name": "Das Boot",
+"status": "Ended",
+"year": 1985
 },
 "Dave": {
 "aired": 3,
@@ -9455,6 +9525,16 @@
 "name": "Death's Game",
 "status": "Ended",
 "year": 2023
+},
+"Dekalog": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Poland",
+"id": 13173,
+"name": "Dekalog",
+"status": "Ended",
+"year": 1989
 },
 "Dept. Q": {
 "aired": 1,
@@ -9516,6 +9596,16 @@
 "status": "Ended",
 "year": 2016
 },
+"Ethos": {
+"aired": 2,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Turkey",
+"id": 51887,
+"name": "Ethos",
+"status": "Running",
+"year": 2020
+},
 "Everything Sucks!": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -9565,6 +9655,16 @@
 "name": "Feel Good",
 "status": "Ended",
 "year": 2020
+},
+"Firefly": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "US",
+"id": 180,
+"name": "Firefly",
+"status": "Ended",
+"year": 2002
 },
 "First Love": {
 "aired": 1,
@@ -9626,6 +9726,26 @@
 "status": "Ended",
 "year": 2009
 },
+"Garth Marenghi's Darkplace": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "UK",
+"id": 1949,
+"name": "Garth Marenghi's Darkplace",
+"status": "Ended",
+"year": 2004
+},
+"Generation Kill": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "US",
+"id": 1240,
+"name": "Generation Kill",
+"status": "Ended",
+"year": 2008
+},
 "Goblin": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -9635,6 +9755,36 @@
 "name": "Guardian: The Lonely and Great God",
 "status": "Ended",
 "year": 2016
+},
+"Gravity Falls": {
+"aired": 2,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "US",
+"id": 396,
+"name": "Gravity Falls",
+"status": "Ended",
+"year": 2012
+},
+"Half Man": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "UK",
+"id": 74839,
+"name": "Half Man",
+"status": "Ended",
+"year": 2026
+},
+"Hannibal": {
+"aired": 3,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "US",
+"id": 194,
+"name": "Hannibal",
+"status": "Ended",
+"year": 2013
 },
 "Heartstopper": {
 "aired": 3,
@@ -9656,6 +9806,16 @@
 "status": "Running",
 "year": 2025
 },
+"Heweliusz": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Poland",
+"id": 87952,
+"name": "Heweliusz",
+"status": "Ended",
+"year": 2025
+},
 "Hometown Cha-Cha-Cha": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -9665,6 +9825,16 @@
 "name": "Hometown Cha-Cha-Cha",
 "status": "Ended",
 "year": 2021
+},
+"Horace and Pete": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "US",
+"id": 12523,
+"name": "Horace and Pete",
+"status": "Ended",
+"year": 2016
 },
 "How To with John Wilson": {
 "aired": 3,
@@ -9695,6 +9865,16 @@
 "name": "I Told Sunset About You",
 "status": "Ended",
 "year": 2020
+},
+"I'm Alan Partridge": {
+"aired": 2,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "UK",
+"id": 2575,
+"name": "I'm Alan Partridge",
+"status": "Ended",
+"year": 1997
 },
 "Joe Pera Talks with You": {
 "aired": 3,
@@ -9736,6 +9916,16 @@
 "status": "Ended",
 "year": 2019
 },
+"Kota Factory": {
+"aired": 3,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "India",
+"id": 49403,
+"name": "Kota Factory",
+"status": "Running",
+"year": 2019
+},
 "Lessons in Chemistry": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -9775,6 +9965,16 @@
 "name": "Long Story Short",
 "status": "Running",
 "year": 2025
+},
+"Love on the Spectrum": {
+"aired": 2,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Australia",
+"id": 40310,
+"name": "Love on the Spectrum",
+"status": "Ended",
+"year": 2019
 },
 "Lovely Runner": {
 "aired": 1,
@@ -9826,6 +10026,16 @@
 "status": "Ended",
 "year": 2022
 },
+"Mob Psycho 100": {
+"aired": 3,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Japan",
+"id": 18260,
+"name": "Mob Psycho 100",
+"status": "Ended",
+"year": 2016
+},
 "Monster (anime)": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -9866,6 +10076,26 @@
 "status": "To Be Determined",
 "year": 2023
 },
+"Mr Inbetween": {
+"aired": 3,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Australia",
+"id": 34268,
+"name": "Mr Inbetween",
+"status": "Ended",
+"year": 2018
+},
+"Mr. Plankton": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Korea",
+"id": 80048,
+"name": "Mr. Plankton",
+"status": "Ended",
+"year": 2024
+},
 "Mr. Sunshine": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -9886,6 +10116,16 @@
 "status": "Ended",
 "year": 2022
 },
+"My Mad Fat Diary": {
+"aired": 3,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "UK",
+"id": 1258,
+"name": "My Mad Fat Diary",
+"status": "Ended",
+"year": 2013
+},
 "My So-Called Life": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -9905,6 +10145,16 @@
 "name": "Navillera",
 "status": "Ended",
 "year": 2021
+},
+"Neon Genesis Evangelion": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Japan",
+"id": 1925,
+"name": "Neon Genesis Evangelion",
+"status": "Ended",
+"year": 1995
 },
 "Normal People": {
 "aired": 1,
@@ -10026,6 +10276,16 @@
 "status": "Ended",
 "year": 2014
 },
+"Planet Earth II": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "UK",
+"id": 22036,
+"name": "Planet Earth II",
+"status": "Ended",
+"year": 2016
+},
 "Pluribus": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -10055,6 +10315,16 @@
 "name": "Poker Face",
 "status": "Ended",
 "year": 2023
+},
+"Pride and Prejudice": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "UK",
+"id": 2355,
+"name": "Pride and Prejudice",
+"status": "Ended",
+"year": 1995
 },
 "Pushing Daisies": {
 "aired": 2,
@@ -10126,6 +10396,16 @@
 "status": "Ended",
 "year": 2024
 },
+"Rooster": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 1,
+"country": "US",
+"id": 88862,
+"name": "Rooster",
+"status": "Running",
+"year": 2026
+},
 "Russian Doll": {
 "aired": 2,
 "checked": "2026-12-22",
@@ -10146,6 +10426,16 @@
 "status": "Ended",
 "year": 2018
 },
+"Samurai Champloo": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Japan",
+"id": 4924,
+"name": "Samurai Champloo",
+"status": "Ended",
+"year": 2004
+},
 "Say Nothing": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -10165,6 +10455,16 @@
 "name": "Scavengers Reign",
 "status": "Ended",
 "year": 2023
+},
+"Scenes from a Marriage": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Sweden",
+"id": 18583,
+"name": "Scenes from a Marriage",
+"status": "Ended",
+"year": 1973
 },
 "Sharp Objects": {
 "aired": 1,
@@ -10205,6 +10505,16 @@
 "name": "Silo",
 "status": "Running",
 "year": 2023
+},
+"Small Prophets": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 1,
+"country": "UK",
+"id": 87306,
+"name": "Small Prophets",
+"status": "Running",
+"year": 2026
 },
 "Somebody Somewhere": {
 "aired": 3,
@@ -10316,6 +10626,16 @@
 "status": "Ended",
 "year": 2022
 },
+"TVF Pitchers": {
+"aired": 2,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "India",
+"id": 7329,
+"name": "TVF Pitchers",
+"status": "Ended",
+"year": 2015
+},
 "Takopi's Original Sin": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -10426,6 +10746,16 @@
 "status": "Ended",
 "year": 2015
 },
+"The Last of Us": {
+"aired": 2,
+"checked": "2026-12-22",
+"coming": 1,
+"country": "US",
+"id": 46562,
+"name": "The Last of Us",
+"status": "Running",
+"year": 2023
+},
 "The Leftovers": {
 "aired": 3,
 "checked": "2026-12-22",
@@ -10496,6 +10826,16 @@
 "status": "Ended",
 "year": 2024
 },
+"The Railway Men": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "India",
+"id": 71249,
+"name": "The Railway Men",
+"status": "Ended",
+"year": 2023
+},
 "The Studio": {
 "aired": 1,
 "checked": "2026-12-22",
@@ -10504,6 +10844,16 @@
 "id": 75605,
 "name": "The Studio",
 "status": "Running",
+"year": 2025
+},
+"The Summer Hikaru Died": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "Japan",
+"id": 81130,
+"name": "The Summer Hikaru Died",
+"status": "To Be Determined",
 "year": 2025
 },
 "The Trauma Code: Heroes on Call": {
@@ -10556,6 +10906,16 @@
 "status": "Ended",
 "year": 2022
 },
+"Tip Toe": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "UK",
+"id": 82604,
+"name": "Tip Toe",
+"status": "Ended",
+"year": 2026
+},
 "Tuca & Bertie": {
 "aired": 3,
 "checked": "2026-12-22",
@@ -10575,6 +10935,16 @@
 "name": "Twenty-Five Twenty-One",
 "status": "Ended",
 "year": 2022
+},
+"Twin Peaks": {
+"aired": 3,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "US",
+"id": 156,
+"name": "Twin Peaks",
+"status": "Ended",
+"year": 1990
 },
 "Twinkling Watermelon": {
 "aired": 1,
@@ -10725,6 +11095,16 @@
 "name": "Wild Wild Country",
 "status": "Ended",
 "year": 2018
+},
+"Win or Lose": {
+"aired": 1,
+"checked": "2026-12-22",
+"coming": 0,
+"country": "US",
+"id": 52363,
+"name": "Win or Lose",
+"status": "Ended",
+"year": 2025
 },
 "Years and Years": {
 "aired": 1,

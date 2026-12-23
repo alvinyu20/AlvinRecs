@@ -44,6 +44,7 @@ header .sp{flex:1}
 .r2{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;margin:-4px -14px;padding:4px 14px}.r2::-webkit-scrollbar{display:none}
 .r2 button{position:relative;flex:none;border:0;background:var(--soft);border-radius:999px;padding:0 13px;min-height:36px;font-weight:800;font-size:13.5px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;transition:transform .18s var(--ease),background .2s;-webkit-tap-highlight-color:transparent}.r2 button::after{content:"";position:absolute;inset:-4px 0}.r2 button:active{transform:scale(.95)}
 .r2 .on{background:var(--a);color:var(--on)}.r2 .i{font-size:16px}.r2 .xx{font-size:11px;stroke-width:3.6;opacity:.85}.r2 .clr{background:none;color:var(--ct);padding:0 8px}
+.r2 small{font-weight:800;font-size:12px;opacity:.75;font-variant-numeric:tabular-nums}
 .r2 .cnt{margin-left:auto;padding-left:8px;color:var(--mute);font-weight:800;font-size:13px;font-variant-numeric:tabular-nums}
 .r1{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .more20{display:block;width:100%;margin:14px 0 4px;min-height:50px;border:0;border-radius:16px;background:var(--cs);color:var(--ct);font-weight:900;font-size:15.5px;transition:transform .18s var(--ease)}.more20:active{transform:scale(.975)}
@@ -169,13 +170,11 @@ dialog::backdrop{background:rgba(10,12,16,.6);opacity:0;transition:opacity .28s,
 .aw .src{margin-top:8px;font-size:11.5px;color:var(--mute);font-weight:700}
 .aw .more{border:0;background:none;color:var(--gold);font-weight:900;padding:6px 0 0;font-size:13px}
 .about{font-size:14px;color:var(--mute)}
-.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
-.acts .btn{justify-content:center;min-height:46px;background:var(--soft);box-shadow:none}
-.acts .pri{background:var(--a);color:var(--on)}
-.acts .full{grid-column:1/-1}
+.goto{display:flex;gap:8px;margin:12px 0 14px}.goto .btn{flex:1;justify-content:center;min-height:46px;background:var(--soft);box-shadow:none;text-decoration:none;color:var(--ink);white-space:nowrap;padding:0 10px}.goto .pri{background:var(--a);color:var(--on)}.goto span{opacity:.6;font-size:12px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 8px}.acts .btn{flex:1 1 auto;justify-content:center;min-height:44px;background:var(--card);box-shadow:none;padding:0 12px}.tell .about{margin:0 0 12px;font-size:12.5px}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .links a{color:var(--ct);font-weight:900;font-size:13.5px}
-.toast{position:fixed;left:50%;bottom:24px;translate:-50% 0;background:#14181f;color:#fff;padding:9px 16px;border-radius:999px;font-weight:800;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
+.toast{position:fixed;inset:auto auto 24px 50%;margin:0;border:0;translate:-50% 0;background:#14181f;color:#fff;padding:9px 16px;border-radius:999px;font-weight:800;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
 .toast.on{opacity:1}
 /* method */
 details.method{margin:26px 0 40px;background:var(--card);border-radius:16px;padding:4px 16px;box-shadow:var(--shadow)}
@@ -227,33 +226,35 @@ details.math[open] summary::after{rotate:90deg}details.math .split a,details.mat
 .mcard{display:flex;gap:12px;align-items:stretch;width:100%;text-align:left;border:0;background:var(--card);border-radius:16px;padding:0;overflow:hidden;box-shadow:var(--shadow);min-height:104px}
 .mcard .im{flex:none;width:118px;background-color:var(--soft);position:relative}.mcard .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.mcard .im b{position:absolute;left:8px;top:8px;min-width:30px;text-align:center;border-radius:8px;padding:2px 6px;font-weight:900;color:#14181f;box-shadow:0 1px 4px rgba(20,24,31,.35)}.mcard .tx{flex:1;min-width:0;padding:12px 14px 12px 0}
 [data-theme=dark] .aw h4,[data-theme=dark] .aw .N,[data-theme=dark] .aw .R,[data-theme=dark] .aw .more{color:#e5ab57;border-color:#e5ab57}
+.guide{display:flex;align-items:center;gap:12px;background:var(--cs);border-radius:16px;padding:10px 12px;margin:0 0 12px}.guide ul{list-style:none;margin:0;padding:0;flex:1;display:grid;gap:7px;font-weight:800;font-size:13.5px}.guide li{display:flex;align-items:center;gap:8px}.guide li>.i,.guide li>.dotn{flex:none;width:18px;font-size:18px;color:var(--ct)}.guide li>.dotn{width:10px;height:10px;margin:0 4px}.guide .w{gap:6px}.guide .w .lv:not(:first-child){margin-left:6px}.guide .btn{flex:none;min-height:44px;background:var(--a);color:var(--on);box-shadow:none}.guide .ph1{display:none}@media(max-width:640px){.guide{position:relative}.guide .ph1{display:flex}.guide .pc1{display:none}.guide .btn{position:absolute;right:10px;top:10px}}
 .dotn{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--a);margin-left:7px;vertical-align:middle}
 .mv{font-weight:900;font-size:12.5px;white-space:nowrap}.mv.u{color:#17834a}.mv.d{color:#c2362a}[data-theme=dark] .mv.u{color:#5fd08d}[data-theme=dark] .mv.d{color:#ff8d80}
 .sec{display:flex;align-items:center;gap:8px;margin:16px 0 8px;font-size:15px;font-weight:900}.sec:first-of-type{margin-top:0}
 .gone{display:flex;flex-wrap:wrap;gap:6px}.gone button{cursor:pointer;min-height:34px;background:none}.gone span,.gone button{border:1px dashed var(--line);border-radius:999px;padding:3px 11px;font-weight:700;font-size:13px;color:var(--mute)}
 .bk{width:13px;height:13px;fill:var(--ct);flex:none}
-.sv{position:absolute;right:62px;top:10px;z-index:6;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,24,31,.78);display:grid;place-items:center;padding:0;box-shadow:0 1px 6px rgba(0,0,0,.35)}
-.sv svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linejoin:round}.sv[aria-pressed=true] svg{fill:#ffc53d;stroke:#ffc53d}.sv[hidden]{display:none}.sv:focus-visible{outline:3px solid #fff;outline-offset:-5px}
 .svd .bk{display:none}.svd .cl{color:var(--ct);font-weight:900}
 button.rcard{width:100%;text-align:left;cursor:pointer}
 .tier button{border:0;background:var(--soft);border-radius:999px;padding:3px 11px;font-weight:800;font-size:13.5px;color:var(--ink);cursor:pointer;min-height:32px}
 .comps button{font-family:inherit;color:inherit;cursor:pointer}
-.lk{padding:10px 0 4px}.lk h2{display:flex;align-items:center;gap:10px;margin:0 104px 14px 0;min-height:44px}.lk h2 b{flex:none;min-width:36px;text-align:center;border-radius:9px;padding:4px 7px;color:#fff;font-size:18px}
+.lk{padding:10px 0 4px}.lk h2{display:flex;align-items:center;gap:10px;margin:0 56px 14px 0;min-height:44px}.lk h2 b{flex:none;min-width:36px;text-align:center;border-radius:9px;padding:4px 7px;color:#fff;font-size:18px}
 .lk .grid{grid-template-columns:minmax(0,1fr)}
 button.back{border:0;cursor:pointer;min-height:30px}
 html:has(dialog[open]){overflow:hidden}
 dialog{overflow:hidden}.md{overscroll-behavior:contain}
 .x{position:absolute;right:10px;top:10px;z-index:6;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,24,31,.78);color:#fff;display:grid;place-items:center;padding:0;box-shadow:0 1px 6px rgba(0,0,0,.35)}
-.pg{position:absolute;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));translate:-50% 0;z-index:6;display:flex;align-items:center;border-radius:999px;background:rgba(20,24,31,.86);color:#fff;box-shadow:0 2px 12px rgba(0,0,0,.35);font-weight:800;font-size:13.5px;font-variant-numeric:tabular-nums}.pg[hidden]{display:none}[data-theme=dark] .pg{background:rgba(52,57,65,.94)}
-.pg button{width:48px;height:44px;border:0;background:none;color:#fff;font-size:22px;font-weight:900;padding:0 0 3px;-webkit-tap-highlight-color:transparent}.pg button:disabled{opacity:.28;cursor:default}.pg button:focus-visible{outline:3px solid #fff;outline-offset:-5px;border-radius:999px}.pg span{min-width:62px;text-align:center}
-.md:has(~.pg:not([hidden])){padding-bottom:calc(72px + env(safe-area-inset-bottom))!important}.md{touch-action:pan-y pinch-zoom}
+#dlg[open]{display:flex;flex-direction:column}#dlg .md{flex:0 1 auto;min-height:0}.md{touch-action:pan-y pinch-zoom}
+.pg{flex:none;position:relative;z-index:6;display:grid;grid-template-columns:56px 1fr 56px;gap:8px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line)}.pg[hidden]{display:none}
+.pg button{min-height:46px;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font-weight:900;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0;-webkit-tap-highlight-color:transparent}.pg [data-go]{font-size:24px;padding-bottom:4px}.pg button:disabled{opacity:.35;cursor:default}
+.pg .sv{background:var(--cs);color:var(--ct)}.pg .sv[aria-pressed=true]{background:var(--a);color:var(--on)}.pg.one{grid-template-columns:1fr}.pg.one [data-go]{display:none}
+.sv svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linejoin:round}.sv[aria-pressed=true] svg{fill:currentColor}
+.mtags .pos{margin-left:auto;color:var(--mute);font-weight:800;font-size:12.5px;font-variant-numeric:tabular-nums}
 .pgl{animation:slide .22s var(--ease)}
 .x:focus-visible{outline:3px solid #fff;outline-offset:-5px}.grab{display:none}
 @media(max-width:640px){ /* a sheet from the bottom: tap above it, swipe down, press x or go back to close */
  dialog{margin:auto 0 0;width:100%;max-width:100%;max-height:88dvh;border-radius:24px 24px 0 0;opacity:1;scale:1;translate:0 105%}dialog[open]{translate:0 0}@starting-style{dialog[open]{translate:0 70%;opacity:1;scale:1}}
  .md{max-height:88dvh;padding:0 16px calc(16px + env(safe-area-inset-bottom))}.car{height:324px}.ims img.tall{inset:26px 0 auto}.ch{top:24px}
  .grab{display:block;position:absolute;inset:0 0 auto;height:20px;z-index:5;pointer-events:none}.grab::after{content:'';position:absolute;left:50%;top:8px;width:38px;height:5px;margin-left:-19px;border-radius:3px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.12),0 1px 4px rgba(0,0,0,.3);opacity:.85}
- .x{top:22px;right:14px}.sv{top:22px;right:64px}
+ .x{top:22px;right:14px}
  .lk{padding-top:22px}
 }
 /* filter sheet */
@@ -289,6 +290,7 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
 <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12.500" rx="2.600"/><path d="m8 3 4 4 4-4"/></symbol>
 <symbol id="i-mark" viewBox="0 0 24 24"><path d="M6.500 4h11a1 1 0 0 1 1 1v15.300L12 16l-6.500 4.300V5a1 1 0 0 1 1-1z"/></symbol>
 <symbol id="i-sift" viewBox="0 0 24 24"><path d="M3 7h9M18 7h3M3 17h3M12 17h9"/><circle cx="15" cy="7" r="2.600"/><circle cx="9" cy="17" r="2.600"/></symbol>
+<symbol id="i-swipe" viewBox="0 0 24 24"><path d="M3 12h18M7 7.500 2.800 12 7 16.500M17 7.500l4.200 4.500-4.200 4.500"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
 </defs></svg>
 <div class="wrap">
@@ -306,7 +308,7 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
 <li><b>Judged blind.</b> The closest titles and taste matches were chosen by AI judges who never saw your ratings, so they couldn't lean toward your favorites.</li>
 </ol>
 <h3>Finding things</h3>
-<p>Search looks through every list and your own ratings. On a phone, swipe a list sideways for the next one, and tap a tab again to jump to the top. Genres come from each pick's description, so a pick can have several. Movie lengths come from Wikipedia. New shows what joined the top 50, moved 10 or more places in it, or left it since the last update. Tap anything in My Ratings or your Tier List to see the picks closest to it. In a popup, swipe left or right (or use the arrow keys) for the next pick. Saved picks stay in this browser only.</p>
+<p>Search looks through every list and your own ratings. On a phone, swipe a list sideways for the next one, and tap a tab again to jump to the top. Genres come from each pick's description, so a pick can have several. Movie lengths come from Wikipedia. New shows what joined the top 50, moved 10 or more places in it, or left it since the last update. Tap anything in My Ratings or your Tier List to see the picks closest to it. In a popup, swipe left or right (or use the arrow keys) for the next pick. Trailer, Where to watch, How to play and the Nintendo and PlayStation buttons open a search for that title. Saved picks stay in this browser only.</p>
 <h3>How good is it?</h3>
 <p>Tested on ratings it hadn't seen. A match of 1 is perfect and 0 is random.</p>
 <div id="report"></div>
@@ -323,9 +325,9 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
 <p><b>Your taste notes:</b> <span id="taste"></span></p>
 </details>
 </div>
-<dialog id="dlg" class="ctx" aria-label="Details" tabindex="-1"><div class="amb" id="amb" aria-hidden="true"></div><div class="grab" aria-hidden="true"></div><button class="x" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><button class="sv" id="sv" aria-pressed="false" aria-label="Save"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1z"/></svg></button><div class="md" id="md"></div><div class="pg" id="pg" hidden><button data-go="-1" aria-label="Previous pick">‹</button><span aria-live="polite"></span><button data-go="1" aria-label="Next pick">›</button></div></dialog>
+<dialog id="dlg" class="ctx" aria-label="Details" tabindex="-1"><div class="amb" id="amb" aria-hidden="true"></div><div class="grab" aria-hidden="true"></div><button class="x" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="md" id="md"></div><div class="pg" id="pg" hidden><button data-go="-1" aria-label="Previous pick">‹</button><button class="sv" id="sv" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1z"/></svg><span>Save</span></button><button data-go="1" aria-label="Next pick">›</button></div></dialog>
 <dialog id="fil" class="ctx" aria-label="Filter and sort" tabindex="-1"><div class="grab" aria-hidden="true"></div><button class="x" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="fl" id="fl"></div></dialog>
-<div class="toast" id="toast" role="status"></div>
+<div class="toast" id="toast" role="status" popover="manual"></div>
 <script>
 const DATA = /*DATA*/null;
 const RATINGS = /*RATINGS*/null;
@@ -363,12 +365,13 @@ const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','De
 const CRIT={food:'Food',culture:'Culture',untouched:'Untouched',pretty:'Pretty',activities:'Activities',nature:'Nature',arch:'Architecture',history:'History'};
 const noF=()=>({g:new Set(),month:new Set(),tier:new Set(),len:new Set(),sea:new Set(),y:new Set(),min:new Set()});
 let st={cat:'travel',view:0,q:'',g:'',f:noF(),open:new Set(),sort:'rank',bands:new Set(),n:20,last:{}};
+let hinted=false; // the short guide shows until he taps Got it
 let mode=''; // '' follows the device, otherwise 'dark' or 'light'
-try{const s=JSON.parse(localStorage.getItem('alvin-recs2')||'{}');if(s.cat)st.cat=s.cat;if(s.view)st.view=s.view;if(s.last&&typeof s.last==='object')st.last=s.last;mode=s.theme||''}catch(e){}
+try{const s=JSON.parse(localStorage.getItem('alvin-recs2')||'{}');if(s.cat)st.cat=s.cat;if(s.view)st.view=s.view;if(s.last&&typeof s.last==='object')st.last=s.last;mode=s.theme||'';hinted=!!s.hint}catch(e){}
 {const h=location.hash.slice(1);if(CATS.some(c=>c.id===h)){st.cat=h;st.view=0}}
 $('#taste').textContent=TASTE;
 $('#report').innerHTML='<table class="rep"><tr><th></th><th>Match</th><th>Typical miss</th><th>8+ in its top fifth</th><th>8+ overall</th></tr>'+[['board','Board games'],['games','Video games'],['movies','Movies'],['tv','TV']].map(([k,l])=>{const r=REPORT[k];return `<tr><td>${l}</td><td>${r.match.toFixed(2)}</td><td>±${r.typical_miss.toFixed(1)}</td><td>${Math.round(r.top_fifth_8plus*100)}%</td><td>${Math.round(r.all_8plus*100)}%</td></tr>`}).join('')+'</table>';
-const save=()=>{try{localStorage.setItem('alvin-recs2',JSON.stringify({cat:st.cat,view:st.view,theme:mode,last:st.last}))}catch(e){}};
+const save=()=>{try{localStorage.setItem('alvin-recs2',JSON.stringify({cat:st.cat,view:st.view,theme:mode,last:st.last,hint:hinted?1:0}))}catch(e){}};
 const ic=n=>`<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const sys=matchMedia('(prefers-color-scheme:dark)'),calm=matchMedia('(prefers-reduced-motion:reduce)');
 function applyTheme(){const d=mode?mode==='dark':sys.matches,r=document.documentElement;r.dataset.theme=d?'dark':'';$('#theme').innerHTML=ic(d?'sun':'moon')+`<span>${d?'Light':'Dark'}</span>`;$('meta[name=theme-color]').content=getComputedStyle(r).getPropertyValue('--bg').trim()}applyTheme();
@@ -392,7 +395,7 @@ function toggleSave(p){
  toast(!ok?"Saved until you close this page":isSaved(p)?'Saved':'Removed');saveBtn(p);render();
 }
 const BMK='<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1z"/>';
-function saveBtn(p){const b=$('#sv');b.hidden=!p;if(!p)return;const s=isSaved(p);b.setAttribute('aria-pressed',s);b.setAttribute('aria-label',s?'Remove from Saved':'Save')}
+function saveBtn(p){if(!p)return;const b=$('#sv'),s=isSaved(p);b.setAttribute('aria-pressed',s);b.lastChild.textContent=s?'Saved':'Save'}
 
 /* ---------- live data: Wikipedia + Wikidata ---------- */
 const API='https://en.wikipedia.org/w/api.php?origin=*&format=json&formatversion=2&';
@@ -520,7 +523,8 @@ const bk=p=>isSaved(p)?`<svg class="bk" viewBox="0 0 24 24" role="img" aria-labe
 const anyCard=(p,lab)=>{const c=pcat(p),h=pickCard(p);return `<div class="ctx" style="--c:${c.col}">${lab&&c.rk!=='games'?h.replace('<span class="cm"><span>',`<span class="cm"><span><span class="cl">${esc(c.label)}</span> · `):h}</div>`};
 const ring=(v,col,lab)=>`<span class="rg"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="t" cx="22" cy="22" r="19.8"/><circle cx="22" cy="22" r="19.8" pathLength="100" stroke="${col}" stroke-dasharray="${(v*10).toFixed(1)} 100"/></svg><b>${lab}</b></span>`;
 const ringOf=p=>p._c==='travel'?ring(p.score,TIERC[p.tier],p.tier):ring(p.pred,band(p.pred),p.pred.toFixed(1));
-const metaOf=p=>p._c==='travel'?`<span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>`:`<span>${p.y?p.y+' · ':''}${esc(shortTag(p))}${pillsFor(p).replace(/<span/g,'&nbsp;<span')}</span>`;
+const mins=p=>p.len?`${p.len>=60?Math.floor(p.len/60)+'h':''}${p.len%60?(p.len>=60?' ':'')+p.len%60+'m':''} · `:'';
+const metaOf=p=>p._c==='travel'?`<span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>`:`<span>${p.y?p.y+' · ':''}${mins(p)}${esc(shortTag(p))}${pillsFor(p).replace(/<span/g,'&nbsp;<span')}</span>`;
 const settled={}; // lists whose Wikipedia covers have been looked up
 function thumbs(p){ // small covers, best first
  const x=p.px||{},w=wikiPics(p),l=[];
@@ -589,7 +593,9 @@ const SORTS={rank:'Best match',quality:'Public quality',fit:'Fits your taste',ye
 const sortsFor=c=>c==='travel'?['rank','az']:Object.keys(SORTS);
 function filterRow(n){ // Filter, New, then each choice with an x to take it off
  const c=CHG[st.cat],hasNew=c&&(c.new.length||c.gone.length||Object.keys(c.moved).length),isN=st.g==='new',on=isN?[]:active(),so=!isN&&st.sort!=='rank',x=`<svg class="i xx" aria-hidden="true"><use href="#i-x"/></svg>`,k=on.length+(so?1:0);
- return `<div class="r2" id="chips"><button data-fil aria-haspopup="dialog">${ic('sift')}Filter</button>${hasNew?(isN?`<button class="on" data-off="new" aria-label="Stop showing only new">${ic('spark')}New${x}</button>`:k?'':`<button data-new>${ic('spark')}New</button>`):''}${so?`<button class="on" data-off="sort" aria-label="Remove sorting: ${SORTS[st.sort]}">${SORTS[st.sort]}${x}</button>`:''}${on.map(([k,v])=>`<button class="on" data-off="${k}|${esc(v)}" aria-label="Remove filter: ${esc(v)}">${esc(v)}${x}</button>`).join('')}${k>1?'<button class="clr" data-off="all">Clear</button>':''}${isN||!k?'':`<span class="cnt">${n}</span>`}</div>`;
+ const Q=(CHIPS[st.cat]||[]).slice(0,3),pickd=on.length===1&&on[0][0]==='g'&&Q.includes(on[0][1])?on[0][1]:'';
+ if(!isN&&!so&&(!k||pickd))return `<div class="r2" id="chips" data-list="${st.cat}"><button data-fil aria-haspopup="dialog">${ic('sift')}Filter</button>${hasNew?`<button data-new>${ic('spark')}New</button>`:''}${Q.map(v=>v===pickd?`<button class="on" data-off="g|${esc(v)}" aria-label="Remove filter: ${esc(v)}">${esc(v)}<small>${n}</small>${x}</button>`:`<button data-quick="${esc(v)}">${esc(v)}</button>`).join('')}</div>`;
+ return `<div class="r2" id="chips" data-list="${st.cat}"><button data-fil aria-haspopup="dialog">${ic('sift')}Filter</button>${hasNew?(isN?`<button class="on" data-off="new" aria-label="Stop showing only new">${ic('spark')}New${x}</button>`:k?'':`<button data-new>${ic('spark')}New</button>`):''}${so?`<button class="on" data-off="sort" aria-label="Remove sorting: ${SORTS[st.sort]}">${SORTS[st.sort]}${x}</button>`:''}${on.map(([k,v])=>`<button class="on" data-off="${k}|${esc(v)}" aria-label="Remove filter: ${esc(v)}">${esc(v)}${x}</button>`).join('')}${k>1?'<button class="clr" data-off="all">Clear</button>':''}${isN||!k?'':`<span class="cnt">${n}</span>`}</div>`;
 }
 const inList=()=>DATA[st.cat].filter(p=>passes(p));
 function filterSheet(){
@@ -739,6 +745,8 @@ function slideIn(){ // lists come in from the side you moved towards
  // The slide runs on a layer made fresh for each list. Animating #out itself left Chrome with old colours and dead taps when a popup opened mid-slide.
  const l=$('#out').firstElementChild;l.style.setProperty('--dx',pos>was?'26px':'-26px');l.classList.add('slide');l.addEventListener('animationend',e=>{if(e.target===l)l.classList.remove('slide')});
 }
+const bars=n=>`<span class="lv" aria-hidden="true">${[1,2,3].map(k=>`<i class="${k<=n?'on':''}"></i>`).join('')}</span>`;
+const GUIDE=`<aside class="guide" aria-label="Quick guide"><ul><li class="ph1">${ic('swipe')}Swipe for the next list</li><li class="pc1">${ic('swipe')}Arrow keys move between open picks</li><li><i class="dotn"></i>New this update</li><li>${ic('dice')}Random wildcard</li><li class="w">${bars(3)}Best bet ${bars(2)}Strong ${bars(1)}Worth a look</li></ul><button class="btn" data-got>Got it</button></aside>`;
 function render(){
  const S=savedPicks().length;if(st.cat==='saved'&&!S){st.cat='travel';st.n=20;st.view=0;if(location.hash==='#saved')history.replaceState(history.state,'','#travel')}
  const c=cat(),find=!!st.q;if(!sortsFor(st.cat).includes(st.sort))st.sort='rank';document.documentElement.classList.toggle('find',find);document.documentElement.style.setProperty('--c',c.col);
@@ -746,7 +754,8 @@ function render(){
  nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',!find&&b.dataset.t===tab[0]));underline();
  let h;HEAD='';SEQ=null;
  if(find)h=found();else if(c.id==='saved')h=savedView();else if(c.id==='travel')h=[travel,map,tierList][st.view]();else h=st.view===0?recs():myRatings();
- $('#out').innerHTML=`<div>${h}</div>`;if($('#sub').innerHTML!==HEAD)$('#sub').innerHTML=HEAD;save();
+ if(!hinted&&!find&&c.id!=='saved'&&!st.view&&!st.g&&!active().length)h=GUIDE+h;
+ $('#out').innerHTML=`<div>${h}</div>`;if($('#sub').innerHTML!==HEAD){const o=$('#chips'),x=o&&o.dataset.list===st.cat?o.scrollLeft:0;$('#sub').innerHTML=HEAD;if(x&&$('#chips'))$('#chips').scrollLeft=x}save();
  startMap();if(find){wantCovers();return}slideIn();
  if(c.id!=='travel'&&c.id!=='saved'&&st.view===0)loadCategory(c.id);else if(c.id==='saved')wantCovers();
 }
@@ -776,6 +785,19 @@ function msgs(p){
  const verb=c.id==='movies'||c.id==='tv'?'watched':'played';
  return [[`I ${verb} it`,`I ${verb} ${p.t} and rate it [score]/10. Take it off my ${list} list, add it to my ratings, and backfill it.`],['Swap it out',`Swap ${p.t} out of my ${list} recs and backfill it.`],['Tell me more',`Tell me more about ${p.t} and why it fits my taste.`]];
 }
+function goLinks(p){ // the two things he'd do next, first one is the main button
+ const q=encodeURIComponent,n=p.t.replace(/ \((UK|anime)\)$/,''),yt=(label,x)=>[label,'https://www.youtube.com/results?search_query='+q(x)],c=p._c;
+ if(c==='travel'){const a=q(p.t.split(' & ')[0].replace(/ \(.*/,'')+', '+p.country.replace(/ \(.*/,''));return [['Map','https://www.google.com/maps/search/?api=1&query='+a],['Flights','https://www.google.com/travel/flights?q=Flights%20to%20'+a]]}
+ if(c==='movies')return [['Where to watch','https://www.justwatch.com/us/search?q='+q(n)],yt('Trailer',`${n} ${p.y} trailer`)];
+ if(c==='tv')return [['Where to watch','https://www.justwatch.com/us/search?q='+q(n)],yt('Trailer',`${n} ${p.y} series trailer`)];
+ if(c==='board')return [yt('How to play',`how to play ${n} board game`),['BoardGameGeek','https://boardgamegeek.com/boardgame/'+p.bgg]];
+ if(c==='bga')return [...(p.arena?[['Play on BGA','https://boardgamearena.com/gamepanel?game='+p.arena]]:[]),yt('How to play',`how to play ${n} board game`)];
+ const t=yt('Trailer',`${n} game trailer`);
+ if(c==='ios')return p.app?[['App Store','https://apps.apple.com/us/app/id'+p.app],t]:[t];
+ if(c==='switch')return p.nso?[t]:[['Nintendo store','https://www.nintendo.com/us/search/?q='+q(n)],t];
+ return [p.steam?['Steam','https://store.steampowered.com/app/'+p.steam]:['PlayStation Store','https://store.playstation.com/en-us/search/'+q(n)],t];
+}
+const goHTML=p=>`<div class="goto">${goLinks(p).map(([l,u],i)=>`<a class="btn${i?'':' pri'}" href="${esc(u)}" target="_blank" rel="noopener">${l}<span aria-hidden="true">↗</span></a>`).join('')}</div>`;
 let mathOpen=false; // stays open while you look through picks
 function mathHTML(inner){return `<details class="math" ${mathOpen?'open':''}><summary>See the math</summary>${inner}</details>`}
 const L10=x=>(Math.min(Math.max(x,1),10)-1)/9*100;
@@ -801,17 +823,17 @@ function modalHTML(p){
  const c=pcat(p);const m=p.wiki&&!Array.isArray(p.wiki)?cache[p.wiki]:null;
  const imgs=wikiPics(p);
  let h=carousel(p,allPics(p,imgs),!p._done);
- h+=`<div class="tt"><div class="mtags">${from?`<button class="t back" data-like="${esc(from.t)}" data-rk="${from.rk}">‹ ${esc(from.t)}</button>`:''}<span class="t">${esc(c.id==='travel'?'Travel':c.sec)}</span>${levelHTML(p)}${pillsFor(p)}</div>`;
+ h+=`<div class="tt"><div class="mtags">${from?`<button class="t back" data-like="${esc(from.t)}" data-rk="${from.rk}">‹ ${esc(from.t)}</button>`:''}<span class="t">${esc(c.id==='travel'?'Travel':c.sec)}</span>${levelHTML(p)}${pillsFor(p)}${near.length>1&&near.includes(p)?`<span class="pos">${near.indexOf(p)+1} of ${near.length}</span>`:''}</div>`;
  h+=`<h2>${esc(p.t)}</h2>`;
  if(c.id==='travel'){
   h+=`<div class="msub">${esc(p.country)} · ${esc(p.line)}</div></div>`;
-  h+=`<div class="hero">${ringOf(p)}<div><strong>${p.sa} of 15</strong> similar cities got an S or A from you</div></div><p>${esc(p.why)}</p>`;
+  h+=`<div class="hero">${ringOf(p)}<div><strong>${p.sa} of 15</strong> similar cities got an S or A from you</div></div><p>${esc(p.why)}</p>${goHTML(p)}`;
   h+=`<dl class="kv"><dt>Best time</dt><dd>${esc(p.months)}</dd><dt>Eat</dt><dd>${esc(p.eat)}</dd></dl>`;
   h+=foodHTML(p);
   h+=mathHTML(`<div class="crit">${Object.entries(p.sub).map(([k,v])=>`<div><span>${CRIT[k]}${k==='food'?' ×2':''}</span><em><i style="width:${v*10}%"></i></em></div>`).join('')}</div><dl class="kv"><dt>Score</dt><dd>${p.score.toFixed(2)} out of 10, with food counted double</dd><dt>Most like</dt><dd>${esc(p.comp)} (your ${Object.entries(TIERS).find(([t,cs])=>cs.includes(p.comp))?.[0]||'?'} tier)</dd></dl>`);
  }else{
-  h+=`<div class="msub">${p.y?p.y+' · ':''}${esc(p.tag)}</div></div>`;
-  h+=`<div class="hero">${ringOf(p)}<div><strong>${p.p8}% chance</strong> of an 8+</div></div><p>${esc(p.why)}</p>`;
+  h+=`<div class="msub">${p.y?p.y+' · ':''}${mins(p)}${esc(p.tag)}</div></div>`;
+  h+=`<div class="hero">${ringOf(p)}<div><strong>${p.p8}% chance</strong> of an 8+</div></div><p>${esc(p.why)}</p>${goHTML(p)}`;
   h+=mixHTML(p);
   if(p.risk)h+=`<p class="wo"><b>Watch out:</b> ${esc(p.risk)}</p>`;
   h+=mathHTML(mathRows(p));
@@ -820,10 +842,10 @@ function modalHTML(p){
  }
  const links=[];
  if(p.wiki)[].concat(p.wiki).forEach(w=>links.push(`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia${Array.isArray(p.wiki)&&p.wiki.length>1?': '+esc(w):''} ↗</a>`));
- if(p.bgg)links.push(`<a href="https://boardgamegeek.com/boardgame/${p.bgg}" target="_blank" rel="noopener">BoardGameGeek ↗</a>`);
+ if(p.bgg&&c.id!=='board')links.push(`<a href="https://boardgamegeek.com/boardgame/${p.bgg}" target="_blank" rel="noopener">BoardGameGeek ↗</a>`);
  if(links.length)h+=`<div class="links">${links.join('')}</div>`;
  const ms=msgs(p);
- h+=`<div class="acts">${ms.map((x,j)=>`<button class="btn ${j===0?'pri':''} ${j===2?'full':''}" data-copy="${j}">Copy: ${esc(x[0])}</button>`).join('')}</div>`;
+ h+=`<details class="math tell"><summary>Tell Claude</summary><div class="acts">${ms.map((x,j)=>`<button class="btn" data-copy="${j}">${esc(x[0])}</button>`).join('')}</div><p class="about">Copies a message to paste into our chat.</p></details>`;
  return h;
 }
 function ambient(p){ // the popup takes its colour from the first picture
@@ -831,7 +853,7 @@ function ambient(p){ // the popup takes its colour from the first picture
 }
 let near=[],landOn=''; // the picks he can move through, and the one he ended on
 const inner=()=>$('#md').firstElementChild;
-function pager(){const i=near.indexOf(cur),g=$('#pg');g.hidden=!cur||i<0||near.length<2;if(g.hidden)return;g.children[0].disabled=!i;g.children[1].textContent=`${i+1} of ${near.length}`;g.children[2].disabled=i===near.length-1}
+function pager(){const i=near.indexOf(cur),g=$('#pg');g.hidden=!cur;g.classList.toggle('one',i<0||near.length<2);g.children[0].disabled=!i;g.children[2].disabled=i===near.length-1}
 function goPick(d){const p=near[near.indexOf(cur)+d];if(!cur||!p)return false;openPick(p,from);landOn=p._c+'|'+p.t;const l=inner();l.style.setProperty('--dx',d>0?'34%':'-34%');l.classList.add('pgl');
  const o=near[near.indexOf(p)+d],u=o&&(storedPics(o)[0]||{}).u;if(u&&!okImg.has(u)){const im=new Image();im.referrerPolicy='no-referrer';im.src=u}return true}
 function land(){ // back in the list, show where he ended up
@@ -877,16 +899,16 @@ function stepCar(car,dir){
 // a picture that fails to load is dropped, so nobody sees a broken image
 let deadT=0;$('#md').addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')return;const u=im.getAttribute('src');if(im.closest('.th')){dead.add(u);redrawThumb(im.closest('.th'));return}if(dead.has(u))return;dead.add(u);
  clearTimeout(deadT);deadT=setTimeout(()=>{if(cur)ambient(cur);if(!cur||!$('#dlg').open)return;const sc=$('#md').scrollTop;inner().innerHTML=modalHTML(cur);$('#md').scrollTop=sc},120)},true);
-function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1600)}
+function toast(t){const e=$('#toast'),pop=e.showPopover;if(pop){if(e.matches(':popover-open'))e.hidePopover();e.showPopover()}e.textContent=t;void e.offsetWidth;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>{e.classList.remove('on');e._t=setTimeout(()=>{if(pop&&e.matches(':popover-open'))e.hidePopover()},250)},1600)} // a popover, or an open popup would cover it
 $('#sv').addEventListener('click',()=>{if(cur)toggleSave(cur)});
 $('#md').addEventListener('click',async e=>{
  const lk=e.target.closest('[data-like]');if(lk){openLike(lk.dataset.like,lk.dataset.rk);return}
  const pk=e.target.closest('[data-k]');if(pk){near=[...$('#md').querySelectorAll('[data-k]')].map(e=>findPick(e.dataset.k));openPick(findPick(pk.dataset.k),likeOf);return}
  const nav=e.target.closest('[data-nav]');if(nav){stepCar(nav.closest('.car'),+nav.dataset.nav);return}
  if(e.target.closest('[data-more]')){$('#aw').querySelectorAll('li.x').forEach(l=>l.hidden=false);e.target.remove();return}
- const cp=e.target.closest('[data-copy]');if(cp&&cur){const txt=msgs(cur)[+cp.dataset.copy][1];try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it to Claude')}catch(err){prompt('Copy this:',txt)}}
+ const cp=e.target.closest('[data-copy]');if(cp&&cur){const txt=msgs(cur)[+cp.dataset.copy][1];try{await navigator.clipboard.writeText(txt);toast('Copied')}catch(err){prompt('Copy this:',txt)}}
 });
-$('#md').addEventListener('toggle',e=>{if(e.target.matches('.math')&&e.target.isConnected)mathOpen=e.target.open},true);
+$('#md').addEventListener('toggle',e=>{if(e.target.matches('.math:not(.tell)')&&e.target.isConnected)mathOpen=e.target.open},true);
 // swipe sideways: on the photo it changes the photo, anywhere else it goes to the next pick
 let sw=null;const M=$('#md');
 M.addEventListener('touchstart',e=>{sw=null;if(e.touches.length>1)return;const car=e.target.closest('.car');sw={x:e.touches[0].clientX,y:e.touches[0].clientY,d:0,on:false,car:car&&car.querySelectorAll('img').length>1?car:null}},{passive:true});
@@ -929,7 +951,8 @@ addEventListener('scroll',()=>{const y=Math.max(0,scrollY),d=y-lastY,top=listTop
 $('#sub').addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){const w=tabOf(st.cat)[0]==='watch';goCat(c.dataset.c,w&&st.view===1?1:0);return}
  const v=e.target.closest('[data-v]');if(v){st.view=+v.dataset.v;st.n=20;st.bands.clear();render();toTop();return}
  if(e.target.closest('[data-fil]')){st.g='';render();filterSheet();const d=$('#fil');d.style.transform='';d.showModal();try{history.pushState({pop:1},'')}catch(x){}$('#fl').scrollTop=0;document.activeElement&&document.activeElement.blur();return}
- if(e.target.closest('[data-new]')){st.g='new';st.n=20;st.view=0;render();toTop();return}
+ const qk=e.target.closest('[data-quick]');if(qk){st.f.g=new Set([qk.dataset.quick]);refilter();return}
+ if(e.target.closest('[data-new]')){st.g='new';st.f=noF();st.n=20;st.view=0;render();toTop();return}
  const o=e.target.closest('[data-off]');if(o){const [k,v]=o.dataset.off.split('|');if(k==='new')st.g='';else if(k==='all'){st.f=noF();st.sort='rank'}else if(k==='sort')st.sort='rank';else st.f[k].delete(v);refilter()}});
 function refilter(){st.n=20;render();toTop();if($('#mapbox')){const r=travelRows();flyTo(active().length&&r.length?fitTo(r.map(p=>MP(p.lon,p.lat)),1.5):homeView())}}
 $('#fl').addEventListener('click',e=>{const f=e.target.closest('[data-f]'),s=e.target.closest('[data-s]'),c=e.target.closest('[data-clear]');if(!f&&!s&&!c)return;let sel;
@@ -953,6 +976,7 @@ const lsEnd=ok=>{const w=ls;ls=null;if(!w||!w.on)return;const l=O.firstElementCh
 O.addEventListener('touchend',()=>lsEnd(true));O.addEventListener('touchcancel',()=>lsEnd(false));
 new IntersectionObserver(([e])=>$('#cats').classList.toggle('stuck',!e.isIntersecting)).observe($('#catsTop'));
 $('#out').addEventListener('click',e=>{
+ if(e.target.closest('[data-got]')){hinted=true;save();e.target.closest('.guide').remove();return}
  const al=e.target.closest('[data-all]');if(al){st.open.add(al.dataset.all);render();return}
  const m=e.target.closest('[data-more20]');if(m){const o=document.querySelectorAll('#out .card').length;st.n=+m.dataset.more20;render();const f=document.querySelectorAll('#out .card')[o];if(f)f.focus({preventScroll:true});return}
  const b=e.target.closest('[data-b]');if(b){const n=+b.dataset.b;if(st.bands.has(n))st.bands.delete(n);else st.bands.add(n);render();return}

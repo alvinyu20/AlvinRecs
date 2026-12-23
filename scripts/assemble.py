@@ -53,6 +53,22 @@ _len=json.load(open('../data/lengths.json'))
 for p in data['movies']:
     if p['t'] in _len: p['len']=_len[p['t']]
 print('no running time, so the length filter skips them:',[p['t'] for p in data['movies'] if 'len' not in p])
+# where the main button in the popup goes: exact App Store, Steam and Board Game Arena pages (other sites get a search)
+_ev=json.load(open('../check/evidence.json'))['games'];_ar=json.load(open('../data/bga_names.json'));_no=[]
+_nz=lambda x:re.sub('[^a-z0-9]','',x.lower())
+for p in data['ios']:
+    a=(_ev.get(p['t']) or {}).get('app') or []; a=sorted(a,key=lambda r:_nz(r[1])!=_nz(p['t']))
+    if a: p['app']=a[0][0]
+    else: _no.append(p['t'])
+for p in data['other']:
+    a=(_ev.get(p['t']) or {}).get('steam')
+    if a: p['steam']=a[0]
+for p in data['switch']:
+    if p['tag'].startswith('Switch Online'): p['nso']=1   # part of the membership, not sold by itself, so no store button
+for p in data['bga']:
+    if p['t'] in _ar: p['arena']=_ar[p['t']]
+    else: _no.append(p['t'])
+print('no direct store or BGA page (add to check/evidence.json or data/bga_names.json):',_no)
 # genre chips, what changed since the last update, and the closest picks to each title he rated
 import genres,extras,predlog
 chips={}

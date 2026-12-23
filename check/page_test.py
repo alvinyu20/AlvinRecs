@@ -180,6 +180,31 @@ async def rapid(pg, cx):
         await pg.wait_for_timeout(random.choice([0, 30, 150, 350])); await pg.evaluate("document.querySelector('#dlg').close()"); await pg.wait_for_timeout(random.choice([0, 60, 200, 400])); await pg.evaluate("scrollTo(0,0)")
         r = await pg.evaluate("(()=>{const o=document.querySelector('#out .card'),q=o.getBoundingClientRect(),h=document.elementFromPoint(q.x+40,q.y+60);return [getComputedStyle(document.documentElement).getPropertyValue('--c')===getComputedStyle(o).getPropertyValue('--c'),!!(h&&h.closest('#out,dialog'))]})()"); assert r == [True, True], f"stale colours or dead taps {r}"
 
+async def do_next(pg, cx): # every pick has a main button that goes somewhere sensible, and nothing covers the buttons
+    for t, want in dict(travel="google.com/maps", switch="nintendo.com", ios="apps.apple.com", other="store.", board="youtube.com", bga="boardgamearena.com", movies="justwatch.com", tv="justwatch.com").items():
+        await go(pg, t, 400); await pg.locator("#out .card >> nth=3").click(); await pg.wait_for_timeout(500); n = await pg.evaluate(f"DATA['{t}'].length")
+        for _ in range(4):
+            u = await pg.evaluate("[...document.querySelectorAll('.goto a')].map(a=>a.href)"); assert u and want in u[0] and len(u) == 2 and "undefined" not in " ".join(u), f"{t}: {u}"; await pg.click('[data-go="1"]'); await pg.wait_for_timeout(40)
+        assert await pg.inner_text(".pos") == f"8 of {n}"; await pg.click("#md .tell summary"); await pg.evaluate("document.querySelector('#md').scrollTop=1e5"); await pg.wait_for_timeout(300)
+        over = await pg.evaluate("[...document.querySelectorAll('.goto a,.links a,.tell button')].filter(b=>b.getBoundingClientRect().bottom>document.querySelector('#pg').getBoundingClientRect().top).map(b=>b.textContent)"); assert not over, f"{t}: the bottom bar covers {over}"
+        await pg.evaluate("document.querySelector('#dlg').close()"); await pg.wait_for_timeout(350)
+    ids = await pg.evaluate("[DATA.ios.filter(p=>!p.app).map(p=>p.t),DATA.bga.filter(p=>!p.arena).map(p=>p.t),DATA.board.filter(p=>!p.bgg).map(p=>p.t)]"); assert ids == [[], [], []], f"no direct page: {ids}"
+async def messages(pg, cx):
+    await go(pg, "movies"); await pg.click("#out .card >> nth=2"); await pg.wait_for_timeout(500); await pg.click("#sv"); await pg.wait_for_timeout(350); assert await pg.inner_text("#sv") == "Saved"
+    r = await pg.evaluate("(()=>{const r=document.querySelector('#toast').getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height}})()"); im = Image.open(io.BytesIO(await pg.screenshot(clip=r))).convert("RGB")
+    px = im.getpixel((im.width // 2, 3)); assert max(px) < 60, f"the message is hidden behind the popup {px}" # look at the pixels: an open popup makes the browser ignore everything outside it in elementFromPoint
+async def shortcuts(pg, cx):
+    for t in TABS:
+        await go(pg, t, 300); q = await pg.evaluate("[...document.querySelectorAll('[data-quick]')].map(b=>b.dataset.quick)"); assert len(q) == 3, f"{t}: {q}"
+        await pg.click(f'[data-quick="{q[0]}"]'); await pg.wait_for_timeout(150); await pg.click(f'[data-quick="{q[1]}"]'); await pg.wait_for_timeout(150); n = await pg.evaluate("([t,g])=>DATA[t].filter(p=>p.g.includes(g)).length", [t, q[1]])
+        assert await pg.inner_text('#sub .on small') == str(n) and await count(pg, "[data-off]") == 1, f"{t}: a second shortcut should replace the first"
+        await show_all(pg); assert await count(pg) == n, f"{t}: {q[1]}"; await pg.click('[data-off]'); await pg.wait_for_timeout(150); assert await count(pg, "[data-quick]") == 3
+async def guide(pg, cx):
+    await go(pg, "movies"); assert await pg.is_visible(".guide"); assert await pg.is_visible(".guide .ph1") == PHONE_NOW(pg); await pg.click("[data-got]"); assert await count(pg, ".guide") == 0
+    await pick_tab(pg, "tv"); assert await count(pg, ".guide") == 0; await pg.reload(); await pg.wait_for_timeout(300); assert await count(pg, ".guide") == 0, "the guide came back"
+async def lengths(pg, cx):
+    await go(pg, "movies"); t = await pg.evaluate("(()=>{const p=DATA.movies[3];return [document.querySelectorAll('#out .card')[3].textContent,Math.floor(p.len/60)+'h '+p.len%60+'m']})()"); assert t[1].replace(" 0m", "") in t[0], t
+
 async def main():
     async with async_playwright() as p:
         exe = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser"); b = await p.chromium.launch(**({"executable_path": exe} if exe else {}))
@@ -187,6 +212,7 @@ async def main():
         await test("filters, phone", filters, b); await test("filters, computer", filters, b, phone=False); await test("closing the filters", filter_closing, b); await test("search everything, phone", search_all, b); await test("search everything, computer", search_all, b, phone=False); await test("sorting", sorting, b)
         await test("swiping between lists", swipe_lists, b); await test("tapping a tab again", tap_again, b); await test("tapping a tab again, computer", tap_again, b, phone=False); await test("my ratings to picks", ratings, b)
         await test("saved picks", saved, b); await test("closing the popup", popup_closing, b); await test("one photo at a time", photos, b); await test("swiping to the next pick", next_pick, b); await test("arrow keys, computer", arrow_keys, b, phone=False); await test("filters come back on the way up", filters_return, b); await test("each tab reopens the last list", remembers, b); await test("slow pictures", slow, b, delay=700)
+        await test("main buttons, phone", do_next, b); await test("main buttons, computer", do_next, b, phone=False); await test("messages show over the popup", messages, b); await test("genre shortcuts", shortcuts, b); await test("one-time guide, phone", guide, b); await test("one-time guide, computer", guide, b, phone=False); await test("movie lengths", lengths, b)
         await test("no internet", offline, b, net=False); await test("every place is reachable on the map", the_map, b, net=False); await test("dark mode follows the phone", theme, b, net=False, scheme="dark"); await test("fast tapping", rapid, b, net=False)
         await b.close()
     n = sum(r[1] is None for r in results); print(f"\n{n} of {len(results)} page tests passed"); sys.exit(n < len(results))

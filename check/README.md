@@ -8,11 +8,12 @@
 | `evidence.json` | What the stores and databases said, with the date. Names, years, platforms and season counts only. |
 | `known.json` | Claims that are right although a source disagrees, each with the reason. |
 | `page_test.py` | 25 pass/fail tests of the finished page on phone and computer screens. `--shots FOLDER` saves screenshots; look at them if the design changed. |
+| `platforms.py` | Monthly: looks up every game pick in the stores again and lists the ones whose platform changed. `facts.py` only rereads saved proof, so it can't see that. |
 | `test_facts.py` | Makes sure the fact checker catches the mistakes that really happened. |
 | `collect.js`, `read_grid.py`, `import_evidence.py` | Refresh all the evidence at once with Claude in Chrome. Once a year is enough. |
 
 ## Proving a new pick
-**From the sandbox (best for scheduled runs):** works once Alvin has added these under claude.ai > Settings > Capabilities > allowed domains: `api.tvmaze.com`, `store.steampowered.com`, `api.steampowered.com`, `boardgamegeek.com`, `searching.nintendo-europe.com`, `itunes.apple.com`, `en.wikipedia.org`. Then fetch the addresses below with `curl`.
+**From the sandbox (best for scheduled runs):** works once Alvin has added these under claude.ai > Settings > Capabilities > allowed domains: `api.tvmaze.com`, `store.steampowered.com`, `api.steampowered.com`, `boardgamegeek.com`, `searching.nintendo-europe.com`, `itunes.apple.com`, `en.wikipedia.org`. Then fetch the addresses below with `curl`. On December 23, 2026 the first, second, fifth and sixth worked. BoardGameGeek answered with a bot check, so it still needs a browser, and `api.steampowered.com` and `en.wikipedia.org` weren't on the list yet.
 
 **From a chat with Alvin:** `python3 check/facts.py --todo` lists the addresses. Without sandbox access, open them in the **cloud browser** (`mcp__remote-browser__browser_navigate`): it runs on Claude's servers and reached Steam, BoardGameGeek, TVmaze and Apple in December 2026. Don't use WebFetch for this. It can return copies that are months old, which is how season counts go wrong.
 

@@ -73,6 +73,20 @@ Re-run step 3 until `short` is empty and `warnings` is empty.
 
 - **Design traps:** don't animate `#out` itself: Chrome then keeps old colors and ignores taps when a popup opens mid-slide. The slide runs on a fresh layer inside it. Every picture goes through `pic()`, so it shimmers while loading, fades in once, and is dropped if it fails. The popup's tint is the cover itself, blurred, because most picture sites don't let a page read their pixels.
 
+## Monthly platform check (the 15th)
+Alvin asked on December 23, 2026 for a monthly look at which platforms the games are on. It changes lists only when a platform really changed. No rescoring for its own sake, no new candidates, nothing outside the three game lists.
+1. `python3 check/platforms.py` looks up all Switch, iOS and Other picks in Nintendo's and Apple's stores. It takes about 20 minutes, so run it in the background and wait, or run it again if it gets cut off: it carries on. If it says the lookups can't be trusted, change nothing and tell him.
+2. **Confirm every change by hand** before acting: same developer or publisher, same game (not a sequel, a remake or a namesake), and really out, not just announced. Nintendo's search is the European store, so for a move also check that it's sold in the US if you can.
+3. Act on it, in the pick files (`grep -n "^TITLE|" scripts/wide_games.py`, or the title in `candidates.py` / `more_games.py`):
+   - Other, now on Switch: change the list to `switch` and the "PC only" part of the tag to `Switch` (or `Switch 2` if it's only on that).
+   - Other, now on iOS: change the list to `ios` and the tag to `iOS` (`iPad only` if so). The App Store id comes from the evidence.
+   - iOS, removed from the App Store: move it to `switch` if it's sold there, otherwise to `other`.
+   - Switch, gone from Nintendo's store: only tell him. It may be a glitch or a renamed listing.
+   - Tagged Switch 2, but now on the original Switch too: fix the tag.
+4. `python3 check/platforms.py --accept "Title"` saves the new proof. Then `cd scripts && python3 score.py && python3 assemble.py`, `python3 check/run.py`, and the shipping steps in 5 (push, CSV to Drive, artifact copy). Compare `data/all_ranked.json` with the old one: only the moved games should differ, apart from wildcards in a new quarter. If a list falls below 50, refill it only from picks that are already proven.
+5. If nothing changed, push nothing.
+Not covered: Board Game Arena's catalog, which the sandbox can't reach.
+
 ## Pictures
 Addresses live in `data/images.json`, and `scripts/assemble.py` attaches them to each pick. A pick with no entry falls back to Wikipedia, so a missing entry never breaks the build. `assemble.py` prints the picks that only have Wikipedia pictures. Every quarter, add entries for new picks.
 

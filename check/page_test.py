@@ -82,7 +82,7 @@ async def filters(pg, cx):
     await pg.click('.r2 [data-off="all"]'); await expect("DATA.movies", "after Clear"); await open_filter(pg); await pg.click('[data-f="g|Drama"]'); await close_filter(pg); await pick_tab(pg, "tv"); await expect("DATA.tv", "filters must not follow him to another list")
     await open_filter(pg); await pg.click('[data-f="sea|1 season"]'); await close_filter(pg); await expect("DATA.tv.filter(p=>/ 1 (season|series)/.test(p.tag))", "one season")
     await go(pg, "travel"); await open_filter(pg); await pg.click('[data-f="month|May"]'); await pg.click('[data-f="tier|S"]'); await pg.click('[data-f="tier|A"]'); await close_filter(pg); await show_all(pg)
-    assert await count(pg) > 3 and await pg.evaluate("[...document.querySelectorAll('#out .card')].every(c=>'SA'.includes(DATA.travel.find(p=>'travel|'+p.t===c.dataset.k).tier))"); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(400); assert await count(pg, ".pin") > 0 and await count(pg, ".r2 [data-off]") == 4, "the map should keep the filters"
+    assert await count(pg) > 3 and await pg.evaluate("[...document.querySelectorAll('#out .card')].every(c=>'SA'.includes(DATA.travel.find(p=>'travel|'+p.t===c.dataset.k).tier))"); await pg.click('[data-w="1"]'); await pg.wait_for_timeout(400); assert await count(pg, ".pin") > 0 and await count(pg, ".r2 [data-off]") == 4, "the map should keep the filters"
 async def filter_closing(pg, cx):
     await go(pg, "movies")
     await open_filter(pg); await pg.touchscreen.tap(195, 40); await pg.wait_for_timeout(400); assert not await filopen(pg), "tap above"
@@ -109,7 +109,7 @@ async def swipe_lists(pg, cx):
     assert seen == TABS[1:], f"swiping left went {seen}"; await finger(pg, cx, 330, 600, 120, 606); assert await pg.evaluate(H) == "tv", "it should stop at the last list"
     await finger(pg, cx, 80, 600, 300, 604); assert await pg.evaluate(H) == "movies", "swiping right goes back"; await finger(pg, cx, 300, 600, 262, 602); await pg.wait_for_timeout(700); assert await pg.evaluate(H) == "movies" and not await isopen(pg), "a small sideways move must do nothing"
     await finger(pg, cx, 300, 700, 250, 300); assert await pg.evaluate(H) == "movies" and await pg.evaluate("scrollY") > 100, "scrolling must not change the list"; await pg.evaluate("scrollTo(0,0)"); await pg.wait_for_timeout(400); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); await finger(pg, cx, 330, 600, 120, 606); assert await pg.evaluate("location.hash") == "#tv" and await count(pg, ".rcard") > 0, "his movie ratings should lead to his TV ratings"
-    await go(pg, "travel"); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); await finger(pg, cx, 300, 350, 100, 352); assert await count(pg, "#mapbox") == 1, "moving the map must not change the list"
+    await go(pg, "travel"); await pg.click('[data-w="1"]'); await pg.wait_for_timeout(300); await finger(pg, cx, 300, 350, 100, 352); assert await count(pg, "#mapbox") == 1, "moving the map must not change the list"
 async def tap_again(pg, cx):
     await go(pg, "switch"); await open_filter(pg); await pg.click('[data-f="y|2020–23"]'); await close_filter(pg); await pg.evaluate("scrollTo(0,1400)"); await pg.wait_for_timeout(300); await pg.click('[data-t="games"]'); await pg.wait_for_timeout(1200)
     assert await pg.evaluate("scrollY") < 150 and await count(pg, '[data-off="y|2020–23"]') == 1, "tapping the tab again should go to the top and keep his filters"
@@ -165,9 +165,19 @@ async def slow(pg, cx):
 async def offline(pg, cx):
     for t in ("tv", "switch", "travel"): await go(pg, t, 700); assert await count(pg) == 20; await pg.click("#out .card >> nth=0"); await pg.wait_for_timeout(400); assert await pg.locator("#md h2").inner_text(); await close(pg)
 async def the_map(pg, cx):
-    await go(pg, "travel"); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(500)
+    await go(pg, "travel"); await pg.click('[data-w="1"]'); await pg.wait_for_timeout(500)
     bad, n = await pg.evaluate("""async()=>{const bad=[],z=()=>document.querySelector('[data-z=all]'),w=ms=>new Promise(r=>setTimeout(r,ms));for(const p of DATA.travel){let ok=false;z().hidden||z().click();await w(330);for(let k=0;k<7;k++){const g=[...document.querySelectorAll('.pin')].find(g=>g.dataset.m.split(',').includes(String(p._rank)));if(!g)break;if(!g.classList.contains('cl')){ok=true;break}g.dispatchEvent(new MouseEvent('click',{bubbles:true}));await w(330)}if(!ok)bad.push(p.t)}return [bad,DATA.travel.length]}""")
     assert not bad, f"can't reach on the map: {bad}"
+async def travel_views(pg, cx): # the same two switches as the other tabs: List and Map on the left, Recs and Rated on the right, with Rated a page of its own
+    P = "[...document.querySelectorAll('#sub .seg')].map(s=>[...s.querySelectorAll('button')].map(b=>[b.innerText.trim(),b.getAttribute('aria-pressed')==='true']))"; on = lambda v: [[t for t, x in g if x] for g in v]
+    await go(pg, "travel"); v = await pg.evaluate(P); assert [t for t, _ in v[0]] == ["List", "Map"] and len(v) == 2 and on(v) == [["List"], ["Recs"]], v
+    await pg.click('[data-w="1"]'); await pg.wait_for_timeout(300); assert on(await pg.evaluate(P)) == [["Map"], ["Recs"]] and await count(pg, "#mapbox") == 1
+    assert await pg.evaluate("(()=>{const c=document.querySelector('#mapbox canvas'),d=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let n=0;for(let i=3;i<d.length;i+=4)n+=d[i]>0;return n/(d.length/4)})()") > .15, "the map has no land"
+    await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); v = on(await pg.evaluate(P)); assert v[0] == [] and len(v[1]) == 1 and await count(pg, "#mapbox") == 0 and await count(pg, ".tier") == 6, "Rated should be his tier list, with six tiers"
+    await pg.click('[data-v="0"]'); await pg.wait_for_timeout(300); assert await count(pg, "#mapbox") == 1, "Recs should go back to the map he came from"
+    await pg.reload(); await pg.wait_for_timeout(500); await pg.click('[data-v="1"]'); await pg.click('[data-w="0"]'); await pg.wait_for_timeout(300); assert on(await pg.evaluate(P)) == [["List"], ["Recs"]] and await count(pg) > 5
+    for old, sel in ((1, "#mapbox"), (2, ".tier")): # what his browser saved before this change
+        await pg.evaluate(f"localStorage.setItem('alvin-recs2',JSON.stringify({{cat:'travel',view:{old},theme:'',last:{{}},hint:1}}))"); await pg.goto("about:blank"); await pg.goto(URL); await pg.wait_for_timeout(500); assert await count(pg, sel) > 0, f"old saved view {old}"
 async def theme(pg, cx):
     T = lambda: pg.evaluate("document.documentElement.dataset.theme||'light'"); got = []
     async def step(f): await f; await pg.wait_for_timeout(250); got.append(await T())
@@ -206,7 +216,7 @@ async def lengths(pg, cx):
     await go(pg, "movies"); t = await pg.evaluate("(()=>{const p=DATA.movies[3];return [document.querySelectorAll('#out .card')[3].textContent,Math.floor(p.len/60)+'h '+p.len%60+'m']})()"); assert t[1].replace(" 0m", "") in t[0], t
 
 async def accessible(pg, cx): # keyboard focus is never lost, popups take it, and screen readers get names, headings and news
-    A = "(()=>{const e=document.activeElement;return e===document.body?'':e.id==='dlg'||e.id==='fil'?e.id:[...e.attributes].filter(a=>/^data-(c|v|b|quick|off|fil|new|k|m)$/.test(a.name)).map(a=>a.name).join()||e.tagName})()"; k = pg.keyboard
+    A = "(()=>{const e=document.activeElement;return e===document.body?'':e.id==='dlg'||e.id==='fil'?e.id:[...e.attributes].filter(a=>/^data-(c|v|w|b|quick|off|fil|new|k|m)$/.test(a.name)).map(a=>a.name).join()||e.tagName})()"; k = pg.keyboard
     async def press(sel, want, why): await pg.focus(sel); await k.press("Enter"); await pg.wait_for_timeout(350); a = await pg.evaluate(A); assert want in a and a, f"{why}: focus went to '{a or 'nothing'}'"
     async def said(where, want): await pg.wait_for_timeout(750); t = await pg.evaluate(f"document.querySelector('{where}').textContent"); assert want in t, f"announced '{t}', expected '{want}'"
     H = "[...document.querySelectorAll('%s :is(h1,h2,h3,h4)')].filter(e=>e.checkVisibility()).map(e=>+e.tagName[1])"
@@ -218,7 +228,7 @@ async def accessible(pg, cx): # keyboard focus is never lost, popups take it, an
     await order("#dlg", 2); assert await pg.evaluate("document.getElementById(document.querySelector('#dlg').getAttribute('aria-labelledby')).textContent===document.querySelector('#md h2').textContent"), "the popup isn't named after its pick"
     assert not await pg.evaluate("[...document.querySelectorAll('.car img')].filter(i=>!i.alt.trim()).length"), "a popup photo has no description"; await pg.click('[data-go="1"]'); await said("#sayD", "5 of"); await close(pg)
     if PHONE_NOW(pg): await pg.click("#sBtn")
-    await pg.fill("#q", "zzzq"); await said("#say", "Nothing matches"); await go(pg, "travel"); await press('[data-v="1"]', "data-v", "opening the map"); await press(".pin.cl", "data-m", "zooming the map")
+    await pg.fill("#q", "zzzq"); await said("#say", "Nothing matches"); await go(pg, "travel"); await press('[data-w="1"]', "data-w", "opening the map"); await press(".pin.cl", "data-m", "zooming the map")
     for _ in range(12): await k.press("Tab"); await pg.wait_for_timeout(40); assert await pg.evaluate("(()=>{const g=document.activeElement;if(!g.matches('.pin'))return true;const r=g.getBoundingClientRect(),b=document.querySelector('#mapbox').getBoundingClientRect();return r.right>b.left&&r.left<b.right&&r.bottom>b.top&&r.top<b.bottom&&r.top>=0&&r.bottom<=innerHeight})()"), "the focus is on a pin he can't see"
 
 async def main():
@@ -229,7 +239,7 @@ async def main():
         await test("swiping between lists", swipe_lists, b); await test("tapping a tab again", tap_again, b); await test("tapping a tab again, computer", tap_again, b, phone=False); await test("my ratings to picks", ratings, b)
         await test("saved picks", saved, b); await test("closing the popup", popup_closing, b); await test("one photo at a time", photos, b); await test("swiping to the next pick", next_pick, b); await test("arrow keys, computer", arrow_keys, b, phone=False); await test("filters come back on the way up", filters_return, b); await test("each tab reopens the last list", remembers, b); await test("slow pictures", slow, b, delay=700)
         await test("main buttons, phone", do_next, b); await test("main buttons, computer", do_next, b, phone=False); await test("messages show over the popup", messages, b); await test("genre shortcuts", shortcuts, b); await test("one-time guide, phone", guide, b); await test("one-time guide, computer", guide, b, phone=False); await test("movie lengths", lengths, b); await test("keyboard and screen readers, phone", accessible, b); await test("keyboard and screen readers, computer", accessible, b, phone=False)
-        await test("no internet", offline, b, net=False); await test("every place is reachable on the map", the_map, b, net=False); await test("dark mode follows the phone", theme, b, net=False, scheme="dark"); await test("fast tapping", rapid, b, net=False)
+        await test("no internet", offline, b, net=False); await test("every place is reachable on the map", the_map, b, net=False); await test("travel switches, phone", travel_views, b, net=False); await test("travel switches, computer", travel_views, b, phone=False, net=False); await test("dark mode follows the phone", theme, b, net=False, scheme="dark"); await test("fast tapping", rapid, b, net=False)
         await b.close()
     n = sum(r[1] is None for r in results); print(f"\n{n} of {len(results)} page tests passed"); sys.exit(n < len(results))
 asyncio.run(main())

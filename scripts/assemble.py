@@ -83,7 +83,7 @@ print('since',ch['since'],{k:(len(v['new']),len(v['moved']),len(v['gone'])) for 
 html=html.replace('/*CHIPS*/null',json.dumps(chips)).replace('/*CHANGES*/null',json.dumps(ch,ensure_ascii=False)).replace('/*LIKE*/null',json.dumps(extras.like(data,_r,tiers),ensure_ascii=False))
 html=html.replace('/*DATA*/null',json.dumps(data,ensure_ascii=False).replace('</','<\\/'))
 html=html.replace('/*RATINGS*/null',open('../data/ratings.json').read().replace('</','<\\/'))
-html=html.replace('/*LAND*/',open('land.txt').read())
+html=html.replace('/*WORLD*/null',open('world.json').read())
 html=html.replace('/*TIERS*/null',json.dumps(tiers,ensure_ascii=False))
 html=html.replace('/*TASTE*/""',json.dumps(taste,ensure_ascii=False))
 html=html.replace('/*REPORT*/null',open('../data/model_report.json').read())

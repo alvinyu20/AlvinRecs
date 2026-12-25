@@ -1,6 +1,5 @@
 import json,re
 md=open('../data/ratings.md').read()
-taste=re.search(r"## TASTE.*?\n(.*?)\n\n",md,re.S).group(1).strip()
 import ratings
 _r, tiers = ratings.load()
 if not tiers:
@@ -85,7 +84,6 @@ html=html.replace('/*DATA*/null',json.dumps(data,ensure_ascii=False).replace('</
 html=html.replace('/*RATINGS*/null',open('../data/ratings.json').read().replace('</','<\\/'))
 html=html.replace('/*WORLD*/null',open('world.json').read())
 html=html.replace('/*TIERS*/null',json.dumps(tiers,ensure_ascii=False))
-html=html.replace('/*TASTE*/""',json.dumps(taste,ensure_ascii=False))
 html=html.replace('/*REPORT*/null',open('../data/model_report.json').read())
 open('../index.html','w').write(html)
 print(len(html), sum(len(v) for v in tiers.values()))

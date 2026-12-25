@@ -87,7 +87,6 @@ header .sp{flex:1}
 .pic{opacity:0;transition:opacity .45s}.pic.in{opacity:1}.ln{display:block;height:13px;border-radius:7px;margin:9px 0}
 .cm .em{vertical-align:-2px;margin-left:2px}.em{display:inline-flex;font-size:15px;color:var(--gold)}[data-theme=dark] .em{color:#e5ab57}.em.w{color:#7c3aed}[data-theme=dark] .em.w{color:#b79bff}.top .em{color:#ffd27a!important}
 .vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;margin:0}
-.lv{display:inline-flex;gap:3px;align-items:flex-end}.lv i{width:5px;border-radius:2px;background:var(--line)}.lv i:nth-child(1){height:7px}.lv i:nth-child(2){height:11px}.lv i:nth-child(3){height:15px}.lv i.on{background:var(--a)}
 .split{display:flex;flex-wrap:wrap;gap:5px 6px;align-items:center}.split b.n{font-weight:900}
 .split a,.split em{font-style:normal;color:var(--ink);text-decoration:none;background:var(--soft);border-radius:8px;padding:2px 8px;font-weight:700;font-size:13px}.split small{color:var(--mute);font-weight:700;font-size:12.5px;flex-basis:100%}
 .cb{flex:1;min-width:0}
@@ -102,17 +101,11 @@ header .sp{flex:1}
 .find #out{padding-top:10px}.fnd{margin:0 0 18px}.fnd h3{margin:0 0 8px;font-size:16px;font-weight:900;display:flex;gap:8px;align-items:baseline}.fnd h3 span{color:var(--mute);font-size:13px;font-weight:800}.fnd .cl{color:var(--ct);font-weight:900}
 .empty{color:var(--mute);padding:24px 0;text-align:center;font-weight:700}
 /* ratings */
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
-.tiles div{background:var(--card);border-radius:14px;text-align:center;padding:8px;box-shadow:var(--shadow)}
-.tiles b{display:block;font-size:22px;font-weight:900}.tiles span{font-size:11px;font-weight:900;letter-spacing:.06em;color:var(--mute);text-transform:uppercase}
+.sum{margin:2px 2px 10px;color:var(--mute);font-weight:700;font-size:15px}.sum b{color:var(--ink);font-weight:900}
 .bands{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .bands button{border:0;border-radius:999px;padding:4px 10px;font-weight:900;font-size:13px;color:#fff;min-height:32px}
 .bands button[aria-pressed=false]{background:var(--soft)!important;color:var(--mute)!important}
-.gh{display:flex;align-items:center;gap:10px;margin:14px 0 8px}
-.gh b{flex:none;width:30px;height:26px;border-radius:7px;display:grid;place-items:center;color:#fff;font-weight:900}
-.gh i{flex:1;height:7px;border-radius:4px;background:var(--soft);position:relative;overflow:hidden}
-.gh i u{position:absolute;inset:0 auto 0 0;border-radius:4px}
-.gh span{color:var(--mute);font-weight:800;font-size:13px;flex:none}
+.rs{margin-top:10px}.gh{position:sticky;top:0;z-index:3;margin:0 -14px;padding:6px 14px;background:color-mix(in srgb,var(--bg) 90%,transparent)}.gh b{width:34px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:16px;font-weight:900}.rs .rcard{min-height:44px}@media(min-width:641px){.gh{top:48px}}
 .rcard{display:flex;align-items:center;gap:10px;border:0;border-radius:14px;padding:9px 12px;color:var(--mute)}button.rcard{background:var(--card);box-shadow:var(--shadow);color:var(--ink)}
 .rcard b{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:#fff;font-weight:900}
 .rcard span{font-weight:800;font-size:14.5px}
@@ -182,8 +175,6 @@ details.method{margin:26px 0 40px;background:var(--card);border-radius:16px;padd
 details.method summary{font-weight:900;min-height:44px;display:flex;align-items:center;cursor:pointer}
 details.method h3{font-size:15px;font-weight:900;margin:12px 0 4px}
 details.method p,details.method li{font-size:14px;color:var(--mute)}
-table.rep{border-collapse:collapse;font-size:13px;margin:6px 0 10px;width:100%;max-width:520px}table.rep th,table.rep td{text-align:left;padding:5px 8px 5px 0;border-bottom:1px solid var(--line);font-weight:700}table.rep th{color:var(--mute);font-size:12px}
-details.method ol,details.method ul{padding-left:18px}
 .ic{display:none;position:relative;width:42px;height:42px;min-height:42px;padding:0;justify-content:center}
 .ic.on{color:var(--ct);background:var(--cs)}
 @media(max-width:640px){
@@ -212,7 +203,6 @@ details.math{background:var(--soft);border-radius:14px;margin:10px 0;padding:0 1
 details.math summary{cursor:pointer;font-weight:900;font-size:14px;min-height:42px;display:flex;align-items:center;list-style:none}
 details.math summary::-webkit-details-marker{display:none}details.math summary::after{content:'›';margin-left:auto;font-size:19px;color:var(--mute);transition:rotate .15s}
 details.math[open] summary::after{rotate:90deg}details.math .split a,details.math .split em{background:var(--card)}.comps button,.comps span{text-align:left}.aw a{color:inherit}details.math .kv{margin:2px 0 12px}details.math .crit{margin:0 0 12px}
-.about{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 /* map */
 .map{position:relative;height:min(600px,66vh);min-height:300px;overflow:hidden!important;touch-action:pan-y;cursor:grab}
 .map.zoomed{touch-action:none}.map.drag{cursor:grabbing}.map>svg{width:100%!important;height:100%!important;max-width:none}
@@ -274,7 +264,7 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
 @media(prefers-reduced-motion:reduce){*,::before,::after,::backdrop,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
 /* phones: every target about 44px. ::after makes the tappable area taller than the button looks */
 .pin .hit,.pin.cl .hit{fill:transparent!important;stroke:none!important}
-.pill,.aw li em,.lgd i,.ch,.tiles span,.kv dt,.aw .src{font-size:12px}.aw li em{letter-spacing:0}
+.pill,.aw li em,.lgd i,.ch,.kv dt,.aw .src{font-size:12px}.aw li em{letter-spacing:0}
 .md,.fl{overflow:hidden auto}
 @media(max-width:640px){
  .map{height:min(440px,52dvh)}
@@ -325,30 +315,13 @@ dialog:focus{outline:none}details.method summary h2{margin:0;font:inherit}
 <div id="catsTop"></div><nav class="cats" id="cats" aria-label="Category"></nav><div class="sub" id="sub"></div>
 <main id="out"></main>
 <section aria-label="About these picks"><details class="method"><summary><h2>How these picks are made</h2></summary>
-<h3>Two parts: quality and your taste</h3>
-<ol>
-<li><b>Quality.</b> What the public thinks, with scores from few voters pulled toward average. Board games use BoardGameGeek. Games combine critics, IMDb and Steam, weighted by how well each has matched you (critics most, Steam least). Movies and TV use IMDb. For board and video games, popularity counts too: how many people rated it, compared with games its age. The result is on your own rating scale, so an average pick lands near your average, not near its public score.</li>
-<li><b>Your taste.</b> How much better or worse than the public you rated the five closest titles you know, including ones you disliked. For games, movies and TV, how well the title fits your taste notes also counts.</li>
-<li><b>Older games.</b> Video games from before 2010 lose 1 point per decade, unless they've been fully remade. Your ratings of games from 2007 or earlier aren't used, since they're mostly nostalgia.</li>
-<li><b>The balance is learned.</b> Your own ratings decide how much each part counts. Quality matters most for board and video games; for movies and TV, your taste matters more.</li>
-<li><b>Judged blind.</b> The closest titles and taste matches were chosen by AI judges who never saw your ratings, so they couldn't lean toward your favorites.</li>
-</ol>
-<h3>Finding things</h3>
-<p>Search looks through every list and your own ratings. On a phone, swipe a list sideways for the next one, and tap a tab again to jump to the top. Genres come from each pick's description, so a pick can have several. Movie lengths come from Wikipedia. New shows what joined the top 50, moved 10 or more places in it, or left it since the last update. The map's country shapes are from Natural Earth. Tap anything under Rated to see the picks closest to it. In a popup, swipe left or right (or use the arrow keys) for the next pick. Trailer, Where to watch, How to play and the Nintendo and PlayStation buttons open a search for that title. Saved picks stay in this browser only.</p>
-<h3>How good is it?</h3>
-<p>Tested on ratings it hadn't seen. A match of 1 is perfect and 0 is random.</p>
-<div id="report"></div>
-<p>The range under "See the math" in each popup is wide on purpose: it should contain your real rating about 8 times in 10. A trophy marks a major award, a die marks a wildcard and a dot marks what's new. Tinted cards score well above the average of their list's top 50, raised white cards are above it, and faint ones are outside the top 50. Wildcards are random picks that test what the ranking misses. Lists start with the first 20 picks, and the button below them shows the rest.</p>
-<h3>Rules</h3>
-<p>DLC and board game expansions are never eligible (standalone sequels are). Nothing you've already rated appears. TV shows with more than three seasons already out are excluded, and every TV pick shows its season count. Player count and streaming service are ignored.</p>
-<h3>Where the candidates come from</h3>
-<p>The December 2026 search covered about 31,600 board games, Board Game Arena's 1,493-game catalog, 8,900 movies, 21,500 TV shows, 7,700 video games and 1,600 cities. A quick screen drops anything that breaks your rules or is very likely to score low, and only what's left gets a full write-up. A second pass added documentaries and recent films and shows, which the first one missed. The screen isn't perfect: cutting the bottom 40% of board games would have lost 5 of your 58 games rated 9 or 10.</p>
-<h3>Travel</h3>
-<p>Eight criteria in your order of importance, with food counted double. AI judges scored all 63 cities you've visited and every new one together, without knowing your tiers. The scores match your real tiers at 0.68. Tiers follow your own habits: S goes only to scores as rare as your own S cities.</p>
-<h3>Sources</h3>
-<p>Public scores were collected Dec 21, 2026: BoardGameGeek and Steam directly, critic scores (Metacritic or OpenCritic) through Wikidata. IMDb ratings are used in the calculation but not shown. Information courtesy of IMDb (https://www.imdb.com). Used with permission.</p>
-<p>Awards come live from Wikidata for games, films and TV, and from BoardGameGeek for board games (pulled Dec 19–21, 2026). Pictures come from BoardGameGeek, Steam, TVmaze, the App Store, AniList, Wikimedia Commons and Wikipedia, credited under each one. Summaries come from Wikipedia. Only major awards are shown, and anything Wikidata doesn't record isn't shown. Platforms were checked against store listings.</p>
-<p><b>Your taste notes:</b> <span id="taste"></span></p>
+<p><b>Score.</b> The rating you'd probably give. It starts with what the public thinks, then moves up or down by how much you liked the closest titles you've rated. AI judges chose those without seeing your ratings. Video games from before 2010 lose 1 point per decade.</p>
+<p><b>How sure is it?</b> <span id="sure"></span></p>
+<p><b>Travel.</b> Eight criteria, with food counted double. Tiers are as rare as your own.</p>
+<p><b>Never included.</b> Anything you've rated, DLC, expansions, or TV shows past three seasons.</p>
+<p><b>Good to know.</b> A trophy is a major award and a die is a random wildcard. On a phone, swipe a list for the next one. Saved picks stay in this browser.</p>
+<p><b>Sources.</b> BoardGameGeek, Steam, Wikidata, Wikipedia, TVmaze, AniList, the App Store, Wikimedia Commons and Natural Earth. Information courtesy of IMDb (https://www.imdb.com). Used with permission.</p>
+<p><a href="https://github.com/alvinyu20/AlvinRecs/blob/main/METHOD.md" target="_blank" rel="noopener">Full method on GitHub ↗</a></p>
 </details></section>
 <div class="vh" id="say" role="status"></div>
 </div>
@@ -360,7 +333,6 @@ const DATA = /*DATA*/null;
 const RATINGS = /*RATINGS*/null;
 const WORLD=/*WORLD*/null; // country shapes and names (scripts/mkworld.js)
 const TIERS = /*TIERS*/null;
-const TASTE = /*TASTE*/"";
 </script>
 <script>
 {
@@ -380,7 +352,7 @@ const TABS=[['travel','Travel',['travel'],'globe'],['games','Games',['switch','i
 const tabOf=c=>TABS.find(t=>t[2].includes(c));
 const BY={}; // 'list|title' -> pick
 CATS.forEach(c=>(DATA[c.id]||[]).forEach((p,i)=>{p._c=c.id;p._rank=i;BY[c.id+'|'+p.t]=p}));
-const SKIPKEY={switch:'games',ios:'games',other:'games',movies:'movies',tv:'tv',travel:'travel'};
+const SKIPKEY={other:'games',movies:'movies',tv:'tv',travel:'travel'};
 const BAND={10:'#0b7a43',9:'#2a9d4e',8:'#6cae3c',7:'#a3b52a',6:'#d6a515',5:'#e58a1f',4:'#e0611c',3:'#d33a2c',2:'#ad1f3a',1:'#c98bb0'};
 const badge=v=>`${BAND[v]};color:${[1,4,5,6,7,8,9].includes(+v)?'#14181f':'#fff'}`; // background and the text colour that reads on it
 const band=v=>BAND[Math.max(1,Math.min(10,Math.round(v)))];
@@ -397,8 +369,7 @@ let hinted=false; // the short guide shows until he taps Got it
 let mode=''; // '' follows the device, otherwise 'dark' or 'light'
 try{const s=JSON.parse(localStorage.getItem('alvin-recs2')||'{}');if(s.cat)st.cat=s.cat;if(s.view)st.view=s.view;if(s.map)st.map=1;if(s.cat==='travel'&&s.map===undefined&&s.view){st.map=s.view===1?1:0;st.view=s.view===2?1:0}if(s.last&&typeof s.last==='object')st.last=s.last;mode=s.theme||'';hinted=!!s.hint}catch(e){}
 {const h=location.hash.slice(1);if(CATS.some(c=>c.id===h)){st.cat=h;st.view=st.map=0}}
-$('#taste').textContent=TASTE;
-$('#report').innerHTML='<table class="rep"><tr><td></td><th>Match</th><th>Typical miss</th><th>8+ in its top fifth</th><th>8+ overall</th></tr>'+[['board','Board games'],['games','Video games'],['movies','Movies'],['tv','TV']].map(([k,l])=>{const r=REPORT[k];return `<tr><td>${l}</td><td>${r.match.toFixed(2)}</td><td>±${r.typical_miss.toFixed(1)}</td><td>${Math.round(r.top_fifth_8plus*100)}%</td><td>${Math.round(r.all_8plus*100)}%</td></tr>`}).join('')+'</table>';
+{const R=['board','games','movies','tv'].map(k=>REPORT[k]),m=R.map(r=>r.typical_miss),low=['board games','video games','movies','TV'][R.reduce((a,r,i)=>r.match<R[a].match?i:a,0)];$('#sure').textContent=`It's a good guess, not a promise. Tested on ratings it hadn't seen, it typically missed by ${Math.min(...m).toFixed(1)} to ${Math.max(...m).toFixed(1)} points, and it's least reliable for ${low}. The likely range under "See the math" should hold your real rating about 8 times in 10.`}
 const save=()=>{try{localStorage.setItem('alvin-recs2',JSON.stringify({cat:st.cat,view:st.view,map:st.map,theme:mode,last:st.last,hint:hinted?1:0}))}catch(e){}};
 const ic=n=>`<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const sys=matchMedia('(prefers-color-scheme:dark)'),calm=matchMedia('(prefers-reduced-motion:reduce)');
@@ -454,10 +425,10 @@ async function fetchCategory(cat){ // page info + awards for every pick in a cat
   const titles=[...new Set(picks.map(p=>p.wiki))];
   const map={};
   for(let i=0;i<titles.length;i+=40){
-   const j=await getJSON(API+'action=query&redirects=1&prop=pageprops|pageimages|extracts&ppprop=wikibase_item&piprop=thumbnail&pithumbsize=900&pilicense=any&exintro=1&explaintext=1&exsentences=3&exlimit=max&titles='+encodeURIComponent(titles.slice(i,i+40).join('|')));
+   const j=await getJSON(API+'action=query&redirects=1&prop=pageprops|pageimages&ppprop=wikibase_item&piprop=thumbnail&pithumbsize=900&pilicense=any&titles='+encodeURIComponent(titles.slice(i,i+40).join('|')));
    const red={};(j.query.normalized||[]).concat(j.query.redirects||[]).forEach(n=>red[n.from]=n.to);
    const pg={};(j.query.pages||[]).forEach(p=>pg[p.title]=p);
-   titles.slice(i,i+40).forEach(t=>{let x=t,k=0;while(red[x]&&k++<4)x=red[x];const p=pg[x];if(p&&!p.missing)map[t]={title:x,qid:p.pageprops&&p.pageprops.wikibase_item,img:p.thumbnail&&p.thumbnail.source,about:p.extract||''}});
+   titles.slice(i,i+40).forEach(t=>{let x=t,k=0;while(red[x]&&k++<4)x=red[x];const p=pg[x];if(p&&!p.missing)map[t]={title:x,qid:p.pageprops&&p.pageprops.wikibase_item,img:p.thumbnail&&p.thumbnail.source}});
   }
   const qids=Object.values(map).map(m=>m.qid).filter(Boolean);const ents={};
   for(let i=0;i<qids.length;i+=45){const j=await getJSON(WD+'action=wbgetentities&props=claims&ids='+qids.slice(i,i+45).join('|'));Object.assign(ents,j.entities)}
@@ -512,6 +483,11 @@ async function loadFood(p){ // one photo per dish, from the dish's Wikipedia pag
   const to={};(j.query.normalized||[]).concat(j.query.redirects||[]).forEach(n=>to[n.from]=n.to);const pg={};(j.query.pages||[]).forEach(q=>pg[q.title]=q);
   cache[key]=f.map(([d,w])=>{let u=w,k=0;while(to[u]&&k++<4)u=to[u];const q=pg[u];return [d,u,q&&q.thumbnail&&q.thumbnail.source]}).filter(x=>x[2]);persist();return cache[key]}catch(e){}
 }
+const dish=t=>flat(t).replace(/[^a-z ]/g,'').trim();
+function alsoEat(p){ // a dish leaves the text only while its photo is showing
+ const f=(p.px||{}).f||[],c=cache['food2:'+f.map(x=>x[1]).join('|')],shown=(c?c.filter(x=>!dead.has(x[2])):p._done?[]:f).map(x=>dish(x[0]));
+ return [p.eat.split(/, (?![^()]*\))/).filter(t=>!shown.some(d=>[d,d+'s',d+'es'].includes(dish(t)))).join(', '),shown.length];
+}
 function foodHTML(p){
  const f=(p.px||{}).f;if(!f)return '';const c=cache['food2:'+f.map(x=>x[1]).join('|')];if(!c&&!p._done)return `<div class="eatrow">${f.map(([d])=>`<a><i class="sk"></i><span>${esc(d)}</span></a>`).join('')}</div>`;const got=(c||[]).filter(x=>!dead.has(x[2]));if(!got.length)return '';
  return `<div class="eatrow">${got.map(([d,w,u])=>`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.replace(/ /g,'_'))}" target="_blank" rel="noopener">${pic(u)}<span>${esc(d)}</span></a>`).join('')}</div>`;
@@ -545,7 +521,9 @@ const cat=()=>CATS.find(c=>c.id===st.cat);
 const pcat=p=>CATS.find(c=>c.id===p._c);
 const flat=t=>t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f'’]/g,''); // so "amelie" finds Amélie
 function hasAward(p){if(p.hon)return p.hon.some(h=>h[2]==='W');const m=cache[p.wiki];return !!(m&&m.aw&&m.aw.some(a=>a[2]==='W'))}
-function shortTag(p){return String(p.tag||'').split(' · ').filter(s=>!/^also |^Weight |since |version|only$/i.test(s)).join(' · ')}
+const HOME={switch:'Switch',ios:'iOS',bga:'BGA'}; // what the tab already says. "Switch 2", "iPad only" and "BGA (beta)" stay
+const noLen=p=>String(p.tag||'').split(' · ').filter(s=>!(p.len&&/^\d+ min$/.test(s))); // the length is already there
+function shortTag(p,mixed){return noLen(p).filter((s,i)=>!/^also |^Weight |since |version|only$/i.test(s)||s==='iPad only').filter(s=>mixed||s!==HOME[p._c]).join(' · ')}
 function pillsFor(p){
  let s='';if(p.group==='Wildcard')s+=`<span class="em w" role="img" aria-label="Wildcard" title="Wildcard">${ic('dice')}</span>`;
  if(hasAward(p))s+=`<span class="em" role="img" aria-label="Award" title="Award">${ic('cup')}</span>`;
@@ -557,11 +535,11 @@ const ttl=p=>{if(!isNew(p))return esc(p.t);const w=p.t.split(' '),l=w.pop();retu
 const isNew=p=>!!(CHG[p._c]&&CHG[p._c].new.includes(p.t));
 function moved(p){const m=(CHG[p._c]||{moved:{}}).moved[p.t];return m&&st.g==='new'?`<span class="mv ${m>0?'u':'d'}">${m>0?'▲':'▼'} ${Math.abs(m)}</span>`:''}
 const bk=p=>isSaved(p)?`<svg class="bk" viewBox="0 0 24 24" role="img" aria-label="Saved">${BMK}</svg>`:'';
-const anyCard=(p,lab)=>{const c=pcat(p),h=pickCard(p);return `<div class="ctx" style="--c:${c.col}">${lab&&c.rk!=='games'?h.replace('<span class="cm"><span>',`<span class="cm"><span><span class="cl">${esc(c.label)}</span> · `):h}</div>`};
+const anyCard=(p,lab)=>{const c=pcat(p),h=pickCard(p,true);return `<div class="ctx" style="--c:${c.col}">${lab&&c.rk!=='games'&&!String(p.tag||'').startsWith(c.label)?h.replace('<span class="cm"><span>',`<span class="cm"><span><span class="cl">${esc(c.label)}</span> · `):h}</div>`};
 const ring=(v,col,lab)=>`<span class="rg"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="t" cx="22" cy="22" r="19.8"/><circle cx="22" cy="22" r="19.8" pathLength="100" stroke="${col}" stroke-dasharray="${(v*10).toFixed(1)} 100"/></svg><b>${lab}</b></span>`;
 const ringOf=p=>p._c==='travel'?ring(p.score,TIERC[p.tier],p.tier):ring(p.pred,band(p.pred),p.pred.toFixed(1));
 const mins=p=>p.len?`${p.len>=60?Math.floor(p.len/60)+'h':''}${p.len%60?(p.len>=60?' ':'')+p.len%60+'m':''} · `:'';
-const metaOf=p=>p._c==='travel'?`<span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>`:`<span>${p.y?p.y+' · ':''}${mins(p)}${esc(shortTag(p))}${pillsFor(p).replace(/<span/g,'&nbsp;<span')}</span>`;
+const metaOf=(p,mixed)=>p._c==='travel'?`<span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>`:`<span>${p.y?p.y+' · ':''}${mins(p)}${esc(shortTag(p,mixed))}${pillsFor(p).replace(/<span/g,'&nbsp;<span')}</span>`;
 const settled={}; // lists whose Wikipedia covers have been looked up
 function thumbs(p){ // small covers, best first
  const x=p.px||{},w=wikiPics(p),l=[];
@@ -582,7 +560,7 @@ async function loadIcons(cat){ // App Store icons, one request for all
  const ids=DATA[cat].map(p=>(p.px||{}).i).filter(i=>i&&!cache['icon:'+i]);if(!ids.length)return;
  try{const j=await getJSON('https://itunes.apple.com/lookup?id='+ids.join(','));j.results.forEach(r=>{if(r.trackId)cache['icon:'+r.trackId]=r.artworkUrl512||r.artworkUrl100});persist()}catch(e){}
 }
-const pickCard=p=>`<button class="card" ${key(p)}>${thumb(p)}<span class="cb"><span class="ct">${ttl(p)}</span><span class="cm">${metaOf(p)}${bk(p)}${moved(p)}</span></span>${ringOf(p)}</button>`;
+const pickCard=(p,mixed)=>`<button class="card" ${key(p)}>${thumb(p)}<span class="cb"><span class="ct">${ttl(p)}</span><span class="cm">${metaOf(p,mixed===true)}${bk(p)}${moved(p)}</span></span>${ringOf(p)}</button>`;
 const travelCard=pickCard;
 const wikiPics=p=>{const k='img:'+[].concat(p.wiki||[]).join('|'),m=p.wiki&&!Array.isArray(p.wiki)?cache[p.wiki]:null;return [cache[k],cache[k+':tmp'],m&&m.img?[m.img]:null].find(l=>l&&l.length)||null};
 function topPic(p){const l=allPics(p,wikiPics(p));return l.find(o=>/^(Screenshot: Steam|BoardGameGeek|Photo|Still|AniList)/.test(o.c))||l[0]} // a wide picture if there is one, otherwise the poster
@@ -675,13 +653,12 @@ function header(title,views,chips=''){ // returns the title for screen readers; 
 }
 function skipBlock(key){
  const s=DATA.skip[key];if(!s||!s.length)return '';
- return `<div class="skip"><h3>Hyped, but probably not for you</h3><ul>${s.map(x=>`<li><b>${esc(x.t)}</b>: the formula says ${x.pred!=null?x.pred.toFixed(1):'tier '+x.tier}, but: ${esc(x.why)}</li>`).join('')}</ul></div>`;
+ return `<div class="skip"><h3>Hyped, but probably not for you</h3><ul>${s.map(x=>`<li><b>${esc(x.t)}</b>: ${esc(x.why)}</li>`).join('')}</ul></div>`;
 }
 const GROUPS=['Best bets','Strong','Worth a look','Below top 50'];
 function grouped(rows,card){ // headings are for screen readers only; the card style shows the tier
  return GROUPS.map((g,i)=>{const r=rows.filter(p=>p.group===g||(i===3&&p.group==='Wildcard'));return r.length?`<section class="g g${i+1}"><h3 class="vh">${g}</h3><div class="grid">${r.map(card).join('')}</div></section>`:''}).join('');
 }
-const levelHTML=p=>{const n=3-GROUPS.indexOf(p.group);return n<1?'':`<span class="lv" role="img" aria-label="${esc(p.group)}" title="${esc(p.group)}">${[1,2,3].map(k=>`<i class="${k<=n?'on':''}"></i>`).join('')}</span>`};
 const NONE='<p class="empty">No picks match all of these filters.</p>';
 function recs(){
  const c=cat();if(st.g==='new')return header(c.sec,c.views,filterRow())+changesView(pickCard);
@@ -803,15 +780,14 @@ function myRatings(){
  const all=Object.entries(R);const avg=(all.reduce((a,[,v])=>a+v,0)/all.length).toFixed(2);
  const counts={};all.forEach(([,v])=>counts[v]=(counts[v]||0)+1);
   let h=header('Your ratings',c.views);
- h+=`<div class="tiles"><div><b>${all.length}</b><span>Rated</span></div><div><b>${avg}</b><span>Average</span></div><div><b>${(counts[9]||0)+(counts[10]||0)}</b><span>9s & 10s</span></div></div>`;
+ h+=`<p class="sum"><b>${all.length}</b> rated · <b>${avg}</b> average</p>`;
  h+=`<div class="bands">${[10,9,8,7,6,5,4,3,2,1].map(v=>`<button data-b="${v}" style="background:${badge(v)}" aria-pressed="${!st.bands.size||st.bands.has(v)}">${v} × ${counts[v]||0}</button>`).join('')}</div>`;
- const max=Math.max(...Object.values(counts));
  for(const v of [10,9,8,7,6,5,4,3,2,1]){
   if(st.bands.size&&!st.bands.has(v))continue;
   let items=all.filter(([t,s])=>s===v).map(([t])=>t);
   items.sort((a,b)=>a.localeCompare(b));
   if(!items.length)continue;
-  h+=`<h3 class="vh">Rated ${v}, ${items.length} titles</h3><div class="gh" aria-hidden="true"><b style="background:${badge(v)}">${v}</b><i><u style="width:${(counts[v]/max*100).toFixed(0)}%;background:${BAND[v]}"></u></i><span>${items.length} titles</span></div><div class="grid">${items.map(t=>{const l=(LIKE[c.rk]||{})[t],g=l?'button':'div';return `<${g} class="rcard"${l?` data-like="${esc(t)}" data-rk="${c.rk}"`:''}><b style="background:${badge(v)}">${v}</b><span>${esc(t)}</span></${g}>`}).join('')}</div>`;
+  h+=`<section class="rs"><h3 class="gh" aria-label="Rated ${v}, ${items.length} title${items.length===1?'':'s'}"><b style="background:${badge(v)}">${v}</b></h3><div class="grid">${items.map(t=>{const l=(LIKE[c.rk]||{})[t],g=l?'button':'div';return `<${g} class="rcard"${l?` data-like="${esc(t)}" data-rk="${c.rk}"`:''}><span>${esc(t)}</span></${g}>`}).join('')}</div></section>`;
  }
  return h;
 }
@@ -823,7 +799,6 @@ function slideIn(){ // lists come in from the side you moved towards
  // The slide runs on a layer made fresh for each list. Animating #out itself left Chrome with old colours and dead taps when a popup opened mid-slide.
  const l=$('#out').firstElementChild;l.style.setProperty('--dx',pos>was?'26px':'-26px');l.classList.add('slide');l.addEventListener('animationend',e=>{if(e.target===l)l.classList.remove('slide')});
 }
-const bars=n=>`<span class="lv" aria-hidden="true">${[1,2,3].map(k=>`<i class="${k<=n?'on':''}"></i>`).join('')}</span>`;
 const GUIDE=`<aside class="guide" aria-label="Quick guide"><ul><li><i class="dotn"></i>New</li><li><i class="tint"></i>Best bet</li></ul><button class="btn" data-got>Got it</button></aside>`;
 const heir=(k,v,at)=>k==='data-quick'?at('data-off','g|'+v):k==='data-new'?at('data-off','new'):k==='data-off'?(v==='new'&&$('[data-new]'))||at('data-quick',v.slice(2))||$('[data-fil]'):k==='data-all'?$('#out [data-k]'):null;
 const render=()=>hold($('.wrap'),draw,heir);
@@ -887,7 +862,7 @@ function mixHTML(p){ // one bar: public quality, then what your taste adds or ta
 }
 function yoursText(p){ // public scores only mean something next to the ones he usually plays
  const y=(REPORT[pcat(p).rk]||{}).yours||{},u=p.pub||{},b=[];if(y.critic&&u.critic)b.push('critics '+Math.round(y.critic));if(y.steam&&u.steam)b.push(`Steam ${Math.round(y.steam)}%`);if(y.bgg&&u.bgg)b.push('BGG '+y.bgg.toFixed(1));
- return b.length?`The games you've rated average ${b.join(' and ')}. `:'Based on public scores. ';
+ return b.length?`The games you've rated average ${b.join(' and ')}. This one starts at ${p.q.toFixed(1)} on your scale.`:'';
 }
 function mathRows(p){
  const u=p.pub||{},k=n=>n>=1000?Math.round(n/1000)+'k':n,b=[];const a=(h,t)=>`<a href="${h}" target="_blank" rel="noopener">${t}</a>`;
@@ -897,28 +872,27 @@ function mathRows(p){
  if('pop' in u&&(p._c==='board'||p._c==='bga'||pcat(p).rk==='games')&&Math.abs(u.pop)>=.5)b.push(`<em>${u.pop>0?'Popular':'Little known'}</em>`);
  if('imdb_z' in u)b.push(a('https://www.imdb.com/find/?q='+encodeURIComponent(p.t+(p.y?' '+p.y:'')),'IMDb ↗'));
  const f=p.fit,w=Math.abs(f)<.05?'Your taste neither raises nor lowers it.':f>0?'It’s closer to things you like more than most people do.':'It’s closer to things you like less than most people do.';
- return `<dl class="kv"><dt>Range</dt><dd class="pred"><span class="rng"><i style="left:${L10(p.lo).toFixed(1)}%;width:${(L10(p.hi)-L10(p.lo)).toFixed(1)}%"></i><u style="left:calc(${L10(p.pred).toFixed(1)}% - 1px)"></u></span><span>${p.lo.toFixed(1)}–${p.hi.toFixed(1)}</span></dd><dt></dt><dd class="split"><small>Your real rating should land in here about 8 times in 10.</small></dd><dt>Quality</dt><dd class="split">${b.join('')}<small>${b.length?p.age?`Public scores put it at ${(p.q+p.age).toFixed(1)} on your scale, or ${p.q.toFixed(1)} after the older-game cut.`:`${yoursText(p)}This one starts at ${p.q.toFixed(1)} on your scale.`:`No public score found, so it starts at your average, ${p.q.toFixed(1)}.`}</small></dd>${p.age?`<dt>Older game</dt><dd class="split"><b class="n">−${p.age.toFixed(1)}</b><small>1 point per decade before 2010.</small></dd>`:''}<dt>Your taste</dt><dd class="split"><small>${w}</small></dd><dt>Closest you've rated</dt><dd class="comps">${p.comps.map(x=>{const k=pcat(p).rk,l=LIKE[k][x.t],g=l?'button':'span';return `<${g}${l?` data-like="${esc(x.t)}" data-rk="${k}"`:''}>${esc(x.t)}<b style="background:${badge(x.s)}">${x.s}</b></${g}>`}).join('')}</dd></dl>`;
+ return `<dl class="kv"><dt>Likely range</dt><dd class="pred"><span class="rng"><i style="left:${L10(p.lo).toFixed(1)}%;width:${(L10(p.hi)-L10(p.lo)).toFixed(1)}%"></i><u style="left:calc(${L10(p.pred).toFixed(1)}% - 1px)"></u></span><span>${p.lo.toFixed(1)}–${p.hi.toFixed(1)}</span></dd><dt>Quality</dt><dd class="split">${b.join('')}<small>${b.length?p.age?`Public scores put it at ${(p.q+p.age).toFixed(1)} on your scale, or ${p.q.toFixed(1)} after the older-game cut.`:yoursText(p):`No public score found, so it starts at your average, ${p.q.toFixed(1)}.`}</small></dd>${p.age?`<dt>Older game</dt><dd class="split"><b class="n">−${p.age.toFixed(1)}</b><small>1 point per decade before 2010.</small></dd>`:''}<dt>Your taste</dt><dd class="split"><small>${w}</small></dd><dt>Closest you've rated</dt><dd class="comps">${p.comps.map(x=>{const k=pcat(p).rk,l=LIKE[k][x.t],g=l?'button':'span';return `<${g}${l?` data-like="${esc(x.t)}" data-rk="${k}"`:''}>${esc(x.t)}<b style="background:${badge(x.s)}">${x.s}</b></${g}>`}).join('')}</dd></dl>`;
 }
 function modalHTML(p){
- const c=pcat(p);const m=p.wiki&&!Array.isArray(p.wiki)?cache[p.wiki]:null;
+ const c=pcat(p);
  const imgs=wikiPics(p);
  let h=carousel(p,allPics(p,imgs),!p._done);
- h+=`<div class="tt"><div class="mtags">${from?`<button class="t back" data-like="${esc(from.t)}" data-rk="${from.rk}">‹ ${esc(from.t)}</button>`:''}<span class="t">${esc(c.id==='travel'?'Travel':c.sec)}</span>${levelHTML(p)}${pillsFor(p)}${near.length>1&&near.includes(p)?`<span class="pos">${near.indexOf(p)+1} of ${near.length}</span>`:''}</div>`;
+ h+=`<div class="tt"><div class="mtags">${from?`<button class="t back" data-like="${esc(from.t)}" data-rk="${from.rk}">‹ ${esc(from.t)}</button>`:''}${st.q||from||p._c!==st.cat?`<span class="t">${esc(c.sec)}</span>`:''}${pillsFor(p)}${near.length>1&&near.includes(p)?`<span class="pos">${near.indexOf(p)+1} of ${near.length}</span>`:''}</div>`;
  h+=`<h2 id="dt">${esc(p.t)}</h2>`;
  if(c.id==='travel'){
   h+=`<div class="msub">${esc(p.country)} · ${esc(p.line)}</div></div>`;
   h+=`<div class="hero">${ringOf(p)}<div><strong>${p.sa} of 15</strong> similar cities got an S or A from you</div></div><p>${esc(p.why)}</p>${goHTML(p)}`;
-  h+=`<dl class="kv"><dt>Best time</dt><dd>${esc(p.months)}</dd><dt>Eat</dt><dd>${esc(p.eat)}</dd></dl>`;
-  h+=foodHTML(p);
+  h+=`<dl class="kv"><dt>Best time</dt><dd>${esc(p.months)}</dd></dl>`;
+  const [rest,n]=alsoEat(p);h+=foodHTML(p)+(rest?`<dl class="kv"><dt>${n?'Also eat':'Eat'}</dt><dd>${esc(rest[0].toUpperCase()+rest.slice(1))}</dd></dl>`:'');
   h+=mathHTML(`<div class="crit">${Object.entries(p.sub).map(([k,v])=>`<div><span>${CRIT[k]}${k==='food'?' ×2':''}</span><em><i style="width:${v*10}%"></i></em></div>`).join('')}</div><dl class="kv"><dt>Score</dt><dd>${p.score.toFixed(2)} out of 10, with food counted double</dd><dt>Most like</dt><dd>${esc(p.comp)} (your ${Object.entries(TIERS).find(([t,cs])=>cs.includes(p.comp))?.[0]||'?'} tier)</dd></dl>`);
  }else{
-  h+=`<div class="msub">${p.y?p.y+' · ':''}${mins(p)}${esc(p.tag)}</div></div>`;
+  h+=`<div class="msub">${p.y?p.y+' · ':''}${mins(p)}${esc(noLen(p).join(' · '))}</div></div>`;
   h+=`<div class="hero">${ringOf(p)}<div><strong>${p.p8}% chance</strong> of an 8+</div></div><p>${esc(p.why)}</p>${goHTML(p)}`;
   h+=mixHTML(p);
   if(p.risk)h+=`<p class="wo"><b>Watch out:</b> ${esc(p.risk)}</p>`;
   h+=mathHTML(mathRows(p));
   h+=awardsHTML(p);
-  if(m&&m.about)h+=`<p class="about">${esc(m.about)}</p>`;
  }
  const links=[];
  if(p.wiki)[].concat(p.wiki).forEach(w=>links.push(`<a href="https://en.wikipedia.org/wiki/${encodeURIComponent(w.replace(/ /g,'_'))}" target="_blank" rel="noopener">Wikipedia${Array.isArray(p.wiki)&&p.wiki.length>1?': '+esc(w):''} ↗</a>`));

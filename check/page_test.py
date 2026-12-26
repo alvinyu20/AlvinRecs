@@ -259,6 +259,13 @@ async def prices(pg, cx): # US prices on the iOS list, with a filter for sales
     r = await pg.evaluate("[DATA.ios.find(p=>p.pr&&p.pr.n>3&&!p.pr.u)].map(p=>[p.t,p.app,p.pr.n])[0]"); await go(pg, "travel"); await pg.evaluate("localStorage.clear()")
     await pg.route("**/itunes.apple.com/**", lambda q: q.fulfill(content_type="application/json", headers={"access-control-allow-origin": "*"}, body=json.dumps({"results": [{"trackId": r[1], "currency": "USD", "price": .99, "artworkUrl512": ""}]})))
     await go(pg, "ios", 900); assert await pg.evaluate("t=>JSON.stringify(DATA.ios.find(p=>p.t===t).pr)", r[0]) == json.dumps({"n": .99, "u": r[2]}, separators=(",", ":")), "a price that dropped since the last update should show as a sale"
+    await go(pg, "switch", 700); assert await pg.evaluate("DATA.switch.filter(p=>p.pr).length/DATA.switch.filter(p=>!p.nso).length") > .9, "too few Switch prices: run scripts/prices.py"
+    d = await pg.evaluate("(()=>{const p=DATA.switch.find(p=>p.pr&&p.pr.e&&p.pr.l);return p&&[p.t,p.pr.n,p.pr.u,p.nin]})()")
+    if d:
+        await pg.click("[data-deal]"); await pg.wait_for_timeout(200); await show_all(pg); await pg.evaluate("t=>[...document.querySelectorAll('#out .card')].find(e=>e.dataset.k==='switch|'+t).click()", d[0]); await pg.wait_for_timeout(500); u = await pg.inner_text("#md .deal"); assert f"Usually ${d[2]:.2f}. Lowest price ever. Ends " in u, u
+        assert f"eShop · ${d[1]:.2f}" in await pg.inner_text(".goto .pri") and await pg.get_attribute(".goto .pri", "href") == d[3]; assert await pg.evaluate("[...document.querySelectorAll('.goto .btn')].every(b=>b.scrollWidth<=b.clientWidth)"), "a button's words don't fit"; await close(pg)
+        await pg.click('[data-off="deal|On sale"]'); await open_filter(pg); await pg.click('[data-f="cost|Under $10"]'); await close_filter(pg); await show_all(pg); assert await pg.evaluate(K) == await pg.evaluate("DATA.switch.filter(p=>p.pr&&p.pr.n<10).map(p=>p.t).sort()")
+        await pg.add_init_script("{const D=Date;window.Date=class extends D{constructor(...a){a.length?super(...a):super('2030-01-01T12:00:00')}static now(){return +new D('2030-01-01T12:00:00')}}}"); await go(pg, "switch", 700); assert await pg.evaluate("DATA.switch.every(p=>!p.pr||!p.pr.e)") and await pg.evaluate("t=>DATA.switch.find(p=>p.t===t).pr.n", d[0]) == d[2], "a sale that has ended must not show"
     await go(pg, "movies"); assert await count(pg, "[data-deal]") == 0 and await count(pg, ".pr") == 0
 async def server(pg, have=(), pin="secret1"): # stands in for rate-server, which has its own test
     D = {(r["rk"], r["t"]): r for r in have}; n = {"wrong": 0, "down": False, "sent": []}

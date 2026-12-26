@@ -46,6 +46,15 @@ def parse():
 CSV = "../data/alvin-all-rankings.csv"
 CSV_CATS = {"Video Games": "games", "Movies": "movies", "TV Shows": "tv", "Board Games": "board", "Board games": "board"}
 
+# Titles his export files under the wrong category, by IMDb id. Fixed here because the CSV is his and never edited.
+REFILE = {"tt32060762": "Video Games"}   # Dredge came through as a movie (Alvin, December 26, 2026)
+def rows():
+    """The rows of the CSV, each in its right category. Read the CSV through this, never directly."""
+    import csv
+    with open(CSV, encoding="utf-8-sig") as f: out = [{k.strip().replace("\\_", "_"): (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
+    for r in out: r["category"] = REFILE.get(r.get("source_id"), r["category"])
+    return out
+
 def _alias(title):
     from aliases import ALIASES
     if title in ALIASES:
@@ -60,13 +69,12 @@ def load():
     base = parse()
     tiers = None
     if os.path.exists(CSV):
-        rows = list(csv.DictReader(open(CSV, encoding="utf-8-sig")))
-        rows = [{k.strip().replace("\\_", "_"): (v or "").strip() for k, v in r.items()} for r in rows]
+        R0 = rows()
         import unicodedata
         nz = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
         known = {c: {nz(t): t for t in base[c]} for c in base}
         got = {}
-        for r in rows:
+        for r in R0:
             cat = CSV_CATS.get(r.get("category", ""))
             if cat and r.get("alvin_rating"):
                 name = _alias(r["title"])
@@ -74,7 +82,7 @@ def load():
                 got.setdefault(cat, {})[name] = int(round(float(r["alvin_rating"])))
         for cat, d in got.items():
             base[cat] = d
-        trav = [r for r in rows if r.get("category") == "Travel" and r.get("alvin_tier")]
+        trav = [r for r in R0 if r.get("category") == "Travel" and r.get("alvin_tier")]
         if trav:
             tiers = {t: [r["title"] for r in sorted(trav, key=lambda r: int(r.get("rank_within_rating_or_tier") or 0)) if r["alvin_tier"] == t] for t in "SABCDF"}
     return base, tiers

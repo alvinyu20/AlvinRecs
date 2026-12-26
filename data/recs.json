@@ -8,10 +8,10 @@
 "why": "Hits your top three game criteria at once: run-based (Slay the Spire 10), notebook deduction (Obra Dinn 10) and a knowledge-gated world like Outer Wilds 10.",
 "risk": "Draft RNG can stall a day's run; the late puzzles get very obscure.",
 "pred": 8.2,
-"exact": 8.199,
+"exact": 8.229,
 "lo": 6.0,
 "hi": 10,
-"p8": 67,
+"p8": 66,
 "q": 6.7,
 "fit": 1.5,
 "pub": {
@@ -63,10 +63,10 @@
 "why": "The Game Awards 2021 Game of the Year: every level is a new genre, built for two players.",
 "risk": "Needs a partner, and the story is cheesy.",
 "pred": 7.9,
-"exact": 7.867,
-"lo": 5.6,
+"exact": 7.898,
+"lo": 5.7,
 "hi": 10,
-"p8": 60,
+"p8": 61,
 "q": 7.6,
 "fit": 0.3,
 "pub": {
@@ -118,12 +118,12 @@
 "why": "A two-player-only co-op game that constantly changes its mechanics. One of 2025's best-reviewed games.",
 "risk": "It needs a partner. The story is the weak part.",
 "pred": 7.8,
-"exact": 7.815,
+"exact": 7.835,
 "lo": 5.6,
 "hi": 10.0,
-"p8": 59,
-"q": 7.7,
-"fit": 0.1,
+"p8": 60,
+"q": 7.8,
+"fit": 0.0,
 "pub": {
 "critic": 91,
 "steam": [
@@ -173,10 +173,10 @@
 "why": "Every fighter in the series' history, and endless replay value.",
 "risk": "It's a fighting game, and the online play is weak.",
 "pred": 7.7,
-"exact": 7.668,
-"lo": 5.4,
+"exact": 7.687,
+"lo": 5.5,
 "hi": 9.8,
-"p8": 57,
+"p8": 58,
 "q": 7.7,
 "fit": 0.0,
 "pub": {
@@ -216,6 +216,150 @@
 "group": "Best bets"
 },
 {
+"t": "The Legend of Zelda: Echoes of Wisdom",
+"y": 2024,
+"plat": "switch",
+"tag": "Switch · puzzle adventure",
+"why": "A top-down Zelda where you solve puzzles with copied objects, which plays to your puzzle weighting.",
+"risk": "Your Link's Awakening remake 7 is its closest comp.",
+"pred": 7.6,
+"exact": 7.63,
+"lo": 5.4,
+"hi": 9.7,
+"p8": 58,
+"q": 6.8,
+"fit": 0.8,
+"pub": {
+"critic": 85,
+"imdb_z": 0.17,
+"pop": 0.36
+},
+"judged": true,
+"comps": [
+{
+"t": "Zelda: Link's Awakening",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "TotK",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Pipistrello and the Cursed Yoyo",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Tunic",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Best bets"
+},
+{
+"t": "Big Walk",
+"y": 2026,
+"plat": "switch",
+"tag": "Switch 2 · also PC · co-op puzzle exploration",
+"why": "A big open world to wander, talk and solve puzzles in with friends, from the makers of Untitled Goose Game.",
+"risk": "It's built for playing online with friends.",
+"pred": 7.6,
+"exact": 7.625,
+"lo": 5.4,
+"hi": 9.7,
+"p8": 58,
+"q": 7.5,
+"fit": 0.1,
+"pub": {
+"critic": 91,
+"steam": [
+93,
+59222,
+1478500
+],
+"pop": 1.32
+},
+"judged": true,
+"comps": [
+{
+"t": "Portal 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "A Short Hike",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Untitled Goose Game",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Outer Wilds",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Overcooked 2",
+"s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Best bets"
+},
+{
+"t": "Donkey Kong Bananza",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch 2 · 3D platformer",
+"why": "The Odyssey team's follow-up, built around destroying the terrain. It's the Switch 2's best 3D platformer.",
+"risk": "Your Wonder 5 shows that new Nintendo isn't an automatic win for you.",
+"pred": 7.6,
+"exact": 7.613,
+"lo": 5.4,
+"hi": 9.7,
+"p8": 58,
+"q": 7.5,
+"fit": 0.1,
+"pub": {
+"critic": 91,
+"imdb_z": 0.81,
+"pop": 0.9
+},
+"judged": true,
+"comps": [
+{
+"t": "Super Mario Odyssey",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "A Hat in Time",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Carrion",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "TotK",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Best bets"
+},
+{
 "t": "Portal",
 "y": 2007,
 "plat": "switch",
@@ -223,10 +367,10 @@
 "why": "The short, sharp original. One gun, two holes, and rooms that keep teaching you to think sideways.",
 "risk": "You've already played Portal 2, which is bigger, so some of the surprise is gone.",
 "pred": 7.6,
-"exact": 7.624,
+"exact": 7.6,
 "lo": 5.4,
-"hi": 9.8,
-"p8": 57,
+"hi": 9.7,
+"p8": 58,
 "q": 7.1,
 "fit": 0.5,
 "pub": {
@@ -273,216 +417,18 @@
 "group": "Best bets"
 },
 {
-"t": "The Legend of Zelda: Echoes of Wisdom",
-"y": 2024,
-"plat": "switch",
-"tag": "Switch · puzzle adventure",
-"why": "A top-down Zelda where you solve puzzles with copied objects, which plays to your puzzle weighting.",
-"risk": "Your Link's Awakening remake 7 is its closest comp.",
-"pred": 7.6,
-"exact": 7.612,
-"lo": 5.4,
-"hi": 9.8,
-"p8": 57,
-"q": 6.8,
-"fit": 0.8,
-"pub": {
-"critic": 85,
-"imdb_z": 0.17,
-"pop": 0.36
-},
-"judged": true,
-"comps": [
-{
-"t": "Zelda: Link's Awakening",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "TotK",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Pipistrello and the Cursed Yoyo",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Tunic",
-"s": 9,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Best bets"
-},
-{
-"t": "Donkey Kong Bananza",
-"y": 2025,
-"plat": "switch",
-"tag": "Switch 2 · 3D platformer",
-"why": "The Odyssey team's follow-up, built around destroying the terrain. It's the Switch 2's best 3D platformer.",
-"risk": "Your Wonder 5 shows that new Nintendo isn't an automatic win for you.",
-"pred": 7.6,
-"exact": 7.608,
-"lo": 5.4,
-"hi": 9.8,
-"p8": 57,
-"q": 7.5,
-"fit": 0.1,
-"pub": {
-"critic": 91,
-"imdb_z": 0.81,
-"pop": 0.9
-},
-"judged": true,
-"comps": [
-{
-"t": "Super Mario Odyssey",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "A Hat in Time",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Carrion",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "TotK",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Best bets"
-},
-{
-"t": "Big Walk",
-"y": 2026,
-"plat": "switch",
-"tag": "Switch 2 · also PC · co-op puzzle exploration",
-"why": "A big open world to wander, talk and solve puzzles in with friends, from the makers of Untitled Goose Game.",
-"risk": "It's built for playing online with friends.",
-"pred": 7.6,
-"exact": 7.599,
-"lo": 5.4,
-"hi": 9.8,
-"p8": 57,
-"q": 7.5,
-"fit": 0.1,
-"pub": {
-"critic": 91,
-"steam": [
-93,
-59222,
-1478500
-],
-"pop": 1.32
-},
-"judged": true,
-"comps": [
-{
-"t": "Portal 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "A Short Hike",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Untitled Goose Game",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Outer Wilds",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Overcooked 2",
-"s": 7,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Best bets"
-},
-{
-"t": "Factorio",
-"y": 2020,
-"plat": "switch",
-"tag": "Switch · also PC · factory-building strategy",
-"why": "You automate everything, then find the one belt that slows it all down. Each fix opens the next puzzle.",
-"risk": "It eats evenings, and it's fiddlier on a controller than with a mouse.",
-"pred": 7.5,
-"exact": 7.458,
-"lo": 5.2,
-"hi": 9.6,
-"p8": 53,
-"q": 7.6,
-"fit": -0.1,
-"pub": {
-"critic": 90,
-"steam": [
-98,
-199001,
-427520
-],
-"pop": 1.24
-},
-"judged": true,
-"comps": [
-{
-"t": "PlateUp!",
-"s": 3,
-"cat": "games"
-},
-{
-"t": "Don't Starve",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "TotK",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Stardew Valley",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Dorfromantik",
-"s": 5,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Best bets"
-},
-{
 "t": "PEAK",
 "y": 2025,
 "plat": "switch",
 "tag": "Switch 2 · also PC · co-op climbing",
 "why": "A scout troop climbs a mountain by planning every grip and sharing stamina. The mountain changes daily.",
 "risk": "It's much better with friends than alone.",
-"pred": 7.4,
-"exact": 7.433,
+"pred": 7.5,
+"exact": 7.463,
 "lo": 5.2,
 "hi": 9.6,
-"p8": 52,
-"q": 7.6,
+"p8": 54,
+"q": 7.7,
 "fit": -0.2,
 "pub": {
 "steam": [
@@ -521,50 +467,56 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Best bets"
 },
 {
-"t": "PRAGMATA",
-"y": 2026,
+"t": "Factorio",
+"y": 2020,
 "plat": "switch",
-"tag": "Switch 2 · also PC, PS5, Xbox · sci-fi action-adventure",
-"why": "You shoot and hack at the same time: solve a small grid puzzle to open up a robot, then fire.",
-"risk": "It's a third-person shooter at heart.",
+"tag": "Switch · also PC · factory-building strategy",
+"why": "You automate everything, then find the one belt that slows it all down. Each fix opens the next puzzle.",
+"risk": "It eats evenings, and it's fiddlier on a controller than with a mouse.",
 "pred": 7.4,
-"exact": 7.415,
+"exact": 7.449,
 "lo": 5.2,
 "hi": 9.6,
-"p8": 52,
-"q": 7.4,
-"fit": 0.0,
+"p8": 54,
+"q": 7.6,
+"fit": -0.2,
 "pub": {
+"critic": 90,
 "steam": [
-97,
-38483,
-3357650
+98,
+199001,
+427520
 ],
-"pop": 1.03
+"pop": 1.24
 },
 "judged": true,
 "comps": [
 {
-"t": "The Last of Us",
-"s": 9,
+"t": "PlateUp!",
+"s": 3,
 "cat": "games"
 },
 {
-"t": "Metroid Prime Remastered",
-"s": 7,
+"t": "Don't Starve",
+"s": 5,
 "cat": "games"
 },
 {
-"t": "Stray",
+"t": "TotK",
 "s": 8,
 "cat": "games"
 },
 {
-"t": "Portal 2",
-"s": 7,
+"t": "Stardew Valley",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Dorfromantik",
+"s": 5,
 "cat": "games"
 }
 ],
@@ -579,10 +531,10 @@
 "why": "Monkeys pop balloons, with a huge number of towers, maps and upgrades behind the silly look.",
 "risk": "It has in-game purchases, and late rounds are mostly watching.",
 "pred": 7.4,
-"exact": 7.411,
+"exact": 7.437,
 "lo": 5.2,
 "hi": 9.6,
-"p8": 52,
+"p8": 53,
 "q": 7.7,
 "fit": -0.3,
 "pub": {
@@ -625,99 +577,47 @@
 "group": "Strong"
 },
 {
-"t": "Mario Kart 8 Deluxe",
-"y": 2017,
+"t": "PRAGMATA",
+"y": 2026,
 "plat": "switch",
-"tag": "Switch · kart racing",
-"why": "The best-selling Switch game, with 96 tracks once you count the paid pack. It plays perfectly.",
-"risk": "You may well have played it already.",
-"pred": 7.3,
-"exact": 7.319,
-"lo": 5.1,
+"tag": "Switch 2 · also PC, PS5, Xbox · sci-fi action-adventure",
+"why": "You shoot and hack at the same time: solve a small grid puzzle to open up a robot, then fire.",
+"risk": "It's a third-person shooter at heart.",
+"pred": 7.4,
+"exact": 7.427,
+"lo": 5.2,
 "hi": 9.5,
-"p8": 50,
-"q": 7.5,
-"fit": -0.2,
+"p8": 52,
+"q": 7.4,
+"fit": 0.0,
 "pub": {
-"critic": 91,
-"imdb_z": 0.72,
-"pop": 1.11
+"steam": [
+97,
+38483,
+3357650
+],
+"pop": 1.03
 },
 "judged": true,
 "comps": [
 {
-"t": "Rocket League",
+"t": "The Last of Us",
 "s": 9,
 "cat": "games"
 },
-{
-"t": "Overcooked 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Super Mario Bros. Wonder",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Super Mario Galaxy 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Mario + Rabbids Kingdom Battle",
-"s": 4,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
-"t": "Metroid Dread",
-"y": 2021,
-"plat": "switch",
-"tag": "Switch · metroidvania",
-"why": "The tightest-controlling Nintendo metroidvania, and it's the biggest metroidvania gap in your ratings.",
-"risk": "The EMMI chase sections are tense rather than fun for some players.",
-"pred": 7.3,
-"exact": 7.31,
-"lo": 5.1,
-"hi": 9.5,
-"p8": 49,
-"q": 7.1,
-"fit": 0.2,
-"pub": {
-"critic": 88,
-"imdb_z": 0.53,
-"pop": 0.5
-},
-"judged": true,
-"comps": [
 {
 "t": "Metroid Prime Remastered",
 "s": 7,
 "cat": "games"
 },
 {
-"t": "Hollow Knight: Silksong",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Ori and the Will of the Wisps",
+"t": "Stray",
 "s": 8,
 "cat": "games"
 },
 {
-"t": "Hollow Knight",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Carrion",
-"s": 4,
+"t": "Portal 2",
+"s": 7,
 "cat": "games"
 }
 ],
@@ -732,10 +632,10 @@
 "why": "Pure deduction and lying, in rounds of about ten minutes.",
 "risk": "You need a group, and it's only as good as the people in it.",
 "pred": 7.3,
-"exact": 7.287,
-"lo": 5.0,
-"hi": 9.4,
-"p8": 48,
+"exact": 7.341,
+"lo": 5.1,
+"hi": 9.5,
+"p8": 49,
 "q": 7.2,
 "fit": 0.1,
 "pub": {
@@ -779,6 +679,106 @@
 "group": "Strong"
 },
 {
+"t": "Metroid Dread",
+"y": 2021,
+"plat": "switch",
+"tag": "Switch · metroidvania",
+"why": "The tightest-controlling Nintendo metroidvania, and it's the biggest metroidvania gap in your ratings.",
+"risk": "The EMMI chase sections are tense rather than fun for some players.",
+"pred": 7.3,
+"exact": 7.325,
+"lo": 5.1,
+"hi": 9.4,
+"p8": 49,
+"q": 7.1,
+"fit": 0.2,
+"pub": {
+"critic": 88,
+"imdb_z": 0.53,
+"pop": 0.5
+},
+"judged": true,
+"comps": [
+{
+"t": "Metroid Prime Remastered",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Hollow Knight: Silksong",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Ori and the Will of the Wisps",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Hollow Knight",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Carrion",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Mario Kart 8 Deluxe",
+"y": 2017,
+"plat": "switch",
+"tag": "Switch · kart racing",
+"why": "The best-selling Switch game, with 96 tracks once you count the paid pack. It plays perfectly.",
+"risk": "You may well have played it already.",
+"pred": 7.3,
+"exact": 7.325,
+"lo": 5.1,
+"hi": 9.4,
+"p8": 49,
+"q": 7.6,
+"fit": -0.3,
+"pub": {
+"critic": 91,
+"imdb_z": 0.72,
+"pop": 1.11
+},
+"judged": true,
+"comps": [
+{
+"t": "Rocket League",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Overcooked 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Super Mario Bros. Wonder",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Super Mario Galaxy 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Mario + Rabbids Kingdom Battle",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Super Mario 3D World + Bowser's Fury",
 "y": 2021,
 "plat": "switch",
@@ -786,10 +786,10 @@
 "why": "Mario's tightest level-based 3D game, plus Bowser's Fury, a small open-world experiment.",
 "risk": "Less exploration than Odyssey.",
 "pred": 7.3,
-"exact": 7.279,
-"lo": 5.0,
+"exact": 7.285,
+"lo": 5.1,
 "hi": 9.4,
-"p8": 48,
+"p8": 47,
 "q": 7.2,
 "fit": 0.1,
 "pub": {
@@ -824,61 +824,6 @@
 "group": "Strong"
 },
 {
-"t": "There Is No Game: Wrong Dimension",
-"y": 2020,
-"plat": "switch",
-"tag": "Switch · also iOS, PC · meta puzzle comedy",
-"why": "The game insists it isn't a game and fights you on it. Clever, funny and always changing.",
-"risk": "Hint-hunting now and then.",
-"pred": 7.2,
-"exact": 7.249,
-"lo": 5.0,
-"hi": 9.4,
-"p8": 47,
-"q": 6.6,
-"fit": 0.6,
-"pub": {
-"critic": 87,
-"steam": [
-97,
-24436,
-1240210
-],
-"imdb_z": 0.24,
-"pop": -0.4
-},
-"judged": true,
-"comps": [
-{
-"t": "The Stanley Parable",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Helltaker",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Undertale",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Storyteller",
-"s": 5,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
 "t": "Fez",
 "y": 2012,
 "plat": "switch",
@@ -886,10 +831,10 @@
 "why": "A big inspiration behind the secret-language puzzles in Tunic and Animal Well.",
 "risk": "Its final secrets lean on outside note-taking (some love that).",
 "pred": 7.2,
-"exact": 7.238,
+"exact": 7.24,
 "lo": 5.0,
 "hi": 9.4,
-"p8": 47,
+"p8": 46,
 "q": 6.4,
 "fit": 0.8,
 "pub": {
@@ -941,7 +886,7 @@
 "why": "Hide-and-seek where you paint your own body to match the wall behind you.",
 "risk": "Online with other people only.",
 "pred": 7.2,
-"exact": 7.201,
+"exact": 7.237,
 "lo": 5.0,
 "hi": 9.4,
 "p8": 46,
@@ -982,6 +927,61 @@
 "group": "Strong"
 },
 {
+"t": "There Is No Game: Wrong Dimension",
+"y": 2020,
+"plat": "switch",
+"tag": "Switch · also iOS, PC · meta puzzle comedy",
+"why": "The game insists it isn't a game and fights you on it. Clever, funny and always changing.",
+"risk": "Hint-hunting now and then.",
+"pred": 7.2,
+"exact": 7.225,
+"lo": 5.0,
+"hi": 9.3,
+"p8": 46,
+"q": 6.6,
+"fit": 0.6,
+"pub": {
+"critic": 87,
+"steam": [
+97,
+24436,
+1240210
+],
+"imdb_z": 0.24,
+"pop": -0.4
+},
+"judged": true,
+"comps": [
+{
+"t": "The Stanley Parable",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Helltaker",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Superliminal",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Undertale",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Storyteller",
+"s": 5,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Brotato",
 "y": 2023,
 "plat": "switch",
@@ -989,10 +989,10 @@
 "why": "A potato with six weapons. Waves are under two minutes, with real build decisions in between.",
 "risk": "Vampire Survivors was a 5 for you, and this is in the same family.",
 "pred": 7.2,
-"exact": 7.192,
-"lo": 4.9,
-"hi": 9.4,
-"p8": 45,
+"exact": 7.221,
+"lo": 5.0,
+"hi": 9.3,
+"p8": 46,
 "q": 7.5,
 "fit": -0.3,
 "pub": {
@@ -1042,10 +1042,10 @@
 "why": "The Vampire Survivors team made a deckbuilder: first-person dungeons and card chains that you play at full speed.",
 "risk": "You gave Vampire Survivors a 5, though this one plays more like a card game.",
 "pred": 7.2,
-"exact": 7.183,
-"lo": 4.9,
+"exact": 7.21,
+"lo": 5.0,
 "hi": 9.3,
-"p8": 45,
+"p8": 46,
 "q": 7.1,
 "fit": 0.1,
 "pub": {
@@ -1097,10 +1097,10 @@
 "why": "From the Isaac designer (10 for you): grid tactics like Into the Breach with huge build variety. It was among the best-reviewed games of 2026.",
 "risk": "Turn-based and long. The gross-out humour is very Isaac.",
 "pred": 7.2,
-"exact": 7.166,
-"lo": 4.9,
+"exact": 7.209,
+"lo": 5.0,
 "hi": 9.3,
-"p8": 44,
+"p8": 46,
 "q": 7.0,
 "fit": 0.2,
 "pub": {
@@ -1145,52 +1145,53 @@
 "group": "Strong"
 },
 {
-"t": "Öoo",
-"y": 2025,
+"t": "Devil May Cry 5",
+"y": 2019,
 "plat": "switch",
-"tag": "Switch · also PC · puzzle platformer",
-"why": "You're a caterpillar who can only place bombs, and the whole game is finding out what that lets you do.",
-"risk": "It's short.",
+"tag": "Switch 2 · also PC, PS5, Xbox · stylish action",
+"why": "One of the deepest combat systems in action games, with three very different characters.",
+"risk": "The story is thin, and mastering it takes practice.",
 "pred": 7.1,
-"exact": 7.102,
+"exact": 7.14,
 "lo": 4.9,
 "hi": 9.3,
-"p8": 43,
-"q": 6.6,
-"fit": 0.5,
+"p8": 45,
+"q": 7.3,
+"fit": -0.2,
 "pub": {
+"critic": 89,
 "steam": [
-99,
-6989,
-2721890
+95,
+121417,
+601150
 ],
-"pop": -0.44
+"pop": 0.84
 },
 "judged": true,
 "comps": [
 {
-"t": "Animal Well",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Cocoon",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Celeste",
+"t": "Hades",
 "s": 10,
 "cat": "games"
 },
 {
-"t": "Pipistrello and the Cursed Yoyo",
+"t": "Cuphead",
 "s": 8,
+"cat": "games"
+},
+{
+"t": "Hades II",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Neon White",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Sayonara Wild Hearts",
+"s": 7,
 "cat": "games"
 }
 ],
@@ -1205,10 +1206,10 @@
 "why": "Time only moves when you do, so every shootout is a puzzle.",
 "risk": "Two or three hours long.",
 "pred": 7.1,
-"exact": 7.1,
+"exact": 7.114,
 "lo": 4.9,
-"hi": 9.3,
-"p8": 43,
+"hi": 9.2,
+"p8": 44,
 "q": 6.5,
 "fit": 0.6,
 "pub": {
@@ -1253,43 +1254,86 @@
 "group": "Worth a look"
 },
 {
-"t": "Devil May Cry 5",
-"y": 2019,
+"t": "Öoo",
+"y": 2025,
 "plat": "switch",
-"tag": "Switch 2 · also PC, PS5, Xbox · stylish action",
-"why": "One of the deepest combat systems in action games, with three very different characters.",
-"risk": "The story is thin, and mastering it takes practice.",
+"tag": "Switch · also PC · puzzle platformer",
+"why": "You're a caterpillar who can only place bombs, and the whole game is finding out what that lets you do.",
+"risk": "It's short.",
 "pred": 7.1,
-"exact": 7.096,
+"exact": 7.101,
 "lo": 4.9,
-"hi": 9.3,
-"p8": 43,
-"q": 7.2,
-"fit": -0.1,
+"hi": 9.2,
+"p8": 44,
+"q": 6.6,
+"fit": 0.5,
 "pub": {
-"critic": 89,
 "steam": [
-95,
-121417,
-601150
+99,
+6989,
+2721890
 ],
-"pop": 0.84
+"pop": -0.44
 },
 "judged": true,
 "comps": [
 {
-"t": "Hades",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Cuphead",
+"t": "Animal Well",
 "s": 8,
 "cat": "games"
 },
 {
-"t": "Hades II",
-"s": 9,
+"t": "Cocoon",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Celeste",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Pipistrello and the Cursed Yoyo",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "DOOM Eternal",
+"y": 2020,
+"plat": "switch",
+"tag": "Switch · also PC, PS5, Xbox · FPS",
+"why": "A shooter that works like a fast puzzle: each enemy has a right answer, and standing still kills you.",
+"risk": "It's intense and gory, and it looks softer on Switch.",
+"pred": 7.1,
+"exact": 7.096,
+"lo": 4.9,
+"hi": 9.2,
+"p8": 43,
+"q": 7.2,
+"fit": -0.1,
+"pub": {
+"critic": 88,
+"steam": [
+91,
+191146,
+782330
+],
+"pop": 1.21
+},
+"judged": true,
+"comps": [
+{
+"t": "Hotline Miami",
+"s": 6,
 "cat": "games"
 },
 {
@@ -1298,8 +1342,13 @@
 "cat": "games"
 },
 {
-"t": "Sayonara Wild Hearts",
+"t": "Metroid Prime Remastered",
 "s": 7,
+"cat": "games"
+},
+{
+"t": "Hades",
+"s": 10,
 "cat": "games"
 }
 ],
@@ -1314,10 +1363,10 @@
 "why": "Over 1,000 connected puzzles from the director of Braid and The Witness, with heroes whose rules start to mix.",
 "risk": "It's enormous, and all of it is block-pushing puzzles.",
 "pred": 7.1,
-"exact": 7.07,
-"lo": 4.8,
+"exact": 7.082,
+"lo": 4.9,
 "hi": 9.2,
-"p8": 42,
+"p8": 43,
 "q": 6.5,
 "fit": 0.6,
 "pub": {
@@ -1361,6 +1410,60 @@
 "group": "Worth a look"
 },
 {
+"t": "Dispatch",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch · also PC, PS5 · superhero comedy, narrative",
+"why": "You run a call desk for washed-up heroes: send the right one to each emergency, then live with it.",
+"risk": "There's more watching and choosing than playing.",
+"pred": 7.1,
+"exact": 7.08,
+"lo": 4.9,
+"hi": 9.2,
+"p8": 43,
+"q": 7.5,
+"fit": -0.4,
+"pub": {
+"critic": 87,
+"steam": [
+97,
+179619,
+2592160
+],
+"pop": 1.5
+},
+"judged": true,
+"comps": [
+{
+"t": "Unavowed",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Oxenfree",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Papers Please",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Disco Elysium",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Night in the Woods",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Resident Evil 4 Gold Edition",
 "y": 2023,
 "plat": "switch",
@@ -1368,10 +1471,10 @@
 "why": "The 2023 remake of a classic: tense fights, smart upgrades and great pacing.",
 "risk": "It's horror, which usually costs a game points with you.",
 "pred": 7.1,
-"exact": 7.058,
+"exact": 7.076,
 "lo": 4.8,
 "hi": 9.2,
-"p8": 42,
+"p8": 43,
 "q": 7.7,
 "fit": -0.6,
 "pub": {
@@ -1417,10 +1520,10 @@
 "why": "Lead tiny creatures through backyards at a miniature scale, like Tinykin but deeper.",
 "risk": "Day timers and juggling multiple tasks at once.",
 "pred": 7.1,
-"exact": 7.051,
+"exact": 7.06,
 "lo": 4.8,
 "hi": 9.2,
-"p8": 42,
+"p8": 43,
 "q": 6.8,
 "fit": 0.3,
 "pub": {
@@ -1455,164 +1558,6 @@
 "group": "Worth a look"
 },
 {
-"t": "Dispatch",
-"y": 2025,
-"plat": "switch",
-"tag": "Switch · also PC, PS5 · superhero comedy, narrative",
-"why": "You run a call desk for washed-up heroes: send the right one to each emergency, then live with it.",
-"risk": "There's more watching and choosing than playing.",
-"pred": 7.0,
-"exact": 7.047,
-"lo": 4.8,
-"hi": 9.2,
-"p8": 42,
-"q": 7.5,
-"fit": -0.5,
-"pub": {
-"critic": 87,
-"steam": [
-97,
-179619,
-2592160
-],
-"pop": 1.5
-},
-"judged": true,
-"comps": [
-{
-"t": "Unavowed",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Oxenfree",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Papers Please",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Disco Elysium",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Night in the Woods",
-"s": 6,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "DOOM Eternal",
-"y": 2020,
-"plat": "switch",
-"tag": "Switch · also PC, PS5, Xbox · FPS",
-"why": "A shooter that works like a fast puzzle: each enemy has a right answer, and standing still kills you.",
-"risk": "It's intense and gory, and it looks softer on Switch.",
-"pred": 7.0,
-"exact": 7.044,
-"lo": 4.8,
-"hi": 9.2,
-"p8": 42,
-"q": 7.2,
-"fit": -0.2,
-"pub": {
-"critic": 88,
-"steam": [
-91,
-191146,
-782330
-],
-"pop": 1.21
-},
-"judged": true,
-"comps": [
-{
-"t": "Hotline Miami",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Neon White",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Metroid Prime Remastered",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Hades",
-"s": 10,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Viewfinder",
-"y": 2023,
-"plat": "switch",
-"tag": "Switch · perspective puzzle · also PC, PS",
-"why": "Place photos into the world to turn them into real geometry.",
-"risk": "Close to Superliminal, which you gave a 4.",
-"pred": 7.0,
-"exact": 6.989,
-"lo": 4.7,
-"hi": 9.1,
-"p8": 41,
-"q": 6.4,
-"fit": 0.6,
-"pub": {
-"critic": 83,
-"steam": [
-94,
-12586,
-1382070
-],
-"imdb_z": -0.32,
-"pop": -0.17
-},
-"judged": true,
-"comps": [
-{
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Portal 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "The Talos Principle",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Gorogoa",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Umurangi Generation",
-"s": 5,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Terraria",
 "y": 2011,
 "plat": "switch",
@@ -1620,10 +1565,10 @@
 "why": "Dig, build and fight through a 2D world with a huge amount to find and many good bosses.",
 "risk": "It explains little, so expect to use a wiki.",
 "pred": 7.0,
-"exact": 6.98,
-"lo": 4.7,
+"exact": 7.026,
+"lo": 4.8,
 "hi": 9.1,
-"p8": 41,
+"p8": 42,
 "q": 7.3,
 "fit": -0.3,
 "pub": {
@@ -1674,10 +1619,10 @@
 "why": "One button, two orbiting planets, and rhythms you can see as shapes in the path.",
 "risk": "It's strict: one missed beat restarts the level.",
 "pred": 7.0,
-"exact": 6.957,
-"lo": 4.7,
+"exact": 6.992,
+"lo": 4.8,
 "hi": 9.1,
-"p8": 40,
+"p8": 42,
 "q": 7.1,
 "fit": -0.1,
 "pub": {
@@ -1720,87 +1665,34 @@
 "group": "Worth a look"
 },
 {
-"t": "The Séance of Blake Manor",
-"y": 2025,
+"t": "Viewfinder",
+"y": 2023,
 "plat": "switch",
-"tag": "Switch 2 · also PC, PS5 · folk-horror detective",
-"why": "Every action costs time while you investigate a disappearance in an 1897 Irish hotel.",
-"risk": "A lot of reading.",
-"pred": 6.9,
-"exact": 6.943,
-"lo": 4.7,
+"tag": "Switch · perspective puzzle · also PC, PS",
+"why": "Place photos into the world to turn them into real geometry.",
+"risk": "Close to Superliminal, which you gave a 4.",
+"pred": 7.0,
+"exact": 6.988,
+"lo": 4.8,
 "hi": 9.1,
-"p8": 40,
+"p8": 42,
 "q": 6.4,
-"fit": 0.5,
+"fit": 0.6,
 "pub": {
-"critic": 89,
-"steam": [
-95,
-4068,
-1395520
-],
-"imdb_z": -0.0,
-"pop": -0.83
-},
-"judged": true,
-"comps": [
-{
-"t": "The Case of the Golden Idol",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Return of the Obra Dinn",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Pentiment",
-"s": 2,
-"cat": "games"
-},
-{
-"t": "Overboard!",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Unavowed",
-"s": 6,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Besiege",
-"y": 2020,
-"plat": "switch",
-"tag": "Switch · also PC, Xbox · physics engineering puzzle",
-"why": "Build a ridiculous siege machine, then watch it work or fall apart.",
-"risk": "Building is slower with a controller.",
-"pred": 6.9,
-"exact": 6.928,
-"lo": 4.7,
-"hi": 9.1,
-"p8": 40,
-"q": 6.8,
-"fit": 0.1,
-"pub": {
+"critic": 83,
 "steam": [
 94,
-48393,
-346010
+12586,
+1382070
 ],
-"pop": 0.28
+"imdb_z": -0.32,
+"pop": -0.17
 },
 "judged": true,
 "comps": [
 {
-"t": "TotK",
-"s": 8,
+"t": "Superliminal",
+"s": 4,
 "cat": "games"
 },
 {
@@ -1809,18 +1701,18 @@
 "cat": "games"
 },
 {
-"t": "Into the Breach",
+"t": "The Talos Principle",
 "s": 8,
 "cat": "games"
 },
 {
-"t": "Untitled Goose Game",
-"s": 6,
+"t": "Gorogoa",
+"s": 7,
 "cat": "games"
 },
 {
-"t": "Rocket League",
-"s": 9,
+"t": "Umurangi Generation",
+"s": 5,
 "cat": "games"
 }
 ],
@@ -1834,13 +1726,13 @@
 "tag": "Switch · also PC · cyberpunk action platformer",
 "why": "A grappling-hook arm makes moving feel great, and players often praise the story.",
 "risk": "It has long dialogue scenes.",
-"pred": 6.9,
-"exact": 6.928,
+"pred": 7.0,
+"exact": 6.95,
 "lo": 4.7,
 "hi": 9.1,
 "p8": 40,
 "q": 7.0,
-"fit": -0.1,
+"fit": 0.0,
 "pub": {
 "steam": [
 95,
@@ -1881,48 +1773,47 @@
 "group": "Worth a look"
 },
 {
-"t": "Denshattack!",
-"y": 2026,
+"t": "Besiege",
+"y": 2020,
 "plat": "switch",
-"tag": "Switch 2 · also PC, PS5, Xbox · arcade action platformer",
-"why": "Tony Hawk with a train: flip, grind and trick through short levels in a bright, dystopian Japan.",
-"risk": "It's on rails, so there's little freedom. Try the free demo first.",
+"tag": "Switch · also PC, Xbox · physics engineering puzzle",
+"why": "Build a ridiculous siege machine, then watch it work or fall apart.",
+"risk": "Building is slower with a controller.",
 "pred": 6.9,
-"exact": 6.924,
+"exact": 6.944,
 "lo": 4.7,
 "hi": 9.1,
 "p8": 40,
-"q": 6.7,
-"fit": 0.2,
+"q": 6.9,
+"fit": 0.0,
 "pub": {
-"critic": 88,
 "steam": [
-98,
-4056,
-2524850
+94,
+48393,
+346010
 ],
-"pop": -0.48
+"pop": 0.28
 },
 "judged": true,
 "comps": [
 {
-"t": "Neon White",
-"s": 9,
+"t": "TotK",
+"s": 8,
 "cat": "games"
 },
 {
-"t": "Sayonara Wild Hearts",
+"t": "Portal 2",
 "s": 7,
 "cat": "games"
 },
 {
-"t": "Pizza Tower",
-"s": 4,
+"t": "Into the Breach",
+"s": 8,
 "cat": "games"
 },
 {
-"t": "Super Mario Odyssey",
-"s": 8,
+"t": "Untitled Goose Game",
+"s": 6,
 "cat": "games"
 },
 {
@@ -1945,7 +1836,7 @@
 "why": "Yacht Club's Game Boy-style Zelda-like, one of 2026's top-rated games. It's on your wishlist.",
 "risk": "The Souls-ish stamina combat is the same thing that sank Dark Souls for you.",
 "pred": 6.9,
-"exact": 6.906,
+"exact": 6.936,
 "lo": 4.7,
 "hi": 9.1,
 "p8": 40,
@@ -1993,66 +1884,6 @@
 "group": "Worth a look"
 },
 {
-"t": "Monster Train 2",
-"y": 2025,
-"plat": "switch",
-"tag": "Switch · deckbuilder roguelike",
-"badges": [
-"wishlist"
-],
-"why": "A sequel to your Monster Train 8, with more clans and spells. It's on your wishlist.",
-"risk": "If the first one felt 'done', the sequel is more of the same.",
-"pred": 6.9,
-"exact": 6.903,
-"lo": 4.7,
-"hi": 9.1,
-"p8": 40,
-"q": 6.4,
-"fit": 0.5,
-"pub": {
-"critic": 88,
-"steam": [
-95,
-8973,
-2742830
-],
-"imdb_z": -0.17,
-"pop": -0.7
-},
-"judged": true,
-"comps": [
-{
-"t": "Monster Train",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Slay the Spire",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Griftlands",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Cobalt Core",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Balatro",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [
-"Monster Train"
-],
-"group": "Worth a look"
-},
-{
 "t": "Kirby and the Forgotten Land",
 "y": 2022,
 "plat": "switch",
@@ -2060,12 +1891,12 @@
 "why": "Kirby's first full 3D game, with clever copy abilities in a ruined world.",
 "risk": "Easy.",
 "pred": 6.9,
-"exact": 6.898,
+"exact": 6.925,
 "lo": 4.7,
-"hi": 9.1,
+"hi": 9.0,
 "p8": 40,
-"q": 6.8,
-"fit": 0.1,
+"q": 6.9,
+"fit": 0.0,
 "pub": {
 "critic": 85,
 "imdb_z": 0.19,
@@ -2098,6 +1929,115 @@
 "group": "Worth a look"
 },
 {
+"t": "The Séance of Blake Manor",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch 2 · also PC, PS5 · folk-horror detective",
+"why": "Every action costs time while you investigate a disappearance in an 1897 Irish hotel.",
+"risk": "A lot of reading.",
+"pred": 6.9,
+"exact": 6.925,
+"lo": 4.7,
+"hi": 9.0,
+"p8": 40,
+"q": 6.4,
+"fit": 0.5,
+"pub": {
+"critic": 89,
+"steam": [
+95,
+4068,
+1395520
+],
+"imdb_z": -0.0,
+"pop": -0.83
+},
+"judged": true,
+"comps": [
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Pentiment",
+"s": 2,
+"cat": "games"
+},
+{
+"t": "Overboard!",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Unavowed",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Denshattack!",
+"y": 2026,
+"plat": "switch",
+"tag": "Switch 2 · also PC, PS5, Xbox · arcade action platformer",
+"why": "Tony Hawk with a train: flip, grind and trick through short levels in a bright, dystopian Japan.",
+"risk": "It's on rails, so there's little freedom. Try the free demo first.",
+"pred": 6.9,
+"exact": 6.915,
+"lo": 4.7,
+"hi": 9.0,
+"p8": 40,
+"q": 6.7,
+"fit": 0.2,
+"pub": {
+"critic": 88,
+"steam": [
+98,
+4056,
+2524850
+],
+"pop": -0.48
+},
+"judged": true,
+"comps": [
+{
+"t": "Neon White",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Sayonara Wild Hearts",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Pizza Tower",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Super Mario Odyssey",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Rocket League",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Queen's Domain",
 "y": 2026,
 "plat": "switch",
@@ -2105,12 +2045,12 @@
 "why": "A retro fantasy island full of secrets, where getting around is half the challenge.",
 "risk": "Its makers call the combat brutal.",
 "pred": 6.9,
-"exact": 6.893,
-"lo": 4.6,
-"hi": 9.1,
+"exact": 6.915,
+"lo": 4.7,
+"hi": 9.0,
 "p8": 40,
-"q": 7.2,
-"fit": -0.3,
+"q": 7.3,
+"fit": -0.4,
 "pub": {
 "critic": 90,
 "steam": [
@@ -2159,9 +2099,9 @@
 "why": "A funny co-op brawler with light RPG upgrades and a very silly sense of humor.",
 "risk": "It repeats itself, and playing alone is much duller.",
 "pred": 6.9,
-"exact": 6.892,
-"lo": 4.6,
-"hi": 9.1,
+"exact": 6.906,
+"lo": 4.7,
+"hi": 9.0,
 "p8": 40,
 "q": 7.1,
 "fit": -0.2,
@@ -2205,6 +2145,119 @@
 "group": "Worth a look"
 },
 {
+"t": "Monster Train 2",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch · deckbuilder roguelike",
+"badges": [
+"wishlist"
+],
+"why": "A sequel to your Monster Train 8, with more clans and spells. It's on your wishlist.",
+"risk": "If the first one felt 'done', the sequel is more of the same.",
+"pred": 6.9,
+"exact": 6.9,
+"lo": 4.7,
+"hi": 9.0,
+"p8": 40,
+"q": 6.4,
+"fit": 0.5,
+"pub": {
+"critic": 88,
+"steam": [
+95,
+8973,
+2742830
+],
+"imdb_z": -0.17,
+"pop": -0.7
+},
+"judged": true,
+"comps": [
+{
+"t": "Monster Train",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Slay the Spire",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Griftlands",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Cobalt Core",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Balatro",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [
+"Monster Train"
+],
+"group": "Worth a look"
+},
+{
+"t": "TCG Card Shop Simulator",
+"y": 2026,
+"plat": "switch",
+"tag": "Switch · also PC · shop-management strategy",
+"why": "Run a card shop: stock shelves, set prices, and open the rare packs yourself.",
+"risk": "It gets repetitive once the shop runs itself.",
+"pred": 6.9,
+"exact": 6.893,
+"lo": 4.7,
+"hi": 9.0,
+"p8": 40,
+"q": 7.5,
+"fit": -0.6,
+"pub": {
+"steam": [
+96,
+51008,
+3070070
+],
+"pop": 1.22
+},
+"judged": true,
+"comps": [
+{
+"t": "Moonlighter",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "PlateUp!",
+"s": 3,
+"cat": "games"
+},
+{
+"t": "Dave the Diver",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Balatro",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Animal Crossing: New Horizons",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Strange Antiquities",
 "y": 2025,
 "plat": "switch",
@@ -2215,8 +2268,8 @@
 "why": "A sequel to Strange Horticulture with better identification puzzles. It's on your wishlist.",
 "risk": "Your 7 for the first game sets a lower ceiling.",
 "pred": 6.9,
-"exact": 6.875,
-"lo": 4.6,
+"exact": 6.888,
+"lo": 4.7,
 "hi": 9.0,
 "p8": 40,
 "q": 6.1,
@@ -2262,52 +2315,154 @@
 "group": "Worth a look"
 },
 {
-"t": "TCG Card Shop Simulator",
-"y": 2026,
+"t": "Resident Evil 2",
+"y": 2019,
 "plat": "switch",
-"tag": "Switch · also PC · shop-management strategy",
-"why": "Run a card shop: stock shelves, set prices, and open the rare packs yourself.",
-"risk": "It gets repetitive once the shop runs itself.",
+"tag": "Switch 2 · also PC, PS5, iOS · survival horror action remake",
+"why": "One police station that you slowly unlock like a puzzle box while something hunts you.",
+"risk": "It's proper horror, and a tense one.",
 "pred": 6.9,
-"exact": 6.868,
+"exact": 6.875,
 "lo": 4.6,
 "hi": 9.0,
-"p8": 40,
-"q": 7.5,
-"fit": -0.6,
+"p8": 39,
+"q": 7.4,
+"fit": -0.5,
 "pub": {
+"critic": 89,
 "steam": [
 96,
-51008,
-3070070
+163547,
+883710
 ],
-"pop": 1.22
+"pop": 1.04
 },
 "judged": true,
 "comps": [
 {
-"t": "Moonlighter",
-"s": 6,
+"t": "Crow Country",
+"s": 4,
 "cat": "games"
 },
 {
-"t": "PlateUp!",
-"s": 3,
+"t": "The Last of Us",
+"s": 9,
 "cat": "games"
 },
 {
-"t": "Dave the Diver",
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Soma",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Ultimate Chicken Horse",
+"y": 2016,
+"plat": "switch",
+"tag": "Switch · also PC, PS4, Xbox · party platformer",
+"why": "Everyone adds one trap to the level, then everyone has to beat it. The level gets nastier every round.",
+"risk": "It's for groups.",
+"pred": 6.9,
+"exact": 6.866,
+"lo": 4.6,
+"hi": 9.0,
+"p8": 39,
+"q": 6.7,
+"fit": 0.2,
+"pub": {
+"steam": [
+96,
+41576,
+386940
+],
+"pop": -0.03
+},
+"judged": true,
+"comps": [
+{
+"t": "Super Mario Bros. Wonder",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Overcooked 2",
 "s": 7,
 "cat": "games"
 },
 {
-"t": "Balatro",
+"t": "Celeste",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Rocket League",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Spelunky 2",
+"s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Minishoot' Adventures",
+"y": 2024,
+"plat": "switch",
+"tag": "Switch · also PC · twin-stick shooter metroidvania",
+"why": "Old Zelda if Link were a tiny spaceship: an open map, dungeons, upgrades and good shooting.",
+"risk": "The story barely exists.",
+"pred": 6.9,
+"exact": 6.858,
+"lo": 4.6,
+"hi": 9.0,
+"p8": 39,
+"q": 6.5,
+"fit": 0.4,
+"pub": {
+"steam": [
+98,
+8095,
+1634860
+],
+"pop": -0.53
+},
+"judged": true,
+"comps": [
+{
+"t": "Tunic",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Pipistrello and the Cursed Yoyo",
 "s": 8,
 "cat": "games"
 },
 {
-"t": "Animal Crossing: New Horizons",
-"s": 9,
+"t": "Zelda: Link's Awakening",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Death's Door",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Hollow Knight",
+"s": 10,
 "cat": "games"
 }
 ],
@@ -2321,13 +2476,13 @@
 "tag": "Switch · puzzle mystery",
 "why": "A twisty, tightly plotted mystery from the Ace Attorney creator, built on time-rewind puzzles.",
 "risk": "There's a lot of dialogue, which works against your reading-heavy penalty.",
-"pred": 6.9,
-"exact": 6.863,
+"pred": 6.8,
+"exact": 6.85,
 "lo": 4.6,
 "hi": 9.0,
-"p8": 40,
+"p8": 39,
 "q": 6.2,
-"fit": 0.7,
+"fit": 0.6,
 "pub": {
 "critic": 86,
 "steam": [
@@ -2376,13 +2531,13 @@
 "tag": "Switch · also PC, PS, Xbox · stealth action-adventure",
 "why": "Tight, Metroid-style exploration of one island, with stealth rooms that feel like puzzles.",
 "risk": "It's from 2009 and shows its age, mostly in the boss fights.",
-"pred": 6.9,
-"exact": 6.858,
+"pred": 6.8,
+"exact": 6.839,
 "lo": 4.6,
 "hi": 9.0,
-"p8": 40,
+"p8": 39,
 "q": 7.0,
-"fit": -0.1,
+"fit": -0.2,
 "pub": {
 "critic": 91,
 "steam": [
@@ -2415,253 +2570,109 @@
 "group": "Worth a look"
 },
 {
-"t": "Ultimate Chicken Horse",
-"y": 2016,
-"plat": "switch",
-"tag": "Switch · also PC, PS4, Xbox · party platformer",
-"why": "Everyone adds one trap to the level, then everyone has to beat it. The level gets nastier every round.",
-"risk": "It's for groups.",
-"pred": 6.9,
-"exact": 6.854,
-"lo": 4.6,
-"hi": 9.0,
-"p8": 40,
-"q": 6.7,
-"fit": 0.2,
-"pub": {
-"steam": [
-96,
-41576,
-386940
-],
-"pop": -0.03
-},
-"judged": true,
-"comps": [
-{
-"t": "Super Mario Bros. Wonder",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Overcooked 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Celeste",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Rocket League",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Spelunky 2",
-"s": 7,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Resident Evil 2",
-"y": 2019,
-"plat": "switch",
-"tag": "Switch 2 · also PC, PS5, iOS · survival horror action remake",
-"why": "One police station that you slowly unlock like a puzzle box while something hunts you.",
-"risk": "It's proper horror, and a tense one.",
-"pred": 6.8,
-"exact": 6.849,
-"lo": 4.6,
-"hi": 9.0,
-"p8": 40,
-"q": 7.4,
-"fit": -0.6,
-"pub": {
-"critic": 89,
-"steam": [
-96,
-163547,
-883710
-],
-"pop": 1.04
-},
-"judged": true,
-"comps": [
-{
-"t": "Crow Country",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "The Last of Us",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Lorelei and the Laser Eyes",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Soma",
-"s": 4,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Minishoot' Adventures",
+"t": "Prince of Persia: The Lost Crown",
 "y": 2024,
 "plat": "switch",
-"tag": "Switch · also PC · twin-stick shooter metroidvania",
-"why": "Old Zelda if Link were a tiny spaceship: an open map, dungeons, upgrades and good shooting.",
-"risk": "The story barely exists.",
+"tag": "Switch · metroidvania",
+"why": "Excellent map tools and combat. It's the genre's hidden gem of the last few years.",
+"risk": "The story is pretty forgettable.",
 "pred": 6.8,
-"exact": 6.846,
+"exact": 6.811,
 "lo": 4.6,
-"hi": 9.0,
+"hi": 8.9,
 "p8": 39,
 "q": 6.5,
 "fit": 0.3,
 "pub": {
+"critic": 87,
 "steam": [
-98,
-8095,
-1634860
+83,
+7406,
+2751000
 ],
-"pop": -0.53
+"imdb_z": -0.22,
+"pop": 0.12
 },
 "judged": true,
 "comps": [
 {
-"t": "Tunic",
-"s": 9,
+"t": "Hollow Knight: Silksong",
+"s": 10,
 "cat": "games"
 },
 {
-"t": "Pipistrello and the Cursed Yoyo",
+"t": "Ori and the Will of the Wisps",
 "s": 8,
-"cat": "games"
-},
-{
-"t": "Zelda: Link's Awakening",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Death's Door",
-"s": 7,
 "cat": "games"
 },
 {
 "t": "Hollow Knight",
 "s": 10,
 "cat": "games"
+},
+{
+"t": "Dead Cells",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Celeste",
+"s": 10,
+"cat": "games"
 }
 ],
 "dupe": [],
 "group": "Worth a look"
 },
 {
-"t": "Patrick's Parabox",
-"y": 2022,
+"t": "Hypnospace Outlaw",
+"y": 2019,
 "plat": "switch",
-"tag": "Switch · also PC, PS5 · recursive puzzle",
-"why": "Boxes inside boxes inside themselves. Its 'aha' density is as high as Baba Is You's.",
-"risk": "Late levels are brutal.",
-"pred": 6.8,
-"exact": 6.795,
-"lo": 4.6,
-"hi": 9.0,
-"p8": 38,
-"q": 6.3,
-"fit": 0.5,
+"tag": "Switch · also PC, PS4 · internet detective",
+"why": "Police a fake 1999 internet and dig up its secrets.",
+"risk": "Lots of reading web pages, and better with a mouse.",
+"pred": 6.2,
+"exact": 6.243,
+"lo": 4.0,
+"hi": 8.4,
+"p8": 23,
+"q": 6.0,
+"fit": 0.2,
 "pub": {
-"critic": 84,
+"critic": 83,
 "steam": [
-99,
-5086,
-1260520
+96,
+4943,
+844590
 ],
-"pop": -1.07
+"imdb_z": 0.12,
+"pop": -1.37
 },
 "judged": true,
 "comps": [
 {
-"t": "Baba Is You",
+"t": "Papers Please",
 "s": 8,
 "cat": "games"
 },
 {
-"t": "Cocoon",
-"s": 4,
+"t": "The Rise of the Golden Idol",
+"s": 8,
 "cat": "games"
 },
 {
-"t": "Helltaker",
+"t": "Night in the Woods",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Umurangi Generation",
 "s": 5,
 "cat": "games"
 },
 {
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "The Talos Principle",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Splatoon 3",
-"y": 2022,
-"plat": "switch",
-"tag": "Switch · team shooter",
-"why": "A shooter about painting the floor, with an underrated solo campaign.",
-"risk": "Online-first.",
-"pred": 6.3,
-"exact": 6.269,
-"lo": 4.0,
-"hi": 8.4,
-"p8": 24,
-"q": 6.5,
-"fit": -0.2,
-"pub": {
-"critic": 83,
-"imdb_z": -0.17,
-"pop": -0.03
-},
-"judged": true,
-"comps": [
-{
-"t": "Rocket League",
+"t": "Lorelei and the Laser Eyes",
 "s": 9,
-"cat": "games"
-},
-{
-"t": "Neon White",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Overcooked 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Super Mario Odyssey",
-"s": 8,
 "cat": "games"
 }
 ],
@@ -2675,13 +2686,13 @@
 "tag": "Switch · also iOS, PC, PS4 · killing-game mystery",
 "why": "Students trapped in a school must get away with murder or be caught at trial. Very Squid Game.",
 "risk": "Text-heavy, with dated fan service.",
-"pred": 6.1,
-"exact": 6.144,
+"pred": 6.2,
+"exact": 6.153,
 "lo": 3.9,
 "hi": 8.3,
 "p8": 21,
 "q": 6.8,
-"fit": -0.7,
+"fit": -0.6,
 "pub": {
 "steam": [
 96,
@@ -2723,54 +2734,52 @@
 "group": "Wildcard"
 },
 {
-"t": "Skul: The Hero Slayer",
-"y": 2021,
+"t": "Professor Layton and the New World of Steam",
+"y": 2026,
 "plat": "switch",
-"tag": "Switch · also PC, PS4 · action roguelite",
-"why": "Swap your skull and get a whole new fighter. Dozens of them.",
-"risk": "Not quite at the top of a crowded genre.",
-"pred": 6.1,
-"exact": 6.086,
+"tag": "Switch · puzzle adventure",
+"why": "Layton's first new game in over a decade: a story adventure stuffed with logic puzzles.",
+"risk": "The puzzles vary a lot in quality.",
+"pred": 6.0,
+"exact": 6.048,
 "lo": 3.8,
 "hi": 8.2,
-"p8": 20,
-"q": 6.3,
-"fit": -0.2,
+"p8": 19,
+"q": 5.5,
+"fit": 0.5,
 "pub": {
-"critic": 82,
 "steam": [
-93,
-51093,
-1147560
+71,
+567,
+3384600
 ],
-"imdb_z": -0.49,
-"pop": -0.29
+"pop": -1.5
 },
 "judged": true,
 "comps": [
 {
-"t": "Dead Cells",
-"s": 6,
+"t": "The Rise of the Golden Idol",
+"s": 8,
 "cat": "games"
 },
 {
-"t": "Hades",
-"s": 10,
+"t": "Chants of Sennaar",
+"s": 8,
 "cat": "games"
 },
 {
-"t": "Binding of Isaac: Rebirth",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Hollow Knight",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Spelunky 2",
+"t": "Strange Horticulture",
 "s": 7,
+"cat": "games"
+},
+{
+"t": "Storyteller",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
 "cat": "games"
 }
 ],
@@ -2786,13 +2795,13 @@
 "tag": "iOS (since Nov 2026) · also PC · deduction",
 "why": "An Obra Dinn-style deduction game where you rebuild a family tree. It's on iOS now (since November 2026).",
 "risk": "Era-appropriate web searching can feel fiddly.",
-"pred": 8.0,
-"exact": 8.047,
+"pred": 8.1,
+"exact": 8.06,
 "lo": 5.8,
 "hi": 10,
-"p8": 63,
+"p8": 62,
 "q": 6.7,
-"fit": 1.3,
+"fit": 1.4,
 "pub": {
 "critic": 86,
 "steam": [
@@ -2842,7 +2851,7 @@
 "why": "The puzzles hide inside a dollhouse, and each room links to the next. Often called the best of the series.",
 "risk": "You'll finish in about five hours.",
 "pred": 7.5,
-"exact": 7.478,
+"exact": 7.468,
 "lo": 5.2,
 "hi": 9.6,
 "p8": 54,
@@ -2896,10 +2905,10 @@
 "why": "Five heroes, five dice, full information and undo. Many roguelike players call it the best on a phone.",
 "risk": "Plain looks and lots of keywords.",
 "pred": 7.4,
-"exact": 7.402,
+"exact": 7.409,
 "lo": 5.2,
-"hi": 9.6,
-"p8": 52,
+"hi": 9.5,
+"p8": 51,
 "q": 6.7,
 "fit": 0.7,
 "pub": {
@@ -2942,60 +2951,6 @@
 "group": "Best bets"
 },
 {
-"t": "The Room Two",
-"y": 2013,
-"plat": "ios",
-"tag": "iOS · puzzle box",
-"why": "The best-known iOS puzzle series opens up from one box to whole rooms.",
-"risk": "Short, and best after The Room.",
-"pred": 7.4,
-"exact": 7.364,
-"lo": 5.1,
-"hi": 9.5,
-"p8": 52,
-"q": 6.7,
-"fit": 0.7,
-"pub": {
-"steam": [
-97,
-21223,
-425580
-],
-"imdb_z": -0.18,
-"pop": 0.0
-},
-"judged": true,
-"comps": [
-{
-"t": "Lorelei and the Laser Eyes",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Gorogoa",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Strange Horticulture",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Cocoon",
-"s": 4,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Best bets"
-},
-{
 "t": "Geometry Dash",
 "y": 2014,
 "plat": "ios",
@@ -3003,10 +2958,10 @@
 "why": "One-tap platforming locked to the music, plus millions of levels made by players.",
 "risk": "It's hard, and it's all about retrying.",
 "pred": 7.4,
-"exact": 7.36,
-"lo": 5.1,
+"exact": 7.404,
+"lo": 5.2,
 "hi": 9.5,
-"p8": 52,
+"p8": 51,
 "q": 7.6,
 "fit": -0.2,
 "pub": {
@@ -3056,10 +3011,10 @@
 "why": "Puzzles you solve without touching the screen, using the phone itself. It could only exist on iOS.",
 "risk": "Some solutions are awkward in public.",
 "pred": 7.4,
-"exact": 7.359,
+"exact": 7.358,
 "lo": 5.1,
 "hi": 9.5,
-"p8": 51,
+"p8": 49,
 "q": 6.7,
 "fit": 0.7,
 "pub": {
@@ -3097,6 +3052,60 @@
 "group": "Best bets"
 },
 {
+"t": "The Room Two",
+"y": 2013,
+"plat": "ios",
+"tag": "iOS · puzzle box",
+"why": "The best-known iOS puzzle series opens up from one box to whole rooms.",
+"risk": "Short, and best after The Room.",
+"pred": 7.4,
+"exact": 7.355,
+"lo": 5.1,
+"hi": 9.5,
+"p8": 49,
+"q": 6.8,
+"fit": 0.6,
+"pub": {
+"steam": [
+97,
+21223,
+425580
+],
+"imdb_z": -0.18,
+"pop": 0.0
+},
+"judged": true,
+"comps": [
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Gorogoa",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Strange Horticulture",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Superliminal",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Cocoon",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Best bets"
+},
+{
 "t": "The Room Three",
 "y": 2015,
 "plat": "ios",
@@ -3104,10 +3113,10 @@
 "why": "The biggest Room game, with multiple endings and a whole island of puzzle boxes.",
 "risk": "Play The Room first for the story.",
 "pred": 7.3,
-"exact": 7.317,
+"exact": 7.313,
 "lo": 5.1,
-"hi": 9.5,
-"p8": 50,
+"hi": 9.4,
+"p8": 49,
 "q": 6.7,
 "fit": 0.6,
 "pub": {
@@ -3158,9 +3167,9 @@
 "why": "A tactile puzzle-box game built for touch screens: dials, drawers and hidden compartments.",
 "risk": "Short, and the sequels are bigger.",
 "pred": 7.3,
-"exact": 7.313,
+"exact": 7.308,
 "lo": 5.1,
-"hi": 9.5,
+"hi": 9.4,
 "p8": 49,
 "q": 6.7,
 "fit": 0.6,
@@ -3213,12 +3222,12 @@
 "why": "Still one of the best-paced strategy games: a new plant or zombie in nearly every level.",
 "risk": "The iPhone version is free with ads and in-app purchases, and it's from 2009.",
 "pred": 7.3,
-"exact": 7.266,
+"exact": 7.28,
 "lo": 5.0,
 "hi": 9.4,
-"p8": 48,
-"q": 7.0,
-"fit": 0.3,
+"p8": 46,
+"q": 7.1,
+"fit": 0.2,
 "pub": {
 "critic": 87,
 "steam": [
@@ -3261,6 +3270,61 @@
 "group": "Best bets"
 },
 {
+"t": "The Witness",
+"y": 2016,
+"plat": "ios",
+"tag": "iOS · also PC, PlayStation, Xbox · puzzle island",
+"why": "The purest 'learn the language' puzzle game, the sibling of Tunic and Outer Wilds.",
+"risk": "Your Cocoon 4 suggests that austere puzzle worlds can leave you cold.",
+"pred": 7.2,
+"exact": 7.215,
+"lo": 5.0,
+"hi": 9.3,
+"p8": 46,
+"q": 6.4,
+"fit": 0.8,
+"pub": {
+"critic": 86,
+"steam": [
+85,
+17636,
+210970
+],
+"imdb_z": -0.32,
+"pop": 0.05
+},
+"judged": true,
+"comps": [
+{
+"t": "The Talos Principle",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Outer Wilds",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Animal Well",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Superliminal",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Hoplite",
 "y": 2013,
 "plat": "ios",
@@ -3268,9 +3332,9 @@
 "why": "A chess-like tactical roguelike. Every move is a puzzle.",
 "risk": "Plain presentation.",
 "pred": 7.2,
-"exact": 7.209,
+"exact": 7.212,
 "lo": 5.0,
-"hi": 9.4,
+"hi": 9.3,
 "p8": 46,
 "q": 6.7,
 "fit": 0.5,
@@ -3316,9 +3380,9 @@
 "why": "Black out letters to spell made-up words, each with its own power. Like Baba Is You in crossword form.",
 "risk": "Abstract, and hard later on.",
 "pred": 7.2,
-"exact": 7.208,
+"exact": 7.21,
 "lo": 5.0,
-"hi": 9.4,
+"hi": 9.3,
 "p8": 46,
 "q": 6.6,
 "fit": 0.6,
@@ -3363,61 +3427,6 @@
 "group": "Strong"
 },
 {
-"t": "The Witness",
-"y": 2016,
-"plat": "ios",
-"tag": "iOS · also PC, PlayStation, Xbox · puzzle island",
-"why": "The purest 'learn the language' puzzle game, the sibling of Tunic and Outer Wilds.",
-"risk": "Your Cocoon 4 suggests that austere puzzle worlds can leave you cold.",
-"pred": 7.2,
-"exact": 7.189,
-"lo": 4.9,
-"hi": 9.3,
-"p8": 45,
-"q": 6.4,
-"fit": 0.8,
-"pub": {
-"critic": 86,
-"steam": [
-85,
-17636,
-210970
-],
-"imdb_z": -0.32,
-"pop": 0.05
-},
-"judged": true,
-"comps": [
-{
-"t": "The Talos Principle",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Outer Wilds",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Chants of Sennaar",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Animal Well",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
 "t": "Imbroglio",
 "y": 2016,
 "plat": "ios",
@@ -3425,10 +3434,10 @@
 "why": "Michael Brough's tiny 4x4 roguelike where you build the dungeon as your deck.",
 "risk": "Steep learning curve.",
 "pred": 7.2,
-"exact": 7.174,
-"lo": 4.9,
+"exact": 7.187,
+"lo": 5.0,
 "hi": 9.3,
-"p8": 44,
+"p8": 45,
 "q": 6.7,
 "fit": 0.5,
 "pub": {
@@ -3472,12 +3481,12 @@
 "tag": "iOS · word logic puzzle",
 "why": "Zach Gage's crossword-sudoku hybrid. You gave Boggle a 9, and this is daily deduction with words.",
 "risk": "It's a daily-habit game, not a big one.",
-"pred": 7.1,
-"exact": 7.147,
+"pred": 7.2,
+"exact": 7.158,
 "lo": 4.9,
 "hi": 9.3,
-"p8": 44,
-"q": 6.6,
+"p8": 45,
+"q": 6.7,
 "fit": 0.5,
 "pub": {
 "steam": [
@@ -3519,217 +3528,6 @@
 "group": "Strong"
 },
 {
-"t": "Grindstone",
-"y": 2019,
-"plat": "ios",
-"tag": "iOS · match puzzle",
-"why": "Chain-matching combat puzzles with great Capybara Games art.",
-"risk": "Apple Arcade only.",
-"pred": 7.1,
-"exact": 7.083,
-"lo": 4.8,
-"hi": 9.2,
-"p8": 42,
-"q": 6.6,
-"fit": 0.5,
-"pub": {
-"critic": 86,
-"steam": [
-92,
-256,
-1818690
-],
-"pop": 0.0
-},
-"judged": true,
-"comps": [
-{
-"t": "Shogun Showdown",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Dorfromantik",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Dicey Dungeons",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Balatro",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Downwell",
-"s": 6,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
-"t": "Card Thief",
-"y": 2017,
-"plat": "ios",
-"tag": "iOS · card stealth",
-"why": "A solitaire stealth game from the maker of Card Crawl Adventure.",
-"risk": "Small in scope.",
-"pred": 7.1,
-"exact": 7.08,
-"lo": 4.8,
-"hi": 9.2,
-"p8": 42,
-"q": 6.7,
-"fit": 0.4,
-"pub": {
-"pop": 0.0
-},
-"judged": true,
-"comps": [
-{
-"t": "Dicey Dungeons",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Shogun Showdown",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Balatro",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Card Shark",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Hand of Fate 2",
-"s": 6,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
-"t": "A Monster's Expedition",
-"y": 2020,
-"plat": "ios",
-"tag": "iOS · puzzle · also Switch, PC",
-"why": "Push logs across islands in a huge, open puzzle world, with a funny museum of human artifacts.",
-"risk": "The difficulty spikes in later islands.",
-"pred": 7.1,
-"exact": 7.078,
-"lo": 4.8,
-"hi": 9.2,
-"p8": 42,
-"q": 6.6,
-"fit": 0.5,
-"pub": {
-"critic": 85,
-"steam": [
-94,
-1652,
-1052990
-],
-"pop": 0.0
-},
-"judged": true,
-"comps": [
-{
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Cocoon",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "A Short Hike",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "The Talos Principle",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "The Last Campfire",
-"s": 6,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
-"t": "Machinarium",
-"y": 2009,
-"plat": "ios",
-"tag": "iOS · point-and-click puzzle",
-"why": "A wordless, hand-drawn robot adventure with logic puzzles.",
-"risk": "Some old-school item puzzles.",
-"pred": 7.1,
-"exact": 7.076,
-"lo": 4.8,
-"hi": 9.2,
-"p8": 42,
-"q": 6.6,
-"fit": 0.5,
-"pub": {
-"steam": [
-95,
-18831,
-40700
-],
-"imdb_z": 0.1,
-"pop": 0.0
-},
-"judged": true,
-"age": 0.1,
-"comps": [
-{
-"t": "Gorogoa",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "The Last Campfire",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Chants of Sennaar",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Strange Horticulture",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Unavowed",
-"s": 6,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
 "t": "Her Story",
 "y": 2015,
 "plat": "ios",
@@ -3737,10 +3535,10 @@
 "why": "Solve a case by searching a database of police interview clips. Pure deduction in about three hours.",
 "risk": "You watch rather than play, and there are no mechanics beyond search.",
 "pred": 7.1,
-"exact": 7.059,
-"lo": 4.8,
+"exact": 7.101,
+"lo": 4.9,
 "hi": 9.2,
-"p8": 42,
+"p8": 44,
 "q": 6.4,
 "fit": 0.7,
 "pub": {
@@ -3792,10 +3590,10 @@
 "why": "Hades-style runs as a shooter, with animal heroes and guns that change how you play.",
 "risk": "Aiming by touch is hard, so use a controller.",
 "pred": 7.1,
-"exact": 7.058,
-"lo": 4.8,
+"exact": 7.091,
+"lo": 4.9,
 "hi": 9.2,
-"p8": 42,
+"p8": 43,
 "q": 7.2,
 "fit": -0.1,
 "pub": {
@@ -3838,19 +3636,230 @@
 "group": "Strong"
 },
 {
+"t": "Card Thief",
+"y": 2017,
+"plat": "ios",
+"tag": "iOS · card stealth",
+"why": "A solitaire stealth game from the maker of Card Crawl Adventure.",
+"risk": "Small in scope.",
+"pred": 7.1,
+"exact": 7.085,
+"lo": 4.9,
+"hi": 9.2,
+"p8": 43,
+"q": 6.7,
+"fit": 0.4,
+"pub": {
+"pop": 0.0
+},
+"judged": true,
+"comps": [
+{
+"t": "Dicey Dungeons",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Shogun Showdown",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Balatro",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Card Shark",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Hand of Fate 2",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Grindstone",
+"y": 2019,
+"plat": "ios",
+"tag": "iOS · match puzzle",
+"why": "Chain-matching combat puzzles with great Capybara Games art.",
+"risk": "Apple Arcade only.",
+"pred": 7.1,
+"exact": 7.085,
+"lo": 4.9,
+"hi": 9.2,
+"p8": 43,
+"q": 6.6,
+"fit": 0.5,
+"pub": {
+"critic": 86,
+"steam": [
+92,
+256,
+1818690
+],
+"pop": 0.0
+},
+"judged": true,
+"comps": [
+{
+"t": "Shogun Showdown",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Dorfromantik",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Dicey Dungeons",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Balatro",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Downwell",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "A Monster's Expedition",
+"y": 2020,
+"plat": "ios",
+"tag": "iOS · puzzle · also Switch, PC",
+"why": "Push logs across islands in a huge, open puzzle world, with a funny museum of human artifacts.",
+"risk": "The difficulty spikes in later islands.",
+"pred": 7.1,
+"exact": 7.082,
+"lo": 4.9,
+"hi": 9.2,
+"p8": 43,
+"q": 6.6,
+"fit": 0.5,
+"pub": {
+"critic": 85,
+"steam": [
+94,
+1652,
+1052990
+],
+"pop": 0.0
+},
+"judged": true,
+"comps": [
+{
+"t": "Baba Is You",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Cocoon",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "A Short Hike",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "The Talos Principle",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "The Last Campfire",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Machinarium",
+"y": 2009,
+"plat": "ios",
+"tag": "iOS · point-and-click puzzle",
+"why": "A wordless, hand-drawn robot adventure with logic puzzles.",
+"risk": "Some old-school item puzzles.",
+"pred": 7.1,
+"exact": 7.081,
+"lo": 4.9,
+"hi": 9.2,
+"p8": 43,
+"q": 6.6,
+"fit": 0.5,
+"pub": {
+"steam": [
+95,
+18831,
+40700
+],
+"imdb_z": 0.1,
+"pop": 0.0
+},
+"judged": true,
+"age": 0.1,
+"comps": [
+{
+"t": "Gorogoa",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "The Last Campfire",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Strange Horticulture",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Unavowed",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Device 6",
 "y": 2013,
 "plat": "ios",
 "tag": "iOS · text puzzle thriller",
 "why": "From Simogo, the Lorelei studio: a thriller where the text itself forms the map.",
 "risk": "Short, and the puzzles are in the prose.",
-"pred": 7.0,
-"exact": 7.05,
+"pred": 7.1,
+"exact": 7.053,
 "lo": 4.8,
 "hi": 9.2,
-"p8": 42,
+"p8": 43,
 "q": 6.7,
-"fit": 0.3,
+"fit": 0.4,
 "pub": {
 "pop": 0.0
 },
@@ -3892,13 +3901,13 @@
 "tag": "iOS · also PC · escape puzzle adventure",
 "why": "Each metro station is a small escape room and a piece of one woman's life.",
 "risk": "The story means more if you know the other Rusty Lake games, and it's unsettling.",
-"pred": 7.0,
-"exact": 7.028,
+"pred": 7.1,
+"exact": 7.051,
 "lo": 4.8,
 "hi": 9.2,
-"p8": 42,
+"p8": 43,
 "q": 6.8,
-"fit": 0.2,
+"fit": 0.3,
 "pub": {
 "steam": [
 97,
@@ -3946,10 +3955,10 @@
 "why": "A stylish 60s spy lair packed with interlocking puzzles. Close to The Room in feel.",
 "risk": "Backtracking.",
 "pred": 7.0,
-"exact": 6.957,
+"exact": 6.978,
 "lo": 4.7,
 "hi": 9.1,
-"p8": 40,
+"p8": 41,
 "q": 6.4,
 "fit": 0.6,
 "pub": {
@@ -3993,72 +4002,19 @@
 "group": "Strong"
 },
 {
-"t": "Nubby's Number Factory",
-"y": 2025,
-"plat": "ios",
-"tag": "iOS · also PC · pachinko arcade roguelike",
-"why": "Balatro's \"make the number bigger\" idea with a pegboard and a very strange factory.",
-"risk": "A lot depends on luck.",
-"pred": 6.9,
-"exact": 6.947,
-"lo": 4.7,
-"hi": 9.1,
-"p8": 40,
-"q": 6.9,
-"fit": 0.0,
-"pub": {
-"steam": [
-97,
-18722,
-3191030
-],
-"pop": 0.23
-},
-"judged": true,
-"comps": [
-{
-"t": "Balatro",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Ball x Pit",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Dicey Dungeons",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Slay the Spire",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Vampire Survivors",
-"s": 5,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "The Mr. Rabbit Magic Show",
 "y": 2025,
 "plat": "ios",
 "tag": "iOS · also PC · short escape puzzle",
 "why": "Twenty odd little puzzle acts from the Rusty Lake team. It's free.",
 "risk": "It's short, and it's creepy in places.",
-"pred": 6.9,
-"exact": 6.941,
+"pred": 7.0,
+"exact": 6.957,
 "lo": 4.7,
 "hi": 9.1,
 "p8": 40,
 "q": 6.7,
-"fit": 0.2,
+"fit": 0.3,
 "pub": {
 "steam": [
 96,
@@ -4096,7 +4052,60 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Strong"
+},
+{
+"t": "Nubby's Number Factory",
+"y": 2025,
+"plat": "ios",
+"tag": "iOS · also PC · pachinko arcade roguelike",
+"why": "Balatro's \"make the number bigger\" idea with a pegboard and a very strange factory.",
+"risk": "A lot depends on luck.",
+"pred": 7.0,
+"exact": 6.956,
+"lo": 4.7,
+"hi": 9.1,
+"p8": 40,
+"q": 6.9,
+"fit": 0.1,
+"pub": {
+"steam": [
+97,
+18722,
+3191030
+],
+"pop": 0.23
+},
+"judged": true,
+"comps": [
+{
+"t": "Balatro",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Ball x Pit",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Dicey Dungeons",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Slay the Spire",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Vampire Survivors",
+"s": 5,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
 },
 {
 "t": "Framed",
@@ -4106,9 +4115,9 @@
 "why": "Rearrange comic panels to change how a noir chase plays out. Gorogoa-like.",
 "risk": "About two hours.",
 "pred": 6.9,
-"exact": 6.891,
-"lo": 4.6,
-"hi": 9.1,
+"exact": 6.9,
+"lo": 4.7,
+"hi": 9.0,
 "p8": 40,
 "q": 6.5,
 "fit": 0.4,
@@ -4154,13 +4163,13 @@
 "tag": "iOS · card dungeon crawler",
 "why": "Zach Gage and Pendleton Ward's solitaire-style dungeon crawler.",
 "risk": "Apple Arcade only.",
-"pred": 6.8,
-"exact": 6.849,
+"pred": 6.9,
+"exact": 6.862,
 "lo": 4.6,
 "hi": 9.0,
-"p8": 40,
+"p8": 39,
 "q": 6.7,
-"fit": 0.1,
+"fit": 0.2,
 "pub": {
 "pop": 0.0
 },
@@ -4196,19 +4205,67 @@
 "group": "Worth a look"
 },
 {
+"t": "Dawncaster",
+"y": 2021,
+"plat": "ios",
+"tag": "iOS · deckbuilder RPG",
+"why": "A Slay the Spire-like built for phones, with classes you can mix and a bit of story.",
+"risk": "Fantasy art is generic.",
+"pred": 6.9,
+"exact": 6.861,
+"lo": 4.6,
+"hi": 9.0,
+"p8": 39,
+"q": 6.7,
+"fit": 0.2,
+"pub": {
+"pop": 0.0
+},
+"judged": true,
+"comps": [
+{
+"t": "Slay the Spire",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Griftlands",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Monster Train",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Hand of Fate 2",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Inscryption",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Good Sudoku",
 "y": 2020,
 "plat": "ios",
 "tag": "iOS · logic puzzle",
 "why": "Zach Gage's sudoku app teaches real solving techniques instead of guessing.",
 "risk": "It's still sudoku.",
-"pred": 6.8,
-"exact": 6.844,
+"pred": 6.9,
+"exact": 6.858,
 "lo": 4.6,
 "hi": 9.0,
 "p8": 39,
 "q": 6.7,
-"fit": 0.1,
+"fit": 0.2,
 "pub": {
 "pop": 0.0
 },
@@ -4244,6 +4301,59 @@
 "group": "Worth a look"
 },
 {
+"t": "868-HACK",
+"y": 2013,
+"plat": "ios",
+"tag": "iOS · tactical roguelike",
+"why": "Short tactical hacking runs where every move counts.",
+"risk": "Opaque at first.",
+"pred": 6.8,
+"exact": 6.834,
+"lo": 4.6,
+"hi": 9.0,
+"p8": 39,
+"q": 6.6,
+"fit": 0.2,
+"pub": {
+"steam": [
+90,
+123,
+274700
+],
+"pop": 0.0
+},
+"judged": true,
+"comps": [
+{
+"t": "Shogun Showdown",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Into the Breach",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Downwell",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Crypt of the NecroDancer",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Card Shark",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Monument Valley",
 "y": 2014,
 "plat": "ios",
@@ -4251,9 +4361,9 @@
 "why": "Escher-style impossible architecture puzzles, the game Monument Valley 2 came from.",
 "risk": "Short and easy.",
 "pred": 6.8,
-"exact": 6.838,
+"exact": 6.817,
 "lo": 4.6,
-"hi": 9.0,
+"hi": 8.9,
 "p8": 39,
 "q": 6.9,
 "fit": -0.1,
@@ -4299,107 +4409,6 @@
 "group": "Worth a look"
 },
 {
-"t": "Dawncaster",
-"y": 2021,
-"plat": "ios",
-"tag": "iOS · deckbuilder RPG",
-"why": "A Slay the Spire-like built for phones, with classes you can mix and a bit of story.",
-"risk": "Fantasy art is generic.",
-"pred": 6.8,
-"exact": 6.835,
-"lo": 4.6,
-"hi": 9.0,
-"p8": 39,
-"q": 6.7,
-"fit": 0.1,
-"pub": {
-"pop": 0.0
-},
-"judged": true,
-"comps": [
-{
-"t": "Slay the Spire",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Griftlands",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Monster Train",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Hand of Fate 2",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Inscryption",
-"s": 9,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "868-HACK",
-"y": 2013,
-"plat": "ios",
-"tag": "iOS · tactical roguelike",
-"why": "Short tactical hacking runs where every move counts.",
-"risk": "Opaque at first.",
-"pred": 6.8,
-"exact": 6.816,
-"lo": 4.6,
-"hi": 9.0,
-"p8": 38,
-"q": 6.6,
-"fit": 0.2,
-"pub": {
-"steam": [
-90,
-123,
-274700
-],
-"pop": 0.0
-},
-"judged": true,
-"comps": [
-{
-"t": "Shogun Showdown",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Into the Breach",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Downwell",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Crypt of the NecroDancer",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Card Shark",
-"s": 6,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Desktop Dungeons",
 "y": 2013,
 "plat": "ios",
@@ -4407,10 +4416,10 @@
 "why": "Ten-minute dungeons that play like a logic puzzle.",
 "risk": "The UI is busy on a phone.",
 "pred": 6.8,
-"exact": 6.801,
+"exact": 6.807,
 "lo": 4.6,
-"hi": 9.0,
-"p8": 38,
+"hi": 8.9,
+"p8": 39,
 "q": 6.5,
 "fit": 0.3,
 "pub": {
@@ -4460,10 +4469,10 @@
 "why": "Into the Breach's studio's first game: run a starship crew across a hostile galaxy.",
 "risk": "iPad only, and brutally random.",
 "pred": 6.8,
-"exact": 6.779,
-"lo": 4.5,
+"exact": 6.802,
+"lo": 4.6,
 "hi": 8.9,
-"p8": 38,
+"p8": 39,
 "q": 6.7,
 "fit": 0.1,
 "pub": {
@@ -4507,107 +4516,53 @@
 "group": "Worth a look"
 },
 {
-"t": "Lara Croft GO",
-"y": 2015,
+"t": "Halls of Torment",
+"y": 2024,
 "plat": "ios",
-"tag": "iOS · turn-based puzzle",
-"why": "The best of the GO series: tomb-raiding as clean, turn-based puzzles.",
-"risk": "About four hours.",
+"tag": "iOS · also PC · survival action roguelike",
+"why": "Vampire Survivors with the look and gear of the first Diablo, plus quests that give each run a goal.",
+"risk": "You gave Vampire Survivors a 5. Get the Premium version, not the free one.",
 "pred": 6.8,
-"exact": 6.776,
-"lo": 4.5,
+"exact": 6.795,
+"lo": 4.6,
 "hi": 8.9,
 "p8": 38,
-"q": 6.4,
-"fit": 0.4,
+"q": 7.0,
+"fit": -0.2,
 "pub": {
-"critic": 83,
+"critic": 88,
 "steam": [
-94,
-3337,
-540840
+95,
+31275,
+2218750
 ],
-"imdb_z": -0.64,
-"pop": 0.0
+"pop": 0.38
 },
 "judged": true,
 "comps": [
 {
-"t": "The Last Campfire",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Helltaker",
+"t": "Vampire Survivors",
 "s": 5,
 "cat": "games"
 },
 {
-"t": "Into the Breach",
-"s": 8,
+"t": "Ball x Pit",
+"s": 7,
 "cat": "games"
 },
 {
-"t": "Cocoon",
-"s": 4,
+"t": "Hades",
+"s": 10,
 "cat": "games"
 },
 {
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Cosmic Express",
-"y": 2017,
-"plat": "ios",
-"tag": "iOS · train puzzle · also PC",
-"why": "Route a space train to drop every alien at the right house. Short and very hard.",
-"risk": "Brutal difficulty spikes.",
-"pred": 6.8,
-"exact": 6.773,
-"lo": 4.5,
-"hi": 8.9,
-"p8": 38,
-"q": 6.6,
-"fit": 0.2,
-"pub": {
-"steam": [
-90,
-482,
-583270
-],
-"pop": 0.0
-},
-"judged": true,
-"comps": [
-{
-"t": "Is This Seat Taken?",
-"s": 5,
+"t": "Binding of Isaac: Rebirth",
+"s": 10,
 "cat": "games"
 },
 {
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Helltaker",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Dorfromantik",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Cocoon",
-"s": 4,
+"t": "Hades II",
+"s": 9,
 "cat": "games"
 }
 ],
@@ -4622,8 +4577,8 @@
 "why": "A wordless two-hour pilgrimage across a desert. Famous for its ending.",
 "risk": "Very little gameplay.",
 "pred": 6.8,
-"exact": 6.771,
-"lo": 4.5,
+"exact": 6.791,
+"lo": 4.6,
 "hi": 8.9,
 "p8": 38,
 "q": 7.4,
@@ -4670,6 +4625,169 @@
 "group": "Worth a look"
 },
 {
+"t": "Backpack Battles",
+"y": 2025,
+"plat": "ios",
+"tag": "iOS · also PC · inventory puzzle strategy",
+"why": "You shop for items and pack them so they boost each other, then the bags fight on their own.",
+"risk": "You don't control the fights.",
+"pred": 6.8,
+"exact": 6.79,
+"lo": 4.6,
+"hi": 8.9,
+"p8": 38,
+"q": 6.8,
+"fit": 0.0,
+"pub": {
+"steam": [
+92,
+19343,
+2427700
+],
+"pop": 0.25
+},
+"judged": true,
+"comps": [
+{
+"t": "Balatro",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Slay the Spire",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Monster Train",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Loop Hero",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Dicey Dungeons",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Lara Croft GO",
+"y": 2015,
+"plat": "ios",
+"tag": "iOS · turn-based puzzle",
+"why": "The best of the GO series: tomb-raiding as clean, turn-based puzzles.",
+"risk": "About four hours.",
+"pred": 6.8,
+"exact": 6.788,
+"lo": 4.6,
+"hi": 8.9,
+"p8": 38,
+"q": 6.5,
+"fit": 0.3,
+"pub": {
+"critic": 83,
+"steam": [
+94,
+3337,
+540840
+],
+"imdb_z": -0.64,
+"pop": 0.0
+},
+"judged": true,
+"comps": [
+{
+"t": "The Last Campfire",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Helltaker",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Into the Breach",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Cocoon",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Marvel Snap",
+"y": 2022,
+"plat": "ios",
+"tag": "iOS · card battler",
+"why": "Three-minute card games where you can double the stakes.",
+"risk": "Live-service grind and superhero dressing.",
+"pred": 6.8,
+"exact": 6.786,
+"lo": 4.6,
+"hi": 8.9,
+"p8": 38,
+"q": 6.2,
+"fit": 0.6,
+"pub": {
+"critic": 86,
+"steam": [
+72,
+35753,
+1997040
+],
+"imdb_z": -0.47,
+"pop": 0.24
+},
+"judged": true,
+"comps": [
+{
+"t": "Balatro",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Hand of Fate 2",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Inscryption",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Slay the Spire",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Monster Train",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Card Crawl Adventure",
 "y": 2023,
 "plat": "ios",
@@ -4677,8 +4795,8 @@
 "why": "A one-thumb dungeon solitaire with real decisions in five-minute runs, ideal for your session-fit weighting.",
 "risk": "It's small in scope.",
 "pred": 6.8,
-"exact": 6.764,
-"lo": 4.5,
+"exact": 6.784,
+"lo": 4.6,
 "hi": 8.9,
 "p8": 38,
 "q": 6.6,
@@ -4723,53 +4841,52 @@
 "group": "Worth a look"
 },
 {
-"t": "Halls of Torment",
-"y": 2024,
+"t": "Cosmic Express",
+"y": 2017,
 "plat": "ios",
-"tag": "iOS · also PC · survival action roguelike",
-"why": "Vampire Survivors with the look and gear of the first Diablo, plus quests that give each run a goal.",
-"risk": "You gave Vampire Survivors a 5. Get the Premium version, not the free one.",
+"tag": "iOS · train puzzle · also PC",
+"why": "Route a space train to drop every alien at the right house. Short and very hard.",
+"risk": "Brutal difficulty spikes.",
 "pred": 6.8,
-"exact": 6.763,
+"exact": 6.766,
 "lo": 4.5,
 "hi": 8.9,
-"p8": 38,
-"q": 7.0,
-"fit": -0.2,
+"p8": 37,
+"q": 6.6,
+"fit": 0.2,
 "pub": {
-"critic": 88,
 "steam": [
-95,
-31275,
-2218750
+90,
+482,
+583270
 ],
-"pop": 0.38
+"pop": 0.0
 },
 "judged": true,
 "comps": [
 {
-"t": "Vampire Survivors",
+"t": "Is This Seat Taken?",
 "s": 5,
 "cat": "games"
 },
 {
-"t": "Ball x Pit",
-"s": 7,
+"t": "Baba Is You",
+"s": 8,
 "cat": "games"
 },
 {
-"t": "Hades",
-"s": 10,
+"t": "Helltaker",
+"s": 5,
 "cat": "games"
 },
 {
-"t": "Binding of Isaac: Rebirth",
-"s": 10,
+"t": "Dorfromantik",
+"s": 5,
 "cat": "games"
 },
 {
-"t": "Hades II",
-"s": 9,
+"t": "Cocoon",
+"s": 4,
 "cat": "games"
 }
 ],
@@ -4777,32 +4894,32 @@
 "group": "Worth a look"
 },
 {
-"t": "Backpack Battles",
-"y": 2025,
+"t": "Meteorfall: Krumit's Tale",
+"y": 2020,
 "plat": "ios",
-"tag": "iOS · also PC · inventory puzzle strategy",
-"why": "You shop for items and pack them so they boost each other, then the bags fight on their own.",
-"risk": "You don't control the fights.",
-"pred": 6.8,
-"exact": 6.762,
+"tag": "iOS · also Switch, PC · card roguelike",
+"why": "A grid of nine cards, and you choose the order to fight, buy or stash.",
+"risk": "Luck can end runs.",
+"pred": 6.7,
+"exact": 6.742,
 "lo": 4.5,
 "hi": 8.9,
-"p8": 38,
-"q": 6.7,
+"p8": 36,
+"q": 6.6,
 "fit": 0.1,
 "pub": {
 "steam": [
-92,
-19343,
-2427700
+90,
+756,
+1073320
 ],
-"pop": 0.25
+"pop": 0.0
 },
 "judged": true,
 "comps": [
 {
-"t": "Balatro",
-"s": 8,
+"t": "Dicey Dungeons",
+"s": 6,
 "cat": "games"
 },
 {
@@ -4811,18 +4928,18 @@
 "cat": "games"
 },
 {
-"t": "Monster Train",
-"s": 8,
-"cat": "games"
-},
-{
 "t": "Loop Hero",
 "s": 5,
 "cat": "games"
 },
 {
-"t": "Dicey Dungeons",
+"t": "Shogun Showdown",
 "s": 6,
+"cat": "games"
+},
+{
+"t": "Balatro",
+"s": 8,
 "cat": "games"
 }
 ],
@@ -4837,9 +4954,9 @@
 "why": "Lay train tracks so carriages link up in order. Clean, clever and hard late.",
 "risk": "Abstract.",
 "pred": 6.7,
-"exact": 6.726,
+"exact": 6.732,
 "lo": 4.5,
-"hi": 8.9,
+"hi": 8.8,
 "p8": 36,
 "q": 6.5,
 "fit": 0.2,
@@ -4884,114 +5001,6 @@
 "group": "Worth a look"
 },
 {
-"t": "Meteorfall: Krumit's Tale",
-"y": 2020,
-"plat": "ios",
-"tag": "iOS · also Switch, PC · card roguelike",
-"why": "A grid of nine cards, and you choose the order to fight, buy or stash.",
-"risk": "Luck can end runs.",
-"pred": 6.7,
-"exact": 6.725,
-"lo": 4.5,
-"hi": 8.9,
-"p8": 36,
-"q": 6.5,
-"fit": 0.2,
-"pub": {
-"steam": [
-90,
-756,
-1073320
-],
-"pop": 0.0
-},
-"judged": true,
-"comps": [
-{
-"t": "Dicey Dungeons",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Slay the Spire",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Loop Hero",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Shogun Showdown",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Balatro",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Marvel Snap",
-"y": 2022,
-"plat": "ios",
-"tag": "iOS · card battler",
-"why": "Three-minute card games where you can double the stakes.",
-"risk": "Live-service grind and superhero dressing.",
-"pred": 6.7,
-"exact": 6.724,
-"lo": 4.5,
-"hi": 8.9,
-"p8": 36,
-"q": 6.1,
-"fit": 0.6,
-"pub": {
-"critic": 86,
-"steam": [
-72,
-35753,
-1997040
-],
-"imdb_z": -0.47,
-"pop": 0.24
-},
-"judged": true,
-"comps": [
-{
-"t": "Balatro",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Hand of Fate 2",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Inscryption",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Slay the Spire",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Monster Train",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Threes!",
 "y": 2014,
 "plat": "ios",
@@ -4999,9 +5008,9 @@
 "why": "The original number-merging puzzle (2048 copied it), with deeper strategy.",
 "risk": "Endless and abstract.",
 "pred": 6.7,
-"exact": 6.722,
+"exact": 6.725,
 "lo": 4.5,
-"hi": 8.9,
+"hi": 8.8,
 "p8": 36,
 "q": 6.7,
 "fit": 0.0,
@@ -5047,10 +5056,10 @@
 "why": "Elegant 10-minute logistics puzzles with real pressure, unlike Dorfromantik's chill.",
 "risk": "It's samey after 20 runs.",
 "pred": 6.7,
-"exact": 6.704,
+"exact": 6.701,
 "lo": 4.5,
-"hi": 8.9,
-"p8": 35,
+"hi": 8.8,
+"p8": 36,
 "q": 6.5,
 "fit": 0.2,
 "pub": {
@@ -5102,10 +5111,10 @@
 "why": "From Her Story's creator: dig through an actress's lost films to find what happened.",
 "risk": "Slow and unsettling.",
 "pred": 6.7,
-"exact": 6.661,
-"lo": 4.4,
+"exact": 6.693,
+"lo": 4.5,
 "hi": 8.8,
-"p8": 33,
+"p8": 36,
 "q": 6.6,
 "fit": 0.1,
 "pub": {
@@ -5157,10 +5166,10 @@
 "why": "A word-search tower puzzle with many modes, also from Zach Gage.",
 "risk": "You need to like word games.",
 "pred": 6.6,
-"exact": 6.64,
+"exact": 6.649,
 "lo": 4.4,
 "hi": 8.8,
-"p8": 32,
+"p8": 33,
 "q": 6.7,
 "fit": -0.1,
 "pub": {
@@ -5205,7 +5214,7 @@
 "why": "Zach Gage's pool game with roguelike scoring.",
 "risk": "Physics games aren't for everyone.",
 "pred": 6.6,
-"exact": 6.632,
+"exact": 6.642,
 "lo": 4.4,
 "hi": 8.8,
 "p8": 32,
@@ -5253,10 +5262,10 @@
 "why": "Solitaire as RPG battles with spells.",
 "risk": "Very RNG-dependent.",
 "pred": 6.6,
-"exact": 6.564,
-"lo": 4.3,
+"exact": 6.604,
+"lo": 4.4,
 "hi": 8.7,
-"p8": 29,
+"p8": 31,
 "q": 6.4,
 "fit": 0.2,
 "pub": {
@@ -5299,47 +5308,52 @@
 "group": "Worth a look"
 },
 {
-"t": "Prune",
-"y": 2015,
+"t": "Peglin",
+"y": 2024,
 "plat": "ios",
-"tag": "iOS · also Switch, PC · tree-growing puzzle",
-"why": "Cut a growing tree toward the light. Small and beautiful.",
-"risk": "Over in two hours.",
+"tag": "iOS · pachinko roguelike",
+"why": "A Slay the Spire map with pachinko balls instead of cards. You liked Ball x Pit and Balatro.",
+"risk": "Luck plays a big part in each shot.",
 "pred": 6.6,
-"exact": 6.556,
+"exact": 6.572,
 "lo": 4.3,
 "hi": 8.7,
-"p8": 29,
-"q": 6.7,
-"fit": -0.1,
+"p8": 30,
+"q": 6.4,
+"fit": 0.2,
 "pub": {
+"steam": [
+83,
+16870,
+1296610
+],
 "pop": 0.0
 },
 "judged": true,
 "comps": [
 {
-"t": "Gorogoa",
+"t": "Ball x Pit",
 "s": 7,
 "cat": "games"
 },
 {
-"t": "Dorfromantik",
-"s": 5,
+"t": "Balatro",
+"s": 8,
 "cat": "games"
 },
 {
-"t": "Unpacking",
-"s": 5,
+"t": "Slay the Spire",
+"s": 10,
 "cat": "games"
 },
 {
-"t": "Strange Horticulture",
+"t": "Dicey Dungeons",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Yoku's Island Express",
 "s": 7,
-"cat": "games"
-},
-{
-"t": "Gris",
-"s": 5,
 "cat": "games"
 }
 ],
@@ -5353,12 +5367,12 @@
 "tag": "iOS · also PC · auto-battler strategy",
 "why": "Draft a team of pets, line them up, and watch. There's no timer, so it suits short breaks.",
 "risk": "You only build the team. The fights play themselves.",
-"pred": 6.5,
-"exact": 6.535,
+"pred": 6.6,
+"exact": 6.567,
 "lo": 4.3,
 "hi": 8.7,
-"p8": 28,
-"q": 6.6,
+"p8": 30,
+"q": 6.7,
 "fit": -0.1,
 "pub": {
 "steam": [
@@ -5400,97 +5414,38 @@
 "group": "Worth a look"
 },
 {
-"t": "You Must Build a Boat",
-"y": 2015,
+"t": "Botanicula",
+"y": 2012,
 "plat": "ios",
-"tag": "iOS · also PC · match-3 runner",
-"why": "Match tiles to push a runner through dungeons. Ideal five-minute sessions.",
-"risk": "Frantic, with a grind.",
+"tag": "iOS · point-and-click",
+"why": "Five little plant creatures and a wonderful soundtrack, from the makers of Machinarium.",
+"risk": "Mostly poking at things.",
 "pred": 6.4,
-"exact": 6.409,
+"exact": 6.43,
 "lo": 4.2,
-"hi": 8.6,
+"hi": 8.5,
 "p8": 28,
-"q": 6.4,
-"fit": 0.0,
+"q": 6.6,
+"fit": -0.2,
 "pub": {
 "steam": [
-81,
-836,
-290890
+95,
+4977,
+207690
 ],
+"imdb_z": -0.39,
 "pop": 0.0
 },
 "judged": true,
 "comps": [
-{
-"t": "Dicey Dungeons",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Loop Hero",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Crypt of the NecroDancer",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Balatro",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Downwell",
-"s": 6,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Wildcard"
-},
-{
-"t": "The Gardens Between",
-"y": 2018,
-"plat": "ios",
-"tag": "iOS · time puzzle",
-"why": "Scrub time back and forth to solve puzzles about two friends' memories.",
-"risk": "Short and easy.",
-"pred": 6.2,
-"exact": 6.157,
-"lo": 3.9,
-"hi": 8.3,
-"p8": 21,
-"q": 6.2,
-"fit": 0.0,
-"pub": {
-"critic": 79,
-"steam": [
-93,
-2369,
-600990
-],
-"imdb_z": -0.81,
-"pop": 0.0
-},
-"judged": true,
-"comps": [
-{
-"t": "Gorogoa",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Cocoon",
-"s": 4,
-"cat": "games"
-},
 {
 "t": "The Last Campfire",
 "s": 6,
+"cat": "games"
+},
+{
+"t": "Gorogoa",
+"s": 7,
 "cat": "games"
 },
 {
@@ -5499,8 +5454,13 @@
 "cat": "games"
 },
 {
-"t": "Superliminal",
-"s": 4,
+"t": "Untitled Goose Game",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Yoku's Island Express",
+"s": 7,
 "cat": "games"
 }
 ],
@@ -5508,33 +5468,38 @@
 "group": "Wildcard"
 },
 {
-"t": "Mekorama",
-"y": 2016,
+"t": "Year Walk",
+"y": 2013,
 "plat": "ios",
-"tag": "iOS · diorama puzzle",
-"why": "A free 3D robot puzzle game with a level editor.",
-"risk": "Simple.",
-"pred": 5.5,
-"exact": 5.53,
-"lo": 3.3,
-"hi": 7.7,
-"p8": 12,
-"q": 5.5,
-"fit": 0.0,
+"tag": "iOS · folk-horror puzzle",
+"why": "Simogo's Swedish folklore puzzle game with a twisty second layer.",
+"risk": "It's horror, and very short.",
+"pred": 6.2,
+"exact": 6.183,
+"lo": 4.0,
+"hi": 8.3,
+"p8": 22,
+"q": 6.4,
+"fit": -0.2,
 "pub": {
-"critic": 63,
+"critic": 83,
+"steam": [
+92,
+1256,
+269050
+],
 "pop": 0.0
 },
 "judged": true,
 "comps": [
 {
-"t": "Cocoon",
-"s": 4,
+"t": "Limbo",
+"s": 7,
 "cat": "games"
 },
 {
-"t": "The Last Campfire",
-"s": 6,
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
 "cat": "games"
 },
 {
@@ -5543,8 +5508,67 @@
 "cat": "games"
 },
 {
-"t": "Dorfromantik",
+"t": "Little Nightmares",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Inside",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Wildcard"
+},
+{
+"t": "Pirates Outlaws",
+"y": 2019,
+"plat": "ios",
+"tag": "iOS · deckbuilder",
+"why": "Slay the Spire on the high seas, with ammo management.",
+"risk": "It's a clone, and the monetization varies by version.",
+"pred": 5.6,
+"exact": 5.612,
+"lo": 3.4,
+"hi": 7.7,
+"p8": 13,
+"q": 5.6,
+"fit": 0.0,
+"pub": {
+"critic": 75,
+"steam": [
+80,
+732,
+1046300
+],
+"pop": 0.0
+},
+"judged": true,
+"comps": [
+{
+"t": "Slay the Spire",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Griftlands",
 "s": 5,
+"cat": "games"
+},
+{
+"t": "Monster Train",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Hand of Fate 2",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Dicey Dungeons",
+"s": 6,
 "cat": "games"
 }
 ],
@@ -5561,10 +5585,10 @@
 "why": "The Game Awards 2024 Game of the Year. It's the closest non-Nintendo thing to Odyssey.",
 "risk": "Needs a PS5. It's lighter on challenge.",
 "pred": 8.0,
-"exact": 8.005,
+"exact": 8.002,
 "lo": 5.8,
 "hi": 10,
-"p8": 63,
+"p8": 61,
 "q": 7.9,
 "fit": 0.1,
 "pub": {
@@ -5606,10 +5630,10 @@
 "why": "You hit one button on the seventh beat, and the game finds endless clever ways to mess with that.",
 "risk": "It asks for good timing.",
 "pred": 7.5,
-"exact": 7.521,
+"exact": 7.547,
 "lo": 5.3,
 "hi": 9.7,
-"p8": 56,
+"p8": 57,
 "q": 7.2,
 "fit": 0.3,
 "pub": {
@@ -5663,10 +5687,10 @@
 "why": "You only allow turn-based RPGs if they're best-of-the-best, and this won Game of the Year at The Game Awards 2025. Its parry and dodge combat plays like action.",
 "risk": "It's a 40-hour RPG, and your Persona 6 and Divinity 3 are real warnings.",
 "pred": 7.4,
-"exact": 7.449,
+"exact": 7.437,
 "lo": 5.2,
 "hi": 9.6,
-"p8": 52,
+"p8": 53,
 "q": 7.9,
 "fit": -0.5,
 "pub": {
@@ -5713,12 +5737,12 @@
 "why": "A short campaign that famously reinvents itself every level (the time-jump level).",
 "risk": "An FPS, with only six hours of campaign.",
 "pred": 7.4,
-"exact": 7.355,
-"lo": 5.1,
+"exact": 7.387,
+"lo": 5.2,
 "hi": 9.5,
-"p8": 51,
-"q": 7.4,
-"fit": 0.0,
+"p8": 50,
+"q": 7.5,
+"fit": -0.1,
 "pub": {
 "critic": 89,
 "steam": [
@@ -5762,13 +5786,13 @@
 "tag": "PS, PC · action-adventure",
 "why": "Naughty Dog's most polished blockbuster, with great set pieces and characters.",
 "risk": "There's a lot of gunplay.",
-"pred": 7.3,
-"exact": 7.342,
+"pred": 7.4,
+"exact": 7.356,
 "lo": 5.1,
 "hi": 9.5,
-"p8": 50,
+"p8": 49,
 "q": 8.0,
-"fit": -0.7,
+"fit": -0.6,
 "pub": {
 "critic": 93,
 "imdb_z": 1.76,
@@ -5801,73 +5825,19 @@
 "group": "Best bets"
 },
 {
-"t": "StarVaders",
-"y": 2025,
-"plat": "other",
-"tag": "PC only · deckbuilder tactics roguelike",
-"why": "Slay the Spire crossed with Into the Breach, against rows of descending aliens.",
-"risk": "Looks like its influences.",
-"pred": 7.3,
-"exact": 7.329,
-"lo": 5.1,
-"hi": 9.5,
-"p8": 50,
-"q": 6.5,
-"fit": 0.8,
-"pub": {
-"critic": 88,
-"steam": [
-97,
-3875,
-2097570
-],
-"pop": -0.83
-},
-"judged": true,
-"comps": [
-{
-"t": "Cobalt Core",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Into the Breach",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Shogun Showdown",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Slay the Spire",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Monster Train",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Best bets"
-},
-{
 "t": "Buckshot Roulette",
 "y": 2024,
 "plat": "other",
 "tag": "PC · tabletop strategy",
 "why": "Russian roulette with a shotgun, where counting shells and using items makes it a real deduction game.",
 "risk": "It's tiny and grim.",
-"pred": 7.3,
-"exact": 7.322,
+"pred": 7.4,
+"exact": 7.353,
 "lo": 5.1,
 "hi": 9.5,
-"p8": 50,
+"p8": 49,
 "q": 7.5,
-"fit": -0.2,
+"fit": -0.1,
 "pub": {
 "steam": [
 95,
@@ -5908,53 +5878,53 @@
 "group": "Best bets"
 },
 {
-"t": "Marvel's Spider-Man",
-"y": 2018,
+"t": "StarVaders",
+"y": 2025,
 "plat": "other",
-"tag": "PS4, PS5, PC · open-world action",
-"why": "Swinging through New York is the draw, and Peter's story really works.",
-"risk": "Superhero theme and checklist side jobs.",
-"pred": 7.2,
-"exact": 7.248,
-"lo": 5.0,
+"tag": "PC only · deckbuilder tactics roguelike",
+"why": "Slay the Spire crossed with Into the Breach, against rows of descending aliens.",
+"risk": "Looks like its influences.",
+"pred": 7.3,
+"exact": 7.315,
+"lo": 5.1,
 "hi": 9.4,
-"p8": 47,
-"q": 7.8,
-"fit": -0.6,
+"p8": 49,
+"q": 6.5,
+"fit": 0.8,
 "pub": {
+"critic": 88,
 "steam": [
-96,
-106096,
-1817070
+97,
+3875,
+2097570
 ],
-"imdb_z": 1.38,
-"pop": 1.5
+"pop": -0.83
 },
 "judged": true,
 "comps": [
 {
-"t": "Assassin's Creed Rebel Collection",
-"s": 5,
+"t": "Cobalt Core",
+"s": 6,
 "cat": "games"
 },
 {
-"t": "Hogwarts Legacy",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Super Mario Odyssey",
+"t": "Into the Breach",
 "s": 8,
 "cat": "games"
 },
 {
-"t": "The Last of Us",
-"s": 9,
+"t": "Shogun Showdown",
+"s": 6,
 "cat": "games"
 },
 {
-"t": "The Witcher 3",
-"s": 4,
+"t": "Slay the Spire",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Monster Train",
+"s": 8,
 "cat": "games"
 }
 ],
@@ -5968,13 +5938,13 @@
 "tag": "PC · deduction mystery",
 "why": "A 1936 murder you solve through echoes of the past, from the creators of The Roottrees Are Dead.",
 "risk": "There's a fair amount of reading.",
-"pred": 7.2,
-"exact": 7.239,
+"pred": 7.3,
+"exact": 7.266,
 "lo": 5.0,
 "hi": 9.4,
-"p8": 47,
+"p8": 46,
 "q": 6.5,
-"fit": 0.7,
+"fit": 0.8,
 "pub": {
 "critic": 84,
 "steam": [
@@ -6022,13 +5992,13 @@
 "tag": "PC · 3D survival action roguelike",
 "why": "Vampire Survivors in 3D, with jumping, sliding and silly builds.",
 "risk": "You gave Vampire Survivors a 5.",
-"pred": 7.2,
-"exact": 7.229,
+"pred": 7.3,
+"exact": 7.266,
 "lo": 5.0,
 "hi": 9.4,
-"p8": 47,
+"p8": 46,
 "q": 7.5,
-"fit": -0.3,
+"fit": -0.2,
 "pub": {
 "steam": [
 93,
@@ -6069,6 +6039,60 @@
 "group": "Strong"
 },
 {
+"t": "Marvel's Spider-Man",
+"y": 2018,
+"plat": "other",
+"tag": "PS4, PS5, PC · open-world action",
+"why": "Swinging through New York is the draw, and Peter's story really works.",
+"risk": "Superhero theme and checklist side jobs.",
+"pred": 7.3,
+"exact": 7.253,
+"lo": 5.0,
+"hi": 9.4,
+"p8": 46,
+"q": 7.8,
+"fit": -0.5,
+"pub": {
+"steam": [
+96,
+106096,
+1817070
+],
+"imdb_z": 1.38,
+"pop": 1.5
+},
+"judged": true,
+"comps": [
+{
+"t": "Assassin's Creed Rebel Collection",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Hogwarts Legacy",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Super Mario Odyssey",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "The Last of Us",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "The Witcher 3",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "MONOMOON",
 "y": 2026,
 "plat": "other",
@@ -6076,7 +6100,7 @@
 "why": "A tiny open world where what you know, not what you carry, opens the way.",
 "risk": "It's brand new, so it's less proven than most picks here.",
 "pred": 7.2,
-"exact": 7.221,
+"exact": 7.243,
 "lo": 5.0,
 "hi": 9.4,
 "p8": 46,
@@ -6129,9 +6153,9 @@
 "why": "A father-son road trip through Norse myth, shot as one continuous camera take.",
 "risk": "Combat-focused.",
 "pred": 7.2,
-"exact": 7.203,
+"exact": 7.201,
 "lo": 5.0,
-"hi": 9.4,
+"hi": 9.3,
 "p8": 46,
 "q": 8.0,
 "fit": -0.8,
@@ -6172,6 +6196,106 @@
 "group": "Strong"
 },
 {
+"t": "Astro's Playroom",
+"y": 2020,
+"plat": "other",
+"tag": "PS5 only · 3D platformer",
+"why": "The free, pre-installed PS5 platformer Astro Bot grew out of. Short and joyful.",
+"risk": "About five hours, and PS5 only.",
+"pred": 7.2,
+"exact": 7.197,
+"lo": 5.0,
+"hi": 9.3,
+"p8": 46,
+"q": 7.1,
+"fit": 0.1,
+"pub": {
+"critic": 84,
+"imdb_z": 0.47,
+"pop": 0.97
+},
+"judged": true,
+"comps": [
+{
+"t": "Super Mario Odyssey",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "A Hat in Time",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Super Mario Bros. Wonder",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Tinykin",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Hi-Fi Rush",
+"y": 2023,
+"plat": "other",
+"tag": "PC, Xbox, PS5 · rhythm action",
+"why": "Everything moves to the beat in this cartoon rhythm brawler.",
+"risk": "Combat-heavy.",
+"pred": 7.2,
+"exact": 7.183,
+"lo": 5.0,
+"hi": 9.3,
+"p8": 45,
+"q": 7.1,
+"fit": 0.1,
+"pub": {
+"critic": 89,
+"steam": [
+97,
+27729,
+1817230
+],
+"imdb_z": 0.21,
+"pop": 0.45
+},
+"judged": true,
+"comps": [
+{
+"t": "Crypt of the NecroDancer",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Sayonara Wild Hearts",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Cadence of Hyrule",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Pizza Tower",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Neon White",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "The Talos Principle 2",
 "y": 2023,
 "plat": "other",
@@ -6179,9 +6303,9 @@
 "why": "The sequel to your 8: bigger puzzles and philosophy.",
 "risk": "Long, and the philosophy is talky.",
 "pred": 7.2,
-"exact": 7.189,
+"exact": 7.173,
 "lo": 4.9,
-"hi": 9.4,
+"hi": 9.3,
 "p8": 45,
 "q": 6.7,
 "fit": 0.5,
@@ -6229,160 +6353,6 @@
 "group": "Strong"
 },
 {
-"t": "Hi-Fi Rush",
-"y": 2023,
-"plat": "other",
-"tag": "PC, Xbox, PS5 · rhythm action",
-"why": "Everything moves to the beat in this cartoon rhythm brawler.",
-"risk": "Combat-heavy.",
-"pred": 7.2,
-"exact": 7.166,
-"lo": 4.9,
-"hi": 9.3,
-"p8": 44,
-"q": 7.1,
-"fit": 0.1,
-"pub": {
-"critic": 89,
-"steam": [
-97,
-27729,
-1817230
-],
-"imdb_z": 0.21,
-"pop": 0.45
-},
-"judged": true,
-"comps": [
-{
-"t": "Crypt of the NecroDancer",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Sayonara Wild Hearts",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Cadence of Hyrule",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Pizza Tower",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Neon White",
-"s": 9,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
-"t": "Astro's Playroom",
-"y": 2020,
-"plat": "other",
-"tag": "PS5 only · 3D platformer",
-"why": "The free, pre-installed PS5 platformer Astro Bot grew out of. Short and joyful.",
-"risk": "About five hours, and PS5 only.",
-"pred": 7.2,
-"exact": 7.16,
-"lo": 4.9,
-"hi": 9.3,
-"p8": 44,
-"q": 7.1,
-"fit": 0.1,
-"pub": {
-"critic": 84,
-"imdb_z": 0.47,
-"pop": 0.97
-},
-"judged": true,
-"comps": [
-{
-"t": "Super Mario Odyssey",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "A Hat in Time",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Super Mario Bros. Wonder",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Tinykin",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
-"t": "Tactical Breach Wizards",
-"y": 2024,
-"plat": "other",
-"tag": "PC only · tactics",
-"why": "Into the Breach-style perfect-information tactics with genuinely funny writing.",
-"risk": "It's a turn-based campaign, not a roguelike.",
-"pred": 7.1,
-"exact": 7.136,
-"lo": 4.9,
-"hi": 9.3,
-"p8": 44,
-"q": 6.7,
-"fit": 0.4,
-"pub": {
-"critic": 86,
-"steam": [
-97,
-11756,
-1043810
-],
-"pop": -0.27
-},
-"judged": true,
-"comps": [
-{
-"t": "Into the Breach",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "SteamWorld Heist",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Mario + Rabbids Kingdom Battle",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Shogun Showdown",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Divinity: Original Sin II",
-"s": 3,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
 "t": "Dead as Disco",
 "y": 2026,
 "plat": "other",
@@ -6390,10 +6360,10 @@
 "why": "A brawler where every hit lands on the beat of the song.",
 "risk": "It's still in early access, so it isn't finished.",
 "pred": 7.1,
-"exact": 7.126,
+"exact": 7.149,
 "lo": 4.9,
 "hi": 9.3,
-"p8": 44,
+"p8": 45,
 "q": 7.1,
 "fit": 0.0,
 "pub": {
@@ -6436,6 +6406,103 @@
 "group": "Strong"
 },
 {
+"t": "Halo: The Master Chief Collection",
+"y": 2019,
+"plat": "other",
+"tag": "PC, Xbox · FPS collection",
+"why": "Six Halo campaigns in one package, all playable in co-op.",
+"risk": "The oldest ones feel old.",
+"pred": 7.1,
+"exact": 7.146,
+"lo": 4.9,
+"hi": 9.3,
+"p8": 45,
+"q": 7.4,
+"fit": -0.3,
+"pub": {
+"steam": [
+91,
+242486,
+976730
+],
+"pop": 1.31
+},
+"judged": true,
+"comps": [
+{
+"t": "Metroid Prime Remastered",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Portal 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Rocket League",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Neon White",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Deep Rock Galactic",
+"y": 2020,
+"plat": "other",
+"tag": "PC, PS5, Xbox · co-op mining shooter",
+"why": "Four dwarves with different jobs dig through random caves, then race back out.",
+"risk": "It needs a team. The Switch and iOS game called Survivor is a different one.",
+"pred": 7.1,
+"exact": 7.133,
+"lo": 4.9,
+"hi": 9.3,
+"p8": 44,
+"q": 7.4,
+"fit": -0.3,
+"pub": {
+"critic": 85,
+"steam": [
+97,
+308375,
+548430
+],
+"pop": 1.5
+},
+"judged": true,
+"comps": [
+{
+"t": "Spelunky 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Streets of Rogue",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "PlateUp!",
+"s": 3,
+"cat": "games"
+},
+{
+"t": "Rocket League",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Satisfactory",
 "y": 2024,
 "plat": "other",
@@ -6443,9 +6510,9 @@
 "why": "Factory building in first person on a beautiful alien planet you can explore.",
 "risk": "It's a very long game.",
 "pred": 7.1,
-"exact": 7.126,
+"exact": 7.131,
 "lo": 4.9,
-"hi": 9.3,
+"hi": 9.2,
 "p8": 44,
 "q": 7.8,
 "fit": -0.7,
@@ -6490,54 +6557,6 @@
 "group": "Strong"
 },
 {
-"t": "Halo: The Master Chief Collection",
-"y": 2019,
-"plat": "other",
-"tag": "PC, Xbox · FPS collection",
-"why": "Six Halo campaigns in one package, all playable in co-op.",
-"risk": "The oldest ones feel old.",
-"pred": 7.1,
-"exact": 7.105,
-"lo": 4.9,
-"hi": 9.3,
-"p8": 44,
-"q": 7.4,
-"fit": -0.3,
-"pub": {
-"steam": [
-91,
-242486,
-976730
-],
-"pop": 1.31
-},
-"judged": true,
-"comps": [
-{
-"t": "Metroid Prime Remastered",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Portal 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Rocket League",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Neon White",
-"s": 9,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
 "t": "Sephiria",
 "y": 2026,
 "plat": "other",
@@ -6545,9 +6564,9 @@
 "why": "A fast top-down roguelike where arranging your artifacts is a puzzle of its own.",
 "risk": "Your bar for roguelikes is high.",
 "pred": 7.1,
-"exact": 7.103,
+"exact": 7.125,
 "lo": 4.9,
-"hi": 9.3,
+"hi": 9.2,
 "p8": 44,
 "q": 7.0,
 "fit": 0.1,
@@ -6591,33 +6610,97 @@
 "group": "Strong"
 },
 {
-"t": "Deep Rock Galactic",
-"y": 2020,
+"t": "Tactical Breach Wizards",
+"y": 2024,
 "plat": "other",
-"tag": "PC, PS5, Xbox · co-op mining shooter",
-"why": "Four dwarves with different jobs dig through random caves, then race back out.",
-"risk": "It needs a team. The Switch and iOS game called Survivor is a different one.",
+"tag": "PC only · tactics",
+"why": "Into the Breach-style perfect-information tactics with genuinely funny writing.",
+"risk": "It's a turn-based campaign, not a roguelike.",
 "pred": 7.1,
-"exact": 7.09,
-"lo": 4.8,
-"hi": 9.3,
-"p8": 43,
-"q": 7.4,
-"fit": -0.3,
+"exact": 7.112,
+"lo": 4.9,
+"hi": 9.2,
+"p8": 44,
+"q": 6.7,
+"fit": 0.4,
 "pub": {
-"critic": 85,
+"critic": 86,
 "steam": [
 97,
-308375,
-548430
+11756,
+1043810
 ],
-"pop": 1.5
+"pop": -0.27
 },
 "judged": true,
 "comps": [
 {
-"t": "Spelunky 2",
+"t": "Into the Breach",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "SteamWorld Heist",
 "s": 7,
+"cat": "games"
+},
+{
+"t": "Mario + Rabbids Kingdom Battle",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Shogun Showdown",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Divinity: Original Sin II",
+"s": 3,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Teardown",
+"y": 2022,
+"plat": "other",
+"tag": "PC, PS5, Xbox · destruction heist puzzle action",
+"why": "Everything can be broken. You carve your own route, then do the heist in one timed run.",
+"risk": "The setup takes longer than the escape.",
+"pred": 7.1,
+"exact": 7.082,
+"lo": 4.9,
+"hi": 9.2,
+"p8": 43,
+"q": 6.9,
+"fit": 0.2,
+"pub": {
+"critic": 80,
+"steam": [
+95,
+130593,
+1167630
+],
+"pop": 1.11
+},
+"judged": true,
+"comps": [
+{
+"t": "TotK",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Portal 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Neon White",
+"s": 9,
 "cat": "games"
 },
 {
@@ -6626,13 +6709,8 @@
 "cat": "games"
 },
 {
-"t": "PlateUp!",
-"s": 3,
-"cat": "games"
-},
-{
-"t": "Rocket League",
-"s": 9,
+"t": "The Talos Principle",
+"s": 8,
 "cat": "games"
 }
 ],
@@ -6647,10 +6725,10 @@
 "why": "Every level is a different person's mind, with very inventive themes.",
 "risk": "The platforming feel is a little loose.",
 "pred": 7.1,
-"exact": 7.059,
+"exact": 7.074,
 "lo": 4.8,
 "hi": 9.2,
-"p8": 42,
+"p8": 43,
 "q": 6.9,
 "fit": 0.2,
 "pub": {
@@ -6690,6 +6768,109 @@
 "group": "Strong"
 },
 {
+"t": "BeamNG.drive",
+"y": 2015,
+"plat": "other",
+"tag": "PC · early access · driving sport",
+"why": "Some of the most convincing car crashes in games, with missions around them.",
+"risk": "It's a sandbox more than a game.",
+"pred": 7.1,
+"exact": 7.051,
+"lo": 4.8,
+"hi": 9.2,
+"p8": 43,
+"q": 7.7,
+"fit": -0.6,
+"pub": {
+"steam": [
+97,
+408673,
+284160
+],
+"pop": 1.47
+},
+"judged": true,
+"comps": [
+{
+"t": "Rocket League",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Skyrim",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Umurangi Generation",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Untitled Goose Game",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Super Mario Odyssey",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
+"t": "Team Fortress 2",
+"y": 2007,
+"plat": "other",
+"tag": "PC · team FPS",
+"why": "Nine classes that all play differently, and it's still funny. Free.",
+"risk": "It's an old online shooter.",
+"pred": 7.0,
+"exact": 7.048,
+"lo": 4.8,
+"hi": 9.2,
+"p8": 43,
+"q": 7.2,
+"fit": -0.2,
+"pub": {
+"critic": 92,
+"steam": [
+90,
+1267684,
+440
+],
+"pop": 1.5
+},
+"judged": true,
+"age": 0.3,
+"comps": [
+{
+"t": "Rocket League",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Portal 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Overcooked 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Neon White",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Garry's Mod",
 "y": 2006,
 "plat": "other",
@@ -6697,7 +6878,7 @@
 "why": "A toy box with no goals, plus thousands of modes that players made.",
 "risk": "There's no game here until you or your friends pick one.",
 "pred": 7.0,
-"exact": 7.029,
+"exact": 7.043,
 "lo": 4.8,
 "hi": 9.2,
 "p8": 42,
@@ -6744,161 +6925,6 @@
 "group": "Worth a look"
 },
 {
-"t": "Teardown",
-"y": 2022,
-"plat": "other",
-"tag": "PC, PS5, Xbox · destruction heist puzzle action",
-"why": "Everything can be broken. You carve your own route, then do the heist in one timed run.",
-"risk": "The setup takes longer than the escape.",
-"pred": 7.0,
-"exact": 7.026,
-"lo": 4.8,
-"hi": 9.2,
-"p8": 42,
-"q": 6.8,
-"fit": 0.2,
-"pub": {
-"critic": 80,
-"steam": [
-95,
-130593,
-1167630
-],
-"pop": 1.11
-},
-"judged": true,
-"comps": [
-{
-"t": "TotK",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Portal 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Neon White",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Streets of Rogue",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "The Talos Principle",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "BeamNG.drive",
-"y": 2015,
-"plat": "other",
-"tag": "PC · early access · driving sport",
-"why": "Some of the most convincing car crashes in games, with missions around them.",
-"risk": "It's a sandbox more than a game.",
-"pred": 7.0,
-"exact": 7.019,
-"lo": 4.8,
-"hi": 9.2,
-"p8": 42,
-"q": 7.7,
-"fit": -0.7,
-"pub": {
-"steam": [
-97,
-408673,
-284160
-],
-"pop": 1.47
-},
-"judged": true,
-"comps": [
-{
-"t": "Rocket League",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Skyrim",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Umurangi Generation",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Untitled Goose Game",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Super Mario Odyssey",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Fields of Mistria",
-"y": 2026,
-"plat": "other",
-"tag": "PC · farming life sim",
-"why": "A farm sim with 90s anime looks, magic and a town worth getting to know.",
-"risk": "You gave Stardew Valley a 5.",
-"pred": 7.0,
-"exact": 7.005,
-"lo": 4.8,
-"hi": 9.2,
-"p8": 42,
-"q": 7.4,
-"fit": -0.4,
-"pub": {
-"steam": [
-97,
-38265,
-2142790
-],
-"pop": 1.03
-},
-"judged": true,
-"comps": [
-{
-"t": "Stardew Valley",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Animal Crossing: New Horizons",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Moonlighter",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Spiritfarer",
-"s": 9,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "How to Fish",
 "y": 2026,
 "plat": "other",
@@ -6906,10 +6932,10 @@
 "why": "You're drunk, shipwrecked and learning to fish with physics that hate you.",
 "risk": "It's a joke best shared with friends.",
 "pred": 7.0,
-"exact": 7.002,
+"exact": 7.038,
 "lo": 4.8,
 "hi": 9.2,
-"p8": 41,
+"p8": 42,
 "q": 7.7,
 "fit": -0.7,
 "pub": {
@@ -6952,102 +6978,47 @@
 "group": "Worth a look"
 },
 {
-"t": "Team Fortress 2",
-"y": 2007,
+"t": "Fields of Mistria",
+"y": 2026,
 "plat": "other",
-"tag": "PC · team FPS",
-"why": "Nine classes that all play differently, and it's still funny. Free.",
-"risk": "It's an old online shooter.",
+"tag": "PC · farming life sim",
+"why": "A farm sim with 90s anime looks, magic and a town worth getting to know.",
+"risk": "You gave Stardew Valley a 5.",
 "pred": 7.0,
-"exact": 6.998,
+"exact": 7.031,
 "lo": 4.8,
-"hi": 9.2,
-"p8": 41,
-"q": 7.2,
-"fit": -0.2,
-"pub": {
-"critic": 92,
-"steam": [
-90,
-1267684,
-440
-],
-"pop": 1.5
-},
-"judged": true,
-"age": 0.3,
-"comps": [
-{
-"t": "Rocket League",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Portal 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Overcooked 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Neon White",
-"s": 9,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "The Looker",
-"y": 2022,
-"plat": "other",
-"tag": "PC · free · puzzle parody",
-"why": "A free one-hour parody of The Witness that is also a very good puzzle game.",
-"risk": "Much funnier if you know The Witness.",
-"pred": 7.0,
-"exact": 6.996,
-"lo": 4.8,
-"hi": 9.2,
-"p8": 41,
-"q": 6.6,
-"fit": 0.4,
+"hi": 9.1,
+"p8": 42,
+"q": 7.4,
+"fit": -0.4,
 "pub": {
 "steam": [
 97,
-16280,
-1985690
+38265,
+2142790
 ],
-"pop": -0.29
+"pop": 1.03
 },
 "judged": true,
 "comps": [
 {
-"t": "The Stanley Parable",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "The Talos Principle",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Chants of Sennaar",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Storyteller",
+"t": "Stardew Valley",
 "s": 5,
+"cat": "games"
+},
+{
+"t": "Animal Crossing: New Horizons",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Moonlighter",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Spiritfarer",
+"s": 9,
 "cat": "games"
 }
 ],
@@ -7062,12 +7033,12 @@
 "why": "A hidden director changes each run, so the campaigns stay tense.",
 "risk": "It's old, and it's made for four players.",
 "pred": 7.0,
-"exact": 6.988,
-"lo": 4.7,
+"exact": 7.029,
+"lo": 4.8,
 "hi": 9.1,
-"p8": 41,
-"q": 7.5,
-"fit": -0.5,
+"p8": 42,
+"q": 7.6,
+"fit": -0.6,
 "pub": {
 "critic": 89,
 "steam": [
@@ -7110,6 +7081,59 @@
 "group": "Worth a look"
 },
 {
+"t": "The Looker",
+"y": 2022,
+"plat": "other",
+"tag": "PC · free · puzzle parody",
+"why": "A free one-hour parody of The Witness that is also a very good puzzle game.",
+"risk": "Much funnier if you know The Witness.",
+"pred": 7.0,
+"exact": 6.988,
+"lo": 4.8,
+"hi": 9.1,
+"p8": 42,
+"q": 6.6,
+"fit": 0.4,
+"pub": {
+"steam": [
+97,
+16280,
+1985690
+],
+"pop": -0.29
+},
+"judged": true,
+"comps": [
+{
+"t": "The Stanley Parable",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Superliminal",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "The Talos Principle",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Storyteller",
+"s": 5,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Your Only Move Is HUSTLE",
 "y": 2023,
 "plat": "other",
@@ -7117,7 +7141,7 @@
 "why": "A fighting game played in turns: plan each move, then watch the replay as a stylish fight.",
 "risk": "It's mostly for playing against people.",
 "pred": 7.0,
-"exact": 6.968,
+"exact": 6.973,
 "lo": 4.7,
 "hi": 9.1,
 "p8": 41,
@@ -7163,59 +7187,6 @@
 "group": "Worth a look"
 },
 {
-"t": "The Artisan of Glimmith",
-"y": 2026,
-"plat": "other",
-"tag": "PC · logic puzzle",
-"why": "Stained-glass logic puzzles across a small world, with rules you learn by doing.",
-"risk": "It's calm and nothing but puzzles.",
-"pred": 7.0,
-"exact": 6.959,
-"lo": 4.7,
-"hi": 9.1,
-"p8": 40,
-"q": 6.5,
-"fit": 0.5,
-"pub": {
-"steam": [
-98,
-3703,
-4160210
-],
-"pop": -0.54
-},
-"judged": true,
-"comps": [
-{
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Is This Seat Taken?",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "The Talos Principle",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Chants of Sennaar",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Storyteller",
-"s": 5,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Schedule I",
 "y": 2025,
 "plat": "other",
@@ -7223,7 +7194,7 @@
 "why": "Build a drug business from one apartment, with real production lines and suspicious cops.",
 "risk": "It's in early access, and the start is slow.",
 "pred": 7.0,
-"exact": 6.957,
+"exact": 6.968,
 "lo": 4.7,
 "hi": 9.1,
 "p8": 40,
@@ -7269,6 +7240,59 @@
 "group": "Worth a look"
 },
 {
+"t": "The Artisan of Glimmith",
+"y": 2026,
+"plat": "other",
+"tag": "PC · logic puzzle",
+"why": "Stained-glass logic puzzles across a small world, with rules you learn by doing.",
+"risk": "It's calm and nothing but puzzles.",
+"pred": 7.0,
+"exact": 6.954,
+"lo": 4.7,
+"hi": 9.1,
+"p8": 40,
+"q": 6.5,
+"fit": 0.5,
+"pub": {
+"steam": [
+98,
+3703,
+4160210
+],
+"pop": -0.54
+},
+"judged": true,
+"comps": [
+{
+"t": "Baba Is You",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Is This Seat Taken?",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "The Talos Principle",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Storyteller",
+"s": 5,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "ENA: Dream BBQ",
 "y": 2025,
 "plat": "other",
@@ -7276,7 +7300,7 @@
 "why": "A very strange, very stylish trip where nobody makes sense. Free.",
 "risk": "Only the first chapter was out at launch.",
 "pred": 6.9,
-"exact": 6.931,
+"exact": 6.948,
 "lo": 4.7,
 "hi": 9.1,
 "p8": 40,
@@ -7329,9 +7353,9 @@
 "why": "You collect scrap from haunted moons with friends, and it's funniest when it goes wrong.",
 "risk": "You need friends for it, and it's in early access.",
 "pred": 6.9,
-"exact": 6.909,
+"exact": 6.92,
 "lo": 4.7,
-"hi": 9.1,
+"hi": 9.0,
 "p8": 40,
 "q": 7.7,
 "fit": -0.8,
@@ -7375,56 +7399,6 @@
 "group": "Worth a look"
 },
 {
-"t": "Dishonored 2",
-"y": 2016,
-"plat": "other",
-"tag": "PS, Xbox, PC · immersive sim",
-"why": "Stealth-assassination levels that are brilliant puzzle boxes, especially the Clockwork Mansion.",
-"risk": "A dark, violent setting.",
-"pred": 6.9,
-"exact": 6.899,
-"lo": 4.7,
-"hi": 9.1,
-"p8": 40,
-"q": 6.9,
-"fit": 0.0,
-"pub": {
-"critic": 87,
-"steam": [
-90,
-43414,
-403640
-],
-"imdb_z": 0.36,
-"pop": 0.49
-},
-"judged": true,
-"comps": [
-{
-"t": "Assassin's Creed Rebel Collection",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Metroid Prime Remastered",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Katana Zero",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "TotK",
-"s": 8,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Metal Gear Solid V: The Phantom Pain",
 "y": 2015,
 "plat": "other",
@@ -7432,9 +7406,9 @@
 "why": "The freest stealth sandbox ever made.",
 "risk": "Unfinished, confusing story.",
 "pred": 6.9,
-"exact": 6.897,
+"exact": 6.917,
 "lo": 4.7,
-"hi": 9.1,
+"hi": 9.0,
 "p8": 40,
 "q": 7.3,
 "fit": -0.4,
@@ -7475,49 +7449,49 @@
 "group": "Worth a look"
 },
 {
-"t": "God of War Ragnarök",
-"y": 2022,
+"t": "Dishonored 2",
+"y": 2016,
 "plat": "other",
-"tag": "PS, PC · action-adventure",
-"why": "The sequel to God of War (2018): bigger, and with a better ending.",
-"risk": "Play God of War first.",
+"tag": "PS, Xbox, PC · immersive sim",
+"why": "Stealth-assassination levels that are brilliant puzzle boxes, especially the Clockwork Mansion.",
+"risk": "A dark, violent setting.",
 "pred": 6.9,
-"exact": 6.894,
-"lo": 4.6,
-"hi": 9.1,
+"exact": 6.913,
+"lo": 4.7,
+"hi": 9.0,
 "p8": 40,
-"q": 7.7,
-"fit": -0.8,
+"q": 6.9,
+"fit": 0.0,
 "pub": {
-"critic": 94,
+"critic": 87,
 "steam": [
-89,
-33954,
-2322010
+90,
+43414,
+403640
 ],
-"imdb_z": 1.75,
-"pop": 1.33
+"imdb_z": 0.36,
+"pop": 0.49
 },
 "judged": true,
 "comps": [
 {
-"t": "The Last of Us",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "The Witcher 3",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Hogwarts Legacy",
+"t": "Assassin's Creed Rebel Collection",
 "s": 5,
 "cat": "games"
 },
 {
-"t": "Dark Souls Remastered",
-"s": 4,
+"t": "Metroid Prime Remastered",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Katana Zero",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "TotK",
+"s": 8,
 "cat": "games"
 }
 ],
@@ -7532,8 +7506,8 @@
 "why": "The Ghost of Tsushima sequel, set in Hokkaido.",
 "risk": "Same open-world formula.",
 "pred": 6.9,
-"exact": 6.884,
-"lo": 4.6,
+"exact": 6.906,
+"lo": 4.7,
 "hi": 9.0,
 "p8": 40,
 "q": 7.6,
@@ -7575,59 +7549,6 @@
 "group": "Worth a look"
 },
 {
-"t": "Palworld",
-"y": 2026,
-"plat": "other",
-"tag": "PC, PS5, Xbox · creature survival adventure",
-"why": "Catch creatures, then put them to work in your base. The 1.0 version came out in 2026.",
-"risk": "A lot of it is gathering and crafting.",
-"pred": 6.9,
-"exact": 6.875,
-"lo": 4.6,
-"hi": 9.0,
-"p8": 40,
-"q": 7.6,
-"fit": -0.7,
-"pub": {
-"steam": [
-95,
-434181,
-1623730
-],
-"pop": 1.5
-},
-"judged": true,
-"comps": [
-{
-"t": "Zelda BotW",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Don't Starve",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "TotK",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Stardew Valley",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Skyrim",
-"s": 9,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Subnautica 2",
 "y": 2026,
 "plat": "other",
@@ -7635,8 +7556,8 @@
 "why": "A new alien ocean to explore, build in and be scared by, now with co-op.",
 "risk": "It's in early access, so the story isn't finished.",
 "pred": 6.9,
-"exact": 6.871,
-"lo": 4.6,
+"exact": 6.901,
+"lo": 4.7,
 "hi": 9.0,
 "p8": 40,
 "q": 7.6,
@@ -7681,6 +7602,109 @@
 "group": "Worth a look"
 },
 {
+"t": "Palworld",
+"y": 2026,
+"plat": "other",
+"tag": "PC, PS5, Xbox · creature survival adventure",
+"why": "Catch creatures, then put them to work in your base. The 1.0 version came out in 2026.",
+"risk": "A lot of it is gathering and crafting.",
+"pred": 6.9,
+"exact": 6.895,
+"lo": 4.7,
+"hi": 9.0,
+"p8": 40,
+"q": 7.7,
+"fit": -0.8,
+"pub": {
+"steam": [
+95,
+434181,
+1623730
+],
+"pop": 1.5
+},
+"judged": true,
+"comps": [
+{
+"t": "Zelda BotW",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Don't Starve",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "TotK",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Stardew Valley",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Skyrim",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "God of War Ragnarök",
+"y": 2022,
+"plat": "other",
+"tag": "PS, PC · action-adventure",
+"why": "The sequel to God of War (2018): bigger, and with a better ending.",
+"risk": "Play God of War first.",
+"pred": 6.9,
+"exact": 6.892,
+"lo": 4.7,
+"hi": 9.0,
+"p8": 40,
+"q": 7.7,
+"fit": -0.8,
+"pub": {
+"critic": 94,
+"steam": [
+89,
+33954,
+2322010
+],
+"imdb_z": 1.75,
+"pop": 1.33
+},
+"judged": true,
+"comps": [
+{
+"t": "The Last of Us",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "The Witcher 3",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Hogwarts Legacy",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Dark Souls Remastered",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "The Message from Deep Space",
 "y": 2026,
 "plat": "other",
@@ -7688,8 +7712,8 @@
 "why": "You translate a message from aliens using only maths and science.",
 "risk": "It's text-based, and brand new.",
 "pred": 6.9,
-"exact": 6.867,
-"lo": 4.6,
+"exact": 6.89,
+"lo": 4.7,
 "hi": 9.0,
 "p8": 40,
 "q": 6.2,
@@ -7741,8 +7765,8 @@
 "why": "Carry fragile loot out of haunted houses with friends, while the physics fight you.",
 "risk": "You need friends for it, and it's in early access.",
 "pred": 6.9,
-"exact": 6.862,
-"lo": 4.6,
+"exact": 6.888,
+"lo": 4.7,
 "hi": 9.0,
 "p8": 40,
 "q": 7.7,
@@ -7794,8 +7818,8 @@
 "why": "Build a rocket, crash it, learn some real orbital physics, try again.",
 "risk": "It has a steep start.",
 "pred": 6.9,
-"exact": 6.854,
-"lo": 4.6,
+"exact": 6.882,
+"lo": 4.7,
 "hi": 9.0,
 "p8": 40,
 "q": 7.2,
@@ -7847,12 +7871,12 @@
 "tag": "PC, PS4, Xbox · immersive stealth",
 "why": "Every mission is a clockwork box with ten ways through.",
 "risk": "You may find it slow to sneak.",
-"pred": 6.8,
-"exact": 6.845,
+"pred": 6.9,
+"exact": 6.869,
 "lo": 4.6,
 "hi": 9.0,
 "p8": 39,
-"q": 6.8,
+"q": 6.9,
 "fit": 0.0,
 "pub": {
 "critic": 78,
@@ -7897,13 +7921,13 @@
 "tag": "PC · programming mystery",
 "why": "You solve crimes by writing database queries.",
 "risk": "It's close to work if you write code all day.",
-"pred": 6.8,
-"exact": 6.844,
+"pred": 6.9,
+"exact": 6.854,
 "lo": 4.6,
 "hi": 9.0,
 "p8": 39,
 "q": 6.0,
-"fit": 0.8,
+"fit": 0.9,
 "pub": {
 "steam": [
 97,
@@ -7944,6 +7968,59 @@
 "group": "Worth a look"
 },
 {
+"t": "Phasmophobia",
+"y": 2020,
+"plat": "other",
+"tag": "PC, PS5, Xbox · early access · co-op ghost investigation",
+"why": "Work out which kind of ghost haunts a house from the clues it leaves, then get out.",
+"risk": "It's horror, it's best with friends, and it's in early access.",
+"pred": 6.9,
+"exact": 6.853,
+"lo": 4.6,
+"hi": 9.0,
+"p8": 39,
+"q": 7.6,
+"fit": -0.7,
+"pub": {
+"steam": [
+94,
+690330,
+739630
+],
+"pop": 1.5
+},
+"judged": true,
+"comps": [
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Crow Country",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Soma",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Little Nightmares",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Sid Meier's Civilization V",
 "y": 2010,
 "plat": "other",
@@ -7951,7 +8028,7 @@
 "why": "The classic \"one more turn\" game, and a friendly place to start with Civ.",
 "risk": "Games take many hours, and it's from 2010.",
 "pred": 6.8,
-"exact": 6.841,
+"exact": 6.847,
 "lo": 4.6,
 "hi": 9.0,
 "p8": 39,
@@ -7998,112 +8075,6 @@
 "group": "Worth a look"
 },
 {
-"t": "Phasmophobia",
-"y": 2020,
-"plat": "other",
-"tag": "PC, PS5, Xbox · early access · co-op ghost investigation",
-"why": "Work out which kind of ghost haunts a house from the clues it leaves, then get out.",
-"risk": "It's horror, it's best with friends, and it's in early access.",
-"pred": 6.8,
-"exact": 6.814,
-"lo": 4.6,
-"hi": 9.0,
-"p8": 38,
-"q": 7.6,
-"fit": -0.8,
-"pub": {
-"steam": [
-94,
-690330,
-739630
-],
-"pop": 1.5
-},
-"judged": true,
-"comps": [
-{
-"t": "Return of the Obra Dinn",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Crow Country",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Soma",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Little Nightmares",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Lorelei and the Laser Eyes",
-"s": 9,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Strange Jigsaws",
-"y": 2025,
-"plat": "other",
-"tag": "PC · jigsaw puzzle",
-"why": "Jigsaw puzzles that keep breaking the rules of jigsaw puzzles.",
-"risk": "It's short.",
-"pred": 6.8,
-"exact": 6.809,
-"lo": 4.6,
-"hi": 9.0,
-"p8": 38,
-"q": 6.4,
-"fit": 0.4,
-"pub": {
-"steam": [
-99,
-4872,
-2702170
-],
-"pop": -0.68
-},
-"judged": true,
-"comps": [
-{
-"t": "Gorogoa",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Storyteller",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Is This Seat Taken?",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Crab Game",
 "y": 2021,
 "plat": "other",
@@ -8111,10 +8082,10 @@
 "why": "Free, chaotic rounds of playground games with online strangers.",
 "risk": "It's rough and all online.",
 "pred": 6.8,
-"exact": 6.776,
-"lo": 4.5,
+"exact": 6.823,
+"lo": 4.6,
 "hi": 8.9,
-"p8": 38,
+"p8": 39,
 "q": 7.3,
 "fit": -0.5,
 "pub": {
@@ -8157,18 +8128,74 @@
 "group": "Worth a look"
 },
 {
+"t": "Slay the Spire 2",
+"y": 2026,
+"plat": "other",
+"tag": "PC only · Early Access · deckbuilder",
+"why": "A sequel to your 10, with five characters already in Early Access (since March 2026) and co-op.",
+"risk": "It's Early Access until 2027 or later, and some call it a remake more than a sequel.",
+"pred": 6.8,
+"exact": 6.806,
+"lo": 4.6,
+"hi": 8.9,
+"p8": 39,
+"q": 6.1,
+"fit": 0.7,
+"pub": {
+"steam": [
+66,
+220172,
+2868840
+],
+"imdb_z": -0.13,
+"pop": 1.13
+},
+"judged": true,
+"comps": [
+{
+"t": "Slay the Spire",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Monster Train",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Griftlands",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Cobalt Core",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Inscryption",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [
+"Slay the Spire"
+],
+"group": "Worth a look"
+},
+{
 "t": "A Way Out",
 "y": 2018,
 "plat": "other",
 "tag": "PC, PS, Xbox · co-op adventure",
 "why": "A split-screen prison-break story built only for two players.",
 "risk": "Earlier and rougher than It Takes Two.",
-"pred": 5.7,
-"exact": 5.734,
-"lo": 3.5,
+"pred": 5.8,
+"exact": 5.813,
+"lo": 3.6,
 "hi": 7.9,
 "p8": 15,
-"q": 6.6,
+"q": 6.7,
 "fit": -0.9,
 "pub": {
 "critic": 79,
@@ -8212,54 +8239,49 @@
 "group": "Wildcard"
 },
 {
-"t": "Sackboy: A Big Adventure",
-"y": 2020,
+"t": "The Last Guardian",
+"y": 2016,
 "plat": "other",
-"tag": "PS, PC · 3D platformer",
-"why": "A 3D World-style platformer with great co-op and music levels.",
-"risk": "Not very original.",
+"tag": "PS · companion adventure",
+"why": "A boy and a giant cat-bird creature solve puzzles together. Very emotional.",
+"risk": "Frustrating controls and camera.",
 "pred": 5.7,
-"exact": 5.665,
-"lo": 3.4,
+"exact": 5.715,
+"lo": 3.5,
 "hi": 7.8,
 "p8": 14,
-"q": 5.7,
-"fit": 0.0,
+"q": 6.7,
+"fit": -1.0,
 "pub": {
-"critic": 80,
-"steam": [
-82,
-2974,
-1599660
-],
-"imdb_z": -0.53,
-"pop": -0.64
+"critic": 81,
+"imdb_z": -0.12,
+"pop": 0.51
 },
 "judged": true,
 "comps": [
 {
-"t": "Super Mario Bros. Wonder",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "A Hat in Time",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Super Mario Galaxy 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Overcooked 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Tinykin",
+"t": "Inside",
 "s": 8,
+"cat": "games"
+},
+{
+"t": "Stray",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Skyward Sword",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "The Last Campfire",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Limbo",
+"s": 7,
 "cat": "games"
 }
 ],
@@ -8274,8 +8296,8 @@
 "why": "Build a spellbook and solve tactical wizard battles turn by turn.",
 "risk": "Ugly, and deep.",
 "pred": 5.5,
-"exact": 5.48,
-"lo": 3.2,
+"exact": 5.517,
+"lo": 3.3,
 "hi": 7.6,
 "p8": 12,
 "q": 5.6,
@@ -8328,10 +8350,10 @@
 "why": "The other Park Chan-wook masterpiece. Its twist structure is in the same league as Memento and The Handmaiden.",
 "risk": "Brutal violence, and one infamous scene.",
 "pred": 8.3,
-"exact": 8.279,
+"exact": 8.267,
 "lo": 6.7,
 "hi": 9.7,
-"p8": 75,
+"p8": 76,
 "q": 7.3,
 "fit": 1.0,
 "pub": {
@@ -8375,7 +8397,7 @@
 "why": "Four boys go looking for a body. The defining friendship film.",
 "risk": "Gentle by modern standards.",
 "pred": 8.2,
-"exact": 8.226,
+"exact": 8.215,
 "lo": 6.7,
 "hi": 9.7,
 "p8": 75,
@@ -8422,7 +8444,7 @@
 "why": "Edward Norton as a neo-Nazi trying to pull his brother back out.",
 "risk": "Brutal, and blunt about its message.",
 "pred": 8.1,
-"exact": 8.115,
+"exact": 8.104,
 "lo": 6.6,
 "hi": 9.6,
 "p8": 72,
@@ -8469,7 +8491,7 @@
 "why": "An Oscar-winning murder mystery and a love story told across 25 years.",
 "risk": "Slow first act.",
 "pred": 8.1,
-"exact": 8.111,
+"exact": 8.103,
 "lo": 6.6,
 "hi": 9.6,
 "p8": 72,
@@ -8516,7 +8538,7 @@
 "why": "A Beirut street kid sues his parents for giving him life.",
 "risk": "Devastating.",
 "pred": 8.1,
-"exact": 8.082,
+"exact": 8.076,
 "lo": 6.5,
 "hi": 9.5,
 "p8": 70,
@@ -8562,13 +8584,13 @@
 "tag": "India · family mystery",
 "why": "A forest officer's new wife looks into his father's missing gun and his missing son. Each answer changes what you thought the film was about.",
 "risk": "Quiet for the first half hour, and it's in Malayalam.",
-"pred": 8.1,
-"exact": 8.064,
+"pred": 8.0,
+"exact": 8.049,
 "lo": 6.5,
 "hi": 9.5,
-"p8": 70,
+"p8": 69,
 "q": 7.2,
-"fit": 0.9,
+"fit": 0.8,
 "pub": {
 "imdb_z": 0.26
 },
@@ -8610,7 +8632,7 @@
 "why": "Villeneuve's devastating mystery, built like a puzzle box with a reveal that floors people.",
 "risk": "Heavy subject matter (civil war).",
 "pred": 8.0,
-"exact": 8.032,
+"exact": 8.026,
 "lo": 6.5,
 "hi": 9.5,
 "p8": 68,
@@ -8657,12 +8679,12 @@
 "why": "A Dublin teen starts a band in 1985 to impress a girl. Great original songs.",
 "risk": "A feel-good fantasy by the end.",
 "pred": 8.0,
-"exact": 7.958,
+"exact": 7.951,
 "lo": 6.4,
 "hi": 9.4,
 "p8": 67,
-"q": 7.2,
-"fit": 0.8,
+"q": 7.1,
+"fit": 0.9,
 "pub": {
 "imdb_z": 0.11
 },
@@ -8704,7 +8726,7 @@
 "why": "A lonely Melbourne girl and a New Yorker with Asperger's write to each other for 20 years. Funny, then devastating.",
 "risk": "Much sadder than it looks.",
 "pred": 7.9,
-"exact": 7.945,
+"exact": 7.942,
 "lo": 6.4,
 "hi": 9.4,
 "p8": 67,
@@ -8751,7 +8773,7 @@
 "why": "A disabled gamer dies at 25, and his parents discover he'd had a whole life and real friends inside World of Warcraft. It won the directing and audience awards at Sundance.",
 "risk": "You'll cry. Some of it plays out as game animation.",
 "pred": 7.9,
-"exact": 7.933,
+"exact": 7.928,
 "lo": 6.4,
 "hi": 9.4,
 "p8": 67,
@@ -8798,7 +8820,7 @@
 "why": "A quiet student befriends a classmate with a terminal illness. Designed to wreck you.",
 "risk": "A familiar sick-lit setup.",
 "pred": 7.9,
-"exact": 7.929,
+"exact": 7.922,
 "lo": 6.4,
 "hi": 9.4,
 "p8": 67,
@@ -8845,10 +8867,10 @@
 "why": "A redemption story about bullying and deafness, the most emotional modern anime outside Ghibli.",
 "risk": "Long (2h10m).",
 "pred": 7.9,
-"exact": 7.902,
+"exact": 7.899,
 "lo": 6.3,
 "hi": 9.4,
-"p8": 66,
+"p8": 67,
 "q": 7.3,
 "fit": 0.6,
 "pub": {
@@ -8886,60 +8908,13 @@
 "group": "Strong"
 },
 {
-"t": "Memoir of a Snail",
-"y": 2024,
-"tag": "Australia · stop-motion tragicomedy",
-"why": "From the maker of Mary and Max: a lonely snail collector looks back on being separated from her twin brother. Funny and very sad.",
-"risk": "For adults only, and bleak for long stretches.",
-"pred": 7.9,
-"exact": 7.884,
-"lo": 6.3,
-"hi": 9.3,
-"p8": 65,
-"q": 7.1,
-"fit": 0.8,
-"pub": {
-"imdb_z": -0.07
-},
-"judged": true,
-"comps": [
-{
-"t": "Me and Earl and the Dying Girl",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Amélie",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "The Whale",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Isle of Dogs",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "The Perks of Being a Wallflower",
-"s": 9,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
 "t": "WALL·E",
 "y": 2008,
 "tag": "US · animation",
 "why": "The nearly wordless first half is some of Pixar's best work.",
 "risk": "The spaceship half is more ordinary.",
 "pred": 7.9,
-"exact": 7.88,
+"exact": 7.881,
 "lo": 6.3,
 "hi": 9.3,
 "p8": 65,
@@ -8980,18 +8955,65 @@
 "group": "Strong"
 },
 {
+"t": "Memoir of a Snail",
+"y": 2024,
+"tag": "Australia · stop-motion tragicomedy",
+"why": "From the maker of Mary and Max: a lonely snail collector looks back on being separated from her twin brother. Funny and very sad.",
+"risk": "For adults only, and bleak for long stretches.",
+"pred": 7.9,
+"exact": 7.879,
+"lo": 6.3,
+"hi": 9.3,
+"p8": 65,
+"q": 7.1,
+"fit": 0.8,
+"pub": {
+"imdb_z": -0.07
+},
+"judged": true,
+"comps": [
+{
+"t": "Me and Earl and the Dying Girl",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Amélie",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "The Whale",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Isle of Dogs",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Perks of Being a Wallflower",
+"s": 9,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Drishyam",
 "y": 2015,
 "tag": "India · thriller",
 "why": "A cable operator outsmarts the police to protect his family. A clever twist thriller.",
 "risk": "Songs and a long runtime.",
-"pred": 7.9,
-"exact": 7.851,
+"pred": 7.8,
+"exact": 7.836,
 "lo": 6.3,
 "hi": 9.3,
 "p8": 63,
 "q": 7.3,
-"fit": 0.6,
+"fit": 0.5,
 "pub": {
 "imdb_z": 0.66
 },
@@ -9033,10 +9055,10 @@
 "why": "Top-tier emotional impact and acting, and it isn't on your list.",
 "risk": "Some '90s sentimentality.",
 "pred": 7.8,
-"exact": 7.838,
+"exact": 7.834,
 "lo": 6.3,
 "hi": 9.3,
-"p8": 62,
+"p8": 63,
 "q": 7.4,
 "fit": 0.4,
 "pub": {
@@ -9074,60 +9096,13 @@
 "group": "Strong"
 },
 {
-"t": "Minding the Gap",
-"y": 2018,
-"tag": "US · skateboarding documentary",
-"why": "Three friends film themselves skating as teenagers, and the footage slowly turns into a film about growing up around violence at home.",
-"risk": "Deals directly with domestic abuse.",
-"pred": 7.8,
-"exact": 7.83,
-"lo": 6.3,
-"hi": 9.3,
-"p8": 62,
-"q": 7.2,
-"fit": 0.6,
-"pub": {
-"imdb_z": 0.24
-},
-"judged": true,
-"comps": [
-{
-"t": "Short Term 12",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Moonlight",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Dìdi",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Lady Bird",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Minari",
-"s": 7,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
 "t": "Look Back",
 "y": 2024,
 "tag": "Japan · anime · 58 min",
 "why": "An hour-long anime about two girls who draw manga. It's one of the most moving films of the decade, per minute.",
 "risk": "It's short, so watch it for impact, not scope.",
 "pred": 7.8,
-"exact": 7.825,
+"exact": 7.826,
 "lo": 6.3,
 "hi": 9.3,
 "p8": 61,
@@ -9168,46 +9143,46 @@
 "group": "Strong"
 },
 {
-"t": "The Usual Suspects",
-"y": 1995,
-"tag": "US · crime twist",
-"why": "One of the great twist endings, in the Fight Club and Prestige tradition.",
-"risk": "The twist is easy to have spoiled.",
+"t": "Minding the Gap",
+"y": 2018,
+"tag": "US · skateboarding documentary",
+"why": "Three friends film themselves skating as teenagers, and the footage slowly turns into a film about growing up around violence at home.",
+"risk": "Deals directly with domestic abuse.",
 "pred": 7.8,
-"exact": 7.825,
+"exact": 7.823,
 "lo": 6.3,
 "hi": 9.3,
 "p8": 61,
-"q": 7.4,
-"fit": 0.4,
+"q": 7.2,
+"fit": 0.6,
 "pub": {
-"imdb_z": 1.24
+"imdb_z": 0.24
 },
 "judged": true,
 "comps": [
 {
-"t": "Pulp Fiction",
-"s": 6,
-"cat": "movies"
-},
-{
-"t": "The Prestige",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Memento",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Shutter Island",
+"t": "Short Term 12",
 "s": 8,
 "cat": "movies"
 },
 {
-"t": "Fight Club",
-"s": 10,
+"t": "Moonlight",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Dìdi",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Lady Bird",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Minari",
+"s": 7,
 "cat": "movies"
 }
 ],
@@ -9221,7 +9196,7 @@
 "why": "A teacher is falsely accused, and a small town turns on him. Mads Mikkelsen.",
 "risk": "Very hard to watch.",
 "pred": 7.8,
-"exact": 7.825,
+"exact": 7.821,
 "lo": 6.3,
 "hi": 9.3,
 "p8": 61,
@@ -9262,18 +9237,65 @@
 "group": "Strong"
 },
 {
+"t": "The Usual Suspects",
+"y": 1995,
+"tag": "US · crime twist",
+"why": "One of the great twist endings, in the Fight Club and Prestige tradition.",
+"risk": "The twist is easy to have spoiled.",
+"pred": 7.8,
+"exact": 7.809,
+"lo": 6.3,
+"hi": 9.3,
+"p8": 61,
+"q": 7.4,
+"fit": 0.4,
+"pub": {
+"imdb_z": 1.24
+},
+"judged": true,
+"comps": [
+{
+"t": "Pulp Fiction",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "The Prestige",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Shutter Island",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Fight Club",
+"s": 10,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Nine Queens",
 "y": 2000,
 "tag": "Argentina · con artists",
 "why": "Two small-time swindlers stumble into one huge scam over a single day in Buenos Aires.",
 "risk": "Talky, and the final twist divides people.",
 "pred": 7.8,
-"exact": 7.822,
+"exact": 7.806,
 "lo": 6.3,
 "hi": 9.3,
 "p8": 60,
-"q": 7.2,
-"fit": 0.6,
+"q": 7.1,
+"fit": 0.7,
 "pub": {
 "imdb_z": 0.11
 },
@@ -9315,10 +9337,10 @@
 "why": "Hosoda's single-mother fable, and one of anime's biggest tearjerkers.",
 "risk": "Gentle pacing.",
 "pred": 7.8,
-"exact": 7.781,
+"exact": 7.782,
 "lo": 6.2,
 "hi": 9.2,
-"p8": 59,
+"p8": 60,
 "q": 7.2,
 "fit": 0.6,
 "pub": {
@@ -9356,13 +9378,60 @@
 "group": "Strong"
 },
 {
+"t": "Inside Out",
+"y": 2015,
+"tag": "US · Pixar",
+"why": "The Pixar film with the most original premise, and it isn't in your ratings.",
+"risk": "Your Pixar ratings cap around 8.",
+"pred": 7.8,
+"exact": 7.761,
+"lo": 6.2,
+"hi": 9.2,
+"p8": 59,
+"q": 7.2,
+"fit": 0.6,
+"pub": {
+"imdb_z": 0.49
+},
+"judged": true,
+"comps": [
+{
+"t": "Soul",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Up",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Eighth Grade",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Coco",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Finding Nemo",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "You Can See Everything",
 "y": 2026,
 "tag": "US · documentary comedy",
 "why": "Nathan Fielder films Elizabeth Holmes at home in the weeks before prison, and it keeps getting stranger. You gave both of his shows a 10. New York's film critics named it the best film of 2026.",
 "risk": "Almost three hours of very awkward people.",
 "pred": 7.8,
-"exact": 7.77,
+"exact": 7.76,
 "lo": 6.2,
 "hi": 9.2,
 "p8": 59,
@@ -9403,63 +9472,16 @@
 "group": "Strong"
 },
 {
-"t": "Inside Out",
-"y": 2015,
-"tag": "US · Pixar",
-"why": "The Pixar film with the most original premise, and it isn't in your ratings.",
-"risk": "Your Pixar ratings cap around 8.",
-"pred": 7.8,
-"exact": 7.76,
-"lo": 6.2,
-"hi": 9.2,
-"p8": 58,
-"q": 7.2,
-"fit": 0.6,
-"pub": {
-"imdb_z": 0.49
-},
-"judged": true,
-"comps": [
-{
-"t": "Soul",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Up",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Eighth Grade",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Coco",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Finding Nemo",
-"s": 8,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
 "t": "Dead Poets Society",
 "y": 1989,
 "tag": "US · coming-of-age",
 "why": "A classic coming-of-age tearjerker, squarely the kind you rate 9 and up.",
 "risk": "Earnest to the point of cliché for some.",
 "pred": 7.8,
-"exact": 7.755,
+"exact": 7.75,
 "lo": 6.2,
 "hi": 9.2,
-"p8": 58,
+"p8": 59,
 "q": 7.2,
 "fit": 0.6,
 "pub": {
@@ -9502,13 +9524,13 @@
 "tag": "Italy · coming-of-age",
 "why": "A boy and a projectionist in a Sicilian village. Famous ending.",
 "risk": "Old-fashioned.",
-"pred": 7.8,
-"exact": 7.754,
+"pred": 7.7,
+"exact": 7.749,
 "lo": 6.2,
 "hi": 9.2,
-"p8": 58,
+"p8": 59,
 "q": 7.4,
-"fit": 0.4,
+"fit": 0.3,
 "pub": {
 "imdb_z": 1.23
 },
@@ -9541,7 +9563,7 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
 },
 {
 "t": "Before Sunset",
@@ -9550,10 +9572,10 @@
 "why": "They meet again nine years later with 80 minutes to spare. The ending is perfect.",
 "risk": "See Before Sunrise first.",
 "pred": 7.7,
-"exact": 7.744,
+"exact": 7.741,
 "lo": 6.2,
 "hi": 9.2,
-"p8": 58,
+"p8": 59,
 "q": 7.2,
 "fit": 0.5,
 "pub": {
@@ -9597,10 +9619,10 @@
 "why": "A Belfast rap trio play themselves in a wild, drug-fueled version of how they started rapping in Irish.",
 "risk": "Loud and crude, and you'll want subtitles.",
 "pred": 7.7,
-"exact": 7.744,
+"exact": 7.734,
 "lo": 6.2,
 "hi": 9.2,
-"p8": 58,
+"p8": 59,
 "q": 7.0,
 "fit": 0.7,
 "pub": {
@@ -9644,12 +9666,12 @@
 "why": "Humanity can't have children, and one woman is pregnant. The long takes are famous for a reason.",
 "risk": "Relentlessly grim.",
 "pred": 7.7,
-"exact": 7.705,
+"exact": 7.702,
 "lo": 6.1,
 "hi": 9.2,
-"p8": 57,
-"q": 7.2,
-"fit": 0.5,
+"p8": 58,
+"q": 7.1,
+"fit": 0.6,
 "pub": {
 "imdb_z": 0.11
 },
@@ -9691,10 +9713,10 @@
 "why": "A painter secretly studies the bride she must paint. The last shot is an all-timer.",
 "risk": "Deliberately slow first hour.",
 "pred": 7.7,
-"exact": 7.681,
+"exact": 7.679,
 "lo": 6.1,
 "hi": 9.1,
-"p8": 57,
+"p8": 58,
 "q": 7.2,
 "fit": 0.5,
 "pub": {
@@ -9732,110 +9754,16 @@
 "group": "Worth a look"
 },
 {
-"t": "The Way Way Back",
-"y": 2013,
-"tag": "US · coming of age",
-"why": "An awkward teen finds a second family at a run-down water park.",
-"risk": "Familiar beats.",
-"pred": 7.7,
-"exact": 7.681,
-"lo": 6.1,
-"hi": 9.1,
-"p8": 57,
-"q": 6.9,
-"fit": 0.8,
-"pub": {
-"imdb_z": -0.82
-},
-"judged": true,
-"comps": [
-{
-"t": "Superbad",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "The Edge of Seventeen",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Lady Bird",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "The Perks of Being a Wallflower",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Dìdi",
-"s": 9,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Waltz with Bashir",
-"y": 2008,
-"tag": "Israel · animated documentary",
-"why": "A director can't remember his part in the 1982 Lebanon war, so he interviews old army friends to piece it together.",
-"risk": "The ending switches to real footage of a massacre.",
-"pred": 7.7,
-"exact": 7.681,
-"lo": 6.1,
-"hi": 9.1,
-"p8": 57,
-"q": 7.2,
-"fit": 0.5,
-"pub": {
-"imdb_z": 0.29
-},
-"judged": true,
-"comps": [
-{
-"t": "Grave of the Fireflies",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "First They Killed My Father",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "1917",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Memento",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "The Pianist",
-"s": 6,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Flee",
 "y": 2021,
 "tag": "Denmark · animated documentary",
 "why": "A man tells a friend, for the first time, how he really escaped Afghanistan as a boy. Animated to protect who he is.",
 "risk": "Heavy, though it ends gently.",
 "pred": 7.7,
-"exact": 7.68,
+"exact": 7.676,
 "lo": 6.1,
 "hi": 9.1,
-"p8": 57,
+"p8": 58,
 "q": 7.1,
 "fit": 0.6,
 "pub": {
@@ -9873,16 +9801,16 @@
 "group": "Worth a look"
 },
 {
-"t": "Perfect Blue",
-"y": 1997,
-"tag": "Japan · anime psychological thriller",
-"why": "Satoshi Kon's idol-stalker thriller. Black Swan borrowed from it.",
-"risk": "Disturbing, and close to horror.",
+"t": "Waltz with Bashir",
+"y": 2008,
+"tag": "Israel · animated documentary",
+"why": "A director can't remember his part in the 1982 Lebanon war, so he interviews old army friends to piece it together.",
+"risk": "The ending switches to real footage of a massacre.",
 "pred": 7.7,
-"exact": 7.675,
+"exact": 7.674,
 "lo": 6.1,
 "hi": 9.1,
-"p8": 57,
+"p8": 58,
 "q": 7.2,
 "fit": 0.5,
 "pub": {
@@ -9891,28 +9819,28 @@
 "judged": true,
 "comps": [
 {
-"t": "Black Swan",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Fight Club",
+"t": "Grave of the Fireflies",
 "s": 10,
 "cat": "movies"
 },
 {
-"t": "Shutter Island",
-"s": 8,
+"t": "First They Killed My Father",
+"s": 7,
 "cat": "movies"
 },
 {
-"t": "Psycho",
-"s": 6,
+"t": "1917",
+"s": 8,
 "cat": "movies"
 },
 {
 "t": "Memento",
 "s": 10,
+"cat": "movies"
+},
+{
+"t": "The Pianist",
+"s": 6,
 "cat": "movies"
 }
 ],
@@ -9926,10 +9854,10 @@
 "why": "A man is stranded on an island in the middle of Seoul, and a recluse watches him by telephoto lens. Original, funny and moving.",
 "risk": "The quirky tone won't suit everyone.",
 "pred": 7.7,
-"exact": 7.67,
+"exact": 7.673,
 "lo": 6.1,
 "hi": 9.1,
-"p8": 57,
+"p8": 58,
 "q": 7.1,
 "fit": 0.6,
 "pub": {
@@ -9967,16 +9895,110 @@
 "group": "Worth a look"
 },
 {
+"t": "The Way Way Back",
+"y": 2013,
+"tag": "US · coming of age",
+"why": "An awkward teen finds a second family at a run-down water park.",
+"risk": "Familiar beats.",
+"pred": 7.7,
+"exact": 7.672,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 58,
+"q": 6.9,
+"fit": 0.8,
+"pub": {
+"imdb_z": -0.82
+},
+"judged": true,
+"comps": [
+{
+"t": "Superbad",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Edge of Seventeen",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Lady Bird",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "The Perks of Being a Wallflower",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Dìdi",
+"s": 9,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Perfect Blue",
+"y": 1997,
+"tag": "Japan · anime psychological thriller",
+"why": "Satoshi Kon's idol-stalker thriller. Black Swan borrowed from it.",
+"risk": "Disturbing, and close to horror.",
+"pred": 7.7,
+"exact": 7.669,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 58,
+"q": 7.2,
+"fit": 0.5,
+"pub": {
+"imdb_z": 0.29
+},
+"judged": true,
+"comps": [
+{
+"t": "Black Swan",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Fight Club",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Shutter Island",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Psycho",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Dear Zachary",
 "y": 2008,
 "tag": "US · true crime documentary",
 "why": "A filmmaker starts a tribute to his murdered best friend, made for the friend's baby son. Don't read anything about it first.",
 "risk": "One of the most upsetting films there is.",
 "pred": 7.7,
-"exact": 7.664,
+"exact": 7.659,
 "lo": 6.1,
 "hi": 9.1,
-"p8": 57,
+"p8": 58,
 "q": 7.4,
 "fit": 0.3,
 "pub": {
@@ -10019,13 +10041,13 @@
 "tag": "UK · AI thriller",
 "why": "A programmer is asked to test whether a robot is conscious, and it plays him. Feels like a top Black Mirror episode.",
 "risk": "Cold.",
-"pred": 7.7,
-"exact": 7.656,
+"pred": 7.6,
+"exact": 7.648,
 "lo": 6.1,
 "hi": 9.1,
 "p8": 56,
 "q": 7.1,
-"fit": 0.6,
+"fit": 0.5,
 "pub": {
 "imdb_z": -0.27
 },
@@ -10061,60 +10083,13 @@
 "group": "Worth a look"
 },
 {
-"t": "Maharaja",
-"y": 2024,
-"tag": "India · revenge thriller",
-"why": "A barber walks into a police station to report a stolen dustbin and won't leave. The timeline is a puzzle that clicks at the end.",
-"risk": "Brutal, including sexual violence.",
-"pred": 7.6,
-"exact": 7.641,
-"lo": 6.1,
-"hi": 9.1,
-"p8": 56,
-"q": 7.3,
-"fit": 0.3,
-"pub": {
-"imdb_z": 0.84
-},
-"judged": true,
-"comps": [
-{
-"t": "Mother",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Memento",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Pulp Fiction",
-"s": 6,
-"cat": "movies"
-},
-{
-"t": "Memories of Murder",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Promising Young Woman",
-"s": 7,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Homebound",
 "y": 2025,
 "tag": "India · friendship drama",
 "why": "Two childhood friends, one Muslim and one Dalit, chase police jobs to earn some respect. Based on a true story from the pandemic.",
 "risk": "Heartbreaking from the midpoint on.",
 "pred": 7.6,
-"exact": 7.637,
+"exact": 7.632,
 "lo": 6.1,
 "hi": 9.1,
 "p8": 56,
@@ -10155,13 +10130,60 @@
 "group": "Worth a look"
 },
 {
+"t": "Maharaja",
+"y": 2024,
+"tag": "India · revenge thriller",
+"why": "A barber walks into a police station to report a stolen dustbin and won't leave. The timeline is a puzzle that clicks at the end.",
+"risk": "Brutal, including sexual violence.",
+"pred": 7.6,
+"exact": 7.629,
+"lo": 6.1,
+"hi": 9.1,
+"p8": 56,
+"q": 7.3,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.84
+},
+"judged": true,
+"comps": [
+{
+"t": "Mother",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Memento",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Pulp Fiction",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Memories of Murder",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "Promising Young Woman",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "For Sama",
 "y": 2019,
 "tag": "UK/Syria · war documentary",
 "why": "A young mother films five years of war in Aleppo as a letter to her baby daughter.",
 "risk": "Real footage of wounded and dying children.",
 "pred": 7.6,
-"exact": 7.629,
+"exact": 7.624,
 "lo": 6.1,
 "hi": 9.1,
 "p8": 56,
@@ -10208,7 +10230,7 @@
 "why": "A Detroit singer flopped at home and never knew he was a superstar in South Africa, where fans believed he was dead. It won the documentary Oscar.",
 "risk": "It leaves out that he was also popular in Australia.",
 "pred": 7.6,
-"exact": 7.614,
+"exact": 7.608,
 "lo": 6.1,
 "hi": 9.1,
 "p8": 56,
@@ -10249,107 +10271,13 @@
 "group": "Worth a look"
 },
 {
-"t": "Wildwood",
-"y": 2026,
-"tag": "US · stop-motion fantasy",
-"why": "A girl goes into a magical forest outside Portland to get her baby brother back. From Laika, the studio behind Coraline and Kubo.",
-"risk": "A fairly familiar quest story.",
-"pred": 7.6,
-"exact": 7.61,
-"lo": 6.0,
-"hi": 9.1,
-"p8": 56,
-"q": 7.4,
-"fit": 0.2,
-"pub": {
-"imdb_z": 0.99
-},
-"judged": true,
-"comps": [
-{
-"t": "Isle of Dogs",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Spirited Away",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Pan's Labyrinth",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Moonrise Kingdom",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Princess Mononoke",
-"s": 8,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Dear Ex",
-"y": 2018,
-"tag": "Taiwan · family dramedy",
-"why": "A teenager moves in with the man his late father loved, while his mother fights over the insurance.",
-"risk": "Shifts tone a lot.",
-"pred": 7.6,
-"exact": 7.608,
-"lo": 6.0,
-"hi": 9.1,
-"p8": 56,
-"q": 6.9,
-"fit": 0.7,
-"pub": {
-"imdb_z": -0.75
-},
-"judged": true,
-"comps": [
-{
-"t": "Marriage Story",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Everything Everywhere All at Once",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "American Girl",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Lady Bird",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "Farewell My Concubine",
-"s": 8,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Flow",
 "y": 2024,
 "tag": "Latvia · animation",
 "why": "A cat survives a flood with a boatful of animals, with no dialogue at all. It won the animation Oscar.",
 "risk": "No words and little plot.",
 "pred": 7.6,
-"exact": 7.599,
+"exact": 7.602,
 "lo": 6.0,
 "hi": 9.1,
 "p8": 56,
@@ -10392,18 +10320,112 @@
 "group": "Worth a look"
 },
 {
+"t": "Dear Ex",
+"y": 2018,
+"tag": "Taiwan · family dramedy",
+"why": "A teenager moves in with the man his late father loved, while his mother fights over the insurance.",
+"risk": "Shifts tone a lot.",
+"pred": 7.6,
+"exact": 7.602,
+"lo": 6.0,
+"hi": 9.1,
+"p8": 56,
+"q": 6.9,
+"fit": 0.7,
+"pub": {
+"imdb_z": -0.75
+},
+"judged": true,
+"comps": [
+{
+"t": "Marriage Story",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Everything Everywhere All at Once",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "American Girl",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Lady Bird",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "Farewell My Concubine",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Wildwood",
+"y": 2026,
+"tag": "US · stop-motion fantasy",
+"why": "A girl goes into a magical forest outside Portland to get her baby brother back. From Laika, the studio behind Coraline and Kubo.",
+"risk": "A fairly familiar quest story.",
+"pred": 7.6,
+"exact": 7.601,
+"lo": 6.0,
+"hi": 9.1,
+"p8": 56,
+"q": 7.4,
+"fit": 0.2,
+"pub": {
+"imdb_z": 0.99
+},
+"judged": true,
+"comps": [
+{
+"t": "Isle of Dogs",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Spirited Away",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Pan's Labyrinth",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Moonrise Kingdom",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Princess Mononoke",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Exit Through the Gift Shop",
 "y": 2010,
 "tag": "UK · documentary comedy",
 "why": "A shopkeeper films street artists until Banksy turns the camera around on him. People still argue over whether it's a prank.",
 "risk": "If you don't care about street art, it starts slowly.",
 "pred": 7.6,
-"exact": 7.594,
+"exact": 7.585,
 "lo": 6.0,
 "hi": 9.0,
 "p8": 56,
-"q": 7.2,
-"fit": 0.4,
+"q": 7.1,
+"fit": 0.5,
 "pub": {
 "imdb_z": 0.11
 },
@@ -10439,60 +10461,13 @@
 "group": "Worth a look"
 },
 {
-"t": "12th Fail",
-"y": 2023,
-"tag": "India · underdog drama",
-"why": "A true story of a poor student's climb to the civil service. A beloved recent hit.",
-"risk": "Melodrama and songs.",
-"pred": 7.6,
-"exact": 7.588,
-"lo": 6.0,
-"hi": 9.0,
-"p8": 56,
-"q": 7.5,
-"fit": 0.1,
-"pub": {
-"imdb_z": 1.41
-},
-"judged": true,
-"comps": [
-{
-"t": "3 Idiots",
-"s": 8,
-"cat": "movies"
-},
-{
-"t": "Slumdog Millionaire",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "King Richard",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "Hidden Figures",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "CODA",
-"s": 7,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Little Miss Sunshine",
 "y": 2006,
 "tag": "US · family dramedy",
 "why": "A family falls apart, and back together, in a yellow van on the way to a child beauty pageant.",
 "risk": "Its quirky indie style has been copied a lot since.",
 "pred": 7.6,
-"exact": 7.588,
+"exact": 7.584,
 "lo": 6.0,
 "hi": 9.0,
 "p8": 56,
@@ -10533,13 +10508,60 @@
 "group": "Worth a look"
 },
 {
+"t": "12th Fail",
+"y": 2023,
+"tag": "India · underdog drama",
+"why": "A true story of a poor student's climb to the civil service. A beloved recent hit.",
+"risk": "Melodrama and songs.",
+"pred": 7.6,
+"exact": 7.578,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 56,
+"q": 7.5,
+"fit": 0.1,
+"pub": {
+"imdb_z": 1.41
+},
+"judged": true,
+"comps": [
+{
+"t": "3 Idiots",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "Slumdog Millionaire",
+"s": 9,
+"cat": "movies"
+},
+{
+"t": "King Richard",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "Hidden Figures",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "CODA",
+"s": 7,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Laapataa Ladies",
 "y": 2024,
 "tag": "India · comedy-drama",
 "why": "Two brides get swapped on a train. A warm, sharp village comedy.",
 "risk": "Gentle stakes.",
 "pred": 7.6,
-"exact": 7.586,
+"exact": 7.577,
 "lo": 6.0,
 "hi": 9.0,
 "p8": 56,
@@ -10580,16 +10602,63 @@
 "group": "Worth a look"
 },
 {
+"t": "The Voice of Hind Rajab",
+"y": 2025,
+"tag": "Tunisia · docudrama",
+"why": "Red Crescent workers in Ramallah try to save a five-year-old girl in Gaza. It uses the real call recordings.",
+"risk": "Devastating, and set entirely in a call center.",
+"pred": 7.6,
+"exact": 7.566,
+"lo": 6.0,
+"hi": 9.0,
+"p8": 55,
+"q": 7.3,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.6
+},
+"judged": true,
+"comps": [
+{
+"t": "Hotel Mumbai",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "Grave of the Fireflies",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "First They Killed My Father",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "I'm Still Here",
+"s": 7,
+"cat": "movies"
+},
+{
+"t": "After Lucia",
+"s": 8,
+"cat": "movies"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Seven",
 "y": 1995,
 "tag": "US · thriller",
 "why": "Fincher's serial-killer procedural with a famous ending. Fight Club 10 is the same director.",
 "risk": "Your Silence of the Lambs 6 is the warning sign.",
 "pred": 7.6,
-"exact": 7.573,
+"exact": 7.565,
 "lo": 6.0,
 "hi": 9.0,
-"p8": 54,
+"p8": 55,
 "q": 7.5,
 "fit": 0.1,
 "pub": {
@@ -10629,93 +10698,46 @@
 "group": "Worth a look"
 },
 {
-"t": "The Voice of Hind Rajab",
-"y": 2025,
-"tag": "Tunisia · docudrama",
-"why": "Red Crescent workers in Ramallah try to save a five-year-old girl in Gaza. It uses the real call recordings.",
-"risk": "Devastating, and set entirely in a call center.",
-"pred": 7.6,
-"exact": 7.573,
-"lo": 6.0,
-"hi": 9.0,
-"p8": 54,
-"q": 7.3,
-"fit": 0.3,
-"pub": {
-"imdb_z": 0.6
-},
-"judged": true,
-"comps": [
-{
-"t": "Hotel Mumbai",
-"s": 6,
-"cat": "movies"
-},
-{
-"t": "Grave of the Fireflies",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "First They Killed My Father",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "I'm Still Here",
-"s": 7,
-"cat": "movies"
-},
-{
-"t": "After Lucia",
-"s": 8,
-"cat": "movies"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "20 Days in Mariupol",
-"y": 2023,
-"tag": "Ukraine · war documentary",
-"why": "The last international journalists in the city film the start of the siege. It won the documentary Oscar.",
-"risk": "Very graphic, and there's no relief.",
+"t": "The Sixth Sense",
+"y": 1999,
+"tag": "US · twist drama",
+"why": "One of the most famous twist endings, set in a sad ghost story.",
+"risk": "Mild horror, and the twist may already be spoiled.",
 "pred": 7.5,
-"exact": 7.524,
+"exact": 7.517,
 "lo": 6.0,
 "hi": 9.0,
 "p8": 53,
-"q": 7.4,
-"fit": 0.1,
+"q": 7.3,
+"fit": 0.2,
 "pub": {
-"imdb_z": 1.19
+"imdb_z": 0.68
 },
 "judged": true,
 "comps": [
 {
-"t": "Hotel Mumbai",
-"s": 6,
-"cat": "movies"
-},
-{
-"t": "Grave of the Fireflies",
-"s": 10,
-"cat": "movies"
-},
-{
-"t": "Schindler's List",
-"s": 9,
-"cat": "movies"
-},
-{
-"t": "1917",
+"t": "Shutter Island",
 "s": 8,
 "cat": "movies"
 },
 {
-"t": "Contagion",
-"s": 5,
+"t": "Get Out",
+"s": 8,
+"cat": "movies"
+},
+{
+"t": "The Silence of the Lambs",
+"s": 6,
+"cat": "movies"
+},
+{
+"t": "The Prestige",
+"s": 10,
+"cat": "movies"
+},
+{
+"t": "The Green Mile",
+"s": 7,
 "cat": "movies"
 }
 ],
@@ -10729,7 +10751,7 @@
 "why": "A scholarship student runs a cheating ring, shot like a bank heist. It's about class as much as exams.",
 "risk": "The ending goes a bit moralistic.",
 "pred": 7.5,
-"exact": 7.483,
+"exact": 7.476,
 "lo": 5.9,
 "hi": 8.9,
 "p8": 52,
@@ -10776,10 +10798,10 @@
 "why": "Heroin addicts in Edinburgh, told with wild energy. Requiem for a Dream with jokes.",
 "risk": "Gross-out scenes and thick accents.",
 "pred": 7.4,
-"exact": 7.386,
+"exact": 7.378,
 "lo": 5.8,
 "hi": 8.8,
-"p8": 49,
+"p8": 48,
 "q": 7.2,
 "fit": 0.2,
 "pub": {
@@ -10872,7 +10894,7 @@
 "why": "Atlanta's mix of absurdism and grief, applied to Native teens in Oklahoma.",
 "risk": "Its loose plot structure.",
 "pred": 9.0,
-"exact": 8.998,
+"exact": 9.002,
 "lo": 7.4,
 "hi": 10,
 "p8": 88,
@@ -10919,7 +10941,7 @@
 "why": "An FBI agent investigates a homecoming queen's murder in a town where everyone is strange. A lot of modern mystery TV comes from this.",
 "risk": "Season 2 sags in the middle, and season 3 came out 25 years later.",
 "pred": 9.0,
-"exact": 8.961,
+"exact": 8.954,
 "lo": 7.4,
 "hi": 10,
 "p8": 88,
@@ -10966,7 +10988,7 @@
 "why": "A strange, bold sequel about race and masks in Tulsa. One season and done.",
 "risk": "It is a superhero show, and it helps to know the comic.",
 "pred": 8.9,
-"exact": 8.937,
+"exact": 8.931,
 "lo": 7.3,
 "hi": 10,
 "p8": 88,
@@ -11013,7 +11035,7 @@
 "why": "A Rome cartoonist overthinks his whole life, with an armadillo as his conscience. Six short episodes that sneak up on you.",
 "risk": "Fast talking and dense subtitles.",
 "pred": 8.9,
-"exact": 8.914,
+"exact": 8.917,
 "lo": 7.3,
 "hi": 10,
 "p8": 88,
@@ -11054,60 +11076,13 @@
 "group": "Best bets"
 },
 {
-"t": "Utopia",
-"y": 2013,
-"tag": "UK · conspiracy thriller · 2 seasons",
-"why": "Comic fans find a manuscript that predicts plagues, and killers come for it. Astonishing color and sound.",
-"risk": "Very violent, and cancelled on a cliffhanger.",
-"pred": 8.9,
-"exact": 8.876,
-"lo": 7.3,
-"hi": 10,
-"p8": 88,
-"q": 8.2,
-"fit": 0.7,
-"pub": {
-"imdb_z": 0.21
-},
-"judged": true,
-"comps": [
-{
-"t": "Black Mirror",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Dark",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "The End of the F***ing World",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Severance",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "1899",
-"s": 10,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Best bets"
-},
-{
 "t": "The Leftovers",
 "y": 2014,
 "tag": "HBO · drama · 3 seasons",
 "why": "Two percent of humanity vanishes. It's about grief, and seasons 2 and 3 are all-timers.",
 "risk": "Season 1 is heavy and slow.",
 "pred": 8.9,
-"exact": 8.869,
+"exact": 8.873,
 "lo": 7.3,
 "hi": 10,
 "p8": 88,
@@ -11140,6 +11115,53 @@
 },
 {
 "t": "BoJack Horseman",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Best bets"
+},
+{
+"t": "Utopia",
+"y": 2013,
+"tag": "UK · conspiracy thriller · 2 seasons",
+"why": "Comic fans find a manuscript that predicts plagues, and killers come for it. Astonishing color and sound.",
+"risk": "Very violent, and cancelled on a cliffhanger.",
+"pred": 8.9,
+"exact": 8.868,
+"lo": 7.3,
+"hi": 10,
+"p8": 88,
+"q": 8.2,
+"fit": 0.7,
+"pub": {
+"imdb_z": 0.21
+},
+"judged": true,
+"comps": [
+{
+"t": "Black Mirror",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Dark",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "The End of the F***ing World",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Severance",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "1899",
 "s": 10,
 "cat": "tv"
 }
@@ -11201,7 +11223,7 @@
 "why": "Life inside a German U-boat, mostly boredom and then terror. This is the long version of the classic film, cut as a series.",
 "risk": "Claustrophobic, and nearly five hours long.",
 "pred": 8.8,
-"exact": 8.838,
+"exact": 8.83,
 "lo": 7.2,
 "hi": 10,
 "p8": 88,
@@ -11295,7 +11317,7 @@
 "why": "One of Taiwan's biggest dramas: a time-slip romance that's also a genuine mystery box.",
 "risk": "Romance comes first.",
 "pred": 8.8,
-"exact": 8.803,
+"exact": 8.805,
 "lo": 7.2,
 "hi": 10,
 "p8": 88,
@@ -11344,10 +11366,10 @@
 "why": "A love story across 20 years, built around Utada Hikaru's songs.",
 "risk": "Slow and wistful.",
 "pred": 8.8,
-"exact": 8.769,
+"exact": 8.77,
 "lo": 7.2,
 "hi": 10,
-"p8": 88,
+"p8": 87,
 "q": 8.2,
 "fit": 0.6,
 "pub": {
@@ -11391,7 +11413,7 @@
 "why": "Teenagers are made to pilot giant machines, but it's really about depression and being afraid of other people.",
 "risk": "The last two episodes confuse everyone. The film The End of Evangelion is the other ending.",
 "pred": 8.8,
-"exact": 8.755,
+"exact": 8.753,
 "lo": 7.2,
 "hi": 10,
 "p8": 87,
@@ -11432,60 +11454,13 @@
 "group": "Strong"
 },
 {
-"t": "Avatar: The Last Airbender",
-"y": 2005,
-"tag": "US · animated fantasy adventure · 3 seasons",
-"why": "A boy who can control all four elements has to end a war. It starts as a kids' show and grows up fast, with a villain's redemption that people still talk about.",
-"risk": "The first half of season 1 is aimed at kids.",
-"pred": 8.7,
-"exact": 8.742,
-"lo": 7.1,
-"hi": 10,
-"p8": 87,
-"q": 8.6,
-"fit": 0.1,
-"pub": {
-"imdb_z": 1.91
-},
-"judged": true,
-"comps": [
-{
-"t": "Stranger Things",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Ted Lasso",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Itaewon Class",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Community",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "BoJack Horseman",
-"s": 10,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Strong"
-},
-{
 "t": "The OA",
 "y": 2016,
 "tag": "Netflix · mystery · 2 seasons",
 "why": "A missing woman returns, with sight, years later. A divisive cult mystery from the 1899-era Netflix.",
 "risk": "Cancelled on a cliffhanger.",
 "pred": 8.7,
-"exact": 8.739,
+"exact": 8.738,
 "lo": 7.1,
 "hi": 10,
 "p8": 87,
@@ -11529,13 +11504,60 @@
 "group": "Strong"
 },
 {
+"t": "Avatar: The Last Airbender",
+"y": 2005,
+"tag": "US · animated fantasy adventure · 3 seasons",
+"why": "A boy who can control all four elements has to end a war. It starts as a kids' show and grows up fast, with a villain's redemption that people still talk about.",
+"risk": "The first half of season 1 is aimed at kids.",
+"pred": 8.7,
+"exact": 8.736,
+"lo": 7.1,
+"hi": 10,
+"p8": 87,
+"q": 8.6,
+"fit": 0.1,
+"pub": {
+"imdb_z": 1.91
+},
+"judged": true,
+"comps": [
+{
+"t": "Stranger Things",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Ted Lasso",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Itaewon Class",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Community",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "BoJack Horseman",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Strong"
+},
+{
 "t": "Takopi's Original Sin",
 "y": 2025,
 "tag": "Japan · anime drama · 1 season",
 "why": "A cheerful alien tries to help a bullied girl and has no idea how bad things are. Six episodes.",
 "risk": "Child abuse and suicide. You haven't rated any anime series.",
 "pred": 8.7,
-"exact": 8.7,
+"exact": 8.703,
 "lo": 7.1,
 "hi": 10,
 "p8": 86,
@@ -11582,7 +11604,7 @@
 "why": "From the BoJack creator: rotoscoped time-bending grief, a woman trying to save her late father.",
 "risk": "Short and ambiguous.",
 "pred": 8.7,
-"exact": 8.685,
+"exact": 8.688,
 "lo": 7.1,
 "hi": 10,
 "p8": 86,
@@ -11629,7 +11651,7 @@
 "why": "Jazz-scored bounty hunters in space. One of the most influential anime ever.",
 "risk": "Episodic. (You haven't rated any anime series, so this is a less certain pick.)",
 "pred": 8.7,
-"exact": 8.674,
+"exact": 8.675,
 "lo": 7.1,
 "hi": 10,
 "p8": 86,
@@ -11676,7 +11698,7 @@
 "why": "Two former best friends reconnect in a Phuket language class. Shot like a film.",
 "risk": "The second part, set later, is weaker.",
 "pred": 8.7,
-"exact": 8.672,
+"exact": 8.674,
 "lo": 7.1,
 "hi": 10,
 "p8": 86,
@@ -11723,7 +11745,7 @@
 "why": "An animal-cast noir where every overheard conversation becomes a clue.",
 "risk": "Its cartoon look.",
 "pred": 8.7,
-"exact": 8.662,
+"exact": 8.665,
 "lo": 7.1,
 "hi": 10,
 "p8": 84,
@@ -11770,7 +11792,7 @@
 "why": "From My Mister's writer: three siblings stuck in a dull commute look for release.",
 "risk": "Very slow, by design.",
 "pred": 8.7,
-"exact": 8.653,
+"exact": 8.655,
 "lo": 7.1,
 "hi": 10,
 "p8": 84,
@@ -11816,13 +11838,13 @@
 "tag": "FXX · comedy · 3 seasons",
 "why": "Lil Dicky's semi-autobiographical show, close to Atlanta and Ramy but sillier. It finished at three seasons.",
 "risk": "Crude humor up front, and the heart comes later.",
-"pred": 8.7,
-"exact": 8.652,
+"pred": 8.6,
+"exact": 8.647,
 "lo": 7.1,
 "hi": 10,
 "p8": 84,
 "q": 8.1,
-"fit": 0.6,
+"fit": 0.5,
 "pub": {
 "imdb_z": -0.15
 },
@@ -11855,7 +11877,54 @@
 }
 ],
 "dupe": [],
-"group": "Strong"
+"group": "Worth a look"
+},
+{
+"t": "Dekalog",
+"y": 1989,
+"tag": "Poland · drama anthology · 1 season",
+"why": "Ten one-hour stories in one Warsaw housing block, each built on one of the Ten Commandments. Every one is a moral trap.",
+"risk": "Grey, slow and serious.",
+"pred": 8.6,
+"exact": 8.636,
+"lo": 7.0,
+"hi": 10,
+"p8": 83,
+"q": 8.4,
+"fit": 0.2,
+"pub": {
+"imdb_z": 1.1
+},
+"judged": true,
+"comps": [
+{
+"t": "My Mister",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Black Mirror",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Master of None",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "As You Stood By",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "Unorthodox",
+"s": 8,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
 },
 {
 "t": "Review",
@@ -11864,7 +11933,7 @@
 "why": "A critic reviews life experiences (divorce, eating 15 pancakes) and it ruins his life. In Nathan for You's lane.",
 "risk": "It gets dark.",
 "pred": 8.6,
-"exact": 8.64,
+"exact": 8.635,
 "lo": 7.0,
 "hi": 10,
 "p8": 83,
@@ -11911,7 +11980,7 @@
 "why": "A hitman who's also a decent dad and a good friend. Short episodes, dry jokes and sudden violence.",
 "risk": "Low-key. Not much is explained.",
 "pred": 8.6,
-"exact": 8.639,
+"exact": 8.635,
 "lo": 7.0,
 "hi": 10,
 "p8": 83,
@@ -11952,62 +12021,15 @@
 "group": "Worth a look"
 },
 {
-"t": "Dekalog",
-"y": 1989,
-"tag": "Poland · drama anthology · 1 season",
-"why": "Ten one-hour stories in one Warsaw housing block, each built on one of the Ten Commandments. Every one is a moral trap.",
-"risk": "Grey, slow and serious.",
-"pred": 8.6,
-"exact": 8.637,
-"lo": 7.0,
-"hi": 10,
-"p8": 83,
-"q": 8.4,
-"fit": 0.2,
-"pub": {
-"imdb_z": 1.1
-},
-"judged": true,
-"comps": [
-{
-"t": "My Mister",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Black Mirror",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Master of None",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "As You Stood By",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "Unorthodox",
-"s": 8,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Ping Pong the Animation",
 "y": 2014,
 "tag": "Anime · sports drama · 1 season",
 "why": "Two table-tennis friends and what talent costs. 11 episodes.",
 "risk": "Rough art style. (You haven't rated any anime series, so this is a less certain pick.)",
 "pred": 8.6,
-"exact": 8.625,
+"exact": 8.63,
 "lo": 7.0,
-"hi": 10.0,
+"hi": 10,
 "p8": 83,
 "q": 8.3,
 "fit": 0.3,
@@ -12052,7 +12074,7 @@
 "why": "Sally Rooney's intimate first-love story, with the same ache as One Day.",
 "risk": "It's quiet and slow.",
 "pred": 8.6,
-"exact": 8.615,
+"exact": 8.62,
 "lo": 7.0,
 "hi": 10.0,
 "p8": 83,
@@ -12099,7 +12121,7 @@
 "why": "An elf mage outlives her hero party and learns what the time meant. Gentle and moving.",
 "risk": "Slow, episodic fantasy. (You haven't rated any anime series, so this is a less certain pick.)",
 "pred": 8.6,
-"exact": 8.612,
+"exact": 8.611,
 "lo": 7.0,
 "hi": 10.0,
 "p8": 81,
@@ -12146,7 +12168,7 @@
 "why": "Real conversations about life and death over wild animation. The last episode is unforgettable.",
 "risk": "The visuals and the talk compete.",
 "pred": 8.6,
-"exact": 8.597,
+"exact": 8.599,
 "lo": 7.0,
 "hi": 10.0,
 "p8": 81,
@@ -12193,7 +12215,7 @@
 "why": "Uploaded intelligence in Black Mirror's register, but serialized and emotional.",
 "risk": "Plain animation.",
 "pred": 8.6,
-"exact": 8.57,
+"exact": 8.571,
 "lo": 7.0,
 "hi": 9.9,
 "p8": 80,
@@ -12240,7 +12262,7 @@
 "why": "Gentle, perfectly written British comedy, with Lovesick's warmth.",
 "risk": "Very low stakes.",
 "pred": 8.6,
-"exact": 8.568,
+"exact": 8.566,
 "lo": 7.0,
 "hi": 9.9,
 "p8": 80,
@@ -12375,60 +12397,13 @@
 "group": "Worth a look"
 },
 {
-"t": "Devs",
-"y": 2020,
-"tag": "Hulu · sci-fi thriller · 1 season",
-"why": "Alex Garland's limited series about a tech company that can see the past.",
-"risk": "Slow, and the acting is very mannered.",
-"pred": 8.5,
-"exact": 8.538,
-"lo": 6.9,
-"hi": 9.9,
-"p8": 80,
-"q": 7.9,
-"fit": 0.6,
-"pub": {
-"imdb_z": -1.25
-},
-"judged": true,
-"comps": [
-{
-"t": "Severance",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Black Mirror",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Dark",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "1899",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Chernobyl",
-"s": 9,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Mo",
 "y": 2022,
 "tag": "Netflix · dramedy · 2 seasons",
 "why": "A Palestinian refugee in Houston, made by Mo Amer with Ramy Youssef. It's the closest thing to Ramy (9), and it ended after two short seasons.",
 "risk": "Quieter than the shows it's compared to.",
 "pred": 8.5,
-"exact": 8.536,
+"exact": 8.538,
 "lo": 6.9,
 "hi": 9.9,
 "p8": 80,
@@ -12474,18 +12449,65 @@
 "group": "Worth a look"
 },
 {
+"t": "Devs",
+"y": 2020,
+"tag": "Hulu · sci-fi thriller · 1 season",
+"why": "Alex Garland's limited series about a tech company that can see the past.",
+"risk": "Slow, and the acting is very mannered.",
+"pred": 8.5,
+"exact": 8.533,
+"lo": 6.9,
+"hi": 9.9,
+"p8": 80,
+"q": 7.9,
+"fit": 0.6,
+"pub": {
+"imdb_z": -1.25
+},
+"judged": true,
+"comps": [
+{
+"t": "Severance",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Black Mirror",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Dark",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "1899",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Chernobyl",
+"s": 9,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Over the Garden Wall",
 "y": 2014,
 "tag": "US · animated fairy tale · 1 season",
 "why": "Two brothers are lost in an autumn wood. Under two hours in total, and close to perfect.",
 "risk": "Aimed partly at kids.",
 "pred": 8.5,
-"exact": 8.526,
+"exact": 8.53,
 "lo": 6.9,
 "hi": 9.9,
 "p8": 80,
-"q": 8.4,
-"fit": 0.1,
+"q": 8.3,
+"fit": 0.2,
 "pub": {
 "imdb_z": 0.77
 },
@@ -12527,7 +12549,7 @@
 "why": "Everyone goes wild as a planet approaches, and Carol goes to a boring office job.",
 "risk": "Very quiet.",
 "pred": 8.5,
-"exact": 8.518,
+"exact": 8.521,
 "lo": 6.9,
 "hi": 9.9,
 "p8": 80,
@@ -12568,107 +12590,13 @@
 "group": "Worth a look"
 },
 {
-"t": "Life on Mars",
-"y": 2006,
-"tag": "UK · time-slip cop show · 2 seasons",
-"why": "A modern detective wakes up in 1973 and can't tell if he's mad, in a coma or back in time.",
-"risk": "Case-of-the-week format, with period-typical bigotry.",
-"pred": 8.5,
-"exact": 8.506,
-"lo": 6.9,
-"hi": 9.9,
-"p8": 78,
-"q": 8.2,
-"fit": 0.3,
-"pub": {
-"imdb_z": 0.03
-},
-"judged": true,
-"comps": [
-{
-"t": "Dark",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "1899",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Severance",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "Barry",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Only Murders in the Building",
-"s": 8,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
-"t": "Years and Years",
-"y": 2019,
-"tag": "UK · near-future drama · 1 season",
-"why": "One Manchester family lives through 15 years of bad news. Black Mirror as a family drama, from the writer of It's a Sin.",
-"risk": "Stressful.",
-"pred": 8.5,
-"exact": 8.502,
-"lo": 6.9,
-"hi": 9.9,
-"p8": 78,
-"q": 8.1,
-"fit": 0.4,
-"pub": {
-"imdb_z": -0.15
-},
-"judged": true,
-"comps": [
-{
-"t": "Black Mirror",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "It's a Sin",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "This Is Us",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "Chernobyl",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "The Pitt",
-"s": 10,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "Big Boys",
 "y": 2022,
 "tag": "UK · college comedy-drama · 3 seasons",
 "why": "A shy gay fresher and his laddish roommate become best friends. Very funny, then quietly heartbreaking.",
 "risk": "Short, with a narrator throughout.",
 "pred": 8.5,
-"exact": 8.501,
+"exact": 8.506,
 "lo": 6.9,
 "hi": 9.9,
 "p8": 78,
@@ -12709,6 +12637,100 @@
 "group": "Worth a look"
 },
 {
+"t": "Years and Years",
+"y": 2019,
+"tag": "UK · near-future drama · 1 season",
+"why": "One Manchester family lives through 15 years of bad news. Black Mirror as a family drama, from the writer of It's a Sin.",
+"risk": "Stressful.",
+"pred": 8.5,
+"exact": 8.505,
+"lo": 6.9,
+"hi": 9.9,
+"p8": 78,
+"q": 8.1,
+"fit": 0.4,
+"pub": {
+"imdb_z": -0.15
+},
+"judged": true,
+"comps": [
+{
+"t": "Black Mirror",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "It's a Sin",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "This Is Us",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "Chernobyl",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "The Pitt",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Life on Mars",
+"y": 2006,
+"tag": "UK · time-slip cop show · 2 seasons",
+"why": "A modern detective wakes up in 1973 and can't tell if he's mad, in a coma or back in time.",
+"risk": "Case-of-the-week format, with period-typical bigotry.",
+"pred": 8.5,
+"exact": 8.499,
+"lo": 6.9,
+"hi": 9.9,
+"p8": 78,
+"q": 8.2,
+"fit": 0.3,
+"pub": {
+"imdb_z": 0.03
+},
+"judged": true,
+"comps": [
+{
+"t": "Dark",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "1899",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Severance",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "Barry",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Only Murders in the Building",
+"s": 8,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Win or Lose",
 "y": 2025,
 "tag": "US · Pixar animated comedy · 1 season",
@@ -12718,7 +12740,7 @@
 "exact": 8.474,
 "lo": 6.9,
 "hi": 9.8,
-"p8": 78,
+"p8": 77,
 "q": 8.1,
 "fit": 0.4,
 "pub": {
@@ -12762,7 +12784,7 @@
 "why": "Vince Gilligan's acclaimed original sci-fi, the obvious companion to Severance.",
 "risk": "Reviewers flag its slow pace.",
 "pred": 8.5,
-"exact": 8.468,
+"exact": 8.472,
 "lo": 6.9,
 "hi": 9.8,
 "p8": 77,
@@ -12809,7 +12831,7 @@
 "why": "Autistic adults go on first dates. Funny and very sweet. This is the Australian original.",
 "risk": "Some viewers find the framing a bit cute.",
 "pred": 8.5,
-"exact": 8.463,
+"exact": 8.46,
 "lo": 6.9,
 "hi": 9.8,
 "p8": 77,
@@ -12856,7 +12878,7 @@
 "why": "A widower decides to say whatever he likes, and slowly gets better.",
 "risk": "Repeats itself.",
 "pred": 8.5,
-"exact": 8.46,
+"exact": 8.459,
 "lo": 6.9,
 "hi": 9.8,
 "p8": 77,
@@ -12944,60 +12966,13 @@
 "group": "Worth a look"
 },
 {
-"t": "Planet Earth II",
-"y": 2016,
-"tag": "UK · nature documentary · 1 season",
-"why": "David Attenborough and some of the best wildlife footage ever shot. The iguana being chased by snakes is famous for a reason.",
-"risk": "No ongoing story.",
-"pred": 8.4,
-"exact": 8.44,
-"lo": 6.8,
-"hi": 9.8,
-"p8": 77,
-"q": 8.7,
-"fit": -0.3,
-"pub": {
-"imdb_z": 2.09
-},
-"judged": true,
-"comps": [
-{
-"t": "Anthony Bourdain: No Reservations",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "The Last Dance",
-"s": 7,
-"cat": "tv"
-},
-{
-"t": "The Amazing Race",
-"s": 8,
-"cat": "tv"
-},
-{
-"t": "Chernobyl",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "When Life Gives You Tangerines",
-"s": 9,
-"cat": "tv"
-}
-],
-"dupe": [],
-"group": "Worth a look"
-},
-{
 "t": "My Mad Fat Diary",
 "y": 2013,
 "tag": "UK · teen comedy-drama · 3 seasons",
 "why": "A funny, music-obsessed girl in 1996 leaves a psychiatric hospital and tries to be normal around new friends.",
 "risk": "Deals directly with self-harm and eating problems.",
 "pred": 8.4,
-"exact": 8.437,
+"exact": 8.439,
 "lo": 6.8,
 "hi": 9.8,
 "p8": 77,
@@ -13038,46 +13013,46 @@
 "group": "Worth a look"
 },
 {
-"t": "Flight of the Conchords",
-"y": 2007,
-"tag": "US/NZ · musical comedy · 2 seasons",
-"why": "Two clueless New Zealand musicians in New York, with very funny songs.",
-"risk": "The second season's songs are weaker.",
+"t": "Planet Earth II",
+"y": 2016,
+"tag": "UK · nature documentary · 1 season",
+"why": "David Attenborough and some of the best wildlife footage ever shot. The iguana being chased by snakes is famous for a reason.",
+"risk": "No ongoing story.",
 "pred": 8.4,
-"exact": 8.431,
+"exact": 8.437,
 "lo": 6.8,
 "hi": 9.8,
 "p8": 77,
-"q": 8.3,
-"fit": 0.1,
+"q": 8.7,
+"fit": -0.3,
 "pub": {
-"imdb_z": 0.4
+"imdb_z": 2.09
 },
 "judged": true,
 "comps": [
 {
-"t": "Broad City",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Nathan for You",
-"s": 10,
-"cat": "tv"
-},
-{
-"t": "The Office",
-"s": 9,
-"cat": "tv"
-},
-{
-"t": "Community",
+"t": "Anthony Bourdain: No Reservations",
 "s": 8,
 "cat": "tv"
 },
 {
-"t": "Lovesick",
-"s": 10,
+"t": "The Last Dance",
+"s": 7,
+"cat": "tv"
+},
+{
+"t": "The Amazing Race",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Chernobyl",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "When Life Gives You Tangerines",
+"s": 9,
 "cat": "tv"
 }
 ],
@@ -13091,7 +13066,7 @@
 "why": "Two strangers in a drug trial live out shared fantasy worlds. Emma Stone and Jonah Hill.",
 "risk": "Weird and uneven.",
 "pred": 8.4,
-"exact": 8.428,
+"exact": 8.429,
 "lo": 6.8,
 "hi": 9.8,
 "p8": 77,
@@ -13138,7 +13113,7 @@
 "why": "A conspiracy comedy about a mushroom that cures everything.",
 "risk": "Shaggy plotting.",
 "pred": 8.4,
-"exact": 8.424,
+"exact": 8.427,
 "lo": 6.8,
 "hi": 9.8,
 "p8": 77,
@@ -13179,13 +13154,60 @@
 "group": "Worth a look"
 },
 {
+"t": "Flight of the Conchords",
+"y": 2007,
+"tag": "US/NZ · musical comedy · 2 seasons",
+"why": "Two clueless New Zealand musicians in New York, with very funny songs.",
+"risk": "The second season's songs are weaker.",
+"pred": 8.4,
+"exact": 8.423,
+"lo": 6.8,
+"hi": 9.8,
+"p8": 77,
+"q": 8.3,
+"fit": 0.1,
+"pub": {
+"imdb_z": 0.4
+},
+"judged": true,
+"comps": [
+{
+"t": "Broad City",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Nathan for You",
+"s": 10,
+"cat": "tv"
+},
+{
+"t": "The Office",
+"s": 9,
+"cat": "tv"
+},
+{
+"t": "Community",
+"s": 8,
+"cat": "tv"
+},
+{
+"t": "Lovesick",
+"s": 10,
+"cat": "tv"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Moving",
 "y": 2023,
 "tag": "Korea · superpowered family drama · 1 season",
 "why": "Teens with hidden powers and the spy parents protecting them. The parents' love stories are the best part.",
 "risk": "20 episodes, and superhero stories don't count in its favor for you.",
 "pred": 8.0,
-"exact": 8.035,
+"exact": 8.034,
 "lo": 6.4,
 "hi": 9.4,
 "p8": 67,
@@ -13226,46 +13248,46 @@
 "group": "Wildcard"
 },
 {
-"t": "Alice in Borderland",
+"t": "Taste the Nation",
 "y": 2020,
-"tag": "Japan · survival games · 3 seasons",
-"why": "Tokyo empties out and survivors play deadly games. Squid Game's Japanese cousin.",
-"risk": "Violent, and season 3 is weaker.",
+"tag": "Hulu · food docuseries · 2 seasons",
+"why": "Padma Lakshmi explores immigrant food in America.",
+"risk": "US-only setting.",
 "pred": 7.8,
-"exact": 7.796,
+"exact": 7.794,
 "lo": 6.2,
 "hi": 9.2,
 "p8": 61,
-"q": 7.9,
-"fit": -0.1,
+"q": 8.1,
+"fit": -0.3,
 "pub": {
-"imdb_z": -0.9
+"imdb_z": -0.1
 },
 "judged": true,
 "comps": [
 {
-"t": "Squid Game",
+"t": "Anthony Bourdain: No Reservations",
 "s": 8,
 "cat": "tv"
 },
 {
-"t": "The Devil's Plan",
-"s": 8,
+"t": "Ramy",
+"s": 9,
 "cat": "tv"
 },
 {
-"t": "1899",
-"s": 10,
+"t": "Pachinko",
+"s": 7,
 "cat": "tv"
 },
 {
-"t": "Black Mirror",
-"s": 10,
+"t": "The Bear",
+"s": 7,
 "cat": "tv"
 },
 {
-"t": "Stranger Things",
-"s": 8,
+"t": "Master of None",
+"s": 9,
 "cat": "tv"
 }
 ],
@@ -13279,7 +13301,7 @@
 "why": "Twelve-minute films on Chaoshan, Yunnan and Gansu food. Good homework for your travel list.",
 "risk": "No host or story.",
 "pred": 7.5,
-"exact": 7.477,
+"exact": 7.478,
 "lo": 5.9,
 "hi": 8.9,
 "p8": 51,
@@ -18867,10 +18889,10 @@
 "t": "Baldur's Gate 3",
 "why": "Same studio as Divinity (3), and reading-heavy.",
 "pred": 6.6,
-"exact": 6.605,
-"lo": 4.4,
-"hi": 8.8,
-"p8": 30,
+"exact": 6.553,
+"lo": 4.3,
+"hi": 8.7,
+"p8": 29,
 "q": 7.4,
 "fit": -0.8,
 "pub": {
@@ -18915,12 +18937,12 @@
 "t": "Elden Ring",
 "why": "Soulslike plus open-world bloat, your two weakest patterns.",
 "pred": 6.2,
-"exact": 6.193,
-"lo": 3.9,
-"hi": 8.4,
+"exact": 6.181,
+"lo": 4.0,
+"hi": 8.3,
 "p8": 22,
-"q": 7.3,
-"fit": -1.1,
+"q": 7.2,
+"fit": -1.0,
 "pub": {
 "steam": [
 93,
@@ -18963,8 +18985,8 @@
 "t": "Mixtape",
 "why": "A 2026 critics' darling, but it's a walking-sim narrative game.",
 "pred": 5.3,
-"exact": 5.255,
-"lo": 3.0,
+"exact": 5.304,
+"lo": 3.1,
 "hi": 7.4,
 "p8": 10,
 "q": 6.3,
@@ -19013,12 +19035,12 @@
 "t": "Perfect Days",
 "why": "A meditative slow-cinema film; your pattern punishes this.",
 "pred": 6.9,
-"exact": 6.887,
+"exact": 6.888,
 "lo": 5.3,
 "hi": 8.3,
-"p8": 31,
-"q": 7.2,
-"fit": -0.3,
+"p8": 32,
+"q": 7.1,
+"fit": -0.2,
 "pub": {
 "imdb_z": 0.11
 },
@@ -19055,7 +19077,7 @@
 "t": "All of a Sudden (2026)",
 "why": "A 2026 critics' favourite, but it's Hamaguchi, and Drive My Car got a 5.",
 "pred": 7.1,
-"exact": 7.079,
+"exact": 7.078,
 "lo": 5.5,
 "hi": 8.5,
 "p8": 38,
@@ -19097,7 +19119,7 @@
 "t": "Burning",
 "why": "An acclaimed, deliberately unresolved slow burn.",
 "pred": 7.2,
-"exact": 7.219,
+"exact": 7.214,
 "lo": 5.7,
 "hi": 8.7,
 "p8": 42,
@@ -19141,7 +19163,7 @@
 "t": "A Knight of the Seven Kingdoms",
 "why": "A Game of Thrones spinoff. Lighter, but you bounced off the parent show.",
 "pred": 7.9,
-"exact": 7.875,
+"exact": 7.869,
 "lo": 6.3,
 "hi": 9.2,
 "p8": 64,

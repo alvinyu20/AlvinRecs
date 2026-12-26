@@ -26,6 +26,7 @@ Alvin worried that good titles were missing, so every update checks the wider po
 ```
 cd scripts && python3 score.py && python3 assemble.py
 ```
+- **Misfiled titles:** the export filed the game Dredge as a movie, so the site kept recommending it. `REFILE` in `ratings.py` corrects such titles by IMDb id. Read the CSV only through `ratings.rows()`, and never edit it. `score.py` warns when something rated in one category is recommended in another; look at the year before adding it.
 - `ratings.py` reads the CSV first. Categories the CSV lacks fall back to `data/ratings.md`. Board games carry BGG IDs (`source_id`), so a board or BGA pick with a rated BGG ID is dropped even if its title is spelled differently.
 - `aliases.py` maps CSV titles to the short names the picks' comparisons use. Titles that differ only in punctuation are matched automatically.
 - `score.py` drops picks Alvin has now rated and travel picks he has now visited. It refills each list from spare candidates and writes `data/last_run.json` with `dropped`, `warnings` and `short`.

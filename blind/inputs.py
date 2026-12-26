@@ -12,7 +12,7 @@ assert not D.startswith(os.path.abspath("..")), "use a folder outside the repo"
 judged = lambda c: {l.split("\t")[0] for l in open(f"../blind/{c}.tsv")}; label = lambda t, y: f"{t} ({y})" if y else t; rnd = random.Random()
 for cat, (c, lists) in CATS.items():
     known = {nz(t): t for t in base[c]}; pool = []
-    for r in csv.DictReader(open("../data/alvin-all-rankings.csv", encoding="utf-8-sig")):
+    for r in ratings.rows():
         if r["category"] != cat or not r["alvin_rating"] or c == "tv" and r["title"].startswith("Black Mirror: "): continue
         n = ratings._alias(r["title"]); pool.append((r["title"], r["year"][:4], known.get(nz(n), n)))
     cand = {p["t"]: p.get("y") for l in lists for p in F[l]}; done = judged(c)

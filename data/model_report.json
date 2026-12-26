@@ -1,33 +1,33 @@
 {
  "games": {
-  "n": 120,
-  "match": 0.44,
+  "n": 121,
+  "match": 0.42,
   "match_public_only": 0.33,
-  "typical_miss": 1.65,
+  "typical_miss": 1.66,
   "guess_miss": 1.82,
   "top_fifth_8plus": 0.75,
-  "all_8plus": 0.38,
-  "low": -2.24,
-  "high": 2.16,
+  "all_8plus": 0.39,
+  "low": -2.23,
+  "high": 2.12,
   "yours": {
    "critic": 86.0,
    "steam": 94.4
   },
   "balance": {
-   "start": 6.67,
-   "quality": 0.45,
-   "similar": 0.19,
-   "taste": 0.53,
-   "popular": 0.45
+   "start": 6.68,
+   "quality": 0.42,
+   "similar": 0.21,
+   "taste": 0.52,
+   "popular": 0.46
   },
   "chance_check": [
    [
-    0.17,
-    0.12
+    0.18,
+    0.17
    ],
    [
-    0.36,
-    0.35
+    0.37,
+    0.33
    ],
    [
     0.57,
@@ -36,35 +36,35 @@
   ]
  },
  "movies": {
-  "n": 187,
+  "n": 186,
   "match": 0.38,
   "match_public_only": 0.15,
-  "typical_miss": 1.24,
-  "guess_miss": 1.35,
-  "top_fifth_8plus": 0.62,
+  "typical_miss": 1.23,
+  "guess_miss": 1.36,
+  "top_fifth_8plus": 0.59,
   "all_8plus": 0.42,
-  "low": -1.56,
+  "low": -1.55,
   "high": 1.46,
   "yours": {},
   "balance": {
-   "start": 7.13,
+   "start": 7.12,
    "quality": 0.24,
-   "similar": 0.58,
+   "similar": 0.57,
    "taste": 0.26,
    "popular": 0.0
   },
   "chance_check": [
    [
     0.24,
-    0.29
+    0.24
    ],
    [
-    0.45,
-    0.4
+    0.44,
+    0.45
    ],
    [
     0.57,
-    0.58
+    0.56
    ]
   ]
  },
@@ -82,18 +82,18 @@
   "balance": {
    "start": 8.16,
    "quality": 0.24,
-   "similar": 0.58,
+   "similar": 0.57,
    "taste": 0.26,
    "popular": 0.0
   },
   "chance_check": [
    [
     0.58,
-    0.61
+    0.57
    ],
    [
     0.72,
-    0.83
+    0.87
    ],
    [
     0.88,

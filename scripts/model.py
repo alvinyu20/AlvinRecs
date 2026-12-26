@@ -38,10 +38,9 @@ def age_cut(c, t, year):
 def _childhood():
     import ratings
     known = {ratings_nz(t): t for t in ratings.parse()["games"]}; out = set()
-    with open(D + "alvin-all-rankings.csv", encoding="utf-8-sig") as f:
-        for r in csv.DictReader(f):
-            if r["category"] == "Video Games" and (r["year"] or "9999")[:4].isdigit() and int((r["year"] or "9999")[:4]) <= CHILDHOOD:
-                n = ratings._alias(r["title"]); out.add(known.get(ratings_nz(n), n))
+    for r in ratings.rows():
+        if r["category"] == "Video Games" and (r["year"] or "9999")[:4].isdigit() and int((r["year"] or "9999")[:4]) <= CHILDHOOD:
+            n = ratings._alias(r["title"]); out.add(known.get(ratings_nz(n), n))
     return out
 def ratings_nz(s): return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
 def _blind(c):

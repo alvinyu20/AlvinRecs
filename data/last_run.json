@@ -1,5 +1,11 @@
 {
- "dropped": [],
+ "dropped": [
+  [
+   "games_all",
+   "Dredge",
+   "already rated"
+  ]
+ ],
  "warnings": [],
  "short": {}
 }

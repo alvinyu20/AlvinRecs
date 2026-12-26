@@ -159,8 +159,16 @@ for k in ("switch", "ios", "other", "movies", "tv", "board", "bga"):
 print([(t["t"], t["score"], t["tier"]) for t in trav])
 short = {k: len(FULL[k][:TOP]) for k in ("travel", "switch", "ios", "other", "movies", "tv", "board", "bga") if len(FULL[k]) < TOP}
 print("dropped:", DROPPED)
-print("warnings:", WARN)
 print("NEEDS BACKFILL:" if short else "all categories at 50", short)
+# his export once filed a game as a movie, so the site kept recommending it: same title and year, rated under another category
+import ratings as _r
+_K = {"Video Games": "games", "Movies": "movies", "TV Shows": "tv"}; _L = dict(switch="games", ios="games", other="games", movies="movies", tv="tv")
+for _x in _r.rows():
+    for _k, _c in _L.items():
+        if _K.get(_x["category"], _c) != _c and _x["alvin_rating"]:
+            for _p in FULL[_k]:
+                if norm(_p["t"]) == norm(_x["title"]) and abs(int(_p.get("y") or 0) - int(_x["year"][:4] or 0)) <= 1: WARN.append(f"rated as {_x['category']}, recommended on {_k}: {_x['title']} ({_x['source_id']}). Same thing? Then add the id to REFILE in ratings.py")
+print("warnings:", WARN)
 json.dump(dict(dropped=DROPPED, warnings=WARN, short=short), open("../data/last_run.json", "w"), indent=1)
 json.dump(out, open("../data/recs.json", "w"), ensure_ascii=False, indent=0)
 json.dump(FULL, open("../data/all_ranked.json", "w"), ensure_ascii=False, indent=0)

@@ -410,7 +410,7 @@ function toggleSave(p){
  toast(!ok?"Saved until you close this page":isSaved(p)?'Saved':'Removed');saveBtn(p);render();
 }
 /* ---------- his own ratings: a small server (rate-server/) checks the PIN and keeps them. No server, no button ---------- */
-const API2='https://alvinrecs-rate.rezscore.workers.dev'; // his own free Cloudflare account
+const API2='https://alvinrecs-rate.alvinyu20.workers.dev'; // his own free Cloudflare account
 let MINE={},RT=false,pend8=null; // pend8: the rating waiting for the PIN
 const RKS=['games','movies','tv','board','travel'],rkOf=p=>CATS.find(c=>c.id===p._c).rk,mineOf=p=>MINE[rkOf(p)+'|'+p.t],okRate=(k,v)=>k==='travel'?'SABCDF'.includes(v)&&String(v).length===1:Number.isInteger(v)&&v>=1&&v<=10;
 const rateBg=(k,v)=>k==='travel'?TIERC[v]+';color:#14181f':badge(v),dateOf=(k,t)=>(MINE[k+'|'+t]||{}).at||DATES[k+'|'+t]||'',dayOf=d=>`${MON[+d.slice(5,7)-1]} ${+d.slice(8)}, ${d.slice(0,4)}`;

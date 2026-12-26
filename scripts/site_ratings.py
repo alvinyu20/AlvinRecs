@@ -1,5 +1,5 @@
 """Ratings Alvin gives with the Rate button on the site. The server in ../rate-server checks his PIN and keeps them.
-    python3 site_ratings.py FILE    FILE is the answer of https://alvinrecs-rate.rezscore.workers.dev/ratings, saved as is. It replaces ../data/site_ratings.json
+    python3 site_ratings.py FILE    FILE is the answer of https://alvinrecs-rate.alvinyu20.workers.dev/ratings, saved as is. It replaces ../data/site_ratings.json
 ratings.rows() adds them to his CSV, so everything downstream sees them. They win over the CSV, whose dates only say when it was exported."""
 import json, os, re, sys, unicodedata
 D = os.path.dirname(os.path.abspath(__file__)) + "/../data/"; F = D + "site_ratings.json"

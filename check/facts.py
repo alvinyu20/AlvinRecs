@@ -16,7 +16,7 @@ MAX_SEASONS = 3
 def norm(s):
     s = unicodedata.normalize("NFKD", s.replace("™", "").replace("®", "")).replace("&", " and ")
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", "", s.encode("ascii", "ignore").decode()).lower()).strip()
-EDITION = r"(by|collection|hd|remaster\w*|definitive|complete|deluxe|nintendo|switch|edition|goty|game of the year|ultimate|anniversary|directors cut|enhanced|premium|legacy)\b"
+EDITION = r"(by|collection|hd|remaster\w*|definitive|complete|deluxe|nintendo|switch|edition|goty|game of the year|ultimate|anniversary|directors cut|enhanced|premium|legacy|gold|devil hunter)\b"
 def same(a, b):
     """The same title, allowing a subtitle or an edition name on either: 'Hades' is 'Hades - Switch Edition', but not 'Hades II' or 'Hades Star'."""
     if norm(a) == norm(b): return True

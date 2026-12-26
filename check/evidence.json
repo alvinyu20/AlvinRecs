@@ -7769,6 +7769,973 @@
 "wiki_years": [
 2018
 ]
+},
+"Portal": {
+"checked": "2026-12-25",
+"steam": [
+400,
+"Portal",
+2007
+],
+"eshop": [
+[
+"Portal: Companion Collection",
+"Nintendo Switch",
+2022
+]
+],
+"app": []
+},
+"Big Walk": {
+"checked": "2026-12-25",
+"steam": [
+1478500,
+"Big Walk",
+2026
+],
+"eshop": [
+[
+"Big Walk",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"Factorio": {
+"checked": "2026-12-25",
+"steam": [
+427520,
+"Factorio",
+2020
+],
+"eshop": [
+[
+"Factorio",
+"Nintendo Switch",
+2022
+]
+],
+"app": []
+},
+"PEAK": {
+"checked": "2026-12-25",
+"steam": [
+3527290,
+"PEAK",
+2025
+],
+"eshop": [
+[
+"PEAK",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"PRAGMATA": {
+"checked": "2026-12-25",
+"steam": [
+3357650,
+"PRAGMATA",
+2026
+],
+"eshop": [
+[
+"PRAGMATA",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"Bloons TD 6": {
+"checked": "2026-12-25",
+"steam": [
+960090,
+"Bloons TD 6",
+2018
+],
+"eshop": [
+[
+"Bloons TD 6",
+"Nintendo Switch",
+2026
+]
+],
+"app": []
+},
+"Among Us": {
+"checked": "2026-12-25",
+"steam": [
+945360,
+"Among Us",
+2018
+],
+"eshop": [
+[
+"Among Us",
+"Nintendo Switch",
+2020
+]
+],
+"app": []
+},
+"MECCHA CHAMELEON": {
+"checked": "2026-12-25",
+"steam": [
+4704690,
+"MECCHA CHAMELEON",
+2026
+],
+"eshop": [
+[
+"Meccha Chameleon",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"Brotato": {
+"checked": "2026-12-25",
+"steam": [
+1942280,
+"Brotato",
+2023
+],
+"eshop": [
+[
+"Brotato",
+"Nintendo Switch",
+2023
+]
+],
+"app": []
+},
+"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors": {
+"checked": "2026-12-25",
+"steam": [
+3265700,
+"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+2026
+],
+"eshop": [
+[
+"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+"Nintendo Switch",
+2026
+],
+[
+"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"Öoo": {
+"checked": "2026-12-25",
+"steam": [
+2721890,
+"Öoo",
+2025
+],
+"eshop": [
+[
+"Öoo",
+"Nintendo Switch",
+2026
+]
+],
+"app": []
+},
+"Devil May Cry 5": {
+"checked": "2026-12-25",
+"steam": [
+601150,
+"Devil May Cry 5",
+2019
+],
+"eshop": [
+[
+"Devil May Cry 5 Devil Hunter Edition",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"Order of the Sinking Star": {
+"checked": "2026-12-25",
+"steam": [
+499170,
+"Order of the Sinking Star",
+2026
+],
+"eshop": [
+[
+"Order of the Sinking Star",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"Resident Evil 4 Gold Edition": {
+"checked": "2026-12-25",
+"steam": [
+2050650,
+"Resident Evil 4 Gold Edition",
+2023
+],
+"eshop": [
+[
+"Resident Evil 4 Gold Edition",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": [
+[
+6462360082,
+"Resident Evil 4",
+2023,
+"CAPCOM Co., Ltd"
+]
+]
+},
+"Dispatch": {
+"checked": "2026-12-25",
+"steam": [
+2592160,
+"Dispatch",
+2025
+],
+"eshop": [
+[
+"Dispatch",
+"Nintendo Switch",
+2026
+]
+],
+"app": []
+},
+"DOOM Eternal": {
+"checked": "2026-12-25",
+"steam": [
+782330,
+"DOOM Eternal",
+2020
+],
+"eshop": [
+[
+"DOOM Eternal",
+"Nintendo Switch",
+2020
+]
+],
+"app": []
+},
+"Terraria": {
+"checked": "2026-12-25",
+"steam": [
+105600,
+"Terraria",
+2011
+],
+"eshop": [
+[
+"Terraria",
+"Nintendo Switch",
+2019
+]
+],
+"app": []
+},
+"Batman: Arkham Asylum": {
+"checked": "2026-12-25",
+"steam": [
+35140,
+"Batman: Arkham Asylum",
+2010
+],
+"eshop": [
+[
+"Batman: Arkham Asylum",
+"Nintendo Switch",
+2023
+]
+],
+"app": []
+},
+"A Dance of Fire and Ice": {
+"checked": "2026-12-25",
+"steam": [
+977950,
+"A Dance of Fire and Ice",
+2019
+],
+"eshop": [
+[
+"A Dance of Fire and Ice",
+"Nintendo Switch",
+2026
+]
+],
+"app": []
+},
+"Mark of the Ninja: Remastered": {
+"checked": "2026-12-25",
+"steam": [
+214560,
+"Mark of the Ninja: Remastered",
+2024
+],
+"eshop": [
+[
+"Mark of the Ninja: Remastered",
+"Nintendo Switch",
+2018
+]
+],
+"app": []
+},
+"Besiege": {
+"checked": "2026-12-25",
+"steam": [
+346010,
+"Besiege",
+2020
+],
+"eshop": [
+[
+"Besiege",
+"Nintendo Switch",
+2024
+]
+],
+"app": []
+},
+"SANABI": {
+"checked": "2026-12-25",
+"steam": [
+1562700,
+"SANABI",
+2023
+],
+"eshop": [
+[
+"SANABI",
+"Nintendo Switch",
+2023
+]
+],
+"app": []
+},
+"Denshattack!": {
+"checked": "2026-12-25",
+"steam": [
+2524850,
+"Denshattack!",
+2026
+],
+"eshop": [
+[
+"Denshattack!",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"Queen's Domain": {
+"checked": "2026-12-25",
+"steam": [
+1799840,
+"Queen's Domain",
+2026
+],
+"eshop": [
+[
+"Queen's Domain",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"Castle Crashers Remastered": {
+"checked": "2026-12-25",
+"steam": [
+204360,
+"Castle Crashers Remastered",
+2012
+],
+"eshop": [
+[
+"Castle Crashers Remastered",
+"Nintendo Switch",
+2019
+]
+],
+"app": []
+},
+"TCG Card Shop Simulator": {
+"checked": "2026-12-25",
+"steam": [
+3070070,
+"TCG Card Shop Simulator",
+2026
+],
+"eshop": [
+[
+"TCG Card Shop Simulator",
+"Nintendo Switch",
+2026
+],
+[
+"TCG Card Shop Simulator",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"Ultimate Chicken Horse": {
+"checked": "2026-12-25",
+"steam": [
+386940,
+"Ultimate Chicken Horse",
+2016
+],
+"eshop": [
+[
+"Ultimate Chicken Horse",
+"Nintendo Switch",
+2018
+]
+],
+"app": []
+},
+"Minishoot' Adventures": {
+"checked": "2026-12-25",
+"steam": [
+1634860,
+"Minishoot' Adventures",
+2024
+],
+"eshop": [
+[
+"Minishoot' Adventures",
+"Nintendo Switch",
+2026
+]
+],
+"app": []
+},
+"Resident Evil 2": {
+"checked": "2026-12-25",
+"steam": [
+883710,
+"Resident Evil 2",
+2019
+],
+"eshop": [
+[
+"Resident Evil 2 Deluxe Edition",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": [
+[
+1640632432,
+"RESIDENT EVIL 2",
+2024,
+"CAPCOM Co., Ltd"
+]
+]
+},
+"Geometry Dash": {
+"checked": "2026-12-25",
+"steam": [
+322170,
+"Geometry Dash",
+2014
+],
+"eshop": [],
+"app": [
+[
+625334537,
+"Geometry Dash",
+2013,
+"RobTop Games AB"
+]
+]
+},
+"Plants vs. Zombies": {
+"checked": "2026-12-25",
+"steam": [
+3590,
+"Plants vs. Zombies",
+2009
+],
+"eshop": [],
+"app": [
+[
+893677096,
+"Plants vs. Zombies",
+2014,
+"EA Swiss Sarl"
+]
+]
+},
+"Gunfire Reborn": {
+"checked": "2026-12-25",
+"steam": [
+1217060,
+"Gunfire Reborn",
+2021
+],
+"eshop": [],
+"app": [
+[
+1606703078,
+"Gunfire Reborn",
+2022,
+"HONGKONG DELAN CO., LIMITED"
+]
+]
+},
+"Nubby's Number Factory": {
+"checked": "2026-12-25",
+"steam": [
+3191030,
+"Nubby's Number Factory",
+2025
+],
+"eshop": [],
+"app": [
+[
+6746919411,
+"Nubby's Number Factory",
+2026,
+"MogDogBlog Productions LLC"
+]
+]
+},
+"Halls of Torment": {
+"checked": "2026-12-25",
+"steam": [
+2218750,
+"Halls of Torment",
+2024
+],
+"eshop": [],
+"app": [
+[
+6504841512,
+"Halls of Torment: Premium",
+2024,
+"QI YU SG. PTE. LTD."
+],
+[
+6511236288,
+"Halls of Torment",
+2025,
+"QI YU SG. PTE. LTD."
+]
+]
+},
+"Backpack Battles": {
+"checked": "2026-12-25",
+"steam": [
+2427700,
+"Backpack Battles",
+2025
+],
+"eshop": [],
+"app": [
+[
+6572290447,
+"Backpack Battles",
+2026,
+"Yaozuo Games Ltd"
+]
+]
+},
+"The Mr. Rabbit Magic Show": {
+"checked": "2026-12-25",
+"steam": [
+3472550,
+"The Mr. Rabbit Magic Show",
+2025
+],
+"eshop": [],
+"app": [
+[
+6744058121,
+"The Mr. Rabbit Magic Show",
+2025,
+"Rusty Lake B.V."
+]
+]
+},
+"Underground Blossom": {
+"checked": "2026-12-25",
+"steam": [
+2291850,
+"Underground Blossom",
+2023
+],
+"eshop": [],
+"app": [
+[
+1665706687,
+"Underground Blossom",
+2023,
+"Rusty Lake B.V."
+]
+]
+},
+"Super Auto Pets": {
+"checked": "2026-12-25",
+"steam": [
+1714040,
+"Super Auto Pets",
+2021
+],
+"eshop": [],
+"app": [
+[
+1597449908,
+"Super Auto Pets",
+2022,
+"Team Wood Games ApS"
+]
+]
+},
+"Rhythm Doctor": {
+"checked": "2026-12-25",
+"steam": [
+774181,
+"Rhythm Doctor",
+2025
+],
+"eshop": [],
+"app": []
+},
+"Buckshot Roulette": {
+"checked": "2026-12-25",
+"steam": [
+2835570,
+"Buckshot Roulette",
+2024
+],
+"eshop": [],
+"app": []
+},
+"The Incident at Galley House": {
+"checked": "2026-12-25",
+"steam": [
+3641000,
+"The Incident at Galley House",
+2026
+],
+"eshop": [],
+"app": []
+},
+"Megabonk": {
+"checked": "2026-12-25",
+"steam": [
+3405340,
+"Megabonk",
+2025
+],
+"eshop": [],
+"app": []
+},
+"MONOMOON": {
+"checked": "2026-12-25",
+"steam": [
+3285880,
+"MONOMOON",
+2026
+],
+"eshop": [],
+"app": []
+},
+"Dead as Disco": {
+"checked": "2026-12-25",
+"steam": [
+3404260,
+"Dead as Disco",
+2026
+],
+"eshop": [],
+"app": []
+},
+"Satisfactory": {
+"checked": "2026-12-25",
+"steam": [
+526870,
+"Satisfactory",
+2024
+],
+"eshop": [],
+"app": []
+},
+"Halo: The Master Chief Collection": {
+"checked": "2026-12-25",
+"steam": [
+976730,
+"Halo: The Master Chief Collection",
+2019
+],
+"eshop": [],
+"app": []
+},
+"Sephiria": {
+"checked": "2026-12-25",
+"steam": [
+2436940,
+"Sephiria",
+2026
+],
+"eshop": [],
+"app": []
+},
+"Deep Rock Galactic": {
+"checked": "2026-12-25",
+"steam": [
+548430,
+"Deep Rock Galactic",
+2020
+],
+"eshop": [],
+"app": []
+},
+"Garry's Mod": {
+"checked": "2026-12-25",
+"steam": [
+4000,
+"Garry's Mod",
+2006
+],
+"eshop": [],
+"app": []
+},
+"Teardown": {
+"checked": "2026-12-25",
+"steam": [
+1167630,
+"Teardown",
+2022
+],
+"eshop": [],
+"app": []
+},
+"BeamNG.drive": {
+"checked": "2026-12-25",
+"steam": [
+284160,
+"BeamNG.drive",
+2015
+],
+"eshop": [],
+"app": []
+},
+"Fields of Mistria": {
+"checked": "2026-12-25",
+"steam": [
+2142790,
+"Fields of Mistria",
+2026
+],
+"eshop": [],
+"app": []
+},
+"How to Fish": {
+"checked": "2026-12-25",
+"steam": [
+4001890,
+"How to Fish",
+2026
+],
+"eshop": [],
+"app": []
+},
+"Team Fortress 2": {
+"checked": "2026-12-25",
+"steam": [
+440,
+"Team Fortress 2",
+2007
+],
+"eshop": [],
+"app": []
+},
+"Left 4 Dead 2": {
+"checked": "2026-12-25",
+"steam": [
+550,
+"Left 4 Dead 2",
+2009
+],
+"eshop": [],
+"app": []
+},
+"Your Only Move Is HUSTLE": {
+"checked": "2026-12-25",
+"steam": [
+2212330,
+"Your Only Move Is HUSTLE",
+2023
+],
+"eshop": [],
+"app": []
+},
+"Schedule I": {
+"checked": "2026-12-25",
+"steam": [
+3164500,
+"Schedule I",
+2025
+],
+"eshop": [],
+"app": []
+},
+"The Artisan of Glimmith": {
+"checked": "2026-12-25",
+"steam": [
+4160210,
+"The Artisan of Glimmith",
+2026
+],
+"eshop": [],
+"app": []
+},
+"ENA: Dream BBQ": {
+"checked": "2026-12-25",
+"steam": [
+2134320,
+"ENA: Dream BBQ",
+2025
+],
+"eshop": [],
+"app": []
+},
+"Lethal Company": {
+"checked": "2026-12-25",
+"steam": [
+1966720,
+"Lethal Company",
+2023
+],
+"eshop": [],
+"app": []
+},
+"Palworld": {
+"checked": "2026-12-25",
+"steam": [
+1623730,
+"Palworld",
+2026
+],
+"eshop": [],
+"app": []
+},
+"Subnautica 2": {
+"checked": "2026-12-25",
+"steam": [
+1962700,
+"Subnautica 2",
+2026
+],
+"eshop": [],
+"app": []
+},
+"The Message from Deep Space": {
+"checked": "2026-12-25",
+"steam": [
+4080030,
+"The Message from Deep Space",
+2026
+],
+"eshop": [],
+"app": []
+},
+"R.E.P.O.": {
+"checked": "2026-12-25",
+"steam": [
+3241660,
+"R.E.P.O.",
+2025
+],
+"eshop": [],
+"app": []
+},
+"Kerbal Space Program": {
+"checked": "2026-12-25",
+"steam": [
+220200,
+"Kerbal Space Program",
+2015
+],
+"eshop": [],
+"app": []
+},
+"Database Detective: Minor Crimes Division": {
+"checked": "2026-12-25",
+"steam": [
+3950130,
+"Database Detective: Minor Crimes Division",
+2026
+],
+"eshop": [],
+"app": []
+},
+"Sid Meier's Civilization V": {
+"checked": "2026-12-25",
+"steam": [
+8930,
+"Sid Meier's Civilization V",
+2010
+],
+"eshop": [],
+"app": []
+},
+"Phasmophobia": {
+"checked": "2026-12-25",
+"steam": [
+739630,
+"Phasmophobia",
+2020
+],
+"eshop": [],
+"app": []
+},
+"Strange Jigsaws": {
+"checked": "2026-12-25",
+"steam": [
+2702170,
+"Strange Jigsaws",
+2025
+],
+"eshop": [],
+"app": []
+},
+"Crab Game": {
+"checked": "2026-12-25",
+"steam": [
+1782210,
+"Crab Game",
+2021
+],
+"eshop": [],
+"app": []
 }
 },
 "movies": {

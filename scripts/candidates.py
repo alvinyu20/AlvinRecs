@@ -377,9 +377,10 @@ BGA += more_media.BGA
 TRAVEL += more_travel.TRAVEL
 
 # ---- picks from the wide candidate pool (see pool/README.md) ----
-import wide_games, wide_media, wide_travel
+import wide_games, wide_media, wide_travel, steam_games
 _have = {k: {x["t"] for x in L} for k, L in dict(g=GAMES, m=MOVIES, t=TV, b=BOARD, a=BGA).items()}
 GAMES += [x for x in wide_games.GAMES if x["t"] not in _have["g"]]
+GAMES += steam_games.GAMES
 MOVIES += [x for x in wide_media.MOVIES if x["t"] not in _have["m"]]
 import sweep_movies, sweep_tv
 MOVIES += sweep_movies.MOVIES

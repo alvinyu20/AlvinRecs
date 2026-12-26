@@ -3353,6 +3353,592 @@
 ],
 "critic": 85,
 "imdb_z": -1.26
+},
+"Portal": {
+"critic": 90,
+"steam": [
+98,
+176866,
+400
+],
+"pop": 0.67
+},
+"Big Walk": {
+"critic": 91,
+"steam": [
+93,
+59222,
+1478500
+],
+"pop": 1.32
+},
+"Factorio": {
+"critic": 90,
+"steam": [
+98,
+199001,
+427520
+],
+"pop": 1.24
+},
+"PEAK": {
+"steam": [
+95,
+322858,
+3527290
+],
+"pop": 1.5
+},
+"PRAGMATA": {
+"steam": [
+97,
+38483,
+3357650
+],
+"pop": 1.03
+},
+"Bloons TD 6": {
+"steam": [
+97,
+357781,
+960090
+],
+"pop": 1.5
+},
+"Among Us": {
+"critic": 85,
+"steam": [
+92,
+667018,
+945360
+],
+"pop": 1.5
+},
+"MECCHA CHAMELEON": {
+"steam": [
+91,
+104763,
+4704690
+],
+"pop": 1.5
+},
+"Brotato": {
+"steam": [
+96,
+117157,
+1942280
+],
+"pop": 1.14
+},
+"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors": {
+"steam": [
+95,
+23325,
+3265700
+],
+"pop": 0.69
+},
+"Öoo": {
+"steam": [
+99,
+6989,
+2721890
+],
+"pop": -0.44
+},
+"Devil May Cry 5": {
+"critic": 89,
+"steam": [
+95,
+121417,
+601150
+],
+"pop": 0.84
+},
+"Order of the Sinking Star": {
+"critic": 84,
+"steam": [
+96,
+5986,
+499170
+],
+"pop": -0.22
+},
+"Resident Evil 4 Gold Edition": {
+"critic": 91,
+"steam": [
+96,
+200146,
+2050650
+],
+"pop": 1.5
+},
+"Dispatch": {
+"critic": 87,
+"steam": [
+97,
+179619,
+2592160
+],
+"pop": 1.5
+},
+"DOOM Eternal": {
+"critic": 88,
+"steam": [
+91,
+191146,
+782330
+],
+"pop": 1.21
+},
+"Terraria": {
+"critic": 83,
+"steam": [
+97,
+1257214,
+105600
+],
+"pop": 1.5
+},
+"Batman: Arkham Asylum": {
+"critic": 91,
+"steam": [
+96,
+64143,
+35140
+],
+"pop": 0.06
+},
+"A Dance of Fire and Ice": {
+"steam": [
+95,
+80792,
+977950
+],
+"pop": 0.57
+},
+"Mark of the Ninja: Remastered": {
+"critic": 91,
+"steam": [
+96,
+11737,
+214560
+],
+"pop": -1.02
+},
+"Besiege": {
+"steam": [
+94,
+48393,
+346010
+],
+"pop": 0.28
+},
+"SANABI": {
+"steam": [
+95,
+42681,
+1562700
+],
+"pop": 0.46
+},
+"Denshattack!": {
+"critic": 88,
+"steam": [
+98,
+4056,
+2524850
+],
+"pop": -0.48
+},
+"Queen's Domain": {
+"critic": 90,
+"steam": [
+96,
+20352,
+1799840
+],
+"pop": 0.6
+},
+"Castle Crashers Remastered": {
+"steam": [
+97,
+110928,
+204360
+],
+"pop": 0.49
+},
+"TCG Card Shop Simulator": {
+"steam": [
+96,
+51008,
+3070070
+],
+"pop": 1.22
+},
+"Ultimate Chicken Horse": {
+"steam": [
+96,
+41576,
+386940
+],
+"pop": -0.03
+},
+"Minishoot' Adventures": {
+"steam": [
+98,
+8095,
+1634860
+],
+"pop": -0.53
+},
+"Resident Evil 2": {
+"critic": 89,
+"steam": [
+96,
+163547,
+883710
+],
+"pop": 1.04
+},
+"Geometry Dash": {
+"steam": [
+93,
+625842,
+322170
+],
+"pop": 1.5
+},
+"Plants vs. Zombies": {
+"critic": 87,
+"steam": [
+98,
+145850,
+3590
+],
+"pop": 0.59
+},
+"Gunfire Reborn": {
+"steam": [
+95,
+89089,
+1217060
+],
+"pop": 0.77
+},
+"Nubby's Number Factory": {
+"steam": [
+97,
+18722,
+3191030
+],
+"pop": 0.23
+},
+"Halls of Torment": {
+"critic": 88,
+"steam": [
+95,
+31275,
+2218750
+],
+"pop": 0.38
+},
+"Backpack Battles": {
+"steam": [
+92,
+19343,
+2427700
+],
+"pop": 0.25
+},
+"The Mr. Rabbit Magic Show": {
+"steam": [
+96,
+6462,
+3472550
+],
+"pop": 0
+},
+"Underground Blossom": {
+"steam": [
+97,
+6869,
+2291850
+],
+"pop": 0
+},
+"Super Auto Pets": {
+"steam": [
+91,
+36399,
+1714040
+],
+"pop": 0.16
+},
+"Rhythm Doctor": {
+"critic": 89,
+"steam": [
+98,
+26000,
+774181
+],
+"pop": 0.45
+},
+"Buckshot Roulette": {
+"steam": [
+95,
+115283,
+2835570
+],
+"pop": 1.26
+},
+"The Incident at Galley House": {
+"critic": 84,
+"steam": [
+97,
+5535,
+3641000
+],
+"pop": -0.27
+},
+"Megabonk": {
+"steam": [
+93,
+103859,
+3405340
+],
+"pop": 1.38
+},
+"MONOMOON": {
+"steam": [
+98,
+4731,
+3285880
+],
+"pop": -0.38
+},
+"Dead as Disco": {
+"steam": [
+97,
+16665,
+3404260
+],
+"pop": 0.47
+},
+"Satisfactory": {
+"critic": 91,
+"steam": [
+97,
+241159,
+526870
+],
+"pop": 1.5
+},
+"Halo: The Master Chief Collection": {
+"steam": [
+91,
+242486,
+976730
+],
+"pop": 1.31
+},
+"Sephiria": {
+"steam": [
+97,
+14103,
+2436940
+],
+"pop": 0.36
+},
+"Deep Rock Galactic": {
+"critic": 85,
+"steam": [
+97,
+308375,
+548430
+],
+"pop": 1.5
+},
+"Garry's Mod": {
+"steam": [
+97,
+1108129,
+4000
+],
+"pop": 1.5
+},
+"Teardown": {
+"critic": 80,
+"steam": [
+95,
+130593,
+1167630
+],
+"pop": 1.11
+},
+"BeamNG.drive": {
+"steam": [
+97,
+408673,
+284160
+],
+"pop": 1.47
+},
+"Fields of Mistria": {
+"steam": [
+97,
+38265,
+2142790
+],
+"pop": 1.03
+},
+"How to Fish": {
+"steam": [
+96,
+104163,
+4001890
+],
+"pop": 1.5
+},
+"Team Fortress 2": {
+"critic": 92,
+"steam": [
+90,
+1267684,
+440
+],
+"pop": 1.5
+},
+"Left 4 Dead 2": {
+"critic": 89,
+"steam": [
+97,
+831992,
+550
+],
+"pop": 1.5
+},
+"Your Only Move Is HUSTLE": {
+"steam": [
+96,
+40502,
+2212330
+],
+"pop": 0.42
+},
+"Schedule I": {
+"steam": [
+97,
+298141,
+3164500
+],
+"pop": 1.5
+},
+"The Artisan of Glimmith": {
+"steam": [
+98,
+3703,
+4160210
+],
+"pop": -0.54
+},
+"ENA: Dream BBQ": {
+"steam": [
+98,
+38300,
+2134320
+],
+"pop": 0.71
+},
+"Lethal Company": {
+"steam": [
+97,
+412749,
+1966720
+],
+"pop": 1.5
+},
+"Palworld": {
+"steam": [
+95,
+434181,
+1623730
+],
+"pop": 1.5
+},
+"Subnautica 2": {
+"steam": [
+93,
+134901,
+1962700
+],
+"pop": 1.5
+},
+"The Message from Deep Space": {
+"steam": [
+96,
+2623,
+4080030
+],
+"pop": -0.77
+},
+"R.E.P.O.": {
+"steam": [
+96,
+361772,
+3241660
+],
+"pop": 1.5
+},
+"Kerbal Space Program": {
+"critic": 88,
+"steam": [
+96,
+123339,
+220200
+],
+"pop": 0.66
+},
+"Database Detective: Minor Crimes Division": {
+"steam": [
+97,
+1371,
+3950130
+],
+"pop": -1.21
+},
+"Sid Meier's Civilization V": {
+"critic": 90,
+"steam": [
+95,
+128778,
+8930
+],
+"pop": 0.53
+},
+"Phasmophobia": {
+"steam": [
+94,
+690330,
+739630
+],
+"pop": 1.5
+},
+"Strange Jigsaws": {
+"steam": [
+99,
+4872,
+2702170
+],
+"pop": -0.68
+},
+"Crab Game": {
+"steam": [
+91,
+150772,
+1782210
+],
+"pop": 1.12
 }
 },
 "movies": {

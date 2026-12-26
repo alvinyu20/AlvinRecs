@@ -27,7 +27,24 @@ What cutting costs, tested on his own ratings: dropping the bottom 40% of board 
 
 **Judges differ in generosity.** Always mix in 20 titles that already have a row. The TV judges scored those 1.0 higher than the original judge, and a movie judge 0.4 higher, which would have lifted every new title. `blind/inputs.py merge` now measures and removes that shift.
 
+## Steam sweep
+Alvin asked on December 25, 2026 that every game rated 90%+ on Steam be analyzed, for Switch, iOS or Other. He'd found six on sale that weren't on the site (Ib, In Stars And Time, Two Point Museum, Death Howl, Caves of Qud, Denshattack!), and nothing recorded why: the December search never logged what it cut. The floor is 1,000 reviews. He has rated no game 7+ that has fewer (the smallest is Pipistrello, about 2,100).
+
+**First run, December 26, 2026:** 11,340 games at 90%+, 3,192 of them with 1,000+ reviews. 104 were adult-only games and 172 were already rated, already on the site, VR-only, demos or not games (a few more were editions of those). 2,772 were scored, 874 of them by a blind judge, and 70 reached a top 50 (`scripts/steam_games.py`). **Every score and the reason a game isn't on the site is in `steam_scored.csv`**, so check that first when he asks about a missing game.
+
+**Every quarter:** run the four steps of `steam_sweep.py` (delete `pool/cache/steam_all.json` first, to get a fresh list). Then:
+1. Give `pool/cache/to_judge.txt` to blind judges, about 190 titles each, with 25 repeats that already have a row (`blind/PROMPT.md`). The judges came out 1.0 to 1.9 more generous than the original, so the correction matters. Their match with the old answers was 0.87 to 0.94.
+2. **Check platforms by hand for every game near the cutoff.** Names mislead: Switch sells Deep Rock Galactic: *Survivor*, not Deep Rock Galactic; the plain "Resident Evil 4" there is the 2005 game, and the 2023 remake is the "Gold Edition"; Resident Evil 2, Devil May Cry 5 and Batman: Arkham Asylum hide behind edition names; Borderlands 2 only comes in a collection. The App Store has copycats (People Playground, Dressmaker): compare the seller and the number of ratings.
+3. Apple refuses about a third of searches. Look up only games that could plausibly be on a phone, and those near the cutoff.
+4. Critic scores, English support, dates and pictures: `store.steampowered.com/api/appdetails?appids=ID`, one a second. Steam lists a critic score for fewer than half. The new portrait covers need `GetItems` with `include_assets` in a browser.
+5. Write up what reaches a top 50 in `steam_games.py`, add everything else to `steam_scored.csv`, and leave adult games out of that file, since the repo is public.
+
+**A Steam score alone says little about his taste.** Among games he rated, those at 95%+ average 7.1 and those at 90-94% average 6.2 (match 0.17, against 0.41 for critics). So a game with only a Steam score isn't given the weight of a critic score (`est` in `model.py`): with that rule, the match for such games rose from 0.43 to 0.48 in testing.
+
+query.wikidata.org turned the cloud browser away on December 26, 2026 because it wants AI tools to name themselves. Don't work around that. The Wikipedia API still answered.
+
 ## Files
+- `steam_sweep.py` and `steam_scored.csv`: see above.
 - `board_pool.py`: downloads the newest BGG ranks from GitHub, retests the model, updates `data/model_scores.json`, writes `board_screened.csv`. The `on_a_list` column shows what has been fully analyzed.
 - `board_tag_adjust.json`: tag adjustments for 225 recent games that the 2022 details file lacks. Read from `boardgamegeek.com/api/geekitems?objectid=ID&objecttype=thing&nosession=1`.
 - `travel_quick.py`: the quick-scored cities. Add rows to it to widen the search.

@@ -31,7 +31,7 @@ HALF = {"Skyrim", "Zelda: Skyward Sword", "Skyward Sword"}      # 2011 games he 
 # The size is an ASSUMPTION; check it with predlog.py once he rates old games he played recently.
 AGE_FROM, AGE_STEP, AGE_MAX = 2010, 0.1, 2.0
 # Ports and remasters that keep the old look count from their original year. Full remakes (Riven 2024, Super Mario RPG 2023) count as new.
-ORIG_YEAR = {"Okami HD": 2006, "Phoenix Wright: Ace Attorney Trilogy": 2001, "Mass Effect Legendary Edition": 2007}
+ORIG_YEAR = {"Okami HD": 2006, "Phoenix Wright: Ace Attorney Trilogy": 2001, "Mass Effect Legendary Edition": 2007, "Batman: Arkham Asylum": 2009}
 def age_cut(c, t, year):
     y = ORIG_YEAR.get(t) or int(year or 0)
     return round(min(AGE_MAX, max(0, AGE_FROM - y) * AGE_STEP), 2) if c == "games" and y else 0.0
@@ -64,13 +64,21 @@ class Cat:
         use = collections.Counter(x for _, cs in BLIND[c].values() for x in cs); cap = REUSE * len(BLIND[c])
         s.w = {t: min(1, cap / n) * (.5 if c == "games" and t in HALF else 1) for t, n in use.items()}      # a title used as a comparison too often counts less each time
         s.p = {t: s.popular(t) for t in s.r}
+        # Only a Steam score? It says much less than critics do (match 0.17 against 0.41), so it doesn't get their weight. Quality is then what the full
+        # mix usually comes to for a game with that Steam score and popularity, learned from the games he rated that have all three sources.
+        if c == "games":
+            T = [t for t in s.r if {"critic", "steam", "imdb_z"} <= set(PUB[c].get(t, {}))]; s.est = (0.0, 1.0, 0.0)
+            s.est = tuple(np.linalg.lstsq(np.array([[1, s.steam_z(t), s.p[t]] for t in T]), np.array([s.q[t] for t in T]), rcond=None)[0]); s.q = {t: s.quality(t) for t in s.r}
         s.base = ridge(np.array([[s.q[t], s.p[t]] for t in s.r]), np.array(list(s.r.values())), 1)
     def raw(s, t, src):
         e = PUB[s.c].get(t, {})
         if src not in e: return None
         return (e[src] / 10, 1e9) if src == "critic" else (e[src][0] / 10, e[src][1]) if src == "steam" else tuple(e[src][:2])
     def popular(s, t): return PUB[s.c].get(t, {}).get("pop", 0.0) if USE_POP[s.c] else 0.0      # unknown counts as average
+    def steam_z(s, t):
+        v = s.raw(t, "steam"); mu, sd = s.ref["steam"]; k = VOTES[("steam", "games")]; return float(np.clip(((v[1] * v[0] + k * mu) / (v[1] + k) - mu) / sd, -ZCAP, ZCAP))
     def quality(s, t):
+        if s.c == "games" and hasattr(s, "est") and "steam" in PUB[s.c].get(t, {}) and not {"critic", "imdb_z"} & set(PUB[s.c][t]): return float(np.clip(s.est[0] + s.est[1] * s.steam_z(t) + s.est[2] * s.popular(t), -ZCAP, ZCAP))
         z, w = [], []
         for src in SRC[s.c]:
             if src == "imdb":

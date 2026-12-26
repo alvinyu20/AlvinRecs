@@ -4,7 +4,7 @@ The short version is at the bottom of [the site](https://alvinyu20.github.io/Alv
 
 ## Two parts: quality and your taste
 
-1. **Quality.** What the public thinks, with scores from few voters pulled toward average. Board games use BoardGameGeek. Games combine critics, IMDb and Steam, weighted by how well each has matched you (critics most, Steam least). Movies and TV use IMDb. For board and video games, popularity counts too: how many people rated it, compared with games its age. The result is on your own rating scale, so an average pick lands near your average, not near its public score.
+1. **Quality.** What the public thinks, with scores from few voters pulled toward average. Board games use BoardGameGeek. Games combine critics, IMDb and Steam, weighted by how well each has matched you (critics most, Steam least). A game that only has a Steam score is pulled well toward average, because Steam scores alone say little about your taste. Movies and TV use IMDb. For board and video games, popularity counts too: how many people rated it, compared with games its age. The result is on your own rating scale, so an average pick lands near your average, not near its public score.
 2. **Your taste.** How much better or worse than the public you rated the five closest titles you know, including ones you disliked. For games, movies and TV, how well the title fits your taste notes also counts (`data/ratings.md`, under TASTE).
 3. **Older games.** Video games from before 2010 lose 1 point per decade, unless they've been fully remade. Your ratings of games from 2007 or earlier aren't used, since they're mostly nostalgia.
 4. **The balance is learned.** Your own ratings decide how much each part counts. Quality matters most for board and video games; for movies and TV, your taste matters more.
@@ -40,7 +40,7 @@ DLC and board game expansions are never eligible (standalone sequels are). Nothi
 
 ## Where the candidates come from
 
-The December 2026 search covered about 31,600 board games, Board Game Arena's 1,493-game catalog, 8,900 movies, 21,500 TV shows, 7,700 video games and 1,600 cities. A quick screen drops anything that breaks your rules or is very likely to score low, and only what's left gets a full write-up. A second pass added documentaries and recent films and shows, which the first one missed. The screen isn't perfect: cutting the bottom 40% of board games would have lost 5 of your 58 games rated 9 or 10.
+The December 2026 search covered about 31,600 board games, Board Game Arena's 1,493-game catalog, 8,900 movies, 21,500 TV shows, 7,700 video games and 1,600 cities. On December 26 every game rated 90% or higher on Steam with at least 1,000 reviews was added: 2,772 were scored and 70 reached a top 50. The rest, with their scores, are in `pool/steam_scored.csv`. A quick screen drops anything that breaks your rules or is very likely to score low, and only what's left gets a full write-up. A second pass added documentaries and recent films and shows, which the first one missed. The screen isn't perfect: cutting the bottom 40% of board games would have lost 5 of your 58 games rated 9 or 10.
 
 ## Travel
 

@@ -49,11 +49,11 @@ CSV_CATS = {"Video Games": "games", "Movies": "movies", "TV Shows": "tv", "Board
 # Titles his export files under the wrong category, by IMDb id. Fixed here because the CSV is his and never edited.
 REFILE = {"tt32060762": "Video Games"}   # Dredge came through as a movie (Alvin, December 26, 2026)
 def rows():
-    """The rows of the CSV, each in its right category. Read the CSV through this, never directly."""
+    """The rows of the CSV, each in its right category, plus his ratings from the site. Read the CSV through this, never directly."""
     import csv
     with open(CSV, encoding="utf-8-sig") as f: out = [{k.strip().replace("\\_", "_"): (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
     for r in out: r["category"] = REFILE.get(r.get("source_id"), r["category"])
-    return out
+    import site_ratings; return site_ratings.add(out)      # plus what he rated with the button on his private copy
 
 def _alias(title):
     from aliases import ALIASES
@@ -92,7 +92,7 @@ def rated_bgg_ids():
     import csv, os
     if not os.path.exists(CSV):
         return set()
-    return {int(r["source_id"]) for r in csv.DictReader(open(CSV, encoding="utf-8-sig"))
+    return {int(r["source_id"]) for r in rows()
             if CSV_CATS.get((r.get("category") or "").strip()) == "board" and (r.get("source_id") or "").strip().isdigit()}
 
 if __name__ == "__main__":

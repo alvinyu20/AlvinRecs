@@ -248,6 +248,52 @@ async def accessible(pg, cx): # keyboard focus is never lost, popups take it, an
     await pg.fill("#q", "zzzq"); await said("#say", "Nothing matches"); await go(pg, "travel"); await press('[data-w="1"]', "data-w", "opening the map"); await press(".pin.cl", "data-m", "zooming the map")
     for _ in range(12): await k.press("Tab"); await pg.wait_for_timeout(40); assert await pg.evaluate("(()=>{const g=document.activeElement;if(!g.matches('.pin'))return true;const r=g.getBoundingClientRect(),b=document.querySelector('#mapbox').getBoundingClientRect();return r.right>b.left&&r.left<b.right&&r.bottom>b.top&&r.top<b.bottom&&r.top>=0&&r.bottom<=innerHeight})()"), "the focus is on a pin he can't see"
 
+async def prices(pg, cx): # US prices on the iOS list, with a filter for sales
+    await go(pg, "ios", 900); sale = await pg.evaluate("DATA.ios.filter(p=>p.pr&&p.pr.u).map(p=>p.t).sort()"); K = "[...document.querySelectorAll('#out .card')].map(c=>c.dataset.k.split('|')[1]).sort()"
+    if sale:
+        await pg.click("[data-deal]"); await pg.wait_for_timeout(200); await show_all(pg); assert await pg.evaluate(K) == sale and await count(pg, "#out .pr.sale s") == len(sale), "On sale shows the wrong games"
+        await pg.click("#out .card >> nth=0"); await pg.wait_for_timeout(500); t = await pg.inner_text(".goto .pri"); u = await pg.inner_text("#md .deal"); assert re.match(r"App Store · \$\d+\.\d\d", t) and "Usually $" in u, (t, u); await close(pg)
+        await pg.click('[data-off="deal|On sale"]'); await pg.wait_for_timeout(200)
+    await open_filter(pg); await pg.click('[data-f="cost|Under $3"]'); await close_filter(pg); await show_all(pg); assert await pg.evaluate(K) == await pg.evaluate("DATA.ios.filter(p=>p.pr&&p.pr.n>0&&p.pr.n<3).map(p=>p.t).sort()"), "price filter"
+    assert await pg.evaluate("DATA.ios.every(p=>p.pr||/Netflix/.test(p.tag))"), "an iOS pick has no price: run scripts/prices.py"
+    r = await pg.evaluate("[DATA.ios.find(p=>p.pr&&p.pr.n>3&&!p.pr.u)].map(p=>[p.t,p.app,p.pr.n])[0]"); await go(pg, "travel"); await pg.evaluate("localStorage.clear()")
+    await pg.route("**/itunes.apple.com/**", lambda q: q.fulfill(content_type="application/json", headers={"access-control-allow-origin": "*"}, body=json.dumps({"results": [{"trackId": r[1], "currency": "USD", "price": .99, "artworkUrl512": ""}]})))
+    await go(pg, "ios", 900); assert await pg.evaluate("t=>JSON.stringify(DATA.ios.find(p=>p.t===t).pr)", r[0]) == json.dumps({"n": .99, "u": r[2]}, separators=(",", ":")), "a price that dropped since the last update should show as a sale"
+    await go(pg, "movies"); assert await count(pg, "[data-deal]") == 0 and await count(pg, ".pr") == 0
+async def server(pg, have=(), pin="secret1"): # stands in for rate-server, which has its own test
+    D = {(r["rk"], r["t"]): r for r in have}; n = {"wrong": 0, "down": False, "sent": []}
+    async def h(q):
+        out = lambda d, s=200: q.fulfill(status=s, content_type="application/json", headers={"access-control-allow-origin": "*", "access-control-allow-headers": "content-type"}, body=json.dumps(d)); L = lambda: list(reversed(D.values()))
+        if q.request.method == "OPTIONS": return await out({})
+        if q.request.url.endswith("/ratings"): return await out({"ratings": L()})
+        x = q.request.post_data_json; n["sent"].append(x)
+        if n["down"]: return await q.abort()
+        if x.get("pass") != "PASS":
+            if "pin" not in x: return await out({"error": "pin"}, 401)
+            if x["pin"] != pin: n["wrong"] += 1; return await out({"error": "wrong", "left": 5 - n["wrong"]}, 401)
+        D.pop((x["rk"], x["t"]), None)
+        if x["v"] is not None: D[x["rk"], x["t"]] = dict(rk=x["rk"], t=x["t"], v=x["v"], at="2026-12-26")
+        await out({"ok": True, "ratings": L(), "pass": "PASS"})
+    await pg.route("**/alvinrecs-rate.*/**", h); return D, n
+async def rating(pg, cx): # rating on the site: needs the PIN once per device
+    await go(pg, "switch"); await pg.click("#out .card >> nth=2"); await pg.wait_for_timeout(400); assert not await pg.is_visible("#rb"), "without the server there must be no Rate button"; assert await count(pg, ".tell button") == 3; await close(pg)
+    D, n = await server(pg); await go(pg, "switch", 700); t = (await pg.evaluate("document.querySelectorAll('#out .card')[2].dataset.k")).split("|")[1]; await pg.click("#out .card >> nth=2"); await pg.wait_for_timeout(400); assert await pg.inner_text("#rb") == "Rate"; await pg.click("#rb")
+    b = await pg.evaluate("[...document.querySelectorAll('#rt button')].map(b=>{const r=b.getBoundingClientRect();return [b.textContent,r.width>=44&&r.height>=44&&r.right<=innerWidth&&r.bottom<=innerHeight]})"); assert b == [[str(i), True] for i in range(1, 11)], b
+    await pg.click('[data-rate="8"]'); await pg.wait_for_timeout(200); assert not n["sent"] and await pg.is_visible("#pin"), "it should ask for the PIN first"; await pg.fill("#pin", "guess"); await pg.keyboard.press("Enter"); await pg.wait_for_timeout(300); assert "4 tries left" in await pg.inner_text("#rt label") and not D, "a wrong PIN"
+    await pg.fill("#pin", "secret1"); await pg.click("#rt form button"); await pg.wait_for_timeout(300); assert D[("games", t)]["v"] == 8 and await pg.inner_text("#rb") == "You: 8" and not await pg.is_visible("#rt"); assert "secret1" not in await pg.evaluate("JSON.stringify(localStorage)"), "the PIN itself must not be kept"
+    assert await count(pg, ".tell button") == 2; await close(pg); assert await pg.inner_text("#out .card >> nth=2 >> .my") == "8", "his rating should show on the card"
+    await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); assert t in await pg.inner_text("#out"), "it should be on Rated at once"; await pg.click("[data-rec]"); await pg.wait_for_timeout(200); assert (await pg.inner_text("#out .rcard >> nth=0")).split("\n") == ["8", t, "Dec 26, 2026"] and await count(pg, "#out .rcard") == 1, "recent first"
+    await pg.click("#out .rcard >> nth=0"); await pg.wait_for_timeout(400); assert "Rated Dec 26, 2026" in await pg.inner_text("#md"); await pg.click("#rb"); await pg.click('[data-rate="6"]'); await pg.wait_for_timeout(300); assert D[("games", t)]["v"] == 6 and (await pg.inner_text("#md h2")).startswith("6"), "changing it, without the PIN this time"
+    n["down"] = True; await pg.click("#rb"); await pg.click('[data-rate="3"]'); await pg.wait_for_timeout(200); assert "Couldn't save" in await pg.inner_text("#toast") and D[("games", t)]["v"] == 6, "a failed save must say so"; n["down"] = False
+    await pg.wait_for_timeout(200); assert await pg.is_visible(".rt .un"); await pg.click(".rt .un"); await pg.wait_for_timeout(400); assert not D and not await isopen(pg), "taking it back"
+async def rating_more(pg, cx): # things he rated before, travel tiers, and ratings that make no sense
+    D, n = await server(pg, [dict(rk="games", t="<img src=x onerror=alert(1)>", v=9, at="2026-12-27"), dict(rk="games", t="Bad", v="<b>", at="x"), dict(rk="zzz", t="Bad", v=1, at="")]); await pg.add_init_script("if(location.protocol==='file:')localStorage.setItem('alvin-rate','PASS')")
+    await go(pg, "switch", 700); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); assert await count(pg, "#out .rcard img") == 0 and "<img src=x" in await pg.inner_text("#out") and "Bad" not in await pg.evaluate("[...document.querySelectorAll('#out .rcard span')].map(e=>e.textContent)")
+    t = await pg.evaluate("Object.keys(RATINGS.board)[0]"); await go(pg, "board", 700); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); assert await count(pg, "[data-rec]") == 0, "no dates, no button"; await pg.evaluate("t=>[...document.querySelectorAll('#out .rcard')].find(e=>e.textContent===t).click()", t); await pg.wait_for_timeout(400)
+    assert await pg.inner_text("#rb") == "Change my rating"; await pg.click("#rb"); await pg.click('[data-rate="7"]'); await pg.wait_for_timeout(300); assert D[("board", t)]["v"] == 7; await close(pg)
+    await go(pg, "travel", 700); c = await pg.evaluate("DATA.travel[1].t"); await pg.click("#out .card >> nth=1"); await pg.wait_for_timeout(400); assert await pg.inner_text("#rb") == "I went"; await pg.click("#rb"); await pg.click('[data-rate="A"]'); await pg.wait_for_timeout(300); assert D[("travel", c)]["v"] == "A" and await pg.inner_text("#rb") == "Your tier: A"; await close(pg)
+    await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); assert await count(pg, ".tier") == 6 and c in await pg.inner_text(".tier >> nth=1"); await pg.click("[data-rec]"); await pg.wait_for_timeout(200); assert c in await pg.inner_text("#out .rcard >> nth=0")
+
 async def main():
     async with async_playwright() as p:
         exe = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser"); b = await p.chromium.launch(**({"executable_path": exe} if exe else {}))
@@ -256,6 +302,7 @@ async def main():
         await test("swiping between lists", swipe_lists, b); await test("tapping a tab again", tap_again, b); await test("tapping a tab again, computer", tap_again, b, phone=False); await test("my ratings to picks", ratings, b)
         await test("saved picks", saved, b); await test("closing the popup", popup_closing, b); await test("one photo at a time", photos, b); await test("swiping to the next pick", next_pick, b); await test("arrow keys, computer", arrow_keys, b, phone=False); await test("filters come back on the way up", filters_return, b); await test("each tab reopens the last list", remembers, b); await test("slow pictures", slow, b, delay=700)
         await test("main buttons, phone", do_next, b); await test("main buttons, computer", do_next, b, phone=False); await test("messages show over the popup", messages, b); await test("genre shortcuts", shortcuts, b); await test("link preview and icon", link_preview, b, net=False); await test("one-time guide, phone", guide, b); await test("one-time guide, computer", guide, b, phone=False); await test("movie lengths", lengths, b); await test("keyboard and screen readers, phone", accessible, b); await test("keyboard and screen readers, computer", accessible, b, phone=False)
+        await test("prices and sales, phone", prices, b); await test("prices and sales, computer", prices, b, phone=False); await test("rating, phone", rating, b); await test("rating, computer", rating, b, phone=False); await test("rating again, phone", rating_more, b); await test("rating again, computer", rating_more, b, phone=False)
         await test("no internet", offline, b, net=False); await test("every place is reachable on the map", the_map, b, net=False); await test("nothing said twice, phone", says_it_once, b); await test("nothing said twice, computer", says_it_once, b, phone=False); await test("travel switches, phone", travel_views, b, net=False); await test("travel switches, computer", travel_views, b, phone=False, net=False); await test("dark mode follows the phone", theme, b, net=False, scheme="dark"); await test("fast tapping", rapid, b, net=False)
         await b.close()
     n = sum(r[1] is None for r in results); print(f"\n{n} of {len(results)} page tests passed"); sys.exit(n < len(results))

@@ -237,7 +237,13 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
 #dlg[open]{display:flex;flex-direction:column}#dlg .md{flex:0 1 auto;min-height:0}.md{touch-action:pan-y pinch-zoom}
 .pg{flex:none;position:relative;z-index:6;display:grid;grid-template-columns:56px 1fr 56px;gap:8px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line)}.pg[hidden]{display:none}
 .pg button{min-height:46px;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font-weight:900;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0;-webkit-tap-highlight-color:transparent}.pg [data-go]{font-size:24px;padding-bottom:4px}.pg button:disabled{opacity:.35;cursor:default}
-.pg .sv{background:var(--cs);color:var(--ct)}.pg .sv[aria-pressed=true]{background:var(--a);color:var(--on)}.pg.one{grid-template-columns:1fr}.pg.one [data-go]{display:none}
+.pg .sv{background:var(--cs);color:var(--ct)}.pg .sv[aria-pressed=true]{background:var(--a);color:var(--on)}.pg.can{grid-template-columns:56px 1fr 1fr 56px}.pg.can.one{grid-template-columns:1fr 1fr}.pg.can.solo{grid-template-columns:1fr}.rt.ask{display:block}.rt label{display:block;font-weight:800;font-size:14.5px;margin:0 0 8px}.rt form div{display:flex;gap:8px}.rt input{flex:1;min-width:0;border:0;border-radius:12px;background:var(--soft);padding:0 14px;min-height:46px;font-size:17px}.rt form button{background:var(--a);color:var(--on);padding:0 22px}.md .lk .about{margin:-6px 0 12px}
+.sum{display:flex;align-items:center;gap:10px}.sum .rec{margin-left:auto;border:0;border-radius:999px;background:var(--soft);min-height:36px;padding:0 13px;font-weight:800;font-size:13.5px;position:relative}.sum .rec::after{content:'';position:absolute;inset:-4px 0}.sum .rec[aria-pressed=true]{background:var(--a);color:var(--on)}.rcard small{margin-left:auto;color:var(--mute);font-weight:700;font-size:12.5px;white-space:nowrap}.pg button[hidden]{display:none}
+.rt{flex:none;position:relative;z-index:6;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:12px 14px 4px;background:var(--card);border-top:1px solid var(--line)}.rt[hidden]{display:none}.rt.six{grid-template-columns:repeat(6,1fr)}.rt+.pg{border-top:0}.rt[hidden]+.pg{border-top:1px solid var(--line)}
+.rt button{border:0;border-radius:12px;min-height:46px;font-weight:900;font-size:17px}.rt button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:-3px}.rt .un{grid-column:1/-1;background:none;color:var(--mute);font-size:14px;min-height:44px}
+.rg.my b{width:100%;height:100%;border-radius:50%;display:grid;place-items:center}
+.pr{font-weight:800;font-variant-numeric:tabular-nums}.pr s{font-weight:600}.pr.sale{color:#0b6b3b;background:#dcf5e6;padding:0 7px;border-radius:6px}[data-theme=dark] .pr.sale{color:#7fe0a8;background:#12301f}.top .pr.sale{color:#0b6b3b;background:#dcf5e6}.md .deal{margin:-6px 0 14px;color:#0b6b3b;font-weight:800;font-size:14px}[data-theme=dark] .md .deal{color:#7fe0a8}
+.pg.one:not(.can){grid-template-columns:1fr}.pg.one [data-go]{display:none}
 .sv svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linejoin:round}.sv[aria-pressed=true] svg{fill:currentColor}
 .mtags .pos{margin-left:auto;padding:2px 8px;border-radius:7px;background:color-mix(in srgb,var(--card) 82%,transparent);color:color-mix(in srgb,var(--ink) 80%,transparent);font-weight:800;font-size:12.5px;font-variant-numeric:tabular-nums}
 .pgl{animation:slide .22s var(--ease)}
@@ -320,12 +326,12 @@ dialog:focus{outline:none}details.method summary h2{margin:0;font:inherit}
 <p><b>Travel.</b> Eight criteria, with food counted double. Tiers are as rare as your own.</p>
 <p><b>Never included.</b> Anything you've rated, DLC, expansions, or TV shows past three seasons.</p>
 <p><b>Good to know.</b> A trophy is a major award and a die is a random wildcard. On a phone, swipe a list for the next one. Saved picks stay in this browser.</p>
-<p><b>Sources.</b> BoardGameGeek, Steam, Wikidata, Wikipedia, TVmaze, AniList, the App Store, Wikimedia Commons and Natural Earth. Information courtesy of IMDb (https://www.imdb.com). Used with permission.</p>
+<p><b>Sources.</b> BoardGameGeek, Steam, Wikidata, Wikipedia, TVmaze, AniList, the App Store, 9to5Toys (regular prices), Wikimedia Commons and Natural Earth. Information courtesy of IMDb (https://www.imdb.com). Used with permission.</p>
 <p><a href="https://github.com/alvinyu20/AlvinRecs/blob/main/METHOD.md" target="_blank" rel="noopener">Full method on GitHub ↗</a></p>
 </details></section>
 <div class="vh" id="say" role="status"></div>
 </div>
-<dialog id="dlg" class="ctx" aria-labelledby="dt" tabindex="-1"><div class="amb" id="amb" aria-hidden="true"></div><div class="grab" aria-hidden="true"></div><button class="x" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="md" id="md"></div><div class="vh" id="sayD" role="status"></div><div class="pg" id="pg" hidden><button data-go="-1" aria-label="Previous pick">‹</button><button class="sv" id="sv" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1z"/></svg><span>Save</span></button><button data-go="1" aria-label="Next pick">›</button></div></dialog>
+<dialog id="dlg" class="ctx" aria-labelledby="dt" tabindex="-1"><div class="amb" id="amb" aria-hidden="true"></div><div class="grab" aria-hidden="true"></div><button class="x" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="md" id="md"></div><div class="vh" id="sayD" role="status"></div><div class="rt" id="rt" role="group" aria-label="Your rating" hidden></div><div class="pg" id="pg" hidden><button data-go="-1" aria-label="Previous pick">‹</button><button class="sv" id="sv" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1z"/></svg><span>Save</span></button><button class="sv" id="rb" hidden aria-expanded="false" aria-controls="rt">Rate</button><button data-go="1" aria-label="Next pick">›</button></div></dialog>
 <dialog id="fil" class="ctx" aria-label="Filter and sort" tabindex="-1"><div class="grab" aria-hidden="true"></div><button class="x" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="fl" id="fl"></div><div class="vh" id="sayF" role="status"></div></dialog>
 <div class="toast" id="toast" role="status" popover="manual"></div>
 <script>
@@ -333,6 +339,7 @@ const DATA = /*DATA*/null;
 const RATINGS = /*RATINGS*/null;
 const WORLD=/*WORLD*/null; // country shapes and names (scripts/mkworld.js)
 const TIERS = /*TIERS*/null;
+const DATES = /*DATES*/null; // when he rated it, where that's known
 </script>
 <script>
 {
@@ -363,7 +370,7 @@ const CHG=/*CHANGES*/null; // what changed since the last update
 const LIKE=/*LIKE*/null; // rated title -> closest picks
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const CRIT={food:'Food',culture:'Culture',untouched:'Untouched',pretty:'Pretty',activities:'Activities',nature:'Nature',arch:'Architecture',history:'History'};
-const noF=()=>({g:new Set(),month:new Set(),tier:new Set(),len:new Set(),sea:new Set(),y:new Set(),min:new Set()});
+const noF=()=>({deal:new Set(),cost:new Set(),g:new Set(),month:new Set(),tier:new Set(),len:new Set(),sea:new Set(),y:new Set(),min:new Set()});
 let st={cat:'travel',view:0,map:0,q:'',g:'',f:noF(),open:new Set(),sort:'rank',bands:new Set(),n:20,last:{}};
 let hinted=false; // the short guide shows until he taps Got it
 let mode=''; // '' follows the device, otherwise 'dark' or 'light'
@@ -379,7 +386,7 @@ $('#theme').onclick=()=>{const d=document.documentElement.dataset.theme!=='dark'
 
 /* ---------- keyboard and screen readers ---------- */
 let sayT=0;function say(t,wait=60){clearTimeout(sayT);sayT=setTimeout(()=>{const e=$($('#dlg').open?'#sayD':$('#fil').open?'#sayF':'#say');e.textContent=e.textContent===t?t+'\u00a0':t},wait)} // an open popup silences everything outside it, so each has its own spot
-const FKEY=['data-c','data-v','data-w','data-b','data-fil','data-new','data-off','data-quick','data-got','data-k','data-like','data-nav','data-copy','data-all','data-more','data-t','href'];
+const FKEY=['data-c','data-v','data-w','data-b','data-fil','data-new','data-deal','data-rec','data-off','data-quick','data-got','data-k','data-like','data-nav','data-copy','data-all','data-more','data-t','href'];
 function hold(root,draw,other){ // redraw without losing his place: the same button, or the one that took over from it, gets the focus back
  const a=document.activeElement;if(!a||a===root||!root.contains(a)){draw();return}
  const k=FKEY.find(n=>a.hasAttribute(n)),v=k&&a.getAttribute(k),i=a.matches('summary')?[...root.querySelectorAll('summary')].indexOf(a):-1;draw();if(a.isConnected)return;
@@ -401,6 +408,32 @@ function toggleSave(p){
  else{const {_c,_rank,_done,...c}=p;saved.unshift({c:p._c,p:c})}
  let ok=true;try{localStorage.setItem('alvin-saved',JSON.stringify(saved.map(({c,p})=>({c,p}))))}catch(e){ok=false}
  toast(!ok?"Saved until you close this page":isSaved(p)?'Saved':'Removed');saveBtn(p);render();
+}
+/* ---------- his own ratings: a small server (rate-server/) checks the PIN and keeps them. No server, no button ---------- */
+const API2='https://alvinrecs-rate.rezscore.workers.dev'; // his own free Cloudflare account
+let MINE={},RT=false,pend8=null; // pend8: the rating waiting for the PIN
+const RKS=['games','movies','tv','board','travel'],rkOf=p=>CATS.find(c=>c.id===p._c).rk,mineOf=p=>MINE[rkOf(p)+'|'+p.t],okRate=(k,v)=>k==='travel'?'SABCDF'.includes(v)&&String(v).length===1:Number.isInteger(v)&&v>=1&&v<=10;
+const rateBg=(k,v)=>k==='travel'?TIERC[v]+';color:#14181f':badge(v),dateOf=(k,t)=>(MINE[k+'|'+t]||{}).at||DATES[k+'|'+t]||'',dayOf=d=>`${MON[+d.slice(5,7)-1]} ${+d.slice(8)}, ${d.slice(0,4)}`;
+const ratingsOf=k=>{const o={...RATINGS[k]};for(const x of Object.values(MINE))if(x.rk===k)o[x.t]=x.v;return o}; // what the page was built with, plus what he rated since
+const tiersNow=()=>{const o={};for(const t of 'SABCDF')o[t]=(TIERS[t]||[]).filter(c=>!MINE['travel|'+c]).concat(Object.values(MINE).filter(x=>x.rk==='travel'&&x.v===t).map(x=>x.t));return o};
+const target=()=>cur?{rk:rkOf(cur),t:cur.t}:likeOf;
+function setMine(l){MINE={};(Array.isArray(l)?l:[]).forEach(x=>{if(x&&RKS.includes(x.rk)&&typeof x.t==='string'&&okRate(x.rk,x.v))MINE[x.rk+'|'+x.t]={rk:x.rk,t:x.t,v:x.v,at:/^\d{4}-\d\d-\d\d$/.test(x.at)?x.at:''}})}
+(async()=>{const x=await fetch(API2+'/ratings');if(!x.ok)return;setMine((await x.json()).ratings);RT=true;$('#pg').classList.add('can');$('#rb').hidden=false;if($('#dlg').open){pager()}if(Object.keys(MINE).length)hold($('.wrap'),draw,heir)})().catch(()=>{});
+function rateBtn(){const g=target(),m=g&&(MINE[g.rk+'|'+g.t]),b=$('#rb');b.setAttribute('aria-pressed',!!m);b.textContent=m?(g.rk==='travel'?`Your tier: ${m.v}`:`You: ${m.v}`):!cur?'Change my rating':g.rk==='travel'?'I went':'Rate'}
+function ratePanel(open,ask){const e=$('#rt'),g=target();e.hidden=!open;$('#rb').setAttribute('aria-expanded',!!open);if(!ask)pend8=null;if(RT)rateBtn();if(!open||!g)return;
+ e.classList.toggle('six',g.rk==='travel'&&!ask);e.classList.toggle('ask',!!ask);
+ if(ask){e.innerHTML=`<form><label for="pin">${esc(ask)}</label><div><input id="pin" type="password" autocomplete="current-password" enterkeyhint="done"><button>OK</button></div></form>`;$('#pin').focus();return}
+ const m=MINE[g.rk+'|'+g.t],d=m&&m.at;e.innerHTML=(g.rk==='travel'?[...'SABCDF']:[1,2,3,4,5,6,7,8,9,10]).map(v=>`<button data-rate="${v}" style="background:${rateBg(g.rk,v)}" aria-pressed="${!!m&&m.v===v}">${v}</button>`).join('')+(m?`<button class="un" data-rate="">${d?`Rated ${dayOf(d)} · `:''}Remove</button>`:'')}
+async function rate(x,pin){ // x: {rk,t,v}, v null takes the rating back
+ let pass='';try{pass=localStorage.getItem('alvin-rate')||''}catch(e){}
+ if(!pass&&!pin){pend8=x;ratePanel(true,'PIN, once on this device');return}
+ let d;try{d=await(await fetch(API2+'/rate',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({...x,pass,...(pin?{pin}:{})})})).json()}catch(e){d={}}
+ const again=q=>{pend8=x;ratePanel(true,q)};
+ if(d.ok){if(d.pass)try{localStorage.setItem('alvin-rate',d.pass)}catch(e){}setMine(d.ratings);ratePanel(false);if(keys)$('#rb').focus();toast(x.v===null?'Rating removed':`Rated ${x.v}`);render();if(!cur&&likeOf&&$('#dlg').open){const {t,rk}=likeOf;(rk==='travel'?Object.values(tiersNow()).flat().includes(t):t in ratingsOf(rk))?openLike(t,rk):$('#dlg').close()}return}
+ if(d.error==='pin'){try{localStorage.removeItem('alvin-rate')}catch(e){}again('PIN, once on this device')}
+ else if(d.error==='wrong')again(d.left?`Wrong PIN. ${d.left} ${d.left===1?'try':'tries'} left`:'Wrong PIN. Wait 15 minutes');
+ else if(d.error==='wait')again(d.minutes>60?'Too many wrong PINs. Try tomorrow':`Too many wrong PINs. Wait ${d.minutes} minutes`);
+ else toast(d.error==='no pin set'?'No PIN is set up yet':"Couldn't save that. Try again in a moment");
 }
 const BMK='<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1z"/>';
 function saveBtn(p){if(!p)return;const b=$('#sv'),s=isSaved(p);b.setAttribute('aria-pressed',s);b.lastChild.textContent=s?'Saved':'Save'}
@@ -537,9 +570,11 @@ function moved(p){const m=(CHG[p._c]||{moved:{}}).moved[p.t];return m&&st.g==='n
 const bk=p=>isSaved(p)?`<svg class="bk" viewBox="0 0 24 24" role="img" aria-label="Saved">${BMK}</svg>`:'';
 const anyCard=(p,lab)=>{const c=pcat(p),h=pickCard(p,true);return `<div class="ctx" style="--c:${c.col}">${lab&&c.rk!=='games'&&!String(p.tag||'').startsWith(c.label)?h.replace('<span class="cm"><span>',`<span class="cm"><span><span class="cl">${esc(c.label)}</span> · `):h}</div>`};
 const ring=(v,col,lab)=>`<span class="rg"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="t" cx="22" cy="22" r="19.8"/><circle cx="22" cy="22" r="19.8" pathLength="100" stroke="${col}" stroke-dasharray="${(v*10).toFixed(1)} 100"/></svg><b>${lab}</b></span>`;
-const ringOf=p=>p._c==='travel'?ring(p.score,TIERC[p.tier],p.tier):ring(p.pred,band(p.pred),p.pred.toFixed(1));
+const ringOf=p=>mineOf(p)?`<span class="rg my" role="img" aria-label="You rated it ${mineOf(p).v}"><b style="background:${rateBg(rkOf(p),mineOf(p).v)}">${mineOf(p).v}</b></span>`:p._c==='travel'?ring(p.score,TIERC[p.tier],p.tier):ring(p.pred,band(p.pred),p.pred.toFixed(1));
 const mins=p=>p.len?`${p.len>=60?Math.floor(p.len/60)+'h':''}${p.len%60?(p.len>=60?' ':'')+p.len%60+'m':''} · `:'';
-const metaOf=(p,mixed)=>p._c==='travel'?`<span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>`:`<span>${p.y?p.y+' · ':''}${mins(p)}${esc(shortTag(p,mixed))}${pillsFor(p).replace(/<span/g,'&nbsp;<span')}</span>`;
+const onSale=p=>!!(p.pr&&p.pr.u&&p.pr.n<p.pr.u*.97),lowest=p=>onSale(p)&&!!p.pr.l,usd=n=>'$'+n.toFixed(2);
+function priceTag(p){const x=p.pr;if(!x)return '';if(x.a)return /Apple Arcade/.test(p.tag)?'':'<span class="pr">Apple Arcade</span>';return !x.n?'<span class="pr">Free</span>':onSale(p)?`<span class="pr sale"><s>${usd(x.u)}</s> ${usd(x.n)}</span>`:`<span class="pr">${usd(x.n)}</span>`}
+const metaOf=(p,mixed)=>p._c==='travel'?`<span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>`:`<span>${p.y?p.y+' · ':''}${mins(p)}${esc(shortTag(p,mixed))}${pillsFor(p).replace(/<span/g,'&nbsp;<span')}</span>${priceTag(p)}`;
 const settled={}; // lists whose Wikipedia covers have been looked up
 function thumbs(p){ // small covers, best first
  const x=p.px||{},w=wikiPics(p),l=[];
@@ -556,9 +591,15 @@ function thumb(p){
 const redrawThumb=e=>{const c=e.closest('[data-k]'),p=c&&findPick(c.dataset.k);if(p)e.outerHTML=thumb(p)};
 const patchThumbs=()=>document.querySelectorAll('.th[data-w]').forEach(redrawThumb);
 function wantCovers(){new Set([...document.querySelectorAll('.th[data-w]')].map(e=>e.closest('[data-k]').dataset.k.split('|')[0])).forEach(c=>loadCategory(c))}
-async function loadIcons(cat){ // App Store icons, one request for all
- const ids=DATA[cat].map(p=>(p.px||{}).i).filter(i=>i&&!cache['icon:'+i]);if(!ids.length)return;
- try{const j=await getJSON('https://itunes.apple.com/lookup?id='+ids.join(','));j.results.forEach(r=>{if(r.trackId)cache['icon:'+r.trackId]=r.artworkUrl512||r.artworkUrl100});persist()}catch(e){}
+async function loadIcons(cat){ // App Store icons and today's US prices, one request for all
+ const old=cache['ios$'],fresh=old&&Date.now()-old.t<216e5;if(fresh)livePrices(cat,old.p);
+ const ids=[...new Set(DATA[cat].flatMap(p=>[(p.px||{}).i,p.app]).filter(i=>i&&!(fresh&&cache['icon:'+i])))];if(!ids.length)return;
+ try{const j=await getJSON('https://itunes.apple.com/lookup?country=us&id='+ids.join(',')),now={};j.results.forEach(r=>{if(!r.trackId)return;cache['icon:'+r.trackId]=r.artworkUrl512||r.artworkUrl100;if(r.currency==='USD'&&typeof r.price==='number')now[r.trackId]=r.price});
+  if(!fresh){cache['ios$']={t:Date.now(),p:now};livePrices(cat,now)}persist()}catch(e){}
+}
+function livePrices(cat,now){ // the page knows the prices of its last update. If one has changed since, today's counts
+ let ch=0;DATA[cat].forEach(p=>{const x=p.pr,n=now[p.app];if(!x||x.a||n===undefined||n===x.n)return;ch=1;const u=x.u||x.n;p.pr=n?n<u*.97?{n,u,...(x.l&&n<=x.n?{l:1}:{})}:{n}:{n:0}});
+ if(ch&&!st.q&&st.cat===cat&&!st.view)hold($('.wrap'),draw,heir);
 }
 const pickCard=(p,mixed)=>`<button class="card" ${key(p)}>${thumb(p)}<span class="cb"><span class="ct">${ttl(p)}</span><span class="cm">${metaOf(p,mixed===true)}${bk(p)}${moved(p)}</span></span>${ringOf(p)}</button>`;
 const travelCard=pickCard;
@@ -591,7 +632,10 @@ function listed(rows){ // the best 20, then the rest of the top 50, then everyth
 /* ---------- filters: any choice within a group, all groups together ---------- */
 const SPAN={y:[['2024 on',2024,9999],['2020–23',2020,2023],['2010s',2010,2019],['2000s',2000,2009],['Before 2000',0,1999]],len:[['Under 1h40',0,99],['1h40 to 2h10',100,130],['Over 2h10',131,9999]]};
 const seasons=p=>+((String(p.tag).match(/(\d+) (?:season|series)/)||[])[1]||0);
+const isDeal=c=>(DATA[c]||[]).some(onSale),COST={'Free to start':x=>x.n===0,'Under $3':x=>x.n>0&&x.n<3,'$3 to $5':x=>x.n>=3&&x.n<=5,'Over $5':x=>x.n>5,'Apple Arcade':x=>!!x.a};
 const FG={
+ deal:{h:'Deals',on:isDeal,items:()=>['On sale','Lowest price'],hit:(p,v)=>v==='On sale'?onSale(p):lowest(p)},
+ cost:{h:'Price',on:c=>(DATA[c]||[]).some(p=>p.pr),items:()=>Object.keys(COST),hit:(p,v)=>!!p.pr&&COST[v](p.pr)},
  month:{h:'Best month',on:c=>c==='travel',items:()=>MON,hit:(p,v)=>monthsOf(p.months).has(MON.indexOf(v))},
  tier:{h:'Tier',on:c=>c==='travel',items:()=>[...'SABCDF'],hit:(p,v)=>p.tier===v},
  g:{h:'Genre',on:c=>c!=='travel',items:c=>CHIPS[c]||[],hit:(p,v)=>(p.g||[]).includes(v)},
@@ -600,7 +644,7 @@ const FG={
  y:{h:'Year',on:c=>c!=='travel',items:()=>SPAN.y.map(x=>x[0]),hit:(p,v)=>{const x=SPAN.y.find(x=>x[0]===v);return p.y>=x[1]&&p.y<=x[2]}},
  min:{h:'Predicted score',one:true,on:c=>c!=='travel',items:()=>['7+','7.5+','8+','8.5+','9+'],hit:(p,v)=>p.pred>=parseFloat(v)}};
 FG.g2={...FG.g,h:'Kind',on:c=>c==='travel'};
-const FK=['month','tier','g','len','sea','y','min'];
+const FK=['month','tier','deal','cost','g','len','sea','y','min'];
 const groupsFor=c=>FK.map(k=>[k,k==='g'&&c==='travel'?FG.g2:FG[k]]).filter(([,d])=>d.on(c));
 const passes=(p,skip)=>groupsFor(st.cat).every(([k,d])=>k===skip||!st.f[k].size||[...st.f[k]].some(v=>d.hit(p,v)));
 const active=()=>groupsFor(st.cat).flatMap(([k])=>[...st.f[k]].map(v=>[k,v]));
@@ -609,7 +653,7 @@ const sortsFor=c=>c==='travel'?['rank','az']:Object.keys(SORTS);
 function filterRow(n){ // Filter, New, then each choice with an x to take it off
  const c=CHG[st.cat],hasNew=c&&(c.new.length||c.gone.length||Object.keys(c.moved).length),isN=st.g==='new',on=isN?[]:active(),so=!isN&&st.sort!=='rank',x=`<svg class="i xx" aria-hidden="true"><use href="#i-x"/></svg>`,k=on.length+(so?1:0);
  const Q=(CHIPS[st.cat]||[]).slice(0,3),pickd=on.length===1&&on[0][0]==='g'&&Q.includes(on[0][1])?on[0][1]:'';
- if(!isN&&!so&&(!k||pickd))return `<div class="r2" id="chips" data-list="${st.cat}"><button data-fil aria-haspopup="dialog">${ic('sift')}Filter</button>${hasNew?`<button data-new>${ic('spark')}New</button>`:''}${Q.map(v=>v===pickd?`<button class="on" data-off="g|${esc(v)}" aria-label="Remove filter: ${esc(v)}">${esc(v)}<small>${n}</small>${x}</button>`:`<button data-quick="${esc(v)}">${esc(v)}</button>`).join('')}</div>`;
+ if(!isN&&!so&&(!k||pickd))return `<div class="r2" id="chips" data-list="${st.cat}"><button data-fil aria-haspopup="dialog">${ic('sift')}Filter</button>${hasNew?`<button data-new>${ic('spark')}New</button>`:''}${isDeal(st.cat)&&!pickd?'<button data-deal>On sale</button>':''}${Q.map(v=>v===pickd?`<button class="on" data-off="g|${esc(v)}" aria-label="Remove filter: ${esc(v)}">${esc(v)}<small>${n}</small>${x}</button>`:`<button data-quick="${esc(v)}">${esc(v)}</button>`).join('')}</div>`;
  return `<div class="r2" id="chips" data-list="${st.cat}"><button data-fil aria-haspopup="dialog">${ic('sift')}Filter</button>${hasNew?(isN?`<button class="on" data-off="new" aria-label="Stop showing only new">${ic('spark')}New${x}</button>`:k?'':`<button data-new>${ic('spark')}New</button>`):''}${so?`<button class="on" data-off="sort" aria-label="Remove sorting: ${SORTS[st.sort]}">${SORTS[st.sort]}${x}</button>`:''}${on.map(([k,v])=>`<button class="on" data-off="${k}|${esc(v)}" aria-label="Remove filter: ${esc(v)}">${esc(v)}${x}</button>`).join('')}${k>1?'<button class="clr" data-off="all">Clear</button>':''}${isN||!k?'':`<span class="cnt">${n}</span>`}</div>`;
 }
 const inList=()=>DATA[st.cat].filter(p=>passes(p));
@@ -617,7 +661,7 @@ function filterSheet(){
  const all=DATA[st.cat],n=inList().length,b=(k,v,on,c)=>`<button data-f="${k}|${esc(v)}" aria-pressed="${on}"${c===0&&!on?' disabled':''}>${esc(v)}${c===undefined?'':`<small>${c}</small>`}</button>`;
  $('#fl').innerHTML=`<h2>Filter</h2><h3>Sort by</h3><div class="op">${sortsFor(st.cat).map(k=>`<button data-s="${k}" aria-pressed="${st.sort===k}">${SORTS[k]}</button>`).join('')}</div>`+groupsFor(st.cat).map(([k,d])=>{
   const pool=all.filter(p=>passes(p,k)),it=d.items(st.cat).filter(v=>{const m=all.filter(p=>d.hit(p,v)).length;return m&&(k!=='min'||m<all.length*.9)});
-  return it.length>1?`<h3>${d.h}</h3><div class="op">${it.map(v=>b(k,v,st.f[k].has(v),pool.filter(p=>d.hit(p,v)).length)).join('')}</div>`:''}).join('')+
+  return it.length>(k==='deal'?0:1)?`<h3>${d.h}</h3><div class="op">${it.map(v=>b(k,v,st.f[k].has(v),pool.filter(p=>d.hit(p,v)).length)).join('')}</div>`:''}).join('')+
   `<div class="ff"><button class="btn" data-clear>Clear</button><button class="btn pri" data-close>${n?`Show ${n}`:'No matches'}</button></div>`;
 }
 /* ---------- search: every list and his own ratings at once ---------- */
@@ -627,9 +671,9 @@ function found(){
  const q=flat(st.q),out=TABS.slice(0,4).map(([id,label,cs])=>{
   const r=FIND.filter(x=>cs.includes(x.c)).map(x=>[how(x.t,q),x]).map(([s,x])=>[s===9&&x.h.includes(q)?4:s,x]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||a[1].p._rank-b[1].p._rank);
   return {id,label,best:r.length?r[0][0]:9,here:id===tabOf(st.cat)[0],r:r.map(x=>x[1].p)}}).filter(g=>g.r.length).sort((a,b)=>(a.best>3)-(b.best>3)||b.here-a.here||a.best-b.best);
- const mine=[...Object.entries(RATINGS).flatMap(([rk,R])=>Object.entries(R).map(([t,v])=>[t,v,rk])),...Object.entries(TIERS).flatMap(([v,cs])=>cs.map(t=>[t,v,'travel']))].map(x=>[how(flat(x[0]),q),...x]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||String(a[1]).localeCompare(b[1]));
+ const mine=[...Object.keys(RATINGS).flatMap(rk=>Object.entries(ratingsOf(rk)).map(([t,v])=>[t,v,rk])),...Object.entries(tiersNow()).flatMap(([v,cs])=>cs.map(t=>[t,v,'travel']))].map(x=>[how(flat(x[0]),q),...x]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||String(a[1]).localeCompare(b[1]));
  const N=5,part=(id,label,all,html)=>{const full=st.open.has(id)||all.length<=N+1;return `<section class="fnd"><h3 aria-label="${label}, ${all.length} found">${label}<span>${all.length}</span></h3><div class="grid">${(full?all:all.slice(0,N)).map(html).join('')}</div>${full?'':`<button class="more20" data-all="${id}">Show all ${all.length}</button>`}</section>`};
- const rated=mine.length?part('mine',"You've rated",mine,([,t,v,rk])=>{const l=(LIKE[rk]||{})[t],g=l?'button':'div';return `<${g} class="rcard"${l?` data-like="${esc(t)}" data-rk="${rk}"`:''}><b style="background:${rk==='travel'?TIERC[v]+';color:#14181f':badge(v)}">${v}</b><span>${esc(t)}</span></${g}>`}):'',first=mine.length&&mine[0][0]<=1&&!out.some(g=>g.best<=1);
+ const rated=mine.length?part('mine',"You've rated",mine,([,t,v,rk])=>ratedRow(rk,t,`<b style="background:${rateBg(rk,v)}">${v}</b><span>${esc(t)}</span>`)):'',first=mine.length&&mine[0][0]<=1&&!out.some(g=>g.best<=1);
  return '<h2 class="vh">Search results</h2>'+((first?rated:'')+out.map(g=>part(g.id,g.label,g.r,p=>anyCard(p,tabOf(p._c)[2].length>1))).join('')+(first?'':rated)||`<p class="empty">Nothing matches “${esc(st.q)}”.</p>`);
 }
 function changesView(card){ // new picks, then the biggest moves, then what left
@@ -770,24 +814,30 @@ function startMap(){
  box.addEventListener('click',e=>{if(moved){moved=false;e.stopPropagation();return}const z=e.target.closest('[data-z]');if(z){e.stopPropagation();flyTo(z.dataset.z==='all'?homeView():zoomBy(z.dataset.z==='in'?.5:2));return}const g=e.target.closest('.pin');if(g){e.stopPropagation();pinTap(g)}});
 }
 addEventListener('resize',()=>{if($('#mapbox')){if(mv)clampView(mv);drawMap()}});if(document.fonts)document.fonts.ready.then(()=>{for(const k in wide)delete wide[k];drawMap()});
+const ratedRow=(k,t,inner,cls='')=>{const l=RT||(LIKE[k]||{})[t],g=l?'button':'div';return `<${g} class="rcard${cls}"${l?` data-like="${esc(t)}" data-rk="${k}"`:''}>${inner}</${g}>`};
+const recBtn=k=>[...Object.values(MINE).filter(x=>x.at).map(x=>x.rk),...Object.keys(DATES).map(x=>x.split('|')[0])].includes(k)?`<button class="rec" data-rec aria-pressed="${!!st.rec}">Recent first</button>`:'';
+function recent(k,all){ // newest first; anything without a known date is only counted
+ const d=all.map(([t,v])=>[t,v,dateOf(k,t)]).filter(x=>x[2]).sort((a,b)=>b[2].localeCompare(a[2])||a[0].localeCompare(b[0])),n=all.length-d.length;
+ return `<div class="grid">${d.map(([t,v,at])=>ratedRow(k,t,`<b style="background:${rateBg(k,v)}">${v}</b><span>${esc(t)}</span><small>${dayOf(at)}</small>`)).join('')}</div>${n?`<p class="empty">${n} more have no date.</p>`:''}`;
+}
 function tierList(){
- const n=Object.values(TIERS).reduce((a,c)=>a+c.length,0);
- return header('Your ratings',cat().views)+
-  Object.entries(TIERS).map(([t,cs])=>`<h3 class="vh">${t} tier</h3><div class="tier"><b aria-hidden="true" style="background:${TIERC[t]}">${t}</b><div>${cs.map(c=>LIKE.travel[c]?`<button data-like="${esc(c)}" data-rk="travel">${esc(c)}</button>`:`<span>${esc(c)}</span>`).join('')}</div></div>`).join('');
+ const T=tiersNow(),b=recBtn('travel'),top=b?`<p class="sum">${b}</p>`:'';if(st.rec&&b)return header('Your ratings',cat().views)+top+recent('travel',Object.entries(T).flatMap(([v,cs])=>cs.map(t=>[t,v])));
+ return header('Your ratings',cat().views)+top+
+  Object.entries(T).map(([t,cs])=>`<h3 class="vh">${t} tier</h3><div class="tier"><b aria-hidden="true" style="background:${TIERC[t]}">${t}</b><div>${cs.map(c=>RT||LIKE.travel[c]?`<button data-like="${esc(c)}" data-rk="travel">${esc(c)}</button>`:`<span>${esc(c)}</span>`).join('')}</div></div>`).join('');
 }
 function myRatings(){
- const c=cat();const R=RATINGS[c.rk];
+ const c=cat(),R=ratingsOf(c.rk),rb=recBtn(c.rk);
  const all=Object.entries(R);const avg=(all.reduce((a,[,v])=>a+v,0)/all.length).toFixed(2);
  const counts={};all.forEach(([,v])=>counts[v]=(counts[v]||0)+1);
   let h=header('Your ratings',c.views);
- h+=`<p class="sum"><b>${all.length}</b> rated · <b>${avg}</b> average</p>`;
+ h+=`<p class="sum"><span><b>${all.length}</b> rated · <b>${avg}</b> average</span>${rb}</p>`;if(st.rec&&rb)return h+recent(c.rk,all);
  h+=`<div class="bands">${[10,9,8,7,6,5,4,3,2,1].map(v=>`<button data-b="${v}" style="background:${badge(v)}" aria-pressed="${!st.bands.size||st.bands.has(v)}">${v} × ${counts[v]||0}</button>`).join('')}</div>`;
  for(const v of [10,9,8,7,6,5,4,3,2,1]){
   if(st.bands.size&&!st.bands.has(v))continue;
   let items=all.filter(([t,s])=>s===v).map(([t])=>t);
   items.sort((a,b)=>a.localeCompare(b));
   if(!items.length)continue;
-  h+=`<section class="rs"><h3 class="gh" aria-label="Rated ${v}, ${items.length} title${items.length===1?'':'s'}"><b style="background:${badge(v)}">${v}</b></h3><div class="grid">${items.map(t=>{const l=(LIKE[c.rk]||{})[t],g=l?'button':'div';return `<${g} class="rcard"${l?` data-like="${esc(t)}" data-rk="${c.rk}"`:''}><span>${esc(t)}</span></${g}>`}).join('')}</div></section>`;
+  h+=`<section class="rs"><h3 class="gh" aria-label="Rated ${v}, ${items.length} title${items.length===1?'':'s'}"><b style="background:${badge(v)}">${v}</b></h3><div class="grid">${items.map(t=>{return ratedRow(c.rk,t,`<span>${esc(t)}</span>`)}).join('')}</div></section>`;
  }
  return h;
 }
@@ -800,7 +850,7 @@ function slideIn(){ // lists come in from the side you moved towards
  const l=$('#out').firstElementChild;l.style.setProperty('--dx',pos>was?'26px':'-26px');l.classList.add('slide');l.addEventListener('animationend',e=>{if(e.target===l)l.classList.remove('slide')});
 }
 const GUIDE=`<aside class="guide" aria-label="Quick guide"><ul><li><i class="dotn"></i>New</li><li><i class="tint"></i>Best bet</li></ul><button class="btn" data-got>Got it</button></aside>`;
-const heir=(k,v,at)=>k==='data-quick'?at('data-off','g|'+v):k==='data-new'?at('data-off','new'):k==='data-off'?(v==='new'&&$('[data-new]'))||at('data-quick',v.slice(2))||$('[data-fil]'):k==='data-all'?$('#out [data-k]'):null;
+const heir=(k,v,at)=>k==='data-quick'?at('data-off','g|'+v):k==='data-new'?at('data-off','new'):k==='data-deal'?at('data-off','deal|On sale'):k==='data-off'?(v==='new'&&$('[data-new]'))||at('data-quick',v.slice(2))||$('[data-fil]'):k==='data-all'?$('#out [data-k]'):null;
 const render=()=>hold($('.wrap'),draw,heir);
 function draw(){
  const S=savedPicks().length;if(st.cat==='saved'&&!S){st.cat='travel';st.n=20;st.view=st.map=0;if(location.hash==='#saved')history.replaceState(history.state,'','#travel')}
@@ -848,11 +898,11 @@ function goLinks(p){ // the two things he'd do next, first one is the main butto
  if(c==='board')return [yt('How to play',`how to play ${n} board game`),['BoardGameGeek','https://boardgamegeek.com/boardgame/'+p.bgg]];
  if(c==='bga')return [...(p.arena?[['Play on BGA','https://boardgamearena.com/gamepanel?game='+p.arena]]:[]),yt('How to play',`how to play ${n} board game`)];
  const t=yt('Trailer',`${n} game trailer`);
- if(c==='ios')return p.app?[['App Store','https://apps.apple.com/us/app/id'+p.app],t]:[t];
+ if(c==='ios')return p.app?[[!p.pr?'App Store':p.pr.a?'Apple Arcade':`App Store · ${p.pr.n?usd(p.pr.n):'Free'}`,'https://apps.apple.com/us/app/id'+p.app],t]:[t];
  if(c==='switch')return p.nso?[t]:[['Nintendo store','https://www.nintendo.com/us/search/?q='+q(n)],t];
  return [p.steam?['Steam','https://store.steampowered.com/app/'+p.steam]:['PlayStation Store','https://store.playstation.com/en-us/search/'+q(n)],t];
 }
-const goHTML=p=>`<div class="goto">${goLinks(p).map(([l,u],i)=>`<a class="btn${i?'':' pri'}" href="${esc(u)}" target="_blank" rel="noopener">${l}<span aria-hidden="true">↗</span></a>`).join('')}</div>`;
+const goHTML=p=>`<div class="goto">${goLinks(p).map(([l,u],i)=>`<a class="btn${i?'':' pri'}" href="${esc(u)}" target="_blank" rel="noopener">${l}<span aria-hidden="true">↗</span></a>`).join('')}</div>${onSale(p)?`<p class="deal">Usually ${usd(p.pr.u)}${lowest(p)?'. Lowest price seen so far':''}.</p>`:''}`;
 let mathOpen=false; // stays open while you look through picks
 function mathHTML(inner){return `<details class="math" ${mathOpen?'open':''}><summary>See the math</summary>${inner}</details>`}
 const L10=x=>(Math.min(Math.max(x,1),10)-1)/9*100;
@@ -899,7 +949,7 @@ function modalHTML(p){
  if(p.bgg&&c.id!=='board')links.push(`<a href="https://boardgamegeek.com/boardgame/${p.bgg}" target="_blank" rel="noopener">BoardGameGeek ↗</a>`);
  if(links.length)h+=`<div class="links">${links.join('')}</div>`;
  const ms=msgs(p);
- h+=`<details class="math tell"><summary>Tell Claude</summary><div class="acts">${ms.map((x,j)=>`<button class="btn" data-copy="${j}">${esc(x[0])}</button>`).join('')}</div><p class="about">Copies a message to paste into our chat.</p></details>`;
+ h+=`<details class="math tell"><summary>Tell Claude</summary><div class="acts">${ms.map((x,j)=>RT&&!j?'':`<button class="btn" data-copy="${j}">${esc(x[0])}</button>`).join('')}</div><p class="about">Copies a message to paste into our chat.</p></details>`;
  return h;
 }
 function ambient(p){ // the popup takes its colour from the first picture
@@ -907,7 +957,7 @@ function ambient(p){ // the popup takes its colour from the first picture
 }
 let near=[],landOn=''; // the picks he can move through, and the one he ended on
 const inner=()=>$('#md').firstElementChild;
-function pager(){const i=near.indexOf(cur),g=$('#pg');g.hidden=!cur;g.classList.toggle('one',i<0||near.length<2);g.children[0].disabled=!i;g.children[2].disabled=i===near.length-1}
+function pager(){const i=near.indexOf(cur),g=$('#pg');g.hidden=!cur&&!RT;$('#sv').hidden=!cur;g.classList.toggle('solo',!cur);g.classList.toggle('one',i<0||near.length<2);g.children[0].disabled=!i;g.lastElementChild.disabled=i===near.length-1;ratePanel(false)}
 function goPick(d){const p=near[near.indexOf(cur)+d];if(!cur||!p)return false;openPick(p,from);say(`${p.t}, ${near.indexOf(p)+1} of ${near.length}`);landOn=p._c+'|'+p.t;const l=inner();l.style.setProperty('--dx',d>0?'34%':'-34%');l.classList.add('pgl');
  const o=near[near.indexOf(p)+d],u=o&&(storedPics(o)[0]||{}).u;if(u&&!okImg.has(u)){const im=new Image();im.referrerPolicy='no-referrer';im.src=u}return true}
 function land(){ // back in the list, show where he ended up
@@ -921,10 +971,10 @@ function showDlg(){const sl=$('#out .slide');if(sl)sl.classList.remove('slide');
  const d=$('#dlg');if(!d.open){d.style.transform='';d.showModal();try{history.pushState({pop:1},'')}catch(e){}}if(!d.contains(document.activeElement)||document.activeElement===d||!keys)d.focus({preventScroll:true});$('#md').scrollTop=0;
 }
 function openLike(t,rk){ // the picks closest to something he rated
- const L=(LIKE[rk]||{})[t];if(!L)return;cur=null;from=null;saveBtn(null);ambient(null);const d=$('#dlg');
+ const L=(LIKE[rk]||{})[t]||[],on=dateOf(rk,t);cur=null;from=null;likeOf={t,rk};saveBtn(null);ambient(null);const d=$('#dlg');
  const c=CATS.find(c=>c.id===st.cat&&(c.rk===rk||(rk==='travel'&&c.id==='travel')))||CATS.find(c=>rk==='travel'?c.id==='travel':c.rk===rk);d.style.setProperty('--c',c.col);
- const v=rk==='travel'?Object.entries(TIERS).find(([,cs])=>cs.includes(t))[0]:RATINGS[rk][t];
- $('#md').innerHTML=`<div class="lk"><h2 id="dt" aria-label="${esc(t)}, ${rk==='travel'?`in your ${v} tier`:`you rated it ${v}`}"><b style="background:${rk==='travel'?TIERC[v]+';color:#14181f':badge(v)}">${v}</b>${esc(t)}</h2><h3 class="vh">Closest picks</h3><div class="grid">${L.map(k=>BY[k]).filter(Boolean).map(p=>anyCard(p)).join('')}</div></div>`;
+ const v=rk==='travel'?Object.entries(tiersNow()).find(([,cs])=>cs.includes(t))[0]:ratingsOf(rk)[t];
+ $('#md').innerHTML=`<div class="lk"><h2 id="dt" aria-label="${esc(t)}, ${rk==='travel'?`in your ${v} tier`:`you rated it ${v}`}"><b style="background:${rk==='travel'?TIERC[v]+';color:#14181f':badge(v)}">${v}</b>${esc(t)}</h2>${on?`<p class="about">Rated ${dayOf(on)}</p>`:''}<h3 class="vh">Closest picks</h3><div class="grid">${L.map(k=>BY[k]).filter(Boolean).map(p=>anyCard(p)).join('')}</div></div>`;
  likeOf={t,rk};pager();showDlg();wantCovers();
 }
 async function openPick(p,f,el){
@@ -955,6 +1005,9 @@ let deadT=0;$('#md').addEventListener('error',e=>{const im=e.target;if(im.tagNam
  clearTimeout(deadT);deadT=setTimeout(()=>{if(cur)ambient(cur);if(!cur||!$('#dlg').open)return;const sc=$('#md').scrollTop;inner().innerHTML=modalHTML(cur);$('#md').scrollTop=sc},120)},true);
 function toast(t){if($('#dlg').open)say(t);const e=$('#toast'),pop=e.showPopover;if(pop){if(e.matches(':popover-open'))e.hidePopover();e.showPopover()}e.textContent=t;void e.offsetWidth;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>{e.classList.remove('on');e._t=setTimeout(()=>{if(pop&&e.matches(':popover-open'))e.hidePopover()},250)},1600)} // a popover, or an open popup would cover it
 $('#sv').addEventListener('click',()=>{if(cur)toggleSave(cur)});
+$('#rb').addEventListener('click',()=>{if(target())ratePanel($('#rt').hidden);const b=$('#rt button');if(keys&&!$('#rt').hidden&&b)b.focus()});
+$('#rt').addEventListener('click',e=>{const b=e.target.closest('[data-rate]'),g=target();if(!b||!g)return;const v=b.dataset.rate;rate({rk:g.rk,t:g.t,v:!v?null:g.rk==='travel'?v:+v})});
+$('#rt').addEventListener('submit',e=>{e.preventDefault();const v=$('#pin').value;if(v&&pend8)rate(pend8,v)});
 $('#md').addEventListener('click',async e=>{
  const lk=e.target.closest('[data-like]');if(lk){openLike(lk.dataset.like,lk.dataset.rk);return}
  const pk=e.target.closest('[data-k]');if(pk){near=[...$('#md').querySelectorAll('[data-k]')].map(e=>findPick(e.dataset.k));openPick(findPick(pk.dataset.k),likeOf);return}
@@ -1007,6 +1060,7 @@ $('#sub').addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c
  const w=e.target.closest('[data-w]');if(w){st.map=+w.dataset.w;st.view=0;st.g='';st.n=20;render();toTop();return}
  if(e.target.closest('[data-fil]')){st.g='';render();filterSheet();const d=$('#fil');d.style.transform='';d.showModal();try{history.pushState({pop:1},'')}catch(x){}$('#fl').scrollTop=0;d.focus({preventScroll:true});return}
  const qk=e.target.closest('[data-quick]');if(qk){st.f.g=new Set([qk.dataset.quick]);refilter();return}
+ if(e.target.closest('[data-deal]')){st.f.deal=new Set(['On sale']);refilter();return}
  if(e.target.closest('[data-new]')){st.g='new';st.f=noF();st.n=20;st.view=st.map=0;render();toTop();return}
  const o=e.target.closest('[data-off]');if(o){const [k,v]=o.dataset.off.split('|');if(k==='new')st.g='';else if(k==='all'){st.f=noF();st.sort='rank'}else if(k==='sort')st.sort='rank';else st.f[k].delete(v);refilter()}});
 function refilter(){st.n=20;render();toTop();const c=DATA[st.cat]?inList().length:0;say(c?`${c} pick${c===1?'':'s'}`:'No picks match');if($('#mapbox')){const r=travelRows();flyTo(active().length&&r.length?fitTo(r.map(p=>MP(p.lon,p.lat)),1.5):homeView())}}
@@ -1034,6 +1088,7 @@ $('#out').addEventListener('click',e=>{
  if(e.target.closest('[data-got]')){hinted=true;save();e.target.closest('.guide').remove();const f=$('#out .card');if(keys&&f)f.focus({preventScroll:true});return}
  const al=e.target.closest('[data-all]');if(al){st.open.add(al.dataset.all);render();return}
  const m=e.target.closest('[data-more20]');if(m){const o=document.querySelectorAll('#out .card').length;st.n=+m.dataset.more20;render();const f=document.querySelectorAll('#out .card')[o];if(f)f.focus({preventScroll:true});return}
+ if(e.target.closest('[data-rec]')){st.rec=!st.rec;render();toTop();return}
  const b=e.target.closest('[data-b]');if(b){const n=+b.dataset.b;if(st.bands.has(n))st.bands.delete(n);else st.bands.add(n);render();return}
  const l=e.target.closest('[data-like]');if(l){openLike(l.dataset.like,l.dataset.rk);return}
  const p=e.target.closest('[data-k]');if(p){near=st.g==='new'||!SEQ?[...document.querySelectorAll('#out [data-k]')].map(e=>findPick(e.dataset.k)):SEQ;landOn='';openPick(findPick(p.dataset.k),null,p.matches('.top')?p:null)}

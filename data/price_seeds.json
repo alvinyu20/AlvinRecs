@@ -1,0 +1,26 @@
+{
+ "about": "Regular US prices and past lows from before tracking began (December 26, 2026), as listed by 9to5Toys, which rounds to the dollar: $2 is stored as 1.99. 'seen' is the date of the article. scripts/prices.py counts 'reg' as the price held for the 120 days before tracking, so our own log takes over within months. Facts only, never copy their text.",
+ "ios": {
+  "A Monster's Expedition": {"reg": 9.99, "low": 4.99, "seen": "2026-12-17", "src": "https://9to5toys.com/2026/12/17/ios-app-deals-a-monsters-expedition/"},
+  "Cosmic Express": {"reg": 5.99, "low": 0.99, "seen": "2026-12-17", "src": "https://9to5toys.com/2026/12/17/ios-app-deals-a-monsters-expedition/"},
+  "Machinarium": {"reg": 9.99, "low": 1.99, "seen": "2026-12-18", "src": "https://9to5toys.com/2026/12/18/app-store-deals-chrono-trigger/"},
+  "Samorost 3": {"reg": 9.99, "low": 1.99, "seen": "2026-10-13", "src": "https://9to5toys.com/2026/10/13/ios-app-deals-project-neon/"},
+  "Botanicula": {"reg": 6.99, "low": 1.99, "seen": "2026-12-25", "src": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/"},
+  "Old Man's Journey": {"reg": 7.99, "low": 0.99, "seen": "2026-12-25", "src": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/", "low_src": "https://9to5toys.com/2024/11/18/todays-ios-price-drops-free-apps/"},
+  "Backpack Battles": {"reg": 9.99, "low": 6.99, "seen": "2026-12-25", "src": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/"},
+  "The Roottrees Are Dead": {"reg": 9.99, "low": 6.99, "seen": "2026-12-25", "src": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/"},
+  "Rusty Lake: Roots": {"reg": 2.99, "low": 0.99, "seen": "2026-12-25", "src": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/"},
+  "The Past Within": {"reg": 2.99, "low": 0.99, "seen": "2026-12-25", "src": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/"},
+  "Underground Blossom": {"reg": 2.99, "low": 0.99, "seen": "2026-12-25", "src": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/"},
+  "The White Door": {"reg": 2.99, "low": 0.99, "seen": "2025-12-24", "src": "https://9to5toys.com/2025/12/24/giant-collection-of-top-tier-ios-games-and-apps-on-sale-for-the-holidays/"},
+  "The Room": {"reg": 0.99, "low": 0.49, "seen": "2025-04-30", "src": "https://9to5toys.com/2025/04/30/best-ios-app-deals-freebies-room-old-sins/"},
+  "The Room Two": {"reg": 1.99, "low": 0.49, "seen": "2026-12-25", "src": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/"},
+  "The Room Three": {"reg": 3.99, "low": 0.49, "seen": "2026-12-25", "src": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/", "low_src": "https://9to5toys.com/2025/12/24/giant-collection-of-top-tier-ios-games-and-apps-on-sale-for-the-holidays/"},
+  "The Room: Old Sins": {"reg": 4.99, "low": 0.99, "seen": "2026-12-25", "src": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/"},
+  "Lara Croft GO": {"reg": 4.99, "low": 2.49, "seen": "2026-10-29", "src": "https://9to5toys.com/2026/10/29/ios-app-deals-demon-castle-story/"},
+  "Hitman GO": {"reg": 4.99, "low": 2.49, "seen": "2026-11-30", "src": "https://9to5toys.com/2026/11/30/app-store-deals-cyber-monday/"},
+  "Prune": {"reg": 4.99, "low": 2.99, "seen": "2025-12-24", "src": "https://9to5toys.com/2025/12/24/giant-collection-of-top-tier-ios-games-and-apps-on-sale-for-the-holidays/"},
+  "Alto's Odyssey": {"reg": 4.99, "low": 1.99, "seen": "2025-12-24", "src": "https://9to5toys.com/2025/12/24/giant-collection-of-top-tier-ios-games-and-apps-on-sale-for-the-holidays/"},
+  "Kathy Rain": {"reg": 2.99, "low": 0.99, "seen": "2026-05-26", "src": "https://9to5toys.com/2026/05/26/today-best-ios-app-deals-free-dragon-quest/"}
+ }
+}

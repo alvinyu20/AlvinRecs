@@ -1,0 +1,8 @@
+{
+  "name": "alvinrecs-rate",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": { "bindings": { "PIN": { "description": "The PIN or password you'll type to rate. At least 6 characters. Don't reuse one from anywhere else." } } }
+}

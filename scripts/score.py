@@ -108,7 +108,7 @@ import re as _re
 VISITED = {norm(c) for cs in (TIERS_CSV or {}).values() for c in cs for c in _re.split(r"\s*/\s*", c)}
 for name, country, lat, lon, sub, months, comp, why in C.TRAVEL:
     parts = [p for p in _re.split(r"\s*(?:&|\(|\)|,)\s*", name) if p]
-    if any(norm(p) in VISITED for p in parts):
+    if any(norm(p) in VISITED for p in parts + [name]):
         DROPPED.append(("travel", name, "visited"))
         continue
     if name not in CITY:

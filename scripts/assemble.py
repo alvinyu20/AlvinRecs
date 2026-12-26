@@ -67,6 +67,7 @@ for p in data['switch']:
 for p in data['bga']:
     if p['t'] in _ar: p['arena']=_ar[p['t']]
     else: _no.append(p['t'])
+import prices; prices.attach(data)      # US prices, looked up by prices.py
 print('no direct store or BGA page (add to check/evidence.json or data/bga_names.json):',_no)
 # genre chips, what changed since the last update, and the closest picks to each title he rated
 import genres,extras,predlog
@@ -84,6 +85,7 @@ html=html.replace('/*DATA*/null',json.dumps(data,ensure_ascii=False).replace('</
 html=html.replace('/*RATINGS*/null',open('../data/ratings.json').read().replace('</','<\\/'))
 html=html.replace('/*WORLD*/null',open('world.json').read())
 html=html.replace('/*TIERS*/null',json.dumps(tiers,ensure_ascii=False))
+import site_ratings; html=html.replace('/*DATES*/null',json.dumps({s['rk']+'|'+s['t']:s['at'] for s in site_ratings.load()},ensure_ascii=False).replace('</','<\\/'))
 html=html.replace('/*REPORT*/null',open('../data/model_report.json').read())
 open('../index.html','w').write(html)
 print(len(html), sum(len(v) for v in tiers.values()))

@@ -7,7 +7,7 @@
 | `facts.py` | Compares every pick's platform, year, season count and availability with `evidence.json`. `assemble.py` runs it too and **won't build the page** if a pick is wrong or unproven. |
 | `evidence.json` | What the stores and databases said, with the date. Names, years, platforms and season counts only. |
 | `known.json` | Claims that are right although a source disagrees, each with the reason. |
-| `page_test.py` | 25 pass/fail tests of the finished page on phone and computer screens. `--shots FOLDER` saves screenshots; look at them if the design changed. |
+| `page_test.py` | Pass/fail tests of the finished page on phone and computer screens. `--shots FOLDER` saves screenshots; look at them if the design changed. |
 | `platforms.py` | Monthly: looks up every game pick in the stores again and lists the ones whose platform changed. `facts.py` only rereads saved proof, so it can't see that. |
 | `test_facts.py` | Makes sure the fact checker catches the mistakes that really happened. |
 | `collect.js`, `read_grid.py`, `import_evidence.py` | Refresh all the evidence at once with Claude in Chrome. Once a year is enough. |

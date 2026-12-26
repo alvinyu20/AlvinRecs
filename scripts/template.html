@@ -417,7 +417,7 @@ const rateBg=(k,v)=>k==='travel'?TIERC[v]+';color:#14181f':badge(v),dateOf=(k,t)
 const ratingsOf=k=>{const o={...RATINGS[k]};for(const x of Object.values(MINE))if(x.rk===k)o[x.t]=x.v;return o}; // what the page was built with, plus what he rated since
 const tiersNow=()=>{const o={};for(const t of 'SABCDF')o[t]=(TIERS[t]||[]).filter(c=>!MINE['travel|'+c]).concat(Object.values(MINE).filter(x=>x.rk==='travel'&&x.v===t).map(x=>x.t));return o};
 const target=()=>cur?{rk:rkOf(cur),t:cur.t}:likeOf;
-function setMine(l){MINE={};(Array.isArray(l)?l:[]).forEach(x=>{if(x&&RKS.includes(x.rk)&&typeof x.t==='string'&&okRate(x.rk,x.v))MINE[x.rk+'|'+x.t]={rk:x.rk,t:x.t,v:x.v,at:/^\d{4}-\d\d-\d\d$/.test(x.at)?x.at:''}})}
+function setMine(l){MINE={};(Array.isArray(l)?l:[]).forEach((x,i)=>{if(x&&RKS.includes(x.rk)&&typeof x.t==='string'&&okRate(x.rk,x.v))MINE[x.rk+'|'+x.t]={rk:x.rk,t:x.t,v:x.v,i,at:/^\d{4}-\d\d-\d\d$/.test(x.at)?x.at:''}})}
 (async()=>{const x=await fetch(API2+'/ratings');if(!x.ok)return;setMine((await x.json()).ratings);RT=true;$('#pg').classList.add('can');$('#rb').hidden=false;if($('#dlg').open){pager()}if(Object.keys(MINE).length)hold($('.wrap'),draw,heir)})().catch(()=>{});
 function rateBtn(){const g=target(),m=g&&(MINE[g.rk+'|'+g.t]),b=$('#rb');b.setAttribute('aria-pressed',!!m);b.textContent=m?(g.rk==='travel'?`Your tier: ${m.v}`:`You: ${m.v}`):!cur?'Change my rating':g.rk==='travel'?'I went':'Rate'}
 function ratePanel(open,ask){const e=$('#rt'),g=target();e.hidden=!open;$('#rb').setAttribute('aria-expanded',!!open);if(!ask)pend8=null;if(RT)rateBtn();if(!open||!g)return;
@@ -818,7 +818,7 @@ addEventListener('resize',()=>{if($('#mapbox')){if(mv)clampView(mv);drawMap()}})
 const ratedRow=(k,t,inner,cls='')=>{const l=RT||(LIKE[k]||{})[t],g=l?'button':'div';return `<${g} class="rcard${cls}"${l?` data-like="${esc(t)}" data-rk="${k}"`:''}>${inner}</${g}>`};
 const recBtn=k=>[...Object.values(MINE).filter(x=>x.at).map(x=>x.rk),...Object.keys(DATES).map(x=>x.split('|')[0])].includes(k)?`<button class="rec" data-rec aria-pressed="${!!st.rec}">Recent first</button>`:'';
 function recent(k,all){ // newest first; anything without a known date is only counted
- const d=all.map(([t,v])=>[t,v,dateOf(k,t)]).filter(x=>x[2]).sort((a,b)=>b[2].localeCompare(a[2])||a[0].localeCompare(b[0])),n=all.length-d.length;
+ const nth=t=>(MINE[k+'|'+t]||{i:1e6}).i,d=all.map(([t,v])=>[t,v,dateOf(k,t)]).filter(x=>x[2]).sort((a,b)=>b[2].localeCompare(a[2])||nth(a[0])-nth(b[0])||a[0].localeCompare(b[0])),n=all.length-d.length;
  return `<div class="grid">${d.map(([t,v,at])=>ratedRow(k,t,`<b style="background:${rateBg(k,v)}">${v}</b><span>${esc(t)}</span><small>${dayOf(at)}</small>`)).join('')}</div>${n?`<p class="empty">${n} more have no date.</p>`:''}`;
 }
 function tierList(){

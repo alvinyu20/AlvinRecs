@@ -10,4 +10,7 @@ eq((await post("{bad"))[0], 400, "not json"); const [s, a] = await post({ ...one
 eq((await post({ ...one, v: 9, pass: a.pass }))[1].ratings.map(r => r.v), [9], "the pass works, and a new rating replaces the old"); eq((await post({ rk: "travel", t: "Rome", v: "A", pass: a.pass }))[1].ratings.map(r => r.v), ["A", 9], "newest first");
 for (let i = 4; i >= 0; i--) eq((await post({ ...one, pin: "guess" + i }))[1].left, i, "tries left"); eq((await post({ ...one, pin: "test-pin-123" })), [429, { error: "wait", minutes: 15 }], "locked, even with the right pin");
 eq((await post({ ...one, v: null, pass: a.pass }))[1].ratings.length, 1, "a known device still works, and null removes"); eq((await post({ ...one, pass: "0".repeat(48) }))[1].error, "pin", "a made-up pass"); eq((await fetch(U + "/")).status, 404, "nothing else there");
+const st = async p => (await fetch(U + "/tmdb" + p)).status; // without a token: known lookups say so, everything else doesn't exist
+for (const p of ["/find/tt0317248?external_source=imdb_id", "/search/tv?query=x", "/movie/598/watch/providers"]) eq(await st(p), 503, p);
+for (const p of ["/account", "/movie/598/rating", "/movie/598/watch/providers/../../../account", "/find/nm0000001", "/authentication/token/new"]) eq(await st(p), 404, p);
 console.log(n + " checks passed");

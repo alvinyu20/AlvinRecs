@@ -17,7 +17,7 @@ Tested on ratings it hadn't seen. A match of 1 is perfect and 0 is random. The c
 | | Match | Typical miss | 8+ in its top fifth | 8+ overall |
 |---|---|---|---|---|
 | Board games | 0.53 | ±1.3 | 70% | 33% |
-| Video games | 0.42 | ±1.7 | 75% | 39% |
+| Video games | 0.43 | ±1.6 | 73% | 38% |
 | Movies | 0.38 | ±1.2 | 59% | 42% |
 | TV | 0.24 | ±1.2 | 77% | 74% |
 

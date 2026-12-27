@@ -326,7 +326,7 @@ dialog:focus{outline:none}details.method summary h2{margin:0;font:inherit}
 <p><b>Travel.</b> Eight criteria, with food counted double. Tiers are as rare as your own.</p>
 <p><b>Never included.</b> Anything you've rated, DLC, expansions, or TV shows past three seasons.</p>
 <p><b>Good to know.</b> A trophy is a major award and a die is a random wildcard. On a phone, swipe a list for the next one. Saved picks stay in this browser.</p>
-<p><b>Sources.</b> BoardGameGeek, Steam, Wikidata, Wikipedia, TVmaze, AniList, the App Store, 9to5Toys and Deku Deals (prices), Wikimedia Commons and Natural Earth. Information courtesy of IMDb (https://www.imdb.com). Used with permission.</p>
+<p><b>Sources.</b> BoardGameGeek, Steam, Wikidata, Wikipedia, TVmaze, AniList, the App Store, 9to5Toys and Deku Deals (prices), TMDB and JustWatch (streaming), Wikimedia Commons and Natural Earth. Information courtesy of IMDb (https://www.imdb.com). Used with permission.</p>
 <p><a href="https://github.com/alvinyu20/AlvinRecs/blob/main/METHOD.md" target="_blank" rel="noopener">Full method on GitHub ↗</a></p>
 </details></section>
 <div class="vh" id="say" role="status"></div>
@@ -368,9 +368,10 @@ const REPORT=/*REPORT*/null;
 const CHIPS=/*CHIPS*/null; // genres shown per list
 const CHG=/*CHANGES*/null; // what changed since the last update
 const LIKE=/*LIKE*/null; // rated title -> closest picks
+const SERVICES=/*SERVICES*/null; // what the streaming filter offers
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const CRIT={food:'Food',culture:'Culture',untouched:'Untouched',pretty:'Pretty',activities:'Activities',nature:'Nature',arch:'Architecture',history:'History'};
-const noF=()=>({deal:new Set(),cost:new Set(),g:new Set(),month:new Set(),tier:new Set(),len:new Set(),sea:new Set(),y:new Set(),min:new Set()});
+const noF=()=>({deal:new Set(),on:new Set(),cost:new Set(),g:new Set(),month:new Set(),tier:new Set(),len:new Set(),sea:new Set(),y:new Set(),min:new Set()});
 let st={cat:'travel',view:0,map:0,q:'',g:'',f:noF(),open:new Set(),sort:'rank',bands:new Set(),n:20,last:{}};
 let hinted=false; // the short guide shows until he taps Got it
 let mode=''; // '' follows the device, otherwise 'dark' or 'light'
@@ -636,6 +637,7 @@ const seasons=p=>+((String(p.tag).match(/(\d+) (?:season|series)/)||[])[1]||0);
 const isDeal=c=>(DATA[c]||[]).some(onSale),COST={ios:{'Free to start':x=>x.n===0,'Under $3':x=>x.n>0&&x.n<3,'$3 to $5':x=>x.n>=3&&x.n<=5,'Over $5':x=>x.n>5,'Apple Arcade':x=>!!x.a},switch:{'Under $10':x=>x.n<10,'$10 to $20':x=>x.n>=10&&x.n<=20,'Over $20':x=>x.n>20}};
 const FG={
  deal:{h:'Deals',on:isDeal,items:()=>['On sale','Lowest price'],hit:(p,v)=>v==='On sale'?onSale(p):lowest(p)},
+ on:{h:'Streaming on',on:c=>c==='movies'||c==='tv',items:c=>SERVICES.filter(v=>st.f.on.has(v)||DATA[c].filter(p=>(p.on||[]).includes(v)).length>1),hit:(p,v)=>(p.on||[]).includes(v)},
  cost:{h:'Price',on:c=>(DATA[c]||[]).some(p=>p.pr),items:c=>Object.keys(COST[c]||{}),hit:(p,v)=>!!p.pr&&!!COST[p._c][v]&&COST[p._c][v](p.pr)},
  month:{h:'Best month',on:c=>c==='travel',items:()=>MON,hit:(p,v)=>monthsOf(p.months).has(MON.indexOf(v))},
  tier:{h:'Tier',on:c=>c==='travel',items:()=>[...'SABCDF'],hit:(p,v)=>p.tier===v},
@@ -645,7 +647,7 @@ const FG={
  y:{h:'Year',on:c=>c!=='travel',items:()=>SPAN.y.map(x=>x[0]),hit:(p,v)=>{const x=SPAN.y.find(x=>x[0]===v);return p.y>=x[1]&&p.y<=x[2]}},
  min:{h:'Predicted score',one:true,on:c=>c!=='travel',items:()=>['7+','7.5+','8+','8.5+','9+'],hit:(p,v)=>p.pred>=parseFloat(v)}};
 FG.g2={...FG.g,h:'Kind',on:c=>c==='travel'};
-const FK=['month','tier','deal','cost','g','len','sea','y','min'];
+const FK=['month','tier','deal','cost','on','g','len','sea','y','min'];
 const groupsFor=c=>FK.map(k=>[k,k==='g'&&c==='travel'?FG.g2:FG[k]]).filter(([,d])=>d.on(c));
 const passes=(p,skip)=>groupsFor(st.cat).every(([k,d])=>k===skip||!st.f[k].size||[...st.f[k]].some(v=>d.hit(p,v)));
 const active=()=>groupsFor(st.cat).flatMap(([k])=>[...st.f[k]].map(v=>[k,v]));
@@ -903,7 +905,8 @@ function goLinks(p){ // the two things he'd do next, first one is the main butto
  if(c==='switch')return p.nso?[t]:[[p.pr&&p.pr.n?`eShop · ${usd(p.pr.n)}`:'Nintendo store',p.nin||'https://www.nintendo.com/us/search/?q='+q(n)],t];
  return [p.steam?['Steam','https://store.steampowered.com/app/'+p.steam]:['PlayStation Store','https://store.playstation.com/en-us/search/'+q(n)],t];
 }
-const goHTML=p=>`<div class="goto">${goLinks(p).map(([l,u],i)=>`<a class="btn${i?'':' pri'}" href="${esc(u)}" target="_blank" rel="noopener">${l}<span aria-hidden="true">↗</span></a>`).join('')}</div>${onSale(p)?`<p class="deal">Usually ${usd(p.pr.u)}. ${lowest(p)?p._c==='ios'?'Lowest price seen so far. ':'Lowest price ever. ':''}${p.pr.e?`Ends ${MON[+p.pr.e.slice(5,7)-1]} ${+p.pr.e.slice(8)}.`:''}</p>`:''}${p.pr&&p.pr.as?`<p class="deal as">Sold as ${esc(p.pr.as)}.</p>`:''}`;
+const onText=p=>p.on?`On ${p.on.length>4?p.on.slice(0,3).join(', ')+` and ${p.on.length-3} more`:p.on.join(', ').replace(/, ([^,]*)$/,' and $1')}.`:p.rent?'Rent or buy only.':'';
+const goHTML=p=>`<div class="goto">${goLinks(p).map(([l,u],i)=>`<a class="btn${i?'':' pri'}" href="${esc(u)}" target="_blank" rel="noopener">${l}<span aria-hidden="true">↗</span></a>`).join('')}</div>${onSale(p)?`<p class="deal">Usually ${usd(p.pr.u)}. ${lowest(p)?p._c==='ios'?'Lowest price seen so far. ':'Lowest price ever. ':''}${p.pr.e?`Ends ${MON[+p.pr.e.slice(5,7)-1]} ${+p.pr.e.slice(8)}.`:''}</p>`:''}${onText(p)?`<p class="deal as">${esc(onText(p))}</p>`:''}${p.pr&&p.pr.as?`<p class="deal as">Sold as ${esc(p.pr.as)}.</p>`:''}`;
 let mathOpen=false; // stays open while you look through picks
 function mathHTML(inner){return `<details class="math" ${mathOpen?'open':''}><summary>See the math</summary>${inner}</details>`}
 const L10=x=>(Math.min(Math.max(x,1),10)-1)/9*100;
@@ -938,7 +941,7 @@ function modalHTML(p){
   const [rest,n]=alsoEat(p);h+=foodHTML(p)+(rest?`<dl class="kv"><dt>${n?'Also eat':'Eat'}</dt><dd>${esc(rest[0].toUpperCase()+rest.slice(1))}</dd></dl>`:'');
   h+=mathHTML(`<div class="crit">${Object.entries(p.sub).map(([k,v])=>`<div><span>${CRIT[k]}${k==='food'?' ×2':''}</span><em><i style="width:${v*10}%"></i></em></div>`).join('')}</div><dl class="kv"><dt>Score</dt><dd>${p.score.toFixed(2)} out of 10, with food counted double</dd><dt>Most like</dt><dd>${esc(p.comp)} (your ${Object.entries(TIERS).find(([t,cs])=>cs.includes(p.comp))?.[0]||'?'} tier)</dd></dl>`);
  }else{
-  h+=`<div class="msub">${p.y?p.y+' · ':''}${mins(p)}${esc(noLen(p).join(' · '))}</div></div>`;
+  h+=`<div class="msub">${p.y?p.y+' · ':''}${mins(p)}${esc(noLen(p).filter(s=>!(p.on||[]).includes(s)).join(' · '))}</div></div>`;
   h+=`<div class="hero">${ringOf(p)}<div><strong>${p.p8}% chance</strong> of an 8+</div></div><p>${esc(p.why)}</p>${goHTML(p)}`;
   h+=mixHTML(p);
   if(p.risk)h+=`<p class="wo"><b>Watch out:</b> ${esc(p.risk)}</p>`;

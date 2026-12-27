@@ -67,6 +67,8 @@ for p in data['switch']:
 for p in data['bga']:
     if p['t'] in _ar: p['arena']=_ar[p['t']]
     else: _no.append(p['t'])
+import streaming; streaming.attach(data)      # where it streams, looked up by streaming.py
+html=html.replace('/*SERVICES*/null',json.dumps(streaming.MAIN))
 import prices; prices.attach(data)      # US prices, looked up by prices.py
 print('no direct store or BGA page (add to check/evidence.json or data/bga_names.json):',_no)
 # genre chips, what changed since the last update, and the closest picks to each title he rated

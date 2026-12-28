@@ -1,6 +1,6 @@
 """Ratings Alvin gives with the Rate button on the site. The server in ../rate-server checks his PIN and keeps them.
     python3 site_ratings.py FILE    FILE is the answer of https://alvinrecs-rate.alvinyu20.workers.dev/ratings, saved as is. It replaces ../data/site_ratings.json
-ratings.rows() adds them to his CSV, so everything downstream sees them. They win over the CSV, whose dates only say when it was exported."""
+ratings.rows() adds them to his CSV, so everything downstream sees them. They win over the CSV, whose dates only say when it was exported, and over IMDb unless he rated the title there on a later day."""
 import json, os, re, sys, unicodedata
 D = os.path.dirname(os.path.abspath(__file__)) + "/../data/"; F = D + "site_ratings.json"
 CAT = {"games": "Video Games", "movies": "Movies", "tv": "TV Shows", "board": "Board Games", "travel": "Travel"}
@@ -13,7 +13,8 @@ def add(rows):
     out = list(rows); at = {}
     for i, r in enumerate(out): at[r["category"].lower(), nz(r["title"])] = at[r["category"].lower(), nz(_alias(r["title"]))] = i
     for s in load():
-        new = {"updated": s["at"], "alvin_rating": "" if s["rk"] == "travel" else str(s["v"]), "alvin_tier": s["v"] if s["rk"] == "travel" else ""}; i = at.get((CAT[s["rk"]].lower(), nz(s["t"])))
+        new = {"updated": s["at"], "rated": s["at"], "alvin_rating": "" if s["rk"] == "travel" else str(s["v"]), "alvin_tier": s["v"] if s["rk"] == "travel" else ""}; i = at.get((CAT[s["rk"]].lower(), nz(s["t"])))
+        if i is not None and out[i].get("rated", "") > s["at"]: continue
         if i is not None: out[i] = {**out[i], **new}
         else: out.append({**dict.fromkeys(rows[0], ""), "category": CAT[s["rk"]], "title": s["t"], "year": str(s.get("y") or ""), "source": "Rated on the site", "source_id": str(s.get("bgg") or ""), "rank_within_rating_or_tier": "999", **new})
     return out

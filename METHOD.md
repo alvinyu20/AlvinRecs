@@ -19,7 +19,7 @@ Tested on ratings it hadn't seen. A match of 1 is perfect and 0 is random. The c
 | Board games | 0.53 | ±1.3 | 70% | 33% |
 | Video games | 0.43 | ±1.6 | 73% | 38% |
 | Movies | 0.38 | ±1.2 | 59% | 42% |
-| TV | 0.24 | ±1.2 | 77% | 74% |
+| TV | 0.21 | ±1.2 | 71% | 73% |
 
 The likely range under "See the math" is wide on purpose: it should contain your real rating about 8 times in 10.
 

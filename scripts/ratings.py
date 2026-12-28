@@ -49,11 +49,13 @@ CSV_CATS = {"Video Games": "games", "Movies": "movies", "TV Shows": "tv", "Board
 # Titles his export files under the wrong category, by IMDb id. Fixed here because the CSV is his and never edited.
 REFILE = {"tt32060762": "Video Games"}   # Dredge came through as a movie (Alvin, December 26, 2026)
 def rows():
-    """The rows of the CSV, each in its right category, plus his ratings from the site. Read the CSV through this, never directly."""
+    """The rows of the CSV, each in its right category, plus his ratings from IMDb and from the site. Read the CSV through this, never directly."""
     import csv
     with open(CSV, encoding="utf-8-sig") as f: out = [{k.strip().replace("\\_", "_"): (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
+    import imdb_ratings, site_ratings
+    out = imdb_ratings.add(out)                            # his IMDb export: newer ratings, and the day he rated each title
     for r in out: r["category"] = REFILE.get(r.get("source_id"), r["category"])
-    import site_ratings; return site_ratings.add(out)      # plus what he rated with the button on his private copy
+    return site_ratings.add(out)                           # what he rated with the button on the site
 
 def _alias(title):
     from aliases import ALIASES
@@ -63,6 +65,22 @@ def _alias(title):
         return "BM: " + title[len("Black Mirror: "):]
     return title
 
+def _namer(base):
+    """The name each rated title goes by on the site: function (category, title in the CSV) -> name."""
+    import unicodedata
+    nz = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
+    known = {c: {nz(t): t for t in base[c]} for c in base}
+    return lambda cat, title: known.get(cat, {}).get(nz(_alias(title)), _alias(title))      # same title, different punctuation -> keep the existing name
+
+def dates():
+    """When he rated each title, where that's known: {"games|Celeste": "2026-12-11"}."""
+    name = _namer(parse()); out = {}
+    for r in rows():
+        cat = "travel" if r["category"] == "Travel" else CSV_CATS.get(r["category"])
+        if cat and r.get("rated"):
+            k = cat + "|" + (r["title"] if cat == "travel" else name(cat, r["title"])); out[k] = max(out.get(k, ""), r["rated"])
+    return out
+
 def load():
     """Ratings + travel tiers. The CSV (Alvin's quarterly export) wins; categories it lacks fall back to ratings.md."""
     import csv, os
@@ -70,15 +88,11 @@ def load():
     tiers = None
     if os.path.exists(CSV):
         R0 = rows()
-        import unicodedata
-        nz = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
-        known = {c: {nz(t): t for t in base[c]} for c in base}
-        got = {}
+        name_of = _namer(base); got = {}
         for r in R0:
             cat = CSV_CATS.get(r.get("category", ""))
             if cat and r.get("alvin_rating"):
-                name = _alias(r["title"])
-                name = known.get(cat, {}).get(nz(name), name)   # same title, different punctuation -> keep the existing name
+                name = name_of(cat, r["title"])
                 got.setdefault(cat, {})[name] = int(round(float(r["alvin_rating"])))
         for cat, d in got.items():
             base[cat] = d

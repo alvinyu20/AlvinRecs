@@ -87,7 +87,8 @@ html=html.replace('/*DATA*/null',json.dumps(data,ensure_ascii=False).replace('</
 html=html.replace('/*RATINGS*/null',open('../data/ratings.json').read().replace('</','<\\/'))
 html=html.replace('/*WORLD*/null',open('world.json').read())
 html=html.replace('/*TIERS*/null',json.dumps(tiers,ensure_ascii=False))
-import site_ratings; html=html.replace('/*DATES*/null',json.dumps({s['rk']+'|'+s['t']:s['at'] for s in site_ratings.load()},ensure_ascii=False).replace('</','<\\/'))
+html=html.replace('/*DATES*/null',json.dumps(ratings.dates(),ensure_ascii=False).replace('</','<\\/'))
+import datetime,zoneinfo; _d=datetime.datetime.now(zoneinfo.ZoneInfo('America/Los_Angeles')); html=html.replace('/*BUILT*/',f'{_d:%b} {_d.day}, {_d.year}')      # the date in the header: the day the page was last updated
 html=html.replace('/*REPORT*/null',open('../data/model_report.json').read())
 open('../index.html','w').write(html)
 print(len(html), sum(len(v) for v in tiers.values()))

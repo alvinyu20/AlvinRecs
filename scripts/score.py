@@ -32,6 +32,9 @@ def predict(item, cat):
     return p
 NOPUB = []
 
+for _c in _model.CATS:
+    _n = [t for t in R[_c] if t not in _model.PUB[_c] and not t.startswith("BM: ")]
+    if _n: print(f"rated, but not counted until they have a public score (pool/new_scores.py): {_c}", _n)
 def already_rated(title, cat):
     pools = {"games": ["games"], "movies": ["movies"], "tv": ["tv"], "board": ["board"]}[cat]
     n = norm(title)

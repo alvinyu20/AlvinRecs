@@ -284,13 +284,18 @@ async def server(pg, have=(), pin="secret1"): # stands in for rate-server, which
         out = lambda d, s=200: q.fulfill(status=s, content_type="application/json", headers={"access-control-allow-origin": "*", "access-control-allow-headers": "content-type"}, body=json.dumps(d)); L = lambda: list(reversed(D.values()))
         if q.request.method == "OPTIONS": return await out({})
         if q.request.url.endswith("/ratings"): return await out({"ratings": L()})
+        if "/tmdb/" in q.request.url: return await out({"error": "no tmdb token set"}, 503)
         x = q.request.post_data_json; n["sent"].append(x)
         if n["down"]: return await q.abort()
         if x.get("pass") != "PASS":
             if "pin" not in x: return await out({"error": "pin"}, 401)
             if x["pin"] != pin: n["wrong"] += 1; return await out({"error": "wrong", "left": 5 - n["wrong"]}, 401)
-        D.pop((x["rk"], x["t"]), None)
-        if x["v"] is not None: D[x["rk"], x["t"]] = dict(rk=x["rk"], t=x["t"], v=x["v"], at="2030-01-05")
+        k = (x["rk"], x["t"])
+        if q.request.url.endswith("/sent"):
+            if k in D: D[k].pop("sent", None); D[k].update({"sent": x["v"]} if x["v"] is not None else {})
+            return await out({"ok": True, "ratings": L(), "pass": "PASS"})
+        was = D.pop(k, {})
+        if x["v"] is not None: D[k] = {**{a: was[a] for a in ("y", "id", "sent") if a in was}, **{a: x[a] for a in ("y", "id") if x.get(a)}, **dict(rk=x["rk"], t=x["t"], v=x["v"], at="2030-01-05")}
         await out({"ok": True, "ratings": L(), "pass": "PASS"})
     await pg.route("**/alvinrecs-rate.*/**", h); return D, n
 async def rating(pg, cx): # rating on the site: needs the PIN once per device
@@ -315,6 +320,49 @@ async def dates(pg, cx): # the header says when the page was built, and Rated kn
     for at, want in (("2001-01-01", str(v)), ("2099-01-01", "1")):
         await server(pg, [dict(rk="tv", t=t, v=1, at=at)]); await go(pg, "tv", 700); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); await pg.click("[data-rec]"); await pg.wait_for_timeout(300)
         got = await pg.evaluate("t=>[...document.querySelectorAll('#out .rcard')].map(e=>e.innerText.split('\\n')).find(x=>x[1]===t)", t); assert got and got[0] == want, (at, got)
+async def outside(pg): # stand-ins for TMDB, Wikidata and the board game list
+    J = lambda q, d: q.fulfill(content_type="application/json", headers={"access-control-allow-origin": "*"}, body=json.dumps(d))
+    async def tm(q):
+        u = q.request.url
+        if "/search/movie" in u: return await J(q, {"results": [{"id": 1, "title": "Zorptown", "release_date": "2021-05-01", "vote_count": 50}, {"id": 2, "title": "The Prestige", "release_date": "2006-10-19", "vote_count": 9}, {"id": 3, "title": "Zorp <b>", "vote_count": 1}]})
+        if "/search/tv" in u: return await J(q, {"results": [{"id": 7, "name": "Zorp Nights", "first_air_date": "2024-01-01", "vote_count": 5}, {"id": 8, "name": "Zorp Severed", "first_air_date": "2022-01-01", "vote_count": 5}]})
+        await J(q, {"imdb_id": {"1": "tt7777777", "7": "", "8": "tt11280740"}.get(re.search(r"/(?:movie|tv)/(\d+)", u)[1])})
+    async def wd(q):
+        u = q.request.url
+        if "list=search" in u: assert "haswbstatement" in u; return await J(q, {"query": {"search": [{"title": "Q1"}, {"title": "Q2"}]}})
+        val = lambda v: [{"mainsnak": {"datavalue": {"value": v}}}]
+        if "sitelinks" in u: return await J(q, {"entities": {"Q1": {"labels": {"en": {"value": "Zorp Quest"}}, "claims": {"P577": val({"time": "+2019-01-01T00:00:00Z"}), "P345": val("tt8888888")}, "sitelinks": {}}, "Q2": {"labels": {"en": {"value": "Celeste"}}, "claims": {"P577": val({"time": "+2018-01-25T00:00:00Z"})}, "sitelinks": {}}}})
+        await J(q, {"entities": {}})
+    await pg.route("**/tmdb/**", tm); await pg.route("**/www.wikidata.org/**", wd)
+    await pg.route("**/bgg.tsv", lambda q: q.fulfill(content_type="text/plain", headers={"access-control-allow-origin": "*"}, body="13\tCatan\t1995\n555\tZorp: The Board Game\t2020\n"))
+async def anything(pg, cx): # rating what isn't on the site, then copying it to IMDb and BoardGameGeek
+    D, n = await server(pg); await outside(pg); await pg.add_init_script("if(location.protocol==='file:')localStorage.setItem('alvin-rate','PASS')")
+    async def look(t):
+        if not await pg.is_visible("#q"): await pg.click("#sBtn")
+        await pg.fill("#q", t); await pg.wait_for_timeout(1000)
+    row = lambda t: f'#out [data-fresh]:has-text("{t}")'
+    await go(pg, "movies", 700); assert await count(pg, "[data-catch]") == 0; await look("zorp"); got = await pg.evaluate("[...document.querySelectorAll('#out [data-fresh]')].map(e=>e.innerText.replace('\\n',' | '))")
+    assert sorted(got) == sorted(["Zorptown | Movie · 2021", "Zorp <b> | Movie", "Zorp Nights | Show · 2024", "Zorp Severed | Show · 2022", "Zorp Quest | Video game · 2019", "Zorp: The Board Game | Board game · 2020"]), got
+    assert await pg.evaluate("[...document.querySelectorAll('#out [data-fresh],#out [data-as]')].every(b=>b.getBoundingClientRect().height>=44&&b.getBoundingClientRect().right<=innerWidth)"), "easy to tap"
+    for t, rk, v, y, i in (("Zorptown", "movies", 9, 2021, "tt7777777"), ("Zorp Quest", "games", 8, 2019, "tt8888888"), ("Zorp: The Board Game", "board", 7, 2020, "555"), ("Zorp Nights", "tv", 6, 2024, None)):
+        await look("zorp"); await pg.click(row(t)); await pg.wait_for_timeout(300); assert await pg.is_visible("#rt") and await pg.inner_text("#rb") == "Rate"; await pg.click(f'[data-rate="{v}"]'); await pg.wait_for_timeout(400)
+        assert {k: D[(rk, t)].get(k) for k in ("v", "y", "id")} == dict(v=v, y=y, id=i), D; assert (await pg.inner_text("#md h2")).startswith(str(v)); await close(pg); assert await count(pg, row(t)) == 0, "once rated, it's one of his ratings"
+    await look("zorp sev"); await pg.click(row("Zorp Severed")); await pg.wait_for_timeout(500); assert "Severance" in await pg.inner_text("#md h2"), "the same show under another name should open the one he rated"; await close(pg)
+    await look("My Odd Thing"); await pg.click('[data-as="games"]'); await pg.wait_for_timeout(200); await pg.click('[data-rate="5"]'); await pg.wait_for_timeout(300); assert D[("games", "My Odd Thing")]["v"] == 5; await close(pg)
+    await look("prestige"); assert await count(pg, row("The Prestige")) == 0, "already rated"
+    await go(pg, "movies", 700); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); assert await pg.inner_text("[data-catch]") == "Catch up · 5"; await pg.click("[data-catch]"); await pg.wait_for_timeout(300)
+    L = await pg.evaluate("[...document.querySelectorAll('.cu')].map(e=>[e.querySelector('b').textContent,e.querySelector('a').childNodes[0].textContent,e.querySelector('a').href])"); L = {t: (v, u) for v, t, u in L}
+    assert L["Zorptown"] == ("9", "https://www.imdb.com/title/tt7777777/") and L["Zorp: The Board Game"] == ("7", "https://boardgamegeek.com/boardgame/555") and L["My Odd Thing"][1].startswith("https://www.imdb.com/find/") and len(L) == 5, L
+    assert await pg.locator(".cs").all_inner_texts() == ["IMDb", "BoardGameGeek"] and not await pg.is_visible("#pg")
+    tick = '[data-sent="movies|Zorptown"]'; await pg.click(tick); await pg.click('[data-sent="board|Zorp: The Board Game"]'); await pg.wait_for_timeout(500); assert D[("movies", "Zorptown")]["sent"] == 9 and D[("board", "Zorp: The Board Game")]["sent"] == 7 and await pg.get_attribute(tick, "aria-pressed") == "true"
+    await pg.click(tick); await pg.wait_for_timeout(300); assert "sent" not in D[("movies", "Zorptown")], "untick"; await pg.click(tick); await pg.wait_for_timeout(300); await close(pg); assert await pg.inner_text("[data-catch]") == "Catch up · 3"
+    await pg.evaluate("[...document.querySelectorAll('#out .rcard')].find(e=>e.innerText.includes('Zorptown')).click()"); await pg.wait_for_timeout(300); await pg.click("#rb"); await pg.click('[data-rate="4"]'); await pg.wait_for_timeout(300); await close(pg); assert await pg.inner_text("[data-catch]") == "Catch up · 4", "a changed score has to be copied again"
+    t, v = await pg.evaluate("Object.entries(IDS).filter(([k])=>k.startsWith('movies|')).map(([k,x])=>[k.slice(7),x[2]])[0]"); D[("movies", t)] = dict(rk="movies", t=t, v=v, at="2030-01-05"); await go(pg, "movies", 700); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); assert await pg.inner_text("[data-catch]") == "Catch up · 4", "IMDb already has this score"
+async def catch_pin(pg, cx): # ticking on a new device asks for the PIN first, and a source that's down doesn't break search
+    D, n = await server(pg, [dict(rk="games", t="Device 6", v=5, at="2030-01-01")]); await go(pg, "ios", 700); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); await pg.click("[data-catch]"); await pg.wait_for_timeout(300); await pg.click("[data-sent]"); await pg.wait_for_timeout(300); assert await pg.is_visible("#pin") and "sent" not in D[("games", "Device 6")]
+    await pg.fill("#pin", "secret1"); await pg.click("#rt form button"); await pg.wait_for_timeout(400); assert D[("games", "Device 6")]["sent"] == 5 and not await pg.is_visible("#rt") and await pg.get_attribute("[data-sent]", "aria-pressed") == "true"; await close(pg); assert await count(pg, "[data-catch]") == 0
+    if await pg.evaluate("innerWidth<=640"): await pg.click("#sBtn")
+    await pg.fill("#q", "zzqq"); await pg.wait_for_timeout(1200); assert await count(pg, "[data-as]") == 4 and await count(pg, "[data-fresh]") == 0
 async def rating_more(pg, cx): # things he rated before, travel tiers, and ratings that make no sense
     D, n = await server(pg, [dict(rk="games", t="<img src=x onerror=alert(1)>", v=9, at="2026-12-27"), dict(rk="games", t="Bad", v="<b>", at="x"), dict(rk="zzz", t="Bad", v=1, at="")]); await pg.add_init_script("if(location.protocol==='file:')localStorage.setItem('alvin-rate','PASS')")
     await go(pg, "switch", 700); await pg.click('[data-v="1"]'); await pg.wait_for_timeout(300); assert await count(pg, "#out .rcard img") == 0 and "<img src=x" in await pg.inner_text("#out") and "Bad" not in await pg.evaluate("[...document.querySelectorAll('#out .rcard span')].map(e=>e.textContent)")
@@ -332,7 +380,7 @@ async def main():
         await test("saved picks", saved, b); await test("closing the popup", popup_closing, b); await test("one photo at a time", photos, b); await test("swiping to the next pick", next_pick, b); await test("arrow keys, computer", arrow_keys, b, phone=False); await test("filters come back on the way up", filters_return, b); await test("each tab reopens the last list", remembers, b); await test("slow pictures", slow, b, delay=700)
         await test("main buttons, phone", do_next, b); await test("main buttons, computer", do_next, b, phone=False); await test("messages show over the popup", messages, b); await test("genre shortcuts", shortcuts, b); await test("link preview and icon", link_preview, b, net=False); await test("one-time guide, phone", guide, b); await test("one-time guide, computer", guide, b, phone=False); await test("movie lengths", lengths, b); await test("keyboard and screen readers, phone", accessible, b); await test("keyboard and screen readers, computer", accessible, b, phone=False)
         await test("prices and sales, phone", prices, b); await test("prices and sales, computer", prices, b, phone=False); await test("streaming, phone", streams, b); await test("streaming, computer", streams, b, phone=False); await test("rating, phone", rating, b); await test("rating, computer", rating, b, phone=False); await test("rating again, phone", rating_more, b); await test("rating again, computer", rating_more, b, phone=False)
-        await test("dates, phone", dates, b); await test("dates, computer", dates, b, phone=False); await test("no internet", offline, b, net=False); await test("every place is reachable on the map", the_map, b, net=False); await test("nothing said twice, phone", says_it_once, b); await test("nothing said twice, computer", says_it_once, b, phone=False); await test("travel switches, phone", travel_views, b, net=False); await test("travel switches, computer", travel_views, b, phone=False, net=False); await test("dark mode follows the phone", theme, b, net=False, scheme="dark"); await test("fast tapping", rapid, b, net=False)
+        await test("dates, phone", dates, b); await test("dates, computer", dates, b, phone=False); await test("rating anything, phone", anything, b); await test("rating anything, computer", anything, b, phone=False); await test("copying needs the PIN, phone", catch_pin, b); await test("copying needs the PIN, computer", catch_pin, b, phone=False); await test("no internet", offline, b, net=False); await test("every place is reachable on the map", the_map, b, net=False); await test("nothing said twice, phone", says_it_once, b); await test("nothing said twice, computer", says_it_once, b, phone=False); await test("travel switches, phone", travel_views, b, net=False); await test("travel switches, computer", travel_views, b, phone=False, net=False); await test("dark mode follows the phone", theme, b, net=False, scheme="dark"); await test("fast tapping", rapid, b, net=False)
         await b.close()
     n = sum(r[1] is None for r in results); print(f"\n{n} of {len(results)} page tests passed"); sys.exit(n < len(results))
 asyncio.run(main())

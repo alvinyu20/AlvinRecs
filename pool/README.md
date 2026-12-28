@@ -45,6 +45,8 @@ query.wikidata.org turned the cloud browser away on December 26, 2026 because it
 
 ## Files
 - `steam_sweep.py` and `steam_scored.csv`: see above.
+- `bgg_names.py`: writes `bgg.tsv`, the board games the site's search can find.
+- `new_scores.py`: public scores for things he rated that weren't on the site. For movies and shows TMDB's rating stands in for IMDb's, marked `"from": "tmdb"` in `public.json`. Replace those with IMDb's when a browser is at hand.
 - `board_pool.py`: downloads the newest BGG ranks from GitHub, retests the model, updates `data/model_scores.json`, writes `board_screened.csv`. The `on_a_list` column shows what has been fully analyzed.
 - `board_tag_adjust.json`: tag adjustments for 225 recent games that the 2022 details file lacks. Read from `boardgamegeek.com/api/geekitems?objectid=ID&objecttype=thing&nosession=1`.
 - `travel_quick.py`: the quick-scored cities. Add rows to it to widen the search.

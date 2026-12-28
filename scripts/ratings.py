@@ -50,14 +50,14 @@ CSV_CATS = {"Video Games": "games", "Movies": "movies", "TV Shows": "tv", "Board
 REFILE = {"tt32060762": "Video Games"}   # Dredge came through as a movie (Alvin, December 26, 2026)
 # Two different games with the same title, by IMDb id. A full remake counts as new, so it needs a name of its own (Alvin, December 28, 2026)
 RENAME = {"tt41167551": "Zelda: Ocarina of Time 2026 remake"}
-def rows():
+def rows(site=True):
     """The rows of the CSV, each in its right category, plus his ratings from IMDb and from the site. Read the CSV through this, never directly."""
     import csv
     with open(CSV, encoding="utf-8-sig") as f: out = [{k.strip().replace("\\_", "_"): (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
     import imdb_ratings, site_ratings
     out = imdb_ratings.add(out)                            # his IMDb export: newer ratings, and the day he rated each title
     for r in out: r["category"] = REFILE.get(r.get("source_id"), r["category"]); r["title"] = RENAME.get(r.get("source_id"), r["title"])
-    return site_ratings.add(out)                           # what he rated with the button on the site
+    return site_ratings.add(out) if site else out                           # what he rated with the button on the site
 
 def _alias(title):
     from aliases import ALIASES
@@ -81,6 +81,14 @@ def dates():
         cat = "travel" if r["category"] == "Travel" else CSV_CATS.get(r["category"])
         if cat and r.get("rated"):
             k = cat + "|" + (r["title"] if cat == "travel" else name(cat, r["title"])); out[k] = max(out.get(k, ""), r["rated"])
+    return out
+
+def elsewhere():
+    """What IMDb and BoardGameGeek already have: {"games|Celeste": [their id, year, his score there]}. The page's Catch up list leaves these out."""
+    name = _namer(parse()); out = {}
+    for r in rows(site=False):
+        cat = CSV_CATS.get(r["category"])
+        if cat and r["source_id"] and r["alvin_rating"]: out[cat + "|" + name(cat, r["title"])] = [r["source_id"], int(r["year"][:4]) if r["year"][:4].isdigit() else 0, int(round(float(r["alvin_rating"])))]
     return out
 
 def load():

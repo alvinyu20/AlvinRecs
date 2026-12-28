@@ -17,6 +17,7 @@ def attach(data):
     for k in ("movies", "tv"):
         for p in data[k]:
             x = S[k].get(p["t"])
+            if x and x.get("imdb"): p["imdb"] = x["imdb"]
             if x: p.update({"on": sorted(x["on"], key=at)} if x["on"] else {"rent": 1} if x.get("rent") else {})
 def get(url):
     for wait in (0, 3, 10, 30):
@@ -58,7 +59,9 @@ def main():
             for g in ("flatrate", "free", "ads"):
                 for x in sorted(us.get(g) or [], key=lambda x: x.get("display_priority", 999)):
                     if (n := name(x["provider_name"])) not in on and n not in SKIP: on.append(n)
-            out[k][p["t"]] = {"id": i, "on": on, **({"rent": 1} if us.get("rent") or us.get("buy") else {})}
+            e = old.get(k, {}).get(p["t"]) or {}; im = e.get("imdb") if e.get("id") == i else None      # its IMDb page, for the Catch up list
+            if im is None: im = get(f"{API}/" + (f"movie/{i}" if k == "movies" else f"tv/{i}/external_ids")).get("imdb_id") or ""
+            out[k][p["t"]] = {"id": i, "imdb": im, "on": on, **({"rent": 1} if us.get("rent") or us.get("buy") else {})}
     n = sum(len(A[k]) for k in ("movies", "tv")); assert len(miss) < n * .1, f"too many not found, so nothing was changed: {miss[:8]}"
     with open(F, "w", encoding="utf-8") as f: f.write('{"checked":"%s",\n' % out["checked"] + ",\n".join(f'"{k}":{{\n' + ",\n".join(f"{json.dumps(t, ensure_ascii=False)}:{json.dumps(v, ensure_ascii=False)}" for t, v in sorted(out[k].items())) + "\n}" for k in ("movies", "tv")) + "}\n")
     print(f"{n - len(miss)} of {n} found. Not found: {miss or 'none'}. Changed: {sum(old.get(k, {}).get(t, {}).get('on') != v['on'] for k in ('movies', 'tv') for t, v in out[k].items())}")

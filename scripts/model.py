@@ -59,6 +59,7 @@ def ridge(X, y, l=RIDGE):
 class Cat:
     def __init__(s, c, ratings):
         s.c = c; s.r = {t: float(v) for t, v in ratings.items() if not (c == "tv" and t.startswith("BM: "))}   # single Black Mirror episodes aren't shows
+        s.r = {t: v for t, v in s.r.items() if t in PUB[c]}      # something he rated that wasn't on the site counts once it has a public score (pool/new_scores.py)
         if c == "games": s.r = {t: v for t, v in s.r.items() if t not in _childhood()}
         s.ref = {}
         for src in SRC[c]:

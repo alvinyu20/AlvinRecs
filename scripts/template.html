@@ -238,7 +238,7 @@ dialog{overflow:hidden}.md{overscroll-behavior:contain}
 .pg{flex:none;position:relative;z-index:6;display:grid;grid-template-columns:56px 1fr 56px;gap:8px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line)}.pg[hidden]{display:none}
 .pg button{min-height:46px;border:0;border-radius:14px;background:var(--soft);color:var(--ink);font-weight:900;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0;-webkit-tap-highlight-color:transparent}.pg [data-go]{font-size:24px;padding-bottom:4px}.pg button:disabled{opacity:.35;cursor:default}
 .pg .sv{background:var(--cs);color:var(--ct)}.pg .sv[aria-pressed=true]{background:var(--a);color:var(--on)}.pg.can{grid-template-columns:56px 1fr 1fr 56px}.pg.can.one{grid-template-columns:1fr 1fr}.pg.can.solo{grid-template-columns:1fr}.rt.ask{display:block}.rt label{display:block;font-weight:800;font-size:14.5px;margin:0 0 8px}.rt form div{display:flex;gap:8px}.rt input{flex:1;min-width:0;border:0;border-radius:12px;background:var(--soft);padding:0 14px;min-height:46px;font-size:17px}.rt form button{background:var(--a);color:var(--on);padding:0 22px}.md .lk .about{margin:-6px 0 12px}
-.sum{display:flex;align-items:center;gap:10px}.sum .rec{margin-left:auto;border:0;border-radius:999px;background:var(--soft);min-height:36px;padding:0 13px;font-weight:800;font-size:13.5px;position:relative}.sum .rec::after{content:'';position:absolute;inset:-4px 0}.sum .rec[aria-pressed=true]{background:var(--a);color:var(--on)}.rcard small{margin-left:auto;color:var(--mute);font-weight:700;font-size:12.5px;white-space:nowrap}.pg button[hidden]{display:none}
+.sum{display:flex;align-items:center;gap:10px}.sum .rec{margin-left:auto;border:0;border-radius:999px;background:var(--soft);min-height:36px;padding:0 13px;font-weight:800;font-size:13.5px;position:relative}.sum .rec+.rec{margin-left:0}[data-fresh]{min-height:46px}@media(max-width:640px){.sum:has(.rec+.rec){flex-wrap:wrap}.sum:has(.rec+.rec)>span{flex:1 0 100%}.sum:has(.rec+.rec) .rec{margin-left:0}}.cu{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:6px 6px 6px 12px}.cu b{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-weight:900}.cu a{flex:1;min-width:0;min-height:44px;display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:800;font-size:14.5px;text-decoration:none}.cu a small{margin-left:auto;color:var(--mute);font-weight:700;font-size:12.5px;white-space:nowrap}.cu button{flex:none;width:46px;height:46px;border:0;border-radius:12px;background:var(--soft);color:var(--mute);display:grid;place-items:center}.cu button[aria-pressed=true]{background:var(--a);color:var(--on)}.cu:has([aria-pressed=true]) a{opacity:.5}.lk h3.cs{font-size:16px;font-weight:900;margin:16px 0 8px}.nf{color:var(--mute);font-size:14px;font-weight:700;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.nf button{border:0;border-radius:999px;background:var(--soft);color:var(--ink);font-weight:800;font-size:13.5px;min-height:44px;padding:0 14px}.sum .rec::after{content:'';position:absolute;inset:-4px 0}.sum .rec[aria-pressed=true]{background:var(--a);color:var(--on)}.rcard small{margin-left:auto;color:var(--mute);font-weight:700;font-size:12.5px;white-space:nowrap}.pg button[hidden]{display:none}
 .rt{flex:none;position:relative;z-index:6;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:12px 14px 4px;background:var(--card);border-top:1px solid var(--line)}.rt[hidden]{display:none}.rt.six{grid-template-columns:repeat(6,1fr)}.rt+.pg{border-top:0}.rt[hidden]+.pg{border-top:1px solid var(--line)}
 .rt button{border:0;border-radius:12px;min-height:46px;font-weight:900;font-size:17px}.rt button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:-3px}.rt .un{grid-column:1/-1;background:none;color:var(--mute);font-size:14px;min-height:44px}
 .rg.my b{width:100%;height:100%;border-radius:50%;display:grid;place-items:center}
@@ -340,6 +340,7 @@ const RATINGS = /*RATINGS*/null;
 const WORLD=/*WORLD*/null; // country shapes and names (scripts/mkworld.js)
 const TIERS = /*TIERS*/null;
 const DATES = /*DATES*/null; // when he rated it, where that's known
+const IDS = /*IDS*/null; // what IMDb and BoardGameGeek already have: 'games|Title' -> [their id, year, his score there]
 </script>
 <script>
 {
@@ -387,7 +388,7 @@ $('#theme').onclick=()=>{const d=document.documentElement.dataset.theme!=='dark'
 
 /* ---------- keyboard and screen readers ---------- */
 let sayT=0;function say(t,wait=60){clearTimeout(sayT);sayT=setTimeout(()=>{const e=$($('#dlg').open?'#sayD':$('#fil').open?'#sayF':'#say');e.textContent=e.textContent===t?t+'\u00a0':t},wait)} // an open popup silences everything outside it, so each has its own spot
-const FKEY=['data-c','data-v','data-w','data-b','data-fil','data-new','data-deal','data-rec','data-off','data-quick','data-got','data-k','data-like','data-nav','data-copy','data-all','data-more','data-t','href'];
+const FKEY=['data-c','data-v','data-w','data-b','data-fil','data-new','data-deal','data-rec','data-catch','data-sent','data-fresh','data-as','data-off','data-quick','data-got','data-k','data-like','data-nav','data-copy','data-all','data-more','data-t','href'];
 function hold(root,draw,other){ // redraw without losing his place: the same button, or the one that took over from it, gets the focus back
  const a=document.activeElement;if(!a||a===root||!root.contains(a)){draw();return}
  const k=FKEY.find(n=>a.hasAttribute(n)),v=k&&a.getAttribute(k),i=a.matches('summary')?[...root.querySelectorAll('summary')].indexOf(a):-1;draw();if(a.isConnected)return;
@@ -417,25 +418,65 @@ const RKS=['games','movies','tv','board','travel'],rkOf=p=>CATS.find(c=>c.id===p
 const rateBg=(k,v)=>k==='travel'?TIERC[v]+';color:#14181f':badge(v),dateOf=(k,t)=>(MINE[k+'|'+t]||{}).at||DATES[k+'|'+t]||'',dayOf=d=>`${MON[+d.slice(5,7)-1]} ${+d.slice(8)}, ${d.slice(0,4)}`;
 const ratingsOf=k=>{const o={...RATINGS[k]};for(const x of Object.values(MINE))if(x.rk===k)o[x.t]=x.v;return o}; // what the page was built with, plus what he rated since
 const tiersNow=()=>{const o={};for(const t of 'SABCDF')o[t]=(TIERS[t]||[]).filter(c=>!MINE['travel|'+c]).concat(Object.values(MINE).filter(x=>x.rk==='travel'&&x.v===t).map(x=>x.t));return o};
-const target=()=>cur?{rk:rkOf(cur),t:cur.t}:likeOf;
-function setMine(l){MINE={};(Array.isArray(l)?l:[]).forEach((x,i)=>{if(x&&RKS.includes(x.rk)&&typeof x.t==='string'&&okRate(x.rk,x.v)&&!(x.at<DATES[x.rk+'|'+x.t]))MINE[x.rk+'|'+x.t]={rk:x.rk,t:x.t,v:x.v,i,at:/^\d{4}-\d\d-\d\d$/.test(x.at)?x.at:''}})}
-(async()=>{const x=await fetch(API2+'/ratings');if(!x.ok)return;setMine((await x.json()).ratings);RT=true;$('#pg').classList.add('can');$('#rb').hidden=false;if($('#dlg').open){pager()}if(Object.keys(MINE).length)hold($('.wrap'),draw,heir)})().catch(()=>{});
-function rateBtn(){const g=target(),m=g&&(MINE[g.rk+'|'+g.t]),b=$('#rb');b.setAttribute('aria-pressed',!!m);b.textContent=m?(g.rk==='travel'?`Your tier: ${m.v}`:`You: ${m.v}`):!cur?'Change my rating':g.rk==='travel'?'I went':'Rate'}
-function ratePanel(open,ask){const e=$('#rt'),g=target();e.hidden=!open;$('#rb').setAttribute('aria-expanded',!!open);if(!ask)pend8=null;if(RT)rateBtn();if(!open||!g)return;
- e.classList.toggle('six',g.rk==='travel'&&!ask);e.classList.toggle('ask',!!ask);
+const target=()=>cur?{rk:rkOf(cur),t:cur.t,y:cur.y,id:idOf(rkOf(cur),cur.t)}:likeOf;
+function setMine(l){MINE={};(Array.isArray(l)?l:[]).forEach((x,i)=>{if(x&&RKS.includes(x.rk)&&typeof x.t==='string'&&okRate(x.rk,x.v)&&!(x.at<DATES[x.rk+'|'+x.t]))MINE[x.rk+'|'+x.t]={rk:x.rk,t:x.t,v:x.v,i,y:+x.y||0,id:/^(tt\d+|\d+)$/.test(x.id)?x.id:'',sent:x.sent,at:/^\d{4}-\d\d-\d\d$/.test(x.at)?x.at:''}})}
+(async()=>{const x=await fetch(API2+'/ratings');if(!x.ok)return;setMine((await x.json()).ratings);RT=true;if(st.q)lookOut();$('#pg').classList.add('can');$('#rb').hidden=false;if($('#dlg').open){pager()}if(Object.keys(MINE).length)hold($('.wrap'),draw,heir)})().catch(()=>{});
+function rateBtn(){const g=target(),m=g&&(MINE[g.rk+'|'+g.t]),b=$('#rb');b.setAttribute('aria-pressed',!!m);b.textContent=m?(g.rk==='travel'?`Your tier: ${m.v}`:`You: ${m.v}`):!cur&&!g.fresh?'Change my rating':g.rk==='travel'?'I went':'Rate'}
+function ratePanel(open,ask){const e=$('#rt'),g=target();e.hidden=!open;$('#rb').setAttribute('aria-expanded',!!open);if(!ask)pend8=null;if(RT&&g)rateBtn();if(!open||!g&&!ask)return;
+ e.classList.toggle('six',!ask&&g.rk==='travel');e.classList.toggle('ask',!!ask);
  if(ask){e.innerHTML=`<form><label for="pin">${esc(ask)}</label><div><input id="pin" type="password" autocomplete="current-password" enterkeyhint="done"><button>OK</button></div></form>`;$('#pin').focus();return}
  const m=MINE[g.rk+'|'+g.t],d=m&&m.at;e.innerHTML=(g.rk==='travel'?[...'SABCDF']:[1,2,3,4,5,6,7,8,9,10]).map(v=>`<button data-rate="${v}" style="background:${rateBg(g.rk,v)}" aria-pressed="${!!m&&m.v===v}">${v}</button>`).join('')+(m?`<button class="un" data-rate="">${d?`Rated ${dayOf(d)} · `:''}Remove</button>`:'')}
-async function rate(x,pin){ // x: {rk,t,v}, v null takes the rating back
+async function rate(x,pin){ // x: {rk,t,v}, v null takes the rating back. With to:'/sent' it ticks off a score he copied to IMDb or BoardGameGeek
  let pass='';try{pass=localStorage.getItem('alvin-rate')||''}catch(e){}
  if(!pass&&!pin){pend8=x;ratePanel(true,'PIN, once on this device');return}
- let d;try{d=await(await fetch(API2+'/rate',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({...x,pass,...(pin?{pin}:{})})})).json()}catch(e){d={}}
+ let d;try{d=await(await fetch(API2+(x.to||'/rate'),{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({...x,to:undefined,pass,...(pin?{pin}:{})})})).json()}catch(e){d={}}
  const again=q=>{pend8=x;ratePanel(true,q)};
- if(d.ok){if(d.pass)try{localStorage.setItem('alvin-rate',d.pass)}catch(e){}setMine(d.ratings);ratePanel(false);if(keys)$('#rb').focus();toast(x.v===null?'Rating removed':`Rated ${x.v}`);render();if(!cur&&likeOf&&$('#dlg').open){const {t,rk}=likeOf;(rk==='travel'?Object.values(tiersNow()).flat().includes(t):t in ratingsOf(rk))?openLike(t,rk):$('#dlg').close()}return}
+ if(d.ok){if(d.pass)try{localStorage.setItem('alvin-rate',d.pass)}catch(e){}setMine(d.ratings);ratePanel(false);if(x.to){render();if($('#dlg').open&&todoOpen)drawCatch();return}if(keys)$('#rb').focus();toast(x.v===null?'Rating removed':`Rated ${x.v}`);render();if(!cur&&likeOf&&$('#dlg').open){const {t,rk}=likeOf;(rk==='travel'?Object.values(tiersNow()).flat().includes(t):t in ratingsOf(rk))?openLike(t,rk):$('#dlg').close()}return}
  if(d.error==='pin'){try{localStorage.removeItem('alvin-rate')}catch(e){}again('PIN, once on this device')}
  else if(d.error==='wrong')again(d.left?`Wrong PIN. ${d.left} ${d.left===1?'try':'tries'} left`:'Wrong PIN. Wait 15 minutes');
  else if(d.error==='wait')again(d.minutes>60?'Too many wrong PINs. Try tomorrow':`Too many wrong PINs. Wait ${d.minutes} minutes`);
  else toast(d.error==='no pin set'?'No PIN is set up yet':"Couldn't save that. Try again in a moment");
 }
+/* ---------- rating things that aren't on the site, and copying ratings to IMDb and BoardGameGeek ---------- */
+const KIND={movies:'Movie',tv:'Show',games:'Video game',board:'Board game'};
+const pickOf=(rk,t)=>CATS.filter(c=>c.rk===rk).map(c=>BY[c.id+'|'+t]).find(Boolean);
+const idOf=(rk,t)=>{const k=rk+'|'+t,p=pickOf(rk,t)||{};return (MINE[k]||{}).id||(IDS[k]||[])[0]||(rk==='board'?String(p.bgg||''):p.imdb||(typeof p.wiki==='string'&&(cache[p.wiki]||{}).imdb)||'')};
+const known=(rk,t,y,id)=>{ // is it already here, under this or another name? '' if not
+ const n=nm(t),near=z=>!z||!y||Math.abs(z-y)<2;
+ if(id){const k=Object.keys(IDS).find(k=>k.startsWith(rk+'|')&&IDS[k][0]===id)||Object.keys(MINE).find(k=>k.startsWith(rk+'|')&&MINE[k].id===id);if(k)return k.slice(rk.length+1);if(rk==='board'){const p=[...DATA.board,...DATA.bga].find(p=>String(p.bgg)===id);if(p)return p.t}}
+ return namesOf(rk).filter(x=>nm(x[0])===n&&near(x[1])).map(x=>x[0])[0]||''};
+const namesOf=rk=>[...Object.keys(RATINGS[rk]).map(t=>[t,(IDS[rk+'|'+t]||[])[1]]),...Object.values(MINE).filter(x=>x.rk===rk).map(x=>[x.t,x.y]),...CATS.filter(c=>c.rk===rk).flatMap(c=>DATA[c.id].map(p=>[p.t,p.y]))];
+let OUT={q:'',r:[]},outT=0,BOARDS=null;
+const FROM={
+ movies:async q=>(await getJSON(API2+'/tmdb/search/movie?query='+encodeURIComponent(q))).results.map(x=>({rk:'movies',t:x.title,y:+(x.release_date||'').slice(0,4)||0,n:x.vote_count,look:['/tmdb/movie/'+x.id,'imdb_id']})),
+ tv:async q=>(await getJSON(API2+'/tmdb/search/tv?query='+encodeURIComponent(q))).results.map(x=>({rk:'tv',t:x.name,y:+(x.first_air_date||'').slice(0,4)||0,n:x.vote_count,look:[`/tmdb/tv/${x.id}/external_ids`,'imdb_id']})),
+ games:async q=>{const f=(await getJSON(WD+'action=query&list=search&srlimit=12&srsearch='+encodeURIComponent(q+' haswbstatement:P31=Q7889'))).query.search.map(x=>x.title);if(!f.length)return [];
+  const e=(await getJSON(WD+'action=wbgetentities&props=labels|claims|sitelinks&languages=en|mul&ids='+f.join('|'))).entities;
+  return f.map(i=>e[i]).filter(x=>x&&x.labels&&(x.labels.en||x.labels.mul)).map(x=>{const v=P=>((x.claims||{})[P]||[]).map(c=>c.mainsnak.datavalue&&c.mainsnak.datavalue.value).filter(Boolean),y=v('P577').map(d=>+d.time.slice(1,5)).filter(Boolean);
+   return {rk:'games',t:(x.labels.en||x.labels.mul).value,y:y.length?Math.min(...y):0,n:Object.keys(x.sitelinks||{}).length,id:v('P345').find(i=>/^tt\d+$/.test(i))||''}})},
+ board:async q=>{BOARDS=BOARDS||fetch('https://alvinyu20.github.io/AlvinRecs/bgg.tsv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>t.trim().split('\n').map((l,i)=>{const [id,t,y]=l.split('\t');return {rk:'board',t,y:+y||0,id,n:-i,f:flat(t)}})).catch(e=>{BOARDS=null;throw e});
+  const f=flat(q);return (await BOARDS).filter(x=>how(x.f,f)<9)}};
+function lookOut(){ // once he stops typing: the same words on TMDB, Wikidata and BoardGameGeek's list
+ clearTimeout(outT);const q=st.q;if(!RT||q.length<2||OUT.q===q)return;OUT={q,r:[],busy:true};
+ outT=setTimeout(async()=>{const f=flat(q),got=await Promise.allSettled(Object.values(FROM).map(g=>g(q)));if(st.q!==q)return;
+  const r=got.flatMap(g=>g.status==='fulfilled'?g.value.filter(x=>x.t&&x.t.length<190).map(x=>({...x,h:how(flat(x.t),f)})).sort((a,b)=>a.h-b.h||b.n-a.n).slice(0,6):[]).filter(x=>!known(x.rk,x.t,x.y,x.id)).sort((a,b)=>a.h-b.h);
+  OUT={q,r,off:got.some(g=>g.status==='rejected')};render()},450)}
+const outView=part=>{if(!RT||OUT.q!==st.q)return '';const r=OUT.r.filter(x=>!known(x.rk,x.t,x.y,x.id));return (r.length?part('out','Not on the site',r,x=>`<button class="rcard" data-fresh="${OUT.r.indexOf(x)}"><span>${esc(x.t)}</span><small>${KIND[x.rk]}${x.y?' · '+x.y:''}</small></button>`):'')+(OUT.busy?'<p class="nf">Looking further…</p>':`<p class="nf">${OUT.off?"Some sources didn't answer. ":''}Not here? Rate “${esc(st.q)}” as a ${Object.entries(KIND).map(([k,l])=>`<button data-as="${k}">${l}</button>`).join('')}</p>`)};
+function openNew(x){ // something that isn't on the site: straight to the numbers
+ const was=known(x.rk,x.t,x.y,x.id);if(was){const p=pickOf(x.rk,was);if(was in ratingsOf(x.rk))openLike(was,x.rk);else if(p){near=[];openPick(p)}return}
+ const taken=namesOf(x.rk).some(n=>nm(n[0])===nm(x.t)),t=taken&&x.y?`${x.t} (${x.y})`:x.t,g={rk:x.rk,t,y:x.y,id:x.id||'',fresh:true}; // a different thing with the same name gets its year
+ if(x.look)g.ready=Promise.race([getJSON(API2+x.look[0]).then(d=>{g.id=/^tt\d+$/.test(d[x.look[1]])?d[x.look[1]]:''}),new Promise(r=>setTimeout(r,3000))]).catch(()=>{}).then(()=>{const w=g.id&&known(g.rk,'',0,g.id);if(w&&likeOf===g&&w in ratingsOf(g.rk)){openLike(w,g.rk);return true}});
+ const d=$('#dlg');cur=null;from=null;todoOpen=false;saveBtn(null);ambient(null);d.style.setProperty('--c',CATS.find(c=>c.rk===x.rk).col);
+ $('#md').innerHTML=`<div class="lk"><h2 id="dt">${esc(t)}</h2><p class="about">${KIND[x.rk]}${x.y&&!t.endsWith(')')?' · '+x.y:''}</p></div>`;likeOf=g;pager();showDlg();ratePanel(true)}
+// catching up: what he rated here that IMDb or BoardGameGeek doesn't have yet. He rates it there himself and ticks it off
+let todoOpen=false,TODO=[],ticks=Promise.resolve();
+const copied=x=>x.sent===x.v,todo=()=>Object.values(MINE).filter(x=>x.rk!=='travel'&&!copied(x)&&(IDS[x.rk+'|'+x.t]||[])[2]!==x.v);
+const catchBtn=()=>{const n=RT?todo().length:0;return n?`<button class="rec" data-catch>Catch up · ${n}</button>`:''};
+const outLink=(rk,t)=>{const id=idOf(rk,t),q=encodeURIComponent(t.replace(/ 2026 remake$/,''));return rk==='board'?[id?`https://boardgamegeek.com/boardgame/${id}`:`https://boardgamegeek.com/geeksearch.php?action=search&objecttype=boardgame&q=${q}`,id]:[id?`https://www.imdb.com/title/${id}/`:`https://www.imdb.com/find/?s=tt&q=${q}`,id]};
+function drawCatch(){
+ const L=TODO.map(k=>MINE[k]).filter(Boolean),part=(h,l)=>l.length?`<h3 class="cs">${h}</h3><div class="grid">${l.map(x=>{const [u,id]=outLink(x.rk,x.t);return `<div class="cu"><b style="background:${badge(x.v)}">${x.v}</b><a href="${esc(u)}" target="_blank" rel="noopener">${esc(x.t)}${id?'':'<small>Search</small>'}</a><button data-sent="${esc(x.rk+'|'+x.t)}" aria-pressed="${copied(x)}" aria-label="Copied: ${esc(x.t)}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></button></div>`}).join('')}</div>`:'';
+ hold($('#dlg'),()=>{$('#md').innerHTML=`<div class="lk"><h2 id="dt">Catch up</h2><p class="about">Open one, rate it there, then tick it off.</p>${part('IMDb',L.filter(x=>x.rk!=='board'))}${part('BoardGameGeek',L.filter(x=>x.rk==='board'))}</div>`})}
+function openCatch(){TODO=todo().map(x=>x.rk+'|'+x.t);cur=null;from=null;likeOf=null;todoOpen=true;saveBtn(null);ambient(null);$('#dlg').style.setProperty('--c',cat().col);drawCatch();pager();showDlg()}
 const BMK='<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1z"/>';
 function saveBtn(p){if(!p)return;const b=$('#sv'),s=isSaved(p);b.setAttribute('aria-pressed',s);b.lastChild.textContent=s?'Saved':'Save'}
 
@@ -477,7 +518,7 @@ async function fetchCategory(cat){ // page info + awards for every pick in a cat
    const won=new Set(all.filter(x=>x[2]==='W').map(x=>x[0]+'|'+x[1]));
    m.aw=all.filter(x=>!(x[2]==='N'&&won.has(x[0]+'|'+x[1]))).filter(x=>{const key=x.join('|');if(seen.has(key))return false;seen.add(key);return true})
     .sort((a,b)=>(a[2]==='W'?0:1)-(b[2]==='W'?0:1)||prio(a[1])-prio(b[1])||(b[0]||'').localeCompare(a[0]||''));
-   m.t=Date.now();cache[t]=m;
+   m.imdb=(((((ents[m.qid]||{}).claims||{}).P345||[])[0]||{}).mainsnak||{datavalue:0}).datavalue?.value||'';m.t=Date.now();cache[t]=m;
   }
   persist();ok=true;
  }catch(e){console.warn('wiki load failed',e);failed[cat]=true}
@@ -677,7 +718,7 @@ function found(){
  const mine=[...Object.keys(RATINGS).flatMap(rk=>Object.entries(ratingsOf(rk)).map(([t,v])=>[t,v,rk])),...Object.entries(tiersNow()).flatMap(([v,cs])=>cs.map(t=>[t,v,'travel']))].map(x=>[how(flat(x[0]),q),...x]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||String(a[1]).localeCompare(b[1]));
  const N=5,part=(id,label,all,html)=>{const full=st.open.has(id)||all.length<=N+1;return `<section class="fnd"><h3 aria-label="${label}, ${all.length} found">${label}<span>${all.length}</span></h3><div class="grid">${(full?all:all.slice(0,N)).map(html).join('')}</div>${full?'':`<button class="more20" data-all="${id}">Show all ${all.length}</button>`}</section>`};
  const rated=mine.length?part('mine',"You've rated",mine,([,t,v,rk])=>ratedRow(rk,t,`<b style="background:${rateBg(rk,v)}">${v}</b><span>${esc(t)}</span>`)):'',first=mine.length&&mine[0][0]<=1&&!out.some(g=>g.best<=1);
- return '<h2 class="vh">Search results</h2>'+((first?rated:'')+out.map(g=>part(g.id,g.label,g.r,p=>anyCard(p,tabOf(p._c)[2].length>1))).join('')+(first?'':rated)||`<p class="empty">Nothing matches “${esc(st.q)}”.</p>`);
+ return '<h2 class="vh">Search results</h2>'+((first?rated:'')+out.map(g=>part(g.id,g.label,g.r,p=>anyCard(p,tabOf(p._c)[2].length>1))).join('')+(first?'':rated)+outView(part)||`<p class="empty">Nothing matches “${esc(st.q)}”.</p>`);
 }
 function changesView(card){ // new picks, then the biggest moves, then what left
  const c=CHG[st.cat],ok=p=>p,P=t=>BY[st.cat+'|'+t];
@@ -833,7 +874,7 @@ function myRatings(){
  const all=Object.entries(R);const avg=(all.reduce((a,[,v])=>a+v,0)/all.length).toFixed(2);
  const counts={};all.forEach(([,v])=>counts[v]=(counts[v]||0)+1);
   let h=header('Your ratings',c.views);
- h+=`<p class="sum"><span><b>${all.length}</b> rated · <b>${avg}</b> average</span>${rb}</p>`;if(st.rec&&rb)return h+recent(c.rk,all);
+ h+=`<p class="sum"><span><b>${all.length}</b> rated · <b>${avg}</b> average</span>${catchBtn()}${rb}</p>`;if(st.rec&&rb)return h+recent(c.rk,all);
  h+=`<div class="bands">${[10,9,8,7,6,5,4,3,2,1].map(v=>`<button data-b="${v}" style="background:${badge(v)}" aria-pressed="${!st.bands.size||st.bands.has(v)}">${v} × ${counts[v]||0}</button>`).join('')}</div>`;
  for(const v of [10,9,8,7,6,5,4,3,2,1]){
   if(st.bands.size&&!st.bands.has(v))continue;
@@ -961,7 +1002,7 @@ function ambient(p){ // the popup takes its colour from the first picture
 }
 let near=[],landOn=''; // the picks he can move through, and the one he ended on
 const inner=()=>$('#md').firstElementChild;
-function pager(){const i=near.indexOf(cur),g=$('#pg');g.hidden=!cur&&!RT;$('#sv').hidden=!cur;g.classList.toggle('solo',!cur);g.classList.toggle('one',i<0||near.length<2);g.children[0].disabled=!i;g.lastElementChild.disabled=i===near.length-1;ratePanel(false)}
+function pager(){const i=near.indexOf(cur),g=$('#pg');g.hidden=!cur&&(!RT||!likeOf);$('#sv').hidden=!cur;g.classList.toggle('solo',!cur);g.classList.toggle('one',i<0||near.length<2);g.children[0].disabled=!i;g.lastElementChild.disabled=i===near.length-1;ratePanel(false)}
 function goPick(d){const p=near[near.indexOf(cur)+d];if(!cur||!p)return false;openPick(p,from);say(`${p.t}, ${near.indexOf(p)+1} of ${near.length}`);landOn=p._c+'|'+p.t;const l=inner();l.style.setProperty('--dx',d>0?'34%':'-34%');l.classList.add('pgl');
  const o=near[near.indexOf(p)+d],u=o&&(storedPics(o)[0]||{}).u;if(u&&!okImg.has(u)){const im=new Image();im.referrerPolicy='no-referrer';im.src=u}return true}
 function land(){ // back in the list, show where he ended up
@@ -975,14 +1016,14 @@ function showDlg(){const sl=$('#out .slide');if(sl)sl.classList.remove('slide');
  const d=$('#dlg');if(!d.open){d.style.transform='';d.showModal();try{history.pushState({pop:1},'')}catch(e){}}if(!d.contains(document.activeElement)||document.activeElement===d||!keys)d.focus({preventScroll:true});$('#md').scrollTop=0;
 }
 function openLike(t,rk){ // the picks closest to something he rated
- const L=(LIKE[rk]||{})[t]||[],on=dateOf(rk,t);cur=null;from=null;likeOf={t,rk};saveBtn(null);ambient(null);const d=$('#dlg');
+ const L=(LIKE[rk]||{})[t]||[],on=dateOf(rk,t);cur=null;from=null;todoOpen=false;likeOf={t,rk};saveBtn(null);ambient(null);const d=$('#dlg');
  const c=CATS.find(c=>c.id===st.cat&&(c.rk===rk||(rk==='travel'&&c.id==='travel')))||CATS.find(c=>rk==='travel'?c.id==='travel':c.rk===rk);d.style.setProperty('--c',c.col);
  const v=rk==='travel'?Object.entries(tiersNow()).find(([,cs])=>cs.includes(t))[0]:ratingsOf(rk)[t];
  $('#md').innerHTML=`<div class="lk"><h2 id="dt" aria-label="${esc(t)}, ${rk==='travel'?`in your ${v} tier`:`you rated it ${v}`}"><b style="background:${rk==='travel'?TIERC[v]+';color:#14181f':badge(v)}">${v}</b>${esc(t)}</h2>${on?`<p class="about">Rated ${dayOf(on)}</p>`:''}<h3 class="vh">Closest picks</h3><div class="grid">${L.map(k=>BY[k]).filter(Boolean).map(p=>anyCard(p)).join('')}</div></div>`;
- likeOf={t,rk};pager();showDlg();wantCovers();
+ likeOf={t,rk,y:(IDS[rk+'|'+t]||[])[1]||(MINE[rk+'|'+t]||{}).y,id:rk==='travel'?'':idOf(rk,t)};pager();showDlg();wantCovers();
 }
 async function openPick(p,f,el){
- if(!p)return;p._done=false;cur=p;from=f||null;const d=$('#dlg');d.style.setProperty('--c',pcat(p).col);saveBtn(p);
+ if(!p)return;p._done=false;todoOpen=false;cur=p;from=f||null;const d=$('#dlg');d.style.setProperty('--c',pcat(p).col);saveBtn(p);
  const show=()=>{$('#md').innerHTML=`<div>${modalHTML(p)}</div>`;pager();showDlg();ambient(p)},im=el&&el.querySelector('.im'),big=im&&im.querySelector('.pic.in');
  if(big&&document.startViewTransition&&!calm.matches){ // the top pick's picture grows into the popup
   im.style.viewTransitionName='pic';im.style.borderRadius='16px';d.classList.add('vt');
@@ -1010,9 +1051,10 @@ let deadT=0;$('#md').addEventListener('error',e=>{const im=e.target;if(im.tagNam
 function toast(t){if($('#dlg').open)say(t);const e=$('#toast'),pop=e.showPopover;if(pop){if(e.matches(':popover-open'))e.hidePopover();e.showPopover()}e.textContent=t;void e.offsetWidth;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>{e.classList.remove('on');e._t=setTimeout(()=>{if(pop&&e.matches(':popover-open'))e.hidePopover()},250)},1600)} // a popover, or an open popup would cover it
 $('#sv').addEventListener('click',()=>{if(cur)toggleSave(cur)});
 $('#rb').addEventListener('click',()=>{if(target())ratePanel($('#rt').hidden);const b=$('#rt button');if(keys&&!$('#rt').hidden&&b)b.focus()});
-$('#rt').addEventListener('click',e=>{const b=e.target.closest('[data-rate]'),g=target();if(!b||!g)return;const v=b.dataset.rate;rate({rk:g.rk,t:g.t,v:!v?null:g.rk==='travel'?v:+v})});
+$('#rt').addEventListener('click',async e=>{const b=e.target.closest('[data-rate]'),g=target();if(!b||!g)return;const v=b.dataset.rate;if(g.ready&&await g.ready)return;rate({rk:g.rk,t:g.t,v:!v?null:g.rk==='travel'?v:+v,...(g.rk!=='travel'&&+g.y>1800?{y:+g.y}:{}),...(g.id&&g.rk!=='travel'?{id:g.id}:{})})});
 $('#rt').addEventListener('submit',e=>{e.preventDefault();const v=$('#pin').value;if(v&&pend8)rate(pend8,v)});
 $('#md').addEventListener('click',async e=>{
+ const sn=e.target.closest('[data-sent]');if(sn){const x=MINE[sn.dataset.sent];if(x)ticks=ticks.then(()=>{const y=MINE[sn.dataset.sent];return y&&rate({to:'/sent',rk:y.rk,t:y.t,v:copied(y)?null:y.v})});return}
  const lk=e.target.closest('[data-like]');if(lk){openLike(lk.dataset.like,lk.dataset.rk);return}
  const pk=e.target.closest('[data-k]');if(pk){near=[...$('#md').querySelectorAll('[data-k]')].map(e=>findPick(e.dataset.k));openPick(findPick(pk.dataset.k),likeOf);return}
  const nav=e.target.closest('[data-nav]');if(nav){stepCar(nav.closest('.car'),+nav.dataset.nav,true);return}
@@ -1072,7 +1114,7 @@ $('#fl').addEventListener('click',e=>{const f=e.target.closest('[data-f]'),s=e.t
  if(s){st.sort=s.dataset.s;sel=`[data-s="${st.sort}"]`}else if(c){st.f=noF();st.sort='rank';sel='[data-clear]'}
  else{const [k,v]=f.dataset.f.split('|'),S=st.f[k],had=S.has(v);if(FG[k].one)S.clear();had?S.delete(v):S.add(v);sel=`[data-f="${CSS.escape(k+'|'+v)}"]`}
  const y=$('#fl').scrollTop;refiltered=true;refilter();filterSheet();$('#fl').scrollTop=y;const b=$('#fl').querySelector(sel);if(b)b.focus({preventScroll:true})});
-$('#q').addEventListener('input',e=>{const was=st.q;st.q=e.target.value.trim();st.open.clear();if(st.q!==was){render();if(st.q){const c=[...document.querySelectorAll('.fnd h3 span')].reduce((a,e)=>a+ +e.textContent,0);say(c?`${c} result${c===1?'':'s'}`:'Nothing matches',600)}if(scrollY>listTop())scrollTo(0,0)}});
+$('#q').addEventListener('input',e=>{const was=st.q;st.q=e.target.value.trim();st.open.clear();if(st.q!==was){lookOut();render();if(st.q){const c=[...document.querySelectorAll('.fnd h3 span')].reduce((a,e)=>a+ +e.textContent,0);say(c?`${c} result${c===1?'':'s'}`:'Nothing matches',600)}if(scrollY>listTop())scrollTo(0,0)}});
 $('#q').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()});
 
 $('#sBtn').addEventListener('click',()=>{const o=$('#tools').classList.toggle('open');$('#sBtn').setAttribute('aria-expanded',o);if(o)$('#q').focus();else if(st.q){endSearch();render()}$('#sBtn').classList.toggle('on',o)});
@@ -1092,6 +1134,9 @@ $('#out').addEventListener('click',e=>{
  if(e.target.closest('[data-got]')){hinted=true;save();e.target.closest('.guide').remove();const f=$('#out .card');if(keys&&f)f.focus({preventScroll:true});return}
  const al=e.target.closest('[data-all]');if(al){st.open.add(al.dataset.all);render();return}
  const m=e.target.closest('[data-more20]');if(m){const o=document.querySelectorAll('#out .card').length;st.n=+m.dataset.more20;render();const f=document.querySelectorAll('#out .card')[o];if(f)f.focus({preventScroll:true});return}
+ if(e.target.closest('[data-catch]')){openCatch();return}
+ const fr=e.target.closest('[data-fresh]');if(fr){openNew(OUT.r[+fr.dataset.fresh]);return}
+ const as=e.target.closest('[data-as]');if(as){openNew({rk:as.dataset.as,t:st.q.slice(0,190),y:0});return}
  if(e.target.closest('[data-rec]')){st.rec=!st.rec;render();toTop();return}
  const b=e.target.closest('[data-b]');if(b){const n=+b.dataset.b;if(st.bands.has(n))st.bands.delete(n);else st.bands.add(n);render();return}
  const l=e.target.closest('[data-like]');if(l){openLike(l.dataset.like,l.dataset.rk);return}

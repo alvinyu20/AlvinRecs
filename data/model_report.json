@@ -1,24 +1,24 @@
 {
  "games": {
-  "n": 131,
-  "match": 0.43,
-  "match_public_only": 0.34,
-  "typical_miss": 1.61,
-  "guess_miss": 1.77,
-  "top_fifth_8plus": 0.73,
-  "all_8plus": 0.38,
-  "low": -2.12,
-  "high": 2.09,
+  "n": 132,
+  "match": 0.46,
+  "match_public_only": 0.36,
+  "typical_miss": 1.6,
+  "guess_miss": 1.78,
+  "top_fifth_8plus": 0.77,
+  "all_8plus": 0.39,
+  "low": -2.15,
+  "high": 2.06,
   "yours": {
-   "critic": 86.0,
+   "critic": 86.1,
    "steam": 94.6
   },
   "balance": {
-   "start": 6.65,
-   "quality": 0.44,
-   "similar": 0.24,
-   "taste": 0.47,
-   "popular": 0.46
+   "start": 6.66,
+   "quality": 0.48,
+   "similar": 0.25,
+   "taste": 0.48,
+   "popular": 0.47
   },
   "chance_check": [
    [
@@ -26,12 +26,12 @@
     0.14
    ],
    [
-    0.36,
-    0.39
+    0.37,
+    0.36
    ],
    [
-    0.56,
-    0.63
+    0.58,
+    0.66
    ]
   ]
  },

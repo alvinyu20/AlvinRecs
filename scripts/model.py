@@ -43,9 +43,14 @@ def _childhood():
             n = ratings._alias(r["title"]); out.add(known.get(ratings_nz(n), n))
     return out
 def ratings_nz(s): return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())
+# A full remake he has rated stands in for the old game wherever a judge named the old one as a comparison: same game, but a rating from now
+# instead of from childhood (Alvin, December 28, 2026: his rating of the 2026 remake should count).
+REMAKE = {"Zelda: Ocarina of Time": "Zelda: Ocarina of Time 2026 remake"}
 def _blind(c):
     with open(B + c + ".tsv", encoding="utf-8") as f:
-        return {l[0]: (float(l[1]), l[2].split("|")) for l in (x.rstrip("\n").split("\t") for x in list(f)[1:]) if len(l) == 3}
+        rows = {l[0]: (float(l[1]), l[2].split("|")) for l in (x.rstrip("\n").split("\t") for x in list(f)[1:]) if len(l) == 3}
+    if c == "games": rows = {t: (fit, list(dict.fromkeys(REMAKE.get(x, x) if REMAKE.get(x) != t else x for x in cs))) for t, (fit, cs) in rows.items()}
+    return rows
 BLIND = {c: _blind(c) for c in CATS}
 def ridge(X, y, l=RIDGE):
     A = np.c_[np.ones(len(X)), X]; P = np.eye(A.shape[1]) * l; P[0, 0] = 0

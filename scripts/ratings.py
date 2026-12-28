@@ -48,13 +48,15 @@ CSV_CATS = {"Video Games": "games", "Movies": "movies", "TV Shows": "tv", "Board
 
 # Titles his export files under the wrong category, by IMDb id. Fixed here because the CSV is his and never edited.
 REFILE = {"tt32060762": "Video Games"}   # Dredge came through as a movie (Alvin, December 26, 2026)
+# Two different games with the same title, by IMDb id. A full remake counts as new, so it needs a name of its own (Alvin, December 28, 2026)
+RENAME = {"tt41167551": "Zelda: Ocarina of Time 2026 remake"}
 def rows():
     """The rows of the CSV, each in its right category, plus his ratings from IMDb and from the site. Read the CSV through this, never directly."""
     import csv
     with open(CSV, encoding="utf-8-sig") as f: out = [{k.strip().replace("\\_", "_"): (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
     import imdb_ratings, site_ratings
     out = imdb_ratings.add(out)                            # his IMDb export: newer ratings, and the day he rated each title
-    for r in out: r["category"] = REFILE.get(r.get("source_id"), r["category"])
+    for r in out: r["category"] = REFILE.get(r.get("source_id"), r["category"]); r["title"] = RENAME.get(r.get("source_id"), r["title"])
     return site_ratings.add(out)                           # what he rated with the button on the site
 
 def _alias(title):

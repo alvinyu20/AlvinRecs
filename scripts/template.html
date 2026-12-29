@@ -616,7 +616,7 @@ const ringOf=p=>mineOf(p)?`<span class="rg my" role="img" aria-label="You rated 
 const mins=p=>p.len?`${p.len>=60?Math.floor(p.len/60)+'h':''}${p.len%60?(p.len>=60?' ':'')+p.len%60+'m':''} · `:'';
 {const d=new Date().toLocaleDateString('en-CA');(DATA.switch||[]).forEach(p=>{const x=p.pr;if(x&&x.e&&x.e<d)p.pr={n:x.u,...(x.as?{as:x.as}:{})}})} // that sale is over
 const onSale=p=>!!(p.pr&&p.pr.u&&p.pr.n<p.pr.u*.97),lowest=p=>onSale(p)&&!!p.pr.l,usd=n=>'$'+n.toFixed(2);
-function priceTag(p){const x=p.pr;if(!x)return '';if(x.a)return /Apple Arcade/.test(p.tag)?'':'<span class="pr">Apple Arcade</span>';return !x.n?'<span class="pr">Free</span>':onSale(p)?`<span class="pr sale"><s>${usd(x.u)}</s> ${usd(x.n)}</span>`:`<span class="pr">${usd(x.n)}</span>`}
+function priceTag(p){const x=p.pr;if(!x)return '';if(x.a)return /Apple Arcade/.test(p.tag)?'':'<span class="pr">Apple Arcade</span>';return !x.n?`<span class="pr">${x.f?`Free to try · ${usd(x.f)}`:x.x?'Free + extras':x.q?'Free to download':'Free'}</span>`:onSale(p)?`<span class="pr sale"><s>${usd(x.u)}</s> ${usd(x.n)}</span>`:`<span class="pr">${usd(x.n)}</span>`}
 const metaOf=(p,mixed)=>p._c==='travel'?`<span>${esc(p.line)}</span><span class="t">${esc(p.months)}</span>`:`<span>${p.y?p.y+' · ':''}${mins(p)}${esc(shortTag(p,mixed))}${pillsFor(p).replace(/<span/g,'&nbsp;<span')}</span>${priceTag(p)}`;
 const settled={}; // lists whose Wikipedia covers have been looked up
 function thumbs(p){ // small covers, best first
@@ -675,7 +675,7 @@ function listed(rows){ // the best 20, then the rest of the top 50, then everyth
 /* ---------- filters: any choice within a group, all groups together ---------- */
 const SPAN={y:[['2024 on',2024,9999],['2020–23',2020,2023],['2010s',2010,2019],['2000s',2000,2009],['Before 2000',0,1999]],len:[['Under 1h40',0,99],['1h40 to 2h10',100,130],['Over 2h10',131,9999]]};
 const seasons=p=>+((String(p.tag).match(/(\d+) (?:season|series)/)||[])[1]||0);
-const isDeal=c=>(DATA[c]||[]).some(onSale),COST={ios:{'Free to start':x=>x.n===0,'Under $3':x=>x.n>0&&x.n<3,'$3 to $5':x=>x.n>=3&&x.n<=5,'Over $5':x=>x.n>5,'Apple Arcade':x=>!!x.a},switch:{'Under $10':x=>x.n<10,'$10 to $20':x=>x.n>=10&&x.n<=20,'Over $20':x=>x.n>20}};
+const isDeal=c=>(DATA[c]||[]).some(onSale),whole=x=>x.f||x.n,COST={ios:{'Free':x=>x.n===0&&!x.f,'Under $3':x=>whole(x)>0&&whole(x)<3,'$3 to $5':x=>whole(x)>=3&&whole(x)<=5,'Over $5':x=>whole(x)>5,'Apple Arcade':x=>!!x.a},switch:{'Under $10':x=>x.n<10,'$10 to $20':x=>x.n>=10&&x.n<=20,'Over $20':x=>x.n>20}};
 const FG={
  deal:{h:'Deals',on:isDeal,items:()=>['On sale','Lowest price'],hit:(p,v)=>v==='On sale'?onSale(p):lowest(p)},
  on:{h:'Streaming on',on:c=>c==='movies'||c==='tv',items:c=>SERVICES.filter(v=>st.f.on.has(v)||DATA[c].filter(p=>(p.on||[]).includes(v)).length>1),hit:(p,v)=>(p.on||[]).includes(v)},
@@ -942,12 +942,12 @@ function goLinks(p){ // the two things he'd do next, first one is the main butto
  if(c==='board')return [yt('How to play',`how to play ${n} board game`),['BoardGameGeek','https://boardgamegeek.com/boardgame/'+p.bgg]];
  if(c==='bga')return [...(p.arena?[['Play on BGA','https://boardgamearena.com/gamepanel?game='+p.arena]]:[]),yt('How to play',`how to play ${n} board game`)];
  const t=yt('Trailer',`${n} game trailer`);
- if(c==='ios')return p.app?[[!p.pr?'App Store':p.pr.a?'Apple Arcade':`App Store · ${p.pr.n?usd(p.pr.n):'Free'}`,'https://apps.apple.com/us/app/id'+p.app],t]:[t];
+ if(c==='ios')return p.app?[[!p.pr?'App Store':p.pr.a?'Apple Arcade':`App Store · ${p.pr.n?usd(p.pr.n):p.pr.f?'Free to try':'Free'}`,'https://apps.apple.com/us/app/id'+p.app],t]:[t];
  if(c==='switch')return p.nso?[t]:[[p.pr&&p.pr.n?`eShop · ${usd(p.pr.n)}`:'Nintendo store',p.nin||'https://www.nintendo.com/us/search/?q='+q(n)],t];
  return [p.steam?['Steam','https://store.steampowered.com/app/'+p.steam]:['PlayStation Store','https://store.playstation.com/en-us/search/'+q(n)],t];
 }
 const onText=p=>p.on?`On ${p.on.length>4?p.on.slice(0,3).join(', ')+` and ${p.on.length-3} more`:p.on.join(', ').replace(/, ([^,]*)$/,' and $1')}.`:p.rent?'Rent or buy only.':'';
-const goHTML=p=>`<div class="goto">${goLinks(p).map(([l,u],i)=>`<a class="btn${i?'':' pri'}" href="${esc(u)}" target="_blank" rel="noopener">${l}<span aria-hidden="true">↗</span></a>`).join('')}</div>${onSale(p)?`<p class="deal">Usually ${usd(p.pr.u)}. ${lowest(p)?p._c==='ios'?'Lowest price seen so far. ':'Lowest price ever. ':''}${p.pr.e?`Ends ${MON[+p.pr.e.slice(5,7)-1]} ${+p.pr.e.slice(8)}.`:''}</p>`:''}${onText(p)?`<p class="deal as">${esc(onText(p))}</p>`:''}${p.pr&&p.pr.as?`<p class="deal as">Sold as ${esc(p.pr.as)}.</p>`:''}`;
+const goHTML=p=>`<div class="goto">${goLinks(p).map(([l,u],i)=>`<a class="btn${i?'':' pri'}" href="${esc(u)}" target="_blank" rel="noopener">${l}<span aria-hidden="true">↗</span></a>`).join('')}</div>${onSale(p)?`<p class="deal">Usually ${usd(p.pr.u)}. ${lowest(p)?p._c==='ios'?'Lowest price seen so far. ':'Lowest price ever. ':''}${p.pr.e?`Ends ${MON[+p.pr.e.slice(5,7)-1]} ${+p.pr.e.slice(8)}.`:''}</p>`:''}${p.pr&&p.pr.f?`<p class="deal as">The full game is ${usd(p.pr.f)}.</p>`:p.pr&&p.pr.x?'<p class="deal as">Sells optional extras.</p>':''}${onText(p)?`<p class="deal as">${esc(onText(p))}</p>`:''}${p.pr&&p.pr.as?`<p class="deal as">Sold as ${esc(p.pr.as)}.</p>`:''}`;
 let mathOpen=false; // stays open while you look through picks
 function mathHTML(inner){return `<details class="math" ${mathOpen?'open':''}><summary>See the math</summary>${inner}</details>`}
 const L10=x=>(Math.min(Math.max(x,1),10)-1)/9*100;

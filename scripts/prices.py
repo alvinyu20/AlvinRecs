@@ -1,6 +1,7 @@
 """US store prices for the picks.   python3 prices.py [ios] [switch]   looks them up and saves them in ../data/prices.json (both if none is named; Switch takes about 4 minutes)
 assemble.py calls attach(). Alvin lives in the US, so never use Nintendo's European prices.
 iOS: Apple gives today's price only. The regular price is the one that held for most of the last 180 days: our own log, plus price_seeds.json for the time before it.
+Free downloads: Apple's lookup leaves out in-app purchases, so what the full game costs is looked up by hand and kept in ../data/ios_unlocks.json (CLAUDE.md, Prices).
 Switch: Deku Deals (www.dekudeals.com) has the US eShop price, the regular price, the eShop's price history and the day a sale ends. One page per game, a second or two apart."""
 import datetime, html, json, os, re, subprocess, sys, time, unicodedata
 D = os.path.dirname(os.path.abspath(__file__)) + "/../data/"; F = D + "prices.json"; WINDOW, SEED_DAYS = 180, 120
@@ -27,6 +28,11 @@ def summary(log, seed, today):
         out["u"] = usual
         if now <= min([p for _, p in log if p] + ([seed["low"]] if seed else [])): out["l"] = 1
     return out
+def unlock(t, log, seed):
+    """For a game that's free to download: f = what the whole game costs, x = the game is free but sells extras, q = nobody has looked yet."""
+    u = json.load(open(D + "ios_unlocks.json", encoding="utf-8")).get(t)
+    if u: return {"f": u["full"]} if "full" in u else {"x": 1} if "extras" in u else {}
+    return {} if seed or any(p for _, p in log) else {"q": 1}      # a paid game that's given away for now is really free
 def attach(data):
     if not os.path.exists(F): return
     P = json.load(open(F)); S = json.load(open(D + "price_seeds.json"))["ios"]
@@ -34,6 +40,8 @@ def attach(data):
         r = P["ios"].get(p["t"])
         if not r or "Netflix" in p["tag"]: continue      # Netflix games cost nothing extra, and the tag already says so
         p["pr"] = summary(r, S.get(p["t"]), P["checked"])
+        if p["pr"].get("n") == 0: p["pr"].update(unlock(p["t"], r, S.get(p["t"])))
+        if "q" in p["pr"]: print("free to download, but what does the full game cost? Add it to data/ios_unlocks.json:", p["t"], p.get("app"))
     for p in data["switch"]:
         r = P.get("switch", {}).get(p["t"])
         if not r or p["tag"].startswith("Switch Online"): continue

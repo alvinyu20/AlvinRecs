@@ -1,5 +1,5 @@
 """Games from the Steam sweep of December 26, 2026: every game with 90%+ positive reviews and 1,000+ reviews was scored, and these reached a top 50.
-Everything else that was scored, and why it isn't here, is in pool/steam_scored.csv. How to repeat it: pool/README.md.
+Everything else that was scored, and why it isn't here, is in pool/steam_scored.csv, which swept.py puts in the site's search. How to repeat it: pool/README.md.
 Line format as in wide_games.py: title | year | platform list | tag | comps | adj | why | risk"""
 from wide_media import P
 GAMES = []

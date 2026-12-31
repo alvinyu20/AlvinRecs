@@ -35,6 +35,8 @@ for sk, lst in data["skip"].items():
     for s in lst:
         k = SKIP_LIST[s["t"]] if sk == "games" else sk   # KeyError here = a new skip game needs a platform list
         merged[k].append(dict(s, _list="Probably not for you", tag=SKIP_TAG.get(s["t"], ""), y=SKIP_YEAR.get(s["t"], "")))
+swept = json.load(open("../data/swept.json"))      # games scored in the Steam sweep, without a write-up
+for p in swept["judged"]: merged[p["plat"]].append(dict(p, _list="Top 50 score, no write-up yet" if p["up"] else "Below top 50, no write-up", tag="", why="", risk=""))
 for k in ["travel", "switch", "ios", "other", "board", "bga", "movies", "tv"]:
     # the website's top 50 first, then everything else by score, "probably not for you" titles included
     merged[k].sort(key=lambda p: (p["_list"] != "Top 50", -p.get("exact", p.get("score", 0))))
@@ -60,6 +62,8 @@ for k in ["travel", "switch", "ios", "other", "board", "bga", "movies", "tv"]:
                 if p["_list"] == "Top 50":
                     r["awards"] = "See site (pulled live from Wikidata)"
         rows.append(r)
+for k in ("switch", "ios", "other"):
+    for p in (p for p in swept["rough"] if p["plat"] == k): rows.append(dict(category=NAMES[k], list="Rough score", group="Rough score", title=p["t"], year=p["y"], predicted_score=p["pred"], updated=upd, why="Guessed from Steam tags, not judged"))
 with open("../data/claude-recs.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(rows)
 print(len(rows), "rows")

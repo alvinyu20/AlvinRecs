@@ -1,6 +1,6 @@
 """Public scores for things he rated that weren't on the site, so they can count.   python3 pool/new_scores.py     (after scripts/site_ratings.py)
 Board games: BoardGameGeek's ranking file, by id. Movies and shows: IMDb can't be read from here, so TMDB's rating stands in, put on IMDb's scale with titles
-that have both (checked on every run, and only used if the two agree well enough). Video games have no such source: it lists them, look up the critic score and
+that have both (checked on every run, and only used if the two agree well enough). Video games from the Steam sweep use its numbers. For any other game there is no source: it lists them, look up the critic score and
 Steam's by hand (pool/README.md) and add them with public_scores.py. Until a title has a public score, model.py leaves it out."""
 import json, os, sys
 import numpy as np
@@ -17,6 +17,11 @@ if not any(new.values()): sys.exit("every rated title has a public score")
 def tmdb(k, i):      # votes are few for some titles, so the average is pulled towards 6.8
     d = streaming.get(f"{API}/{'movie' if k == 'movies' else 'tv'}/{i}"); n = d.get("vote_count") or 0
     return ((n * (d.get("vote_average") or 0) + 100 * 6.8) / (n + 100)) if n >= 20 else None
+import swept; SW = {swept.nz(r["title"]): r for r in swept.sheet()}
+for t, _, y in list(new["games"]):
+    r = SW.get(swept.nz(t))
+    if r and (not y or abs(y - int(r["year"])) <= 1): PB["games"][t] = swept.public(r); new["games"] = [x for x in new["games"] if x[0] != t]; print("from the Steam sweep:", t, PB["games"][t])
+json.dump(PB, open("../data/public.json", "w"), ensure_ascii=False, indent=0)
 add = {}; hand = [f"game: {t} ({y or '?'})" for t, _, y in new["games"]]
 if new["board"]:
     import subprocess; subprocess.run([sys.executable, "../pool/bgg_names.py"], check=True)

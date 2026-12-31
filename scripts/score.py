@@ -75,6 +75,7 @@ games = run(C.GAMES, "games", "games_all")
 out["switch"] = [g for g in games if g["plat"] == "switch"]
 out["ios"] = [g for g in games if g["plat"] == "ios"]
 out["other"] = [g for g in games if g["plat"] == "other"]
+import both; out["switch"], out["ios"] = both.add(out["switch"], out["ios"])      # playable on both, so on both lists
 del out["games_all"]
 run(C.MOVIES, "movies", "movies")
 check_seasons()

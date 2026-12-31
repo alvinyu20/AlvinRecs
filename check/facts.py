@@ -27,15 +27,26 @@ def best(hits, t, name):
     """Exact titles if there are any, otherwise the ones with a subtitle ('Subnautica' before 'Subnautica: Below Zero')."""
     ok = [h for h in hits if same(h[name], t)]; return [h for h in ok if norm(h[name]) == norm(t)] or ok
 
+def stores(lst, t, e, known, today):
+    """Which of his two devices a game on the Switch or iOS list runs on. An app or listing that isn't really the game goes in known.json: {"ios|X": {"both": why}} means X isn't on iOS."""
+    sold = [s for s in best(e.get("eshop", []), t, 0) if (s[3] <= today.isoformat() if len(s) > 3 else s[2] <= today.year)]; on = {lst}
+    if (sold or {"Switch", "Switch 2"} & set(e.get("wiki_platforms", []))) and "both" not in known.get(f"switch|{t}", {}): on.add("switch")
+    k = known.get(f"ios|{t}", {})      # "platform" there: the app has another name, confirmed by hand
+    if (best(e.get("app", []), t, 1) or "platform" in k and e.get("app")) and "both" not in k: on.add("ios")
+    return on
+
 def check(rows, ev, known, today):
     """rows: {list: [picks]}. Returns [(level, list, title, problem)], level 'wrong' or 'unproven'."""
-    out = []
+    out = []; has = {l: {p["t"] for p in rows.get(l, [])} for l in ("switch", "ios")}
     for lst, picks in rows.items():
         for p in picks:
             t, tag, y = p["t"], p.get("tag") or "", p.get("y")
             for level, kind, msg in one(lst, p, t, tag, y, ev, today):
                 if kind in known.get(f"{lst}|{t}", {}): continue
                 out.append((level, lst, t, kind, msg))
+            if lst in has and t in ev["games"]:      # playable on both: on both lists (Alvin, January 1, 2027)
+                for l in stores(lst, t, ev["games"][t], known, today) - {lst}:
+                    if t not in has[l]: out.append(("wrong", lst, t, "both", f"it's on {'Switch' if l == 'switch' else 'iOS'} too, so it belongs on both lists"))
     return out
 
 def one(lst, p, t, tag, y, ev, today):

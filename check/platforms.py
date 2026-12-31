@@ -1,6 +1,6 @@
 """Monthly platform check: looks up every Switch, iOS and Other pick again, and lists the ones whose platform changed.
 
-    python3 check/platforms.py                       look everything up (about 20 minutes). Changes no files. Stopped halfway? Run it again the same day and it carries on
+    python3 check/platforms.py                       look everything up (about 45 minutes: Apple refuses a third or more of the searches, and each is tried again). Changes no files. Stopped halfway? Run it again the same day and it carries on
     python3 check/platforms.py --accept "Title" ...  after confirming a change by hand, save its new lookup in check/evidence.json
 
 facts.py only rereads saved proof, so it can't see a game that comes to Switch, or an app that Apple removes. This can.
@@ -45,7 +45,9 @@ def nintendo(t):
 
 @remember
 def apple(t):
-    d = get("https://itunes.apple.com/search?country=us&entity=software&limit=10&term=" + quote(t), "results"); time.sleep(3.2)      # Apple allows about 20 searches a minute
+    for _ in range(3):
+        d = get("https://itunes.apple.com/search?country=us&entity=software&limit=10&term=" + quote(t), "results"); time.sleep(3.2)      # Apple allows about 20 searches a minute
+        if d and d["results"]: break      # an empty answer can be a refusal, so ask again: on December 31, 2026 it said so about What the Golf? and Skul, which are there
     if d is None: return None
     return best([[a["trackId"], a["trackName"], int(a["releaseDate"][:4]), a["sellerName"]] + ([] if any("iPhone" in x for x in a.get("supportedDevices", [])) else ["iPad"]) for a in d["results"] if a.get("primaryGenreName") == "Games" or "Games" in a.get("genres", [])], t, 1)
 
@@ -78,12 +80,21 @@ def main():
     if live is None: failed.append("Apple: the lookup of all iOS picks")
     else:
         for t, v in ids.items():
-            if v and not set(v) & set(live) and not skip("ios", t): gone += 1; out.append(("ios", t, "is no longer on the US App Store", ev[t]["app"])); seen.setdefault(t, {})["app"] = []
+            if v and not set(v) & set(live) and not skip("ios", t): gone += 1; out.append(("ios", t, "is no longer on the US App Store" + (", so it stays on Switch only" if any(p["t"] == t for p in rows["switch"]) else ""), ev[t]["app"])); seen.setdefault(t, {})["app"] = []
     for p in rows["other"]:
         t = p["t"]; app = apple(t)
         if app is None: failed.append(f"Apple: {t}"); continue
         seen.setdefault(t, {})["app"] = app; had = {a[0] for a in ev[t].get("app", [])}
         if app and not skip("other", t) and not {a[0] for a in app} & had: out.append(("other", t, "may be on iOS now", app))
+    both = {p["t"] for p in rows["switch"]} & {p["t"] for p in rows["ios"]}      # playable on both means on both lists (Alvin, January 1, 2027), so look for the other one too
+    for l, other, find, name in (("ios", "switch", nintendo, "Switch"), ("switch", "ios", apple, "iOS")):
+        for p in rows[l]:
+            t = p["t"]
+            if t in both or "both" in known.get(f"{other}|{t}", {}): continue
+            hit = find(t)
+            if hit is None: failed.append(f"{name}: {t}"); continue
+            if other == "switch": hit = [s for s in hit if s[3] <= today]
+            if hit: seen.setdefault(t, {})["eshop" if other == "switch" else "app"] = hit; out.append((l, t, f"may be on {name} too, so on both lists", hit))
     c = json.load(open(CACHE)); c["seen"] = seen; json.dump(c, open(CACHE, "w"))
     for l, t, what, proof in out: print(f"{l:7}{t}: {what}  {proof}")
     n = sum(len(rows[l]) for l in ("switch", "ios", "other")); print(f"\n{n} games looked up on {today}: {len(out)} to look at, {len(failed)} lookups failed")

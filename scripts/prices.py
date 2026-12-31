@@ -51,8 +51,9 @@ def attach(data):
         if r["now"] < r["reg"] and not over: p["pr"].update(u=r["reg"], **({"l": 1} if r["now"] <= r["low"] else {}), **({"e": r["ends"]} if r.get("ends") else {}))
 # Deku Deals' page names, where neither the title nor the name in the store (check/evidence.json) leads there
 SLUG = {"Super Mario 3D World + Bowser's Fury": ["super-mario-3d-world-plus-bowsers-fury"], "Batman: Arkham Asylum": ["batman-arkham-trilogy"], "BOXBOY! + BOXGIRL!": ["boxboy-and-boxgirl"], "N++": ["n-plus-plus"],
-        "Hyper Light Drifter": ["hyper-light-drifter-special-edition"], "Invisible, Inc.": ["invisible-inc-nintendo-switch-edition"], "Resident Evil 2": ["resident-evil-2-deluxe-edition"]}
-SOLD_AS = {"Batman: Arkham Asylum": "Batman: Arkham Trilogy"}      # sold only together with other games, so the popup says what the price is for, unless the tag does (Portal)
+        "Hyper Light Drifter": ["hyper-light-drifter-special-edition"], "Invisible, Inc.": ["invisible-inc-nintendo-switch-edition"], "Resident Evil 2": ["resident-evil-2-deluxe-edition"],
+        "Framed": ["framed-collection"], "Alto's Odyssey": ["the-alto-collection"], "Reigns": ["reigns-kings-and-queens"], "Reigns: Her Majesty": ["reigns-kings-and-queens"], "Kathy Rain": ["kathy-rain-directors-cut"], "Plague Inc.": ["plague-inc-evolved"], "Monument Valley 2": ["monument-valley-2-panoramic-edition"], "Bad North": ["bad-north"]}
+SOLD_AS = {"Batman: Arkham Asylum": "Batman: Arkham Trilogy", "Framed": "FRAMED Collection", "Alto's Odyssey": "The Alto Collection", "Reigns": "Reigns: Kings & Queens", "Reigns: Her Majesty": "Reigns: Kings & Queens"}      # sold only together with other games, so the popup says what the price is for, unless the tag does (Portal)
 def slugs(t, store):
     """Page names to try, each with the titles that prove it's the right page (None: checked by hand)."""
     f = lambda x: re.sub("[^a-z0-9]+", "-", unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower().replace("&", " and ").replace("'", "").replace(".", "")).strip("-"); b = f(t)
@@ -69,7 +70,8 @@ def nin(page, today):
     if h:
         h = json.loads(h[1]); c = [k + 2 for k, n in enumerate(h["headers"]) if n.startswith("Nintendo eShop")]; v = [r[k] for r in h["data"] for k in c]      # a row is [day, null, one price per shop]
         v = [x for x in v if isinstance(x, (int, float)) and x >= 0]; low = min(v + [now])
-    e = re.search(r"Sale ends (\w+) (\d+)", row); ends = ""
+    e = re.search(r"Sale ends ([A-Z]\w+) (\d+)", row); ends = ""; soon = re.search(r"Sale ends in (?:about )?(\d+|an?) (minute|hour|day)", row)      # "in 33 hours" when it's close
+    if soon: ends = (datetime.datetime.now() + datetime.timedelta(**{soon[2] + "s": int(soon[1]) if soon[1].isdigit() else 1})).date().isoformat()
     if e:
         d = datetime.datetime.strptime(f"{e[1]} {e[2]} {today.year}", "%B %d %Y").date(); ends = (d if d >= today - datetime.timedelta(days=7) else d.replace(year=today.year + 1)).isoformat()
     u = re.search(r"https://www\.nintendo\.com/us/store/products/[a-z0-9-]+/", row)

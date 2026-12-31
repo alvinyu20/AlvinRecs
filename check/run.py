@@ -11,7 +11,7 @@ for k, v in A.items():
     t = [p["t"] for p in v]; prob += [f"{k}: {x} is listed twice" for x in {x for x in t if t.count(x) > 1}]
 seen = {}
 for k in ("switch", "ios", "other"):
-    for p in A[k]: prob += [f"{p['t']} is in both {seen[p['t']]} and {k}"] if p["t"] in seen else []; seen[p["t"]] = k
+    for p in A[k]: prob += [f"{p['t']} is in both {seen[p['t']]} and {k}"] if p["t"] in seen and (seen[p["t"]], k) != ("switch", "ios") else []; seen[p["t"]] = k      # Switch and iOS share games, and facts.py checks which
 print("\n".join(prob) or "all lists complete, no duplicates, no warnings"); bad += ["lists"] if prob else []
 if "--quick" not in sys.argv: step("page", "check/page_test.py")
 print("\n" + ("DO NOT PUSH. Failed: " + ", ".join(bad) if bad else "All checks passed, safe to push.")); sys.exit(bool(bad))

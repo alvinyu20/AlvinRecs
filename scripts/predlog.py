@@ -34,6 +34,7 @@ def grade():
     for r in read(): last[(r["method"], r["list"], nz(r["title"]))] = r    # titles leave the lists once rated, so the last entry is always from before the rating
     out = {}
     for (m, l, t), r in last.items():
+        if l == "ios" and (m, "switch", t) in last and last[(m, "switch", t)]["logged"] >= r["logged"]: continue      # on both lists with one score, so it counts once
         if l == "travel":
             hit = next((city[nz(x)] for x in [r["title"]] + re.split(r"\s*(?:&|\(|\)|,)\s*", r["title"]) if nz(x) and nz(x) in city), None)
             if hit: out.setdefault((m, "travel"), []).append((r["tier"], hit, r))

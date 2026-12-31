@@ -14,5 +14,22 @@
 "Super Auto Pets": {"extras": 1, "buy": "animal packs", "seen": "2026-12-03"},
 "The Battle of Polytopia": {"extras": 1, "buy": "more tribes", "seen": "2026-12-23"},
 "Mekorama": {"extras": 1, "buy": "pay what you want", "seen": "2026-12-29"},
-"The Mr. Rabbit Magic Show": {"free": 1, "seen": "2026-12-29"}
+"The Mr. Rabbit Magic Show": {"free": 1, "seen": "2026-12-29"},
+"Resident Evil 4 Gold Edition": {"full": 59.99, "buy": "Base Game", "seen": "2027-01-01"},
+"Resident Evil 2": {"full": 39.99, "buy": "Base Game", "seen": "2026-11-23"},
+"Hypnospace Outlaw": {"full": 4.99, "buy": "Full Game", "seen": "2027-01-01"},
+"Cassette Beasts": {"full": 6.99, "buy": "Unlock the full game", "seen": "2026-11-06"},
+"A Space for the Unbound": {"full": 14.99, "buy": "Full Version", "seen": "2027-01-01"},
+"Ghost Trick: Phantom Detective": {"full": 9.89, "buy": "All Chapters", "seen": "2027-01-01"},
+"Enter the Gungeon": {"full": 6.99, "buy": "Buy the full game", "seen": "2027-01-01"},
+"Return to Monkey Island": {"full": 9.99, "buy": "Buy the full game!", "seen": "2026-12-03"},
+"Snakebird Complete": {"full": 3.99, "buy": "Rest of the island", "seen": "2026-11-06"},
+"Little Kitty, Big City": {"full": 7.99, "buy": "Full Game Unlock", "seen": "2026-11-29"},
+"Wildfrost": {"full": 6.99, "buy": "Wildfrost Full Game", "seen": "2026-12-09"},
+"TOEM": {"full": 6.99, "buy": "TOEM - Full Game", "seen": "2027-01-01"},
+"Prince of Persia: The Lost Crown": {"full": 14.99, "buy": "Full game (also listed at $9.99, probably a sale)", "seen": "2026-11-28"},
+"Duck Detective: The Secret Salami": {"full": 5.99, "buy": "Full Game Unlock", "seen": "2026-12-21"},
+"Besiege": {"full": 7.99, "buy": "Unlock full game", "seen": "2027-01-01"},
+"Ultimate Chicken Horse": {"full": 9.99, "buy": "Unlock Full Game (also listed at $1.99, probably a sale)", "seen": "2027-01-01"},
+"Dispatch": {"full": 19.99, "buy": "Dispatch Full Game Upgrade ($17.99 at launch)", "seen": "2027-01-01"}
 }

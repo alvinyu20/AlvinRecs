@@ -40,5 +40,32 @@
  },
  "bga|Incan Gold": {
   "name": "Same game as Diamant. Board Game Arena uses Incan Gold."
+ },
+ "ios|Fez": {
+  "platform": "Same game, checked by seller and description on January 1, 2027. The App Store calls it FEZ Pocket Edition."
+ },
+ "ios|There Is No Game: Wrong Dimension": {
+  "platform": "Same game, checked by seller and description on January 1, 2027. The App Store calls it There Is No Game: WD."
+ },
+ "ios|Besiege": {
+  "platform": "Same game, checked by seller and description on January 1, 2027. The App Store calls it Besiege Mobile."
+ },
+ "ios|Prince of Persia: The Lost Crown": {
+  "platform": "Same game, checked by seller and description on January 1, 2027. The App Store calls it Prince of Persia Lost Crown."
+ },
+ "ios|Duck Detective: The Secret Salami": {
+  "platform": "Same game, checked by seller and description on January 1, 2027. The App Store calls it Duck Detective: Secret Salami."
+ },
+ "ios|Sonic Mania": {
+  "platform": "Same game, checked by seller and description on January 1, 2027. The App Store calls it Sonic Mania Plus - NETFLIX."
+ },
+ "ios|Phoenix Wright: Ace Attorney Trilogy": {
+  "platform": "Same game, checked by seller and description on January 1, 2027. The App Store calls it Ace Attorney Trilogy."
+ },
+ "ios|Danganronpa: Trigger Happy Havoc": {
+  "platform": "Same game, checked by seller and description on January 1, 2027. The App Store calls it Danganronpa: Trigger Happy Hav."
+ },
+ "switch|Plants vs. Zombies": {
+  "both": "Switch has Plants vs. Zombies: Replanted, a separate remaster."
  }
 }

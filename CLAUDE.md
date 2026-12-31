@@ -54,7 +54,7 @@ Add new candidates to `scripts/more_games.py`, `more_media.py` or `more_travel.p
 - **Nothing he's already rated.** This is checked automatically.
 - **No DLC and no board game expansions.** Standalone sequels are fine.
 - **TV:** no show with more than 3 seasons already released. Put the season count in the tag ("· 2 seasons"); `score.py` refuses to build otherwise.
-- **Platforms:** Switch picks must be on Switch or Switch 2. iOS picks must be on iOS. "Other" picks must not be on Switch or iOS. He doesn't play on PC or PS5, but a general list is fine.
+- **Platforms:** Switch picks must be on Switch or Switch 2. iOS picks must be on iOS. **A game that's playable on both goes on both lists** (Alvin, January 1, 2027): write it once, with either list, and save the proof for both stores in `check/evidence.json`. `scripts/both.py` adds it to the other list with the same score and the right tag, and `facts.py` fails if one is missing. An app under another name needs an `ios|Title` entry with `platform` in `check/known.json`; one that's a different game needs `both`. "Other" picks must not be on Switch or iOS. He doesn't play on PC or PS5, but a general list is fine.
 - **BGA picks** must be in Board Game Arena's catalog. The catalog is embedded in any `boardgamearena.com/gamepanel?game=hive` page as `"display_name_en"`, and beta games should be tagged "BGA (beta)".
 - **Ignore** player count, group size and streaming services.
 - **Travel:** food counts double, but a true S tier must be strong across many criteria. A new city also needs a blind row in `blind/cities.tsv`. No US cities, and nowhere he has visited.
@@ -102,12 +102,13 @@ Alvin asked on December 26, 2026 for ratings he gives on the site to update it b
 
 ## Monthly platform check (the 15th)
 Alvin asked on December 23, 2026 for a monthly look at which platforms the games are on. It changes lists only when a platform really changed. No rescoring for its own sake, no new candidates, nothing outside the three game lists.
-1. `python3 check/platforms.py` looks up all Switch, iOS and Other picks in Nintendo's and Apple's stores. It takes about 20 minutes, so run it in the background and wait, or run it again if it gets cut off: it carries on. If it says the lookups can't be trusted, change nothing and tell him.
+1. `python3 check/platforms.py` looks up all Switch, iOS and Other picks in Nintendo's and Apple's stores. It takes about 45 minutes, so run it in the background and wait, or run it again if it gets cut off: it carries on. If it says the lookups can't be trusted, change nothing and tell him.
 2. **Confirm every change by hand** before acting: same developer or publisher, same game (not a sequel, a remake or a namesake), and really out, not just announced. Nintendo's search is the European store, so for a move also check that it's sold in the US if you can.
 3. Act on it, in the pick files (`grep -n "^TITLE|" scripts/wide_games.py`, or the title in `candidates.py` / `more_games.py`):
    - Other, now on Switch: change the list to `switch` and the "PC only" part of the tag to `Switch` (or `Switch 2` if it's only on that).
    - Other, now on iOS: change the list to `ios` and the tag to `iOS` (`iPad only` if so). The App Store id comes from the evidence.
    - iOS, removed from the App Store: move it to `switch` if it's sold there, otherwise to `other`.
+   - Switch or iOS, may be on the other one too: check that the app or listing is the same game (seller, description; a remaster or spin-off doesn't count), then `--accept` it, and `score.py` puts it on both lists. A new iOS game needs a price and maybe a full-game price. If it's another game, save `"both"` in `check/known.json`. Apple finds only names close to ours, so also try the short name for well-known mobile games (Fez is "FEZ Pocket Edition"). Nubby's Number Factory comes to Switch on January 14, 2027.
    - Switch, gone from Nintendo's store: only tell him. It may be a glitch or a renamed listing.
    - Tagged Switch 2, but now on the original Switch too: fix the tag.
 4. `python3 check/platforms.py --accept "Title"` saves the new proof. Then `cd scripts && python3 score.py && python3 assemble.py`, `python3 check/run.py`, and the shipping steps in 5 (push, CSV to Drive, artifact copy). Compare `data/all_ranked.json` with the old one: only the moved games should differ, apart from wildcards in a new quarter. If a list falls below 50, refill it only from picks that are already proven.

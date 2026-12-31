@@ -7,7 +7,7 @@ the newest pool/cache/rank-*.csv, so an id is enough. Titles already in public.j
 import glob, json, math, os, sys
 os.chdir(os.path.dirname(os.path.abspath(__file__))); F = "../data/public.json"
 PB = json.load(open(F)); REF, POP = PB["_imdb_ref"], PB["_pop_ref"]
-ROWS = json.load(open("../data/all_ranked.json")); IOS = {p["t"] for p in ROWS["ios"]}
+ROWS = json.load(open("../data/all_ranked.json")); IOS = {p["t"] for p in ROWS["ios"] if "home" not in p}      # not the Switch picks that are on iOS too: one game, one score
 YEAR = {p["t"]: p["y"] for l in ("switch", "ios", "other", "board", "bga") for p in ROWS[l] if p.get("y")}
 CAP, NO_COUNTS = 1.5, -0.3      # no counts at all: the median of the other picks
 

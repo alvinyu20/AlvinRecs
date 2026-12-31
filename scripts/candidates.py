@@ -79,7 +79,7 @@ GAMES = [
   risk="It's small in scope."),
  dict(t="The Battle of Polytopia", y=2016, plat="ios", tag="iOS · micro 4X",
   comps=[("Through the Ages",1)], comp_cat="board", adj=-2.0,
-  why="Civ distilled into 20-minute games. Through the Ages got a 10 from you, and this scratches that itch on a phone.",
+  why="Civ distilled into 20-minute games. Through the Ages got a 10 from you, and this scratches that itch in short sessions.",
   risk="It's shallow next to a real 4X, so the adjustment is large."),
  dict(t="Knotwords", y=2022, plat="ios", tag="iOS · word logic puzzle",
   comps=[("Boggle",1.5),("Bananagrams",1)], comp_cat="board", adj=0,

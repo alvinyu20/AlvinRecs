@@ -1396,7 +1396,7 @@
 ]
 },
 "A Space for the Unbound": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "A Space for the Unbound",
@@ -1423,6 +1423,14 @@
 2023,
 2025,
 2026
+],
+"app": [
+[
+6544796348,
+"A Space for the Unbound",
+2025,
+"TOGE INTERACTIVE, PT"
+]
 ]
 },
 "A Way Out": {
@@ -1445,7 +1453,7 @@
 ]
 },
 "Absolum": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Absolum",
@@ -1477,10 +1485,18 @@
 "wiki_years": [
 2025,
 2026
+],
+"app": [
+[
+6762192063,
+"Absolum",
+2026,
+"Playdigious"
+]
 ]
 },
 "Against the Storm": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Against the Storm",
@@ -1506,7 +1522,8 @@
 2022,
 2023,
 2025
-]
+],
+"app": []
 },
 "Agent A: A Puzzle in Disguise": {
 "app": [
@@ -1598,7 +1615,7 @@
 ]
 },
 "Ape Out": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Ape Out",
@@ -1619,10 +1636,11 @@
 ],
 "wiki_years": [
 2019
-]
+],
+"app": []
 },
 "Astral Ascent": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Astral Ascent",
@@ -1639,7 +1657,8 @@
 1280930,
 "Astral Ascent",
 2023
-]
+],
+"app": []
 },
 "Astro Bot": {
 "app": [],
@@ -1666,7 +1685,7 @@
 ]
 },
 "Axiom Verge": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Axiom Verge",
@@ -1693,10 +1712,11 @@
 2015,
 2016,
 2017
-]
+],
+"app": []
 },
 "BOXBOY! + BOXGIRL!": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "BOXBOY! + BOXGIRL!",
@@ -1710,7 +1730,8 @@
 ],
 "wiki_years": [
 2019
-]
+],
+"app": []
 },
 "Bad North": {
 "app": [
@@ -1786,7 +1807,7 @@
 ]
 },
 "Blue Prince": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Blue Prince",
@@ -1810,10 +1831,11 @@
 "wiki_years": [
 2025,
 2026
-]
+],
+"app": []
 },
 "Bo: Path of the Teal Lotus": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Bō: Path of the Teal Lotus",
@@ -1825,7 +1847,8 @@
 1614440,
 "Bō: Path of the Teal Lotus",
 2024
-]
+],
+"app": []
 },
 "Botanicula": {
 "app": [
@@ -1857,7 +1880,7 @@
 },
 "Can of Wormholes": {
 "app": [],
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Can of Wormholes",
@@ -1872,7 +1895,7 @@
 ]
 },
 "Captain Toad: Treasure Tracker": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Captain Toad: Treasure Tracker",
@@ -1890,7 +1913,8 @@
 2014,
 2015,
 2018
-]
+],
+"app": []
 },
 "Card Crawl Adventure": {
 "app": [
@@ -1934,7 +1958,7 @@
 "eshop": []
 },
 "Cassette Beasts": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Cassette Beasts",
@@ -1958,10 +1982,18 @@
 "wiki_years": [
 2023,
 2025
+],
+"app": [
+[
+6736517805,
+"Cassette Beasts",
+2025,
+"Raw Fury AB"
+]
 ]
 },
 "Chicory: A Colorful Tale": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Chicory: A Colorful Tale",
@@ -1986,7 +2018,8 @@
 "wiki_years": [
 2021,
 2023
-]
+],
+"app": []
 },
 "Clair Obscur: Expedition 33": {
 "app": [],
@@ -2043,7 +2076,7 @@
 ]
 },
 "CrossCode": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "CrossCode",
@@ -2070,10 +2103,11 @@
 2018,
 2020,
 2021
-]
+],
+"app": []
 },
 "Danganronpa: Trigger Happy Havoc": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Danganronpa: Trigger Happy Havoc Anniversary Edition",
@@ -2106,6 +2140,14 @@
 2020,
 2022,
 2026
+],
+"app": [
+[
+1502232038,
+"Danganronpa: Trigger Happy Hav",
+2020,
+"Spike-Chunsoft CO, LTD."
+]
 ]
 },
 "Dawncaster": {
@@ -2170,7 +2212,7 @@
 ]
 },
 "Detention": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Detention",
@@ -2196,6 +2238,14 @@
 2017,
 2018,
 2019
+],
+"app": [
+[
+1456212639,
+"Detention",
+2019,
+"Red Candle Games Inc."
+]
 ]
 },
 "Detroit: Become Human": {
@@ -2281,7 +2331,7 @@
 ]
 },
 "Donkey Kong Bananza": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Donkey Kong Bananza",
@@ -2295,10 +2345,11 @@
 ],
 "wiki_years": [
 2025
-]
+],
+"app": []
 },
 "Donkey Kong Country: Tropical Freeze": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Donkey Kong Country: Tropical Freeze",
@@ -2314,7 +2365,8 @@
 "wiki_years": [
 2014,
 2018
-]
+],
+"app": []
 },
 "Dredge": {
 "checked": "2026-12-22",
@@ -2348,7 +2400,7 @@
 ]
 },
 "Duck Detective: The Secret Salami": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Duck Detective - The Secret Salami",
@@ -2374,10 +2426,18 @@
 "wiki_years": [
 2024,
 2025
+],
+"app": [
+[
+6503263073,
+"Duck Detective: Secret Salami",
+2025,
+"Snapbreak Games AB"
+]
 ]
 },
 "EarthBound": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "wiki": "EarthBound",
 "wiki_platforms": [
@@ -2392,10 +2452,11 @@
 2016,
 2017,
 2022
-]
+],
+"app": []
 },
 "ElecHead": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "ElecHead",
@@ -2418,10 +2479,11 @@
 2021,
 2022,
 2023
-]
+],
+"app": []
 },
 "Ender Magnolia: Bloom in the Mist": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "ENDER MAGNOLIA: Bloom in the Mist",
@@ -2445,10 +2507,11 @@
 "wiki_years": [
 2024,
 2025
-]
+],
+"app": []
 },
 "Enter the Gungeon": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Enter the Gungeon",
@@ -2476,6 +2539,14 @@
 2017,
 2020,
 2025
+],
+"app": [
+[
+1100429641,
+"Enter the Gungeon",
+2025,
+"Devolver Digital, Inc."
+]
 ]
 },
 "Exapunks": {
@@ -2525,7 +2596,7 @@
 ]
 },
 "Fez": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "FEZ",
@@ -2555,6 +2626,14 @@
 2014,
 2017,
 2021
+],
+"app": [
+[
+1209489068,
+"FEZ Pocket Edition",
+2017,
+"Corporation Polytron Inc."
+]
 ]
 },
 "Florence": {
@@ -2608,7 +2687,13 @@
 ]
 ],
 "checked": "2026-12-22",
-"eshop": [],
+"eshop": [
+[
+"FRAMED Collection",
+"Nintendo Switch",
+2018
+]
+],
 "wiki": "Framed (video game)",
 "wiki_platforms": [
 "Android",
@@ -2620,7 +2705,7 @@
 ]
 },
 "Frostpunk": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Frostpunk",
@@ -2650,10 +2735,11 @@
 2024,
 2026,
 2027
-]
+],
+"app": []
 },
 "Ghost Trick: Phantom Detective": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Ghost Trick: Phantom Detective",
@@ -2681,6 +2767,14 @@
 2012,
 2023,
 2024
+],
+"app": [
+[
+6473715300,
+"GHOST TRICK",
+2024,
+"CAPCOM Co., Ltd"
+]
 ]
 },
 "Ghost of Tsushima": {
@@ -2717,7 +2811,7 @@
 ]
 },
 "Gnosia": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Gnosia",
@@ -2745,6 +2839,14 @@
 2021,
 2022,
 2023
+],
+"app": [
+[
+6742085982,
+"GNOSIA",
+2026,
+"ACTIVE GAMING MEDIA Inc."
+]
 ]
 },
 "God of War": {
@@ -2903,7 +3005,7 @@
 ]
 },
 "Guacamelee! 2": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Guacamelee! 2",
@@ -2926,7 +3028,8 @@
 "wiki_years": [
 2018,
 2019
-]
+],
+"app": []
 },
 "Gunpoint": {
 "app": [],
@@ -2948,7 +3051,7 @@
 ]
 },
 "Haiku, the Robot": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Haiku, the Robot",
@@ -2969,7 +3072,8 @@
 ],
 "wiki_years": [
 2022
-]
+],
+"app": []
 },
 "Half-Life 2": {
 "app": [],
@@ -3216,7 +3320,7 @@
 ]
 },
 "Hyper Light Drifter": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "steam": [
 257850,
@@ -3238,10 +3342,18 @@
 2018,
 2019,
 2024
+],
+"app": [
+[
+1453875289,
+"Hyper Light Drifter",
+2019,
+"Fictions, Inc."
+]
 ]
 },
 "Hypnospace Outlaw": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Hypnospace Outlaw",
@@ -3268,6 +3380,14 @@
 2019,
 2020,
 2026
+],
+"app": [
+[
+6742747659,
+"Hypnospace Outlaw",
+2026,
+"No More Robots Ltd"
+]
 ]
 },
 "Imbroglio": {
@@ -3314,7 +3434,7 @@
 ]
 },
 "Invisible, Inc.": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Invisible, Inc. Nintendo Switch Edition",
@@ -3340,10 +3460,11 @@
 2015,
 2016,
 2020
-]
+],
+"app": []
 },
 "Iris and the Giant": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Iris and the Giant",
@@ -3368,6 +3489,14 @@
 "wiki_years": [
 2020,
 2023
+],
+"app": [
+[
+1489491274,
+"Iris and the Giant",
+2020,
+"Plug In Digital"
+]
 ]
 },
 "Islands of Insight": {
@@ -3388,7 +3517,7 @@
 ]
 },
 "It Takes Two": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "It Takes Two",
@@ -3424,7 +3553,8 @@
 2021,
 2022,
 2026
-]
+],
+"app": []
 },
 "Journey": {
 "app": [
@@ -3522,7 +3652,7 @@
 ]
 },
 "Kirby and the Forgotten Land": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Kirby and the Forgotten Land",
@@ -3543,7 +3673,8 @@
 "wiki_years": [
 2022,
 2025
-]
+],
+"app": []
 },
 "Knotwords": {
 "app": [
@@ -3652,7 +3783,7 @@
 ]
 },
 "Little Kitty, Big City": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Little Kitty, Big City",
@@ -3679,6 +3810,14 @@
 2024,
 2025,
 2026
+],
+"app": [
+[
+6760796215,
+"Little Kitty, Big City",
+2026,
+"Double Dagger Studio, LTD"
+]
 ]
 },
 "Luck be a Landlord": {
@@ -3720,7 +3859,7 @@
 ]
 },
 "Luigi's Mansion 3": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Luigi's Mansion 3",
@@ -3734,10 +3873,11 @@
 ],
 "wiki_years": [
 2019
-]
+],
+"app": []
 },
 "MIO: Memories in Orbit": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "MIO: Memories in Orbit",
@@ -3765,7 +3905,8 @@
 ],
 "wiki_years": [
 2026
-]
+],
+"app": []
 },
 "Machinarium": {
 "app": [
@@ -3815,7 +3956,7 @@
 ]
 },
 "Manifold Garden": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Manifold Garden",
@@ -3843,7 +3984,8 @@
 2019,
 2020,
 2021
-]
+],
+"app": []
 },
 "Mario Kart 8 Deluxe": {
 "checked": "2026-12-22",
@@ -3866,7 +4008,7 @@
 ]
 },
 "Mario Kart World": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Mario Kart World",
@@ -3880,7 +4022,8 @@
 ],
 "wiki_years": [
 2025
-]
+],
+"app": []
 },
 "Marvel Snap": {
 "app": [
@@ -4043,7 +4186,7 @@
 ]
 },
 "Metroid Dread": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Metroid Dread",
@@ -4057,10 +4200,11 @@
 ],
 "wiki_years": [
 2021
-]
+],
+"app": []
 },
 "Metroid Fusion": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "wiki": "Metroid Fusion",
 "wiki_platforms": [
@@ -4070,10 +4214,11 @@
 2002,
 2003,
 2006
-]
+],
+"app": []
 },
 "Metroid Prime 4: Beyond": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Metroid Prime 4: Beyond",
@@ -4093,10 +4238,11 @@
 ],
 "wiki_years": [
 2025
-]
+],
+"app": []
 },
 "Mewgenics": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Mewgenics",
@@ -4118,10 +4264,11 @@
 ],
 "wiki_years": [
 2026
-]
+],
+"app": []
 },
 "Mina the Hollower": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Mina the Hollower",
@@ -4151,7 +4298,8 @@
 "wiki_years": [
 2025,
 2026
-]
+],
+"app": []
 },
 "Mini Metro": {
 "app": [
@@ -4233,7 +4381,7 @@
 ]
 },
 "Minit": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Minit",
@@ -4259,10 +4407,18 @@
 "wiki_years": [
 2018,
 2019
+],
+"app": [
+[
+1403550875,
+"Minit",
+2019,
+"Devolver Digital, Inc."
+]
 ]
 },
 "Monster Train 2": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Monster Train 2",
@@ -4274,7 +4430,8 @@
 2742830,
 "Monster Train 2",
 2025
-]
+],
+"app": []
 },
 "Monument Valley": {
 "app": [
@@ -4408,7 +4565,7 @@
 ]
 },
 "N++": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "N++ (NPLUSPLUS)",
@@ -4436,10 +4593,11 @@
 2017,
 2018,
 2019
-]
+],
+"app": []
 },
 "Neva": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Neva",
@@ -4463,10 +4621,11 @@
 ],
 "wiki_years": [
 2024
-]
+],
+"app": []
 },
 "Nine Sols": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Nine Sols",
@@ -4490,7 +4649,8 @@
 ],
 "wiki_years": [
 2024
-]
+],
+"app": []
 },
 "Noita": {
 "app": [],
@@ -4511,7 +4671,7 @@
 ]
 },
 "Nuclear Throne": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Nuclear Throne",
@@ -4538,10 +4698,11 @@
 2015,
 2019,
 2021
-]
+],
+"app": []
 },
 "Okami HD": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "steam": [
 587620,
@@ -4565,7 +4726,8 @@
 2017,
 2018,
 2022
-]
+],
+"app": []
 },
 "Old Man's Journey": {
 "app": [
@@ -4612,7 +4774,7 @@
 ]
 },
 "OlliOlli World": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "OlliOlli World",
@@ -4635,10 +4797,11 @@
 ],
 "wiki_years": [
 2022
-]
+],
+"app": []
 },
 "Omori": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "OMORI",
@@ -4663,10 +4826,11 @@
 2020,
 2021,
 2022
-]
+],
+"app": []
 },
 "OneShot: World Machine Edition": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "OneShot: World Machine Edition",
@@ -4694,10 +4858,11 @@
 2019,
 2020,
 2022
-]
+],
+"app": []
 },
 "Opus Magnum": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Opus Magnum: Complete Edition",
@@ -4719,10 +4884,11 @@
 "wiki_years": [
 2017,
 2026
-]
+],
+"app": []
 },
 "Paradise Killer": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Paradise Killer",
@@ -4746,10 +4912,11 @@
 "wiki_years": [
 2020,
 2022
-]
+],
+"app": []
 },
 "Paranormasight: The Seven Mysteries of Honjo": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "PARANORMASIGHT: The Seven Mysteries of Honjo",
@@ -4771,6 +4938,14 @@
 ],
 "wiki_years": [
 2023
+],
+"app": [
+[
+6443444225,
+"PARANORMASIGHT",
+2023,
+"SQUARE ENIX Co., Ltd."
+]
 ]
 },
 "Patrick's Parabox": {
@@ -4840,7 +5015,7 @@
 ]
 },
 "Penny's Big Breakaway": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Penny's Big Breakaway",
@@ -4862,10 +5037,11 @@
 ],
 "wiki_years": [
 2024
-]
+],
+"app": []
 },
 "Phoenix Wright: Ace Attorney Trilogy": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Phoenix Wright: Ace Attorney Trilogy",
@@ -4893,10 +5069,18 @@
 2014,
 2019,
 2022
+],
+"app": [
+[
+1621065119,
+"Ace Attorney Trilogy",
+2022,
+"CAPCOM Co., Ltd"
+]
 ]
 },
 "Pikmin 4": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Pikmin 4",
@@ -4917,7 +5101,8 @@
 "wiki_years": [
 2023,
 2026
-]
+],
+"app": []
 },
 "Pirates Outlaws": {
 "app": [
@@ -4977,7 +5162,7 @@
 ]
 },
 "Planet of Lana": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Planet of Lana",
@@ -5004,6 +5189,14 @@
 2023,
 2024,
 2025
+],
+"app": [
+[
+6739130049,
+"Planet of Lana",
+2025,
+"Playdigious"
+]
 ]
 },
 "Pocket Run Pool": {
@@ -5019,7 +5212,7 @@
 "eshop": []
 },
 "Pokémon Pokopia": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Pokémon Pokopia",
@@ -5033,7 +5226,8 @@
 ],
 "wiki_years": [
 2026
-]
+],
+"app": []
 },
 "Pony Island": {
 "app": [],
@@ -5080,7 +5274,7 @@
 ]
 },
 "Prince of Persia: The Lost Crown": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "steam": [
 2751000,
@@ -5101,10 +5295,18 @@
 "wiki_years": [
 2024,
 2025
+],
+"app": [
+[
+6504011865,
+"Prince of Persia Lost Crown",
+2025,
+"Ubisoft"
+]
 ]
 },
 "Professor Layton and the New World of Steam": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Professor Layton and the New World of Steam",
@@ -5131,7 +5333,8 @@
 ],
 "wiki_years": [
 2026
-]
+],
+"app": []
 },
 "Prune": {
 "app": [
@@ -5280,7 +5483,7 @@
 ]
 },
 "Rayman Legends": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Rayman Legends: Definitive Edition",
@@ -5309,7 +5512,8 @@
 2015,
 2017,
 2021
-]
+],
+"app": []
 },
 "Recursed": {
 "app": [
@@ -5372,6 +5576,16 @@
 ],
 [
 "Reigns: Complete Set",
+"Nintendo Switch",
+2024
+],
+[
+"Reigns: Game of Thrones",
+"Nintendo Switch",
+2019
+],
+[
+"Reigns: Three Kingdoms",
 "Nintendo Switch",
 2024
 ],
@@ -5476,7 +5690,7 @@
 ]
 },
 "Return to Monkey Island": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Return to Monkey Island",
@@ -5502,6 +5716,14 @@
 "wiki_years": [
 2022,
 2023
+],
+"app": [
+[
+1658628321,
+"Return to Monkey Island",
+2023,
+"Devolver Digital, Inc."
+]
 ]
 },
 "Returnal": {
@@ -5541,7 +5763,7 @@
 ]
 },
 "Rift of the NecroDancer": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Rift of the NecroDancer",
@@ -5561,10 +5783,11 @@
 ],
 "wiki_years": [
 2025
-]
+],
+"app": []
 },
 "Risk of Rain 2": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Risk of Rain 2",
@@ -5589,7 +5812,8 @@
 2019,
 2020,
 2024
-]
+],
+"app": []
 },
 "Riven": {
 "app": [
@@ -5629,7 +5853,7 @@
 ]
 },
 "Rogue Legacy 2": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Rogue Legacy 2",
@@ -5654,7 +5878,8 @@
 2020,
 2022,
 2023
-]
+],
+"app": []
 },
 "Rusty Lake: Roots": {
 "app": [
@@ -5731,7 +5956,7 @@
 ]
 },
 "Sea of Stars": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Sea of Stars",
@@ -5763,10 +5988,18 @@
 "wiki_years": [
 2023,
 2026
+],
+"app": [
+[
+6673906410,
+"Sea of Stars",
+2026,
+"Playdigious"
+]
 ]
 },
 "Severed": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Severed",
@@ -5785,6 +6018,14 @@
 "wiki_years": [
 2016,
 2017
+],
+"app": [
+[
+972657175,
+"Severed",
+2016,
+"DRINKBOX STUDIOS INC."
+]
 ]
 },
 "Shadow of the Colossus": {
@@ -5849,7 +6090,7 @@
 ]
 },
 "Shotgun King: The Final Checkmate": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Shotgun King: The Final Checkmate",
@@ -5873,10 +6114,18 @@
 "wiki_years": [
 2022,
 2023
+],
+"app": [
+[
+6744170498,
+"Shotgun King",
+2026,
+"Plug In Digital"
+]
 ]
 },
 "Shovel Knight: Treasure Trove": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Shovel Knight: Treasure Trove",
@@ -5906,10 +6155,11 @@
 2014,
 2015,
 2017
-]
+],
+"app": []
 },
 "Skate Story": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Skate Story",
@@ -5932,10 +6182,11 @@
 "wiki_years": [
 2024,
 2025
-]
+],
+"app": []
 },
 "Skul: The Hero Slayer": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Skul: The Hero Slayer",
@@ -5961,6 +6212,14 @@
 "wiki_years": [
 2021,
 2024
+],
+"app": [
+[
+6458144503,
+"Skul: The Hero Slayer",
+2024,
+"Playdigious"
+]
 ]
 },
 "Slay the Spire 2": {
@@ -6000,7 +6259,7 @@
 ]
 },
 "Snakebird Complete": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Snakebird Complete",
@@ -6023,6 +6282,14 @@
 "wiki_years": [
 2015,
 2016
+],
+"app": [
+[
+1087075743,
+"Snakebird",
+2016,
+"Noumenon Games AB"
+]
 ]
 },
 "Sneaky Sasquatch": {
@@ -6084,7 +6351,7 @@
 ]
 },
 "Sonic Mania": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Sonic Mania",
@@ -6110,6 +6377,14 @@
 2017,
 2018,
 2024
+],
+"app": [
+[
+6445996359,
+"Sonic Mania Plus - NETFLIX",
+2024,
+"Netflix, Inc."
+]
 ]
 },
 "SpellTower+": {
@@ -6143,7 +6418,7 @@
 ]
 },
 "Splatoon 3": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Splatoon 3",
@@ -6157,10 +6432,11 @@
 ],
 "wiki_years": [
 2022
-]
+],
+"app": []
 },
 "Split Fiction": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "SPLIT FICTION",
@@ -6182,7 +6458,8 @@
 ],
 "wiki_years": [
 2025
-]
+],
+"app": []
 },
 "StarVaders": {
 "app": [],
@@ -6211,7 +6488,7 @@
 ]
 },
 "SteamWorld Dig 2": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "SteamWorld Dig 2",
@@ -6238,7 +6515,8 @@
 2017,
 2018,
 2020
-]
+],
+"app": []
 },
 "Stephen's Sausage Roll": {
 "app": [],
@@ -6259,7 +6537,7 @@
 ]
 },
 "Strange Antiquities": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Strange Antiquities",
@@ -6282,10 +6560,11 @@
 "wiki_years": [
 2025,
 2026
-]
+],
+"app": []
 },
 "Subnautica": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Subnautica",
@@ -6326,6 +6605,14 @@
 2021,
 2025,
 2026
+],
+"app": [
+[
+6478639011,
+"Subnautica",
+2025,
+"Unknown Worlds Entertainment, Inc."
+]
 ]
 },
 "Super Hexagon": {
@@ -6364,7 +6651,7 @@
 ]
 },
 "Super Mario 3D World + Bowser's Fury": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Super Mario 3D World + Bowser's Fury",
@@ -6380,10 +6667,11 @@
 "wiki_years": [
 2013,
 2021
-]
+],
+"app": []
 },
 "Super Mario Bros. 3": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "wiki": "Super Mario Bros. 3",
 "wiki_platforms": [],
@@ -6392,10 +6680,11 @@
 1989,
 1990,
 1991
-]
+],
+"app": []
 },
 "Super Mario RPG": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Super Mario RPG",
@@ -6410,10 +6699,11 @@
 2008,
 2015,
 2016
-]
+],
+"app": []
 },
 "Super Meat Boy": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Super Meat Boy",
@@ -6439,17 +6729,19 @@
 ],
 "wiki_years": [
 2010
-]
+],
+"app": []
 },
 "Super Metroid": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "wiki": "Super Metroid",
 "wiki_platforms": [],
 "wiki_years": [
 1994,
 2007
-]
+],
+"app": []
 },
 "Super Smash Bros. Ultimate": {
 "checked": "2026-12-22",
@@ -6469,7 +6761,7 @@
 ]
 },
 "Superhot": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "SUPERHOT",
@@ -6495,10 +6787,11 @@
 2017,
 2019,
 2020
-]
+],
+"app": []
 },
 "TOEM": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "TOEM",
@@ -6525,6 +6818,14 @@
 2021,
 2023,
 2025
+],
+"app": [
+[
+6743934969,
+"TOEM: A Photo Adventure",
+2025,
+"Snapbreak Games AB"
+]
 ]
 },
 "Tactical Breach Wizards": {
@@ -6545,15 +6846,8 @@
 ]
 },
 "Taiji": {
-"app": [
-[
-6760676820,
-"Taiji: Tai Chi & Qi Gong",
-2026,
-"NEZIAK STUDIO"
-]
-],
-"checked": "2026-12-22",
+"app": [],
+"checked": "2027-01-01",
 "eshop": [
 [
 "Taiji",
@@ -6628,7 +6922,7 @@
 ]
 },
 "Tetris Effect: Connected": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Tetris® Effect: Connected",
@@ -6656,10 +6950,11 @@
 2021,
 2022,
 2023
-]
+],
+"app": []
 },
 "Thank Goodness You're Here!": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Thank Goodness You're Here!",
@@ -6684,7 +6979,8 @@
 "wiki_years": [
 2024,
 2025
-]
+],
+"app": []
 },
 "The Battle of Polytopia": {
 "app": [
@@ -6766,7 +7062,7 @@
 ]
 },
 "The Great Ace Attorney Chronicles": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "The Great Ace Attorney Chronicles",
@@ -6787,7 +7083,8 @@
 ],
 "wiki_years": [
 2021
-]
+],
+"app": []
 },
 "The Hex": {
 "app": [],
@@ -6841,7 +7138,7 @@
 ]
 },
 "The Legend of Zelda: A Link to the Past": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "wiki": "The Legend of Zelda: A Link to the Past",
 "wiki_platforms": [
@@ -6856,10 +7153,11 @@
 2014,
 2016,
 2019
-]
+],
+"app": []
 },
 "The Legend of Zelda: Echoes of Wisdom": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "The Legend of Zelda: Echoes of Wisdom",
@@ -6873,17 +7171,19 @@
 ],
 "wiki_years": [
 2024
-]
+],
+"app": []
 },
 "The Legend of Zelda: The Minish Cap": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "wiki": "The Legend of Zelda: The Minish Cap",
 "wiki_platforms": [],
 "wiki_years": [
 2004,
 2005
-]
+],
+"app": []
 },
 "The Looker": {
 "app": [],
@@ -6896,7 +7196,7 @@
 ]
 },
 "The Messenger": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "The Messenger",
@@ -6920,7 +7220,8 @@
 2018,
 2019,
 2020
-]
+],
+"app": []
 },
 "The Murder of Sonic the Hedgehog": {
 "app": [],
@@ -6977,7 +7278,7 @@
 },
 "The Pedestrian": {
 "app": [],
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "The Pedestrian",
@@ -7167,7 +7468,7 @@
 ]
 },
 "The Sexy Brutale": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "The Sexy Brutale",
@@ -7190,7 +7491,8 @@
 "wiki_years": [
 2017,
 2020
-]
+],
+"app": []
 },
 "The Swapper": {
 "app": [],
@@ -7218,7 +7520,7 @@
 ]
 },
 "The Séance of Blake Manor": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "The Séance of Blake Manor",
@@ -7241,7 +7543,8 @@
 "wiki_years": [
 2025,
 2026
-]
+],
+"app": []
 },
 "The Talos Principle 2": {
 "app": [],
@@ -7320,7 +7623,7 @@
 ]
 },
 "There Is No Game: Wrong Dimension": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "There Is No Game: Wrong Dimension",
@@ -7344,6 +7647,14 @@
 "wiki_years": [
 2020,
 2021
+],
+"app": [
+[
+1539133066,
+"There Is No Game: WD",
+2020,
+"Draw Me A Pixel"
+]
 ]
 },
 "Threes!": {
@@ -7378,7 +7689,7 @@
 ]
 },
 "Thumper": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Thumper",
@@ -7407,6 +7718,14 @@
 2018,
 2019,
 2023
+],
+"app": [
+[
+1287138671,
+"Thumper: Pocket Edition",
+2018,
+"Drool LLC"
+]
 ]
 },
 "Titanfall 2": {
@@ -7429,7 +7748,7 @@
 ]
 },
 "UFO 50": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "UFO 50",
@@ -7450,7 +7769,8 @@
 "wiki_years": [
 2024,
 2025
-]
+],
+"app": []
 },
 "Ultrakill": {
 "app": [],
@@ -7511,7 +7831,7 @@
 },
 "Understand": {
 "app": [],
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Understand",
@@ -7526,7 +7846,7 @@
 ]
 },
 "Viewfinder": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Viewfinder",
@@ -7550,7 +7870,8 @@
 "wiki_years": [
 2023,
 2025
-]
+],
+"app": []
 },
 "Void Stranger": {
 "app": [],
@@ -7570,7 +7891,7 @@
 ]
 },
 "Wandersong": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Wandersong",
@@ -7593,10 +7914,11 @@
 ],
 "wiki_years": [
 2018
-]
+],
+"app": []
 },
 "What the Golf?": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "steam": [
 785790,
@@ -7616,10 +7938,18 @@
 2019,
 2020,
 2024
+],
+"app": [
+[
+1415190483,
+"WHAT THE GOLF?",
+2019,
+"TEAM17 USA INC"
+]
 ]
 },
 "Wildfrost": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [
 [
 "Wildfrost",
@@ -7643,6 +7973,14 @@
 "wiki_years": [
 2023,
 2024
+],
+"app": [
+[
+6462882621,
+"Wildfrost",
+2024,
+"Chucklefish Limited"
+]
 ]
 },
 "XCOM 2 Collection": {
@@ -7713,7 +8051,7 @@
 ]
 },
 "Yoshi's Island": {
-"checked": "2026-12-22",
+"checked": "2027-01-01",
 "eshop": [],
 "wiki": "Yoshi's Island",
 "wiki_platforms": [
@@ -7724,7 +8062,8 @@
 1996,
 2002,
 2019
-]
+],
+"app": []
 },
 "You Must Build a Boat": {
 "app": [
@@ -7771,7 +8110,7 @@
 ]
 },
 "Portal": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 400,
 "Portal",
@@ -7787,7 +8126,7 @@
 "app": []
 },
 "Big Walk": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 1478500,
 "Big Walk",
@@ -7803,7 +8142,7 @@
 "app": []
 },
 "Factorio": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 427520,
 "Factorio",
@@ -7819,7 +8158,7 @@
 "app": []
 },
 "PEAK": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 3527290,
 "PEAK",
@@ -7835,7 +8174,7 @@
 "app": []
 },
 "PRAGMATA": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 3357650,
 "PRAGMATA",
@@ -7851,7 +8190,7 @@
 "app": []
 },
 "Bloons TD 6": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 960090,
 "Bloons TD 6",
@@ -7864,7 +8203,14 @@
 2026
 ]
 ],
-"app": []
+"app": [
+[
+1118115766,
+"Bloons TD 6",
+2018,
+"Ninja Kiwi Limited"
+]
+]
 },
 "Among Us": {
 "checked": "2026-12-25",
@@ -7883,7 +8229,7 @@
 "app": []
 },
 "MECCHA CHAMELEON": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 4704690,
 "MECCHA CHAMELEON",
@@ -7899,7 +8245,7 @@
 "app": []
 },
 "Brotato": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 1942280,
 "Brotato",
@@ -7912,10 +8258,17 @@
 2023
 ]
 ],
-"app": []
+"app": [
+[
+1668755109,
+"Brotato:Premium",
+2023,
+"QI YU SG. PTE. LTD."
+]
+]
 },
 "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 3265700,
 "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
@@ -7933,10 +8286,17 @@
 2026
 ]
 ],
-"app": []
+"app": [
+[
+6749456796,
+"Vampire Crawlers",
+2026,
+"Poncle Limited"
+]
+]
 },
 "Öoo": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 2721890,
 "Öoo",
@@ -7952,7 +8312,7 @@
 "app": []
 },
 "Devil May Cry 5": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 601150,
 "Devil May Cry 5",
@@ -7968,7 +8328,7 @@
 "app": []
 },
 "Order of the Sinking Star": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 499170,
 "Order of the Sinking Star",
@@ -7984,7 +8344,7 @@
 "app": []
 },
 "Resident Evil 4 Gold Edition": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 2050650,
 "Resident Evil 4 Gold Edition",
@@ -8007,7 +8367,7 @@
 ]
 },
 "Dispatch": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 2592160,
 "Dispatch",
@@ -8020,10 +8380,17 @@
 2026
 ]
 ],
-"app": []
+"app": [
+[
+6803199638,
+"Dispatch",
+2026,
+"AdHoc Studio, Inc."
+]
+]
 },
 "DOOM Eternal": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 782330,
 "DOOM Eternal",
@@ -8039,7 +8406,7 @@
 "app": []
 },
 "Terraria": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 105600,
 "Terraria",
@@ -8052,10 +8419,17 @@
 2019
 ]
 ],
-"app": []
+"app": [
+[
+640364616,
+"Terraria",
+2013,
+"505 Games (US), Inc."
+]
+]
 },
 "Batman: Arkham Asylum": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 35140,
 "Batman: Arkham Asylum",
@@ -8071,7 +8445,7 @@
 "app": []
 },
 "A Dance of Fire and Ice": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 977950,
 "A Dance of Fire and Ice",
@@ -8084,10 +8458,17 @@
 2026
 ]
 ],
-"app": []
+"app": [
+[
+1456547302,
+"A Dance of Fire and Ice",
+2019,
+"7th Beat Games S.A.C."
+]
+]
 },
 "Mark of the Ninja: Remastered": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 214560,
 "Mark of the Ninja: Remastered",
@@ -8103,7 +8484,7 @@
 "app": []
 },
 "Besiege": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 346010,
 "Besiege",
@@ -8116,10 +8497,17 @@
 2024
 ]
 ],
-"app": []
+"app": [
+[
+6753714375,
+"Besiege Mobile",
+2025,
+"Playdigious"
+]
+]
 },
 "SANABI": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 1562700,
 "SANABI",
@@ -8135,7 +8523,7 @@
 "app": []
 },
 "Denshattack!": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 2524850,
 "Denshattack!",
@@ -8151,7 +8539,7 @@
 "app": []
 },
 "Queen's Domain": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 1799840,
 "Queen's Domain",
@@ -8167,7 +8555,7 @@
 "app": []
 },
 "Castle Crashers Remastered": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 204360,
 "Castle Crashers Remastered",
@@ -8183,7 +8571,7 @@
 "app": []
 },
 "TCG Card Shop Simulator": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 3070070,
 "TCG Card Shop Simulator",
@@ -8204,7 +8592,7 @@
 "app": []
 },
 "Ultimate Chicken Horse": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 386940,
 "Ultimate Chicken Horse",
@@ -8217,10 +8605,17 @@
 2018
 ]
 ],
-"app": []
+"app": [
+[
+6737635326,
+"Ultimate Chicken Horse",
+2025,
+"Noodlecake Studios Inc"
+]
+]
 },
 "Minishoot' Adventures": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 1634860,
 "Minishoot' Adventures",
@@ -8233,10 +8628,17 @@
 2026
 ]
 ],
-"app": []
+"app": [
+[
+6742404565,
+"Minishoot' Adventures",
+2026,
+"Yaozuo Games Ltd"
+]
+]
 },
 "Resident Evil 2": {
-"checked": "2026-12-25",
+"checked": "2027-01-01",
 "steam": [
 883710,
 "Resident Evil 2",

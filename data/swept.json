@@ -1,104 +1,6 @@
 {
 "judged": [
 {
-"t": "Zoombinis",
-"y": 2015,
-"plat": "ios",
-"pred": 7.0,
-"exact": 6.975,
-"lo": 4.8,
-"hi": 9.0,
-"p8": 40,
-"q": 6.6,
-"fit": 0.4,
-"pub": {
-"steam": [
-94,
-1146,
-397430
-],
-"pop": 0
-},
-"judged": true,
-"comps": [
-{
-"t": "Is This Seat Taken?",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Storyteller",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Papers Please",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Chants of Sennaar",
-"s": 8,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "Detective Grimoire",
-"y": 2014,
-"plat": "ios",
-"pred": 7.0,
-"exact": 6.972,
-"lo": 4.8,
-"hi": 9.0,
-"p8": 40,
-"q": 6.7,
-"fit": 0.3,
-"pub": {
-"steam": [
-95,
-2344,
-272600
-],
-"pop": 0
-},
-"judged": true,
-"comps": [
-{
-"t": "The Case of the Golden Idol",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "The Rise of the Golden Idol",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Unavowed",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Overboard!",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Strange Horticulture",
-"s": 7,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
 "t": "Dune: Imperium",
 "y": 2024,
 "plat": "ios",
@@ -145,484 +47,8 @@
 "cat": "games"
 }
 ],
-"up": 1
-},
-{
-"t": "Unboxing the Cryptic Killer",
-"y": 2023,
-"plat": "ios",
-"pred": 6.9,
-"exact": 6.933,
-"lo": 4.8,
-"hi": 9.0,
-"p8": 40,
-"q": 6.5,
-"fit": 0.4,
-"pub": {
-"steam": [
-91,
-2436,
-2069040
-],
-"pop": 0
-},
-"judged": true,
-"comps": [
-{
-"t": "Lorelei and the Laser Eyes",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "The Case of the Golden Idol",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Portal 2",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "The Rise of the Golden Idol",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Chants of Sennaar",
-"s": 8,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "Cube Escape: Paradox",
-"y": 2018,
-"plat": "ios",
-"pred": 6.9,
-"exact": 6.919,
-"lo": 4.8,
-"hi": 9.0,
-"p8": 40,
-"q": 6.7,
-"fit": 0.2,
-"pub": {
-"steam": [
-95,
-12530,
-909080
-],
-"pop": 0
-},
-"judged": true,
-"comps": [
-{
-"t": "Lorelei and the Laser Eyes",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Gorogoa",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Inscryption",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Oxenfree",
-"s": 6,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "Cube Escape Collection",
-"y": 2020,
-"plat": "ios",
-"pred": 6.9,
-"exact": 6.912,
-"lo": 4.8,
-"hi": 9.0,
-"p8": 40,
-"q": 6.8,
-"fit": 0.1,
-"pub": {
-"steam": [
-97,
-7832,
-1292940
-],
-"pop": 0
-},
-"judged": true,
-"comps": [
-{
-"t": "Lorelei and the Laser Eyes",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Gorogoa",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "The Case of the Golden Idol",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Crow Country",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Strange Horticulture",
-"s": 7,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "South Park™: The Stick of Truth™",
-"y": 2014,
-"plat": "switch",
-"pred": 6.9,
-"exact": 6.91,
-"lo": 4.8,
-"hi": 9.0,
-"p8": 40,
-"q": 6.9,
-"fit": 0.0,
-"pub": {
-"steam": [
-97,
-62127,
-213670
-],
-"pop": 0.17
-},
-"judged": true,
-"comps": [
-{
-"t": "West of Loathing",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Undertale",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Bug Fables",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Deltarune",
-"s": 9,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "Borderlands 2",
-"y": 2012,
-"plat": "other",
-"pred": 6.9,
-"exact": 6.891,
-"lo": 4.7,
-"hi": 8.9,
-"p8": 39,
-"q": 7.1,
-"fit": -0.2,
-"pub": {
-"critic": 89,
-"steam": [
-90,
-216647,
-49520
-],
-"pop": 0.94
-},
-"judged": true,
-"comps": [
-{
-"t": "Hades",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Neon White",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Skyrim",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Streets of Rogue",
-"s": 6,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "Rusty Lake Paradise",
-"y": 2018,
-"plat": "ios",
-"pred": 6.9,
-"exact": 6.879,
-"lo": 4.7,
-"hi": 8.9,
-"p8": 39,
-"q": 6.6,
-"fit": 0.3,
-"pub": {
-"steam": [
-93,
-7425,
-744190
-],
-"pop": 0
-},
-"judged": true,
-"comps": [
-{
-"t": "Lorelei and the Laser Eyes",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Gorogoa",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Strange Horticulture",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "The Case of the Golden Idol",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Little Nightmares",
-"s": 7,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "No Case Should Remain Unsolved",
-"y": 2024,
-"plat": "switch",
-"pred": 6.9,
-"exact": 6.863,
-"lo": 4.7,
-"hi": 8.9,
-"p8": 39,
-"q": 6.5,
-"fit": 0.4,
-"pub": {
-"steam": [
-97,
-10762,
-2676840
-],
-"pop": -0.33
-},
-"judged": true,
-"comps": [
-{
-"t": "The Case of the Golden Idol",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "The Rise of the Golden Idol",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Storyteller",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Return of the Obra Dinn",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Chants of Sennaar",
-"s": 8,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "CloverPit",
-"y": 2025,
-"plat": "switch",
-"pred": 6.9,
-"exact": 6.853,
-"lo": 4.7,
-"hi": 8.9,
-"p8": 37,
-"q": 6.8,
-"fit": 0.1,
-"pub": {
-"steam": [
-90,
-25859,
-3314790
-],
-"pop": 0.44
-},
-"judged": true,
-"comps": [
-{
-"t": "Balatro",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Inscryption",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Ball x Pit",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Papers Please",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Binding of Isaac: Rebirth",
-"s": 10,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "The Mermaid Mask",
-"y": 2026,
-"plat": "switch",
-"pred": 6.9,
-"exact": 6.851,
-"lo": 4.7,
-"hi": 8.9,
-"p8": 37,
-"q": 6.5,
-"fit": 0.4,
-"pub": {
-"steam": [
-99,
-3546,
-1696770
-],
-"pop": -0.57
-},
-"judged": true,
-"comps": [
-{
-"t": "The Rise of the Golden Idol",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Unavowed",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Overboard!",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "The Case of the Golden Idol",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Lorelei and the Laser Eyes",
-"s": 9,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "DOOM",
-"y": 2016,
-"plat": "switch",
-"pred": 6.8,
-"exact": 6.828,
-"lo": 4.7,
-"hi": 8.9,
-"p8": 37,
-"q": 7.0,
-"fit": -0.2,
-"pub": {
-"critic": 85,
-"steam": [
-95,
-157084,
-379720
-],
-"pop": 0.87
-},
-"judged": true,
-"comps": [
-{
-"t": "Metroid Prime Remastered",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Neon White",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Hotline Miami",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "Hades",
-"s": 10,
-"cat": "games"
-}
-],
-"up": 1
+"br": 7,
+"up": 0
 },
 {
 "t": "Totally Accurate Battle Simulator",
@@ -818,100 +244,8 @@
 "cat": "games"
 }
 ],
-"up": 1
-},
-{
-"t": "HoloCure - Save the Fans!",
-"y": 2023,
-"plat": "other",
-"pred": 6.8,
-"exact": 6.811,
-"lo": 4.7,
-"hi": 8.9,
-"p8": 37,
-"q": 7.1,
-"fit": -0.3,
-"pub": {
-"steam": [
-99,
-41080,
-2420510
-],
-"pop": 0.43
-},
-"judged": true,
-"comps": [
-{
-"t": "Vampire Survivors",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Ball x Pit",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Binding of Isaac: Rebirth",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Hades",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Downwell",
-"s": 6,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
-"t": "Black Myth: Wukong",
-"y": 2024,
-"plat": "other",
-"pred": 6.8,
-"exact": 6.808,
-"lo": 4.7,
-"hi": 8.9,
-"p8": 37,
-"q": 7.6,
-"fit": -0.8,
-"pub": {
-"steam": [
-93,
-887355,
-2358720
-],
-"pop": 1.5
-},
-"judged": true,
-"comps": [
-{
-"t": "Dark Souls Remastered",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "The Witcher 3",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Hades II",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Zelda: Ocarina of Time 2026 remake",
-"s": 10,
-"cat": "games"
-}
-],
-"up": 1
+"br": 9,
+"up": 0
 },
 {
 "t": "Well Dweller",
@@ -964,56 +298,6 @@
 "up": 0
 },
 {
-"t": "Day of the Tentacle Remastered",
-"y": 2016,
-"plat": "ios",
-"pred": 6.8,
-"exact": 6.785,
-"lo": 4.6,
-"hi": 8.8,
-"p8": 36,
-"q": 6.8,
-"fit": 0.0,
-"pub": {
-"critic": 86,
-"steam": [
-97,
-3595,
-388210
-],
-"pop": 0
-},
-"judged": true,
-"comps": [
-{
-"t": "Unavowed",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "West of Loathing",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Overboard!",
-"s": 6,
-"cat": "games"
-},
-{
-"t": "The Stanley Parable",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Untitled Goose Game",
-"s": 6,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
 "t": "Life is Strange - Episode 1",
 "y": 2015,
 "plat": "switch",
@@ -1063,55 +347,6 @@
 "up": 0
 },
 {
-"t": "Picross Touch",
-"y": 2016,
-"plat": "ios",
-"pred": 6.8,
-"exact": 6.778,
-"lo": 4.6,
-"hi": 8.8,
-"p8": 36,
-"q": 6.6,
-"fit": 0.2,
-"pub": {
-"steam": [
-94,
-1859,
-476460
-],
-"pop": 0
-},
-"judged": true,
-"comps": [
-{
-"t": "Is This Seat Taken?",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Baba Is You",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Dorfromantik",
-"s": 5,
-"cat": "games"
-},
-{
-"t": "Return of the Obra Dinn",
-"s": 10,
-"cat": "games"
-},
-{
-"t": "Unpacking",
-"s": 5,
-"cat": "games"
-}
-],
-"up": 1
-},
-{
 "t": "BioShock Infinite: Legacy Edition",
 "y": 2013,
 "plat": "switch",
@@ -1155,55 +390,6 @@
 }
 ],
 "up": 0
-},
-{
-"t": "Samsara Room",
-"y": 2020,
-"plat": "ios",
-"pred": 6.8,
-"exact": 6.776,
-"lo": 4.6,
-"hi": 8.8,
-"p8": 36,
-"q": 6.7,
-"fit": 0.1,
-"pub": {
-"steam": [
-95,
-10420,
-1281800
-],
-"pop": 0
-},
-"judged": true,
-"comps": [
-{
-"t": "Gorogoa",
-"s": 7,
-"cat": "games"
-},
-{
-"t": "Lorelei and the Laser Eyes",
-"s": 9,
-"cat": "games"
-},
-{
-"t": "Superliminal",
-"s": 4,
-"cat": "games"
-},
-{
-"t": "Animal Well",
-"s": 8,
-"cat": "games"
-},
-{
-"t": "Cocoon",
-"s": 4,
-"cat": "games"
-}
-],
-"up": 1
 },
 {
 "t": "ROUNDS",
@@ -3654,6 +2840,7 @@
 "cat": "games"
 }
 ],
+"br": 10,
 "up": 0
 },
 {
@@ -11611,6 +10798,7 @@
 "cat": "games"
 }
 ],
+"br": 7,
 "up": 0
 },
 {
@@ -22957,6 +22145,7 @@
 "cat": "games"
 }
 ],
+"br": 8,
 "up": 0
 },
 {
@@ -32889,6 +32078,57 @@
 {
 "t": "Tinykin",
 "s": 8,
+"cat": "games"
+}
+],
+"up": 0
+},
+{
+"t": "Day of the Tentacle Remastered",
+"y": 2016,
+"plat": "ios",
+"pred": 5.1,
+"exact": 5.085,
+"lo": 2.9,
+"hi": 7.1,
+"p8": 6,
+"q": 5.1,
+"fit": 0.0,
+"pub": {
+"critic": 86,
+"steam": [
+97,
+3595,
+388210
+],
+"pop": 0
+},
+"judged": true,
+"age": 1.7,
+"comps": [
+{
+"t": "Unavowed",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "West of Loathing",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Overboard!",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "The Stanley Parable",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Untitled Goose Game",
+"s": 6,
 "cat": "games"
 }
 ],

@@ -9138,6 +9138,275 @@
 ],
 "eshop": [],
 "app": []
+},
+"Zoombinis": {
+"checked": "2027-01-01",
+"steam": [
+397430,
+"Zoombinis",
+2015
+],
+"eshop": [],
+"app": [
+[
+961739806,
+"Zoombinis - Logic Puzzles Game",
+2015,
+"TERC, Inc."
+]
+]
+},
+"Detective Grimoire": {
+"checked": "2027-01-01",
+"steam": [
+272600,
+"Detective Grimoire",
+2014
+],
+"eshop": [],
+"app": [
+[
+740602894,
+"Detective Grimoire",
+2013,
+"SFB Games Ltd."
+]
+]
+},
+"Unboxing the Cryptic Killer": {
+"checked": "2027-01-01",
+"steam": [
+2069040,
+"Unboxing the Cryptic Killer",
+2023
+],
+"eshop": [],
+"app": [
+[
+6448352407,
+"Unboxing the Cryptic Killer",
+2023,
+"Eleven Products Sp. z o.o."
+]
+]
+},
+"Cube Escape: Paradox": {
+"checked": "2027-01-01",
+"steam": [
+909080,
+"Cube Escape: Paradox",
+2018
+],
+"eshop": [],
+"app": [
+[
+1372021096,
+"Cube Escape: Paradox",
+2018,
+"Rusty Lake B.V."
+]
+]
+},
+"Cube Escape Collection": {
+"checked": "2027-01-01",
+"steam": [
+1292940,
+"Cube Escape Collection",
+2020
+],
+"eshop": [],
+"app": [
+[
+1555267021,
+"Cube Escape Collection",
+2021,
+"Rusty Lake B.V."
+]
+]
+},
+"South Park: The Stick of Truth": {
+"checked": "2027-01-01",
+"steam": [
+213670,
+"South Park: The Stick of Truth",
+2014
+],
+"eshop": [
+[
+"South Park™ : The Stick of Truth™",
+"Nintendo Switch",
+2018
+]
+],
+"app": []
+},
+"Borderlands 2": {
+"checked": "2027-01-01",
+"steam": [
+49520,
+"Borderlands 2",
+2012
+],
+"eshop": [
+[
+"Borderlands Legendary Collection",
+"Nintendo Switch",
+2020
+]
+],
+"app": []
+},
+"Rusty Lake Paradise": {
+"checked": "2027-01-01",
+"steam": [
+744190,
+"Rusty Lake Paradise",
+2018
+],
+"eshop": [],
+"app": [
+[
+1253855339,
+"Rusty Lake Paradise",
+2018,
+"Rusty Lake B.V."
+]
+]
+},
+"No Case Should Remain Unsolved": {
+"checked": "2027-01-01",
+"steam": [
+2676840,
+"No Case Should Remain Unsolved",
+2024
+],
+"eshop": [
+[
+"No Case Should Remain Unsolved",
+"Nintendo Switch",
+2024
+]
+],
+"app": []
+},
+"CloverPit": {
+"checked": "2027-01-01",
+"steam": [
+3314790,
+"CloverPit",
+2025
+],
+"eshop": [
+[
+"CloverPit",
+"Nintendo Switch",
+2026
+],
+[
+"CloverPit",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": [
+[
+6754894237,
+"CloverPit",
+2025,
+"Future Friends Games Limited"
+]
+]
+},
+"The Mermaid Mask": {
+"checked": "2027-01-01",
+"steam": [
+1696770,
+"The Mermaid Mask",
+2026
+],
+"eshop": [
+[
+"The Mermaid Mask",
+"Nintendo Switch",
+2026
+],
+[
+"The Mermaid Mask",
+"Nintendo Switch 2",
+2026
+]
+],
+"app": []
+},
+"DOOM": {
+"checked": "2027-01-01",
+"steam": [
+379720,
+"DOOM",
+2016
+],
+"eshop": [
+[
+"DOOM",
+"Nintendo Switch",
+2017
+]
+],
+"app": []
+},
+"HoloCure - Save the Fans!": {
+"checked": "2027-01-01",
+"steam": [
+2420510,
+"HoloCure - Save the Fans!",
+2023
+],
+"eshop": [],
+"app": []
+},
+"Black Myth: Wukong": {
+"checked": "2027-01-01",
+"steam": [
+2358720,
+"Black Myth: Wukong",
+2024
+],
+"eshop": [],
+"app": []
+},
+"Picross Touch": {
+"checked": "2027-01-01",
+"steam": [
+476460,
+"Picross Touch",
+2016
+],
+"eshop": [],
+"app": [
+[
+1073465720,
+"Picross Touch",
+2016,
+"Ethan W Larson"
+]
+]
+},
+"Samsara Room": {
+"checked": "2027-01-01",
+"steam": [
+1281800,
+"Samsara Room",
+2020
+],
+"eshop": [],
+"app": [
+[
+1504447910,
+"Samsara Room",
+2020,
+"Rusty Lake B.V."
+]
+]
 }
 },
 "movies": {

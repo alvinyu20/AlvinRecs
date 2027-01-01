@@ -52,7 +52,7 @@ def attach(data):
 # Deku Deals' page names, where neither the title nor the name in the store (check/evidence.json) leads there
 SLUG = {"Super Mario 3D World + Bowser's Fury": ["super-mario-3d-world-plus-bowsers-fury"], "Batman: Arkham Asylum": ["batman-arkham-trilogy"], "BOXBOY! + BOXGIRL!": ["boxboy-and-boxgirl"], "N++": ["n-plus-plus"],
         "Hyper Light Drifter": ["hyper-light-drifter-special-edition"], "Invisible, Inc.": ["invisible-inc-nintendo-switch-edition"], "Resident Evil 2": ["resident-evil-2-deluxe-edition"],
-        "Framed": ["framed-collection"], "Alto's Odyssey": ["the-alto-collection"], "Reigns": ["reigns-kings-and-queens"], "Reigns: Her Majesty": ["reigns-kings-and-queens"], "Kathy Rain": ["kathy-rain-directors-cut"], "Plague Inc.": ["plague-inc-evolved"], "Monument Valley 2": ["monument-valley-2-panoramic-edition"], "Bad North": ["bad-north"]}
+        "Framed": ["framed-collection"], "Alto's Odyssey": ["the-alto-collection"], "Reigns": ["reigns-kings-and-queens"], "Reigns: Her Majesty": ["reigns-kings-and-queens"], "Kathy Rain": ["kathy-rain-directors-cut"], "Plague Inc.": ["plague-inc-evolved"], "Monument Valley 2": ["monument-valley-2-panoramic-edition"], "Bad North": ["bad-north"], "Borderlands 2": ["borderlands-legendary-collection"]}
 SOLD_AS = {"Batman: Arkham Asylum": "Batman: Arkham Trilogy", "Framed": "FRAMED Collection", "Alto's Odyssey": "The Alto Collection", "Reigns": "Reigns: Kings & Queens", "Reigns: Her Majesty": "Reigns: Kings & Queens"}      # sold only together with other games, so the popup says what the price is for, unless the tag does (Portal)
 def slugs(t, store):
     """Page names to try, each with the titles that prove it's the right page (None: checked by hand)."""

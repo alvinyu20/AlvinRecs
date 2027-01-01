@@ -67,5 +67,11 @@
  },
  "switch|Plants vs. Zombies": {
   "both": "Switch has Plants vs. Zombies: Replanted, a separate remaster."
+ },
+ "switch|Borderlands 2": {
+  "platform": "Sold on Switch only inside the Borderlands Legendary Collection. Checked in Nintendo's store and on Deku Deals, January 1, 2027."
+ },
+ "ios|DOOM": {
+  "both": "The App Store's DOOM is the 1993 game."
  }
 }

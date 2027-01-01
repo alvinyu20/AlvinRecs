@@ -31,7 +31,7 @@ HALF = {"Skyrim", "Zelda: Skyward Sword", "Skyward Sword"}      # 2011 games he 
 # The size is an ASSUMPTION; check it with predlog.py once he rates old games he played recently.
 AGE_FROM, AGE_STEP, AGE_MAX = 2010, 0.1, 2.0
 # Ports and remasters that keep the old look count from their original year. Full remakes (Riven 2024, Super Mario RPG 2023) count as new.
-ORIG_YEAR = {"Okami HD": 2006, "Phoenix Wright: Ace Attorney Trilogy": 2001, "Mass Effect Legendary Edition": 2007, "Batman: Arkham Asylum": 2009}
+ORIG_YEAR = {"Okami HD": 2006, "Phoenix Wright: Ace Attorney Trilogy": 2001, "Mass Effect Legendary Edition": 2007, "Batman: Arkham Asylum": 2009, "Day of the Tentacle Remastered": 1993}
 def age_cut(c, t, year):
     y = ORIG_YEAR.get(t) or int(year or 0)
     return round(min(AGE_MAX, max(0, AGE_FROM - y) * AGE_STEP), 2) if c == "games" and y else 0.0

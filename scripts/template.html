@@ -406,7 +406,7 @@ function savedPicks(){ // today's version of each saved pick, or the copy kept w
 }
 // games the Steam sweep scored that have no write-up: only the search shows them (scripts/swept.py)
 const SWEPT=/*SWEPT*/{j:[],r:[]},PLAT={switch:'Switch',ios:'iOS',other:'PC'};
-{const mine=Object.keys(RATINGS.games);SWEPT.j=SWEPT.j.map(([t,y,c,pred,lo,hi,p8,q,fit,steam,critic,pop,age,cs,up],i)=>{const p={t,y,tag:PLAT[c],why:'',pred,lo,hi,p8,q,fit,pub:{steam,pop,...(critic?{critic}:{})},...(age?{age}:{}),comps:cs.map(i=>({t:mine[i],s:RATINGS.games[mine[i]]})),px:{v:steam[2]+'/library_600x900.jpg',s:[steam[2],steam[2]+'/header.jpg',[]]},_c:c,_rank:1e5+i,light:1,up};if(c==='other')p.steam=steam[2];BY[c+'|'+t]=BY[c+'|'+t]||p;return p});
+{const mine=Object.keys(RATINGS.games);SWEPT.j=SWEPT.j.map(([t,y,c,pred,lo,hi,p8,q,fit,steam,critic,pop,age,cs,up,br],i)=>{const p={t,y,tag:PLAT[c],why:'',pred,lo,hi,p8,q,fit,pub:{steam,pop,...(critic?{critic}:{})},...(age?{age}:{}),comps:cs.map(i=>({t:mine[i],s:RATINGS.games[mine[i]]})),px:{v:steam[2]+'/library_600x900.jpg',s:[steam[2],steam[2]+'/header.jpg',[]]},_c:c,_rank:1e5+i,light:1,up,br};if(c==='other')p.steam=steam[2];BY[c+'|'+t]=BY[c+'|'+t]||p;return p});
  SWEPT.r=SWEPT.r.map(([t,y,c,pred])=>({rk:'games',t,y,c,pred,rough:1}))}
 const findPick=k=>BY[k]||savedPicks().find(p=>p._c+'|'+p.t===k);
 function toggleSave(p){
@@ -990,7 +990,7 @@ function modalHTML(p){
   h+=mathHTML(`<div class="crit">${Object.entries(p.sub).map(([k,v])=>`<div><span>${CRIT[k]}${k==='food'?' ×2':''}</span><em><i style="width:${v*10}%"></i></em></div>`).join('')}</div><dl class="kv"><dt>Score</dt><dd>${p.score.toFixed(2)} out of 10, with food counted double</dd><dt>Most like</dt><dd>${esc(p.comp)} (your ${Object.entries(TIERS).find(([t,cs])=>cs.includes(p.comp))?.[0]||'?'} tier)</dd></dl>`);
  }else{
   h+=`<div class="msub">${p.y?p.y+' · ':''}${mins(p)}${esc(noLen(p).filter(s=>!(p.on||[]).includes(s)).join(' · '))}</div></div>`;
-  h+=`<div class="hero">${ringOf(p)}<div><strong>${p.p8}% chance</strong> of an 8+</div></div>${p.light?`<p>${p.up?'Scores high enough for the top 50, but has no write-up yet':'Below the top 50, so it has no write-up'}${p._c==='other'?'.':`, and the ${PLAT[p._c]} version isn’t double-checked.`}</p>`:`<p>${esc(p.why)}</p>`}${goHTML(p)}`;
+  h+=`<div class="hero">${ringOf(p)}<div><strong>${p.p8}% chance</strong> of an 8+</div></div>${p.light?`<p>${p.br?`You gave the board game ${p.br===8?'an':'a'} ${p.br}, so trust that over this score. No write-up`:p.up?'Scores high enough for the top 50, but has no write-up yet':'Below the top 50, so it has no write-up'}${p._c==='other'?'.':`, and the ${PLAT[p._c]} version isn’t double-checked.`}</p>`:`<p>${esc(p.why)}</p>`}${goHTML(p)}`;
   h+=mixHTML(p);
   if(p.risk)h+=`<p class="wo"><b>Watch out:</b> ${esc(p.risk)}</p>`;
   h+=mathHTML(mathRows(p));

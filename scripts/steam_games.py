@@ -78,6 +78,22 @@ Sid Meier's Civilization V|2010|other|PC, Mac · 4X strategy|Into the Breach:1|0
 Phasmophobia|2020|other|PC, PS5, Xbox · early access · co-op ghost investigation|Overcooked 2:1|0|Work out which kind of ghost haunts a house from the clues it leaves, then get out.|It's horror, it's best with friends, and it's in early access.
 Strange Jigsaws|2025|other|PC · jigsaw puzzle|Gorogoa:1|0|Jigsaw puzzles that keep breaking the rules of jigsaw puzzles.|It's short.
 Crab Game|2021|other|PC · party action|Overcooked 2:1|0|Free, chaotic rounds of playground games with online strangers.|It's rough and all online.
+Zoombinis|2015|ios|iOS · also PC, Mac · logic puzzle|Baba Is You:1|0|Twelve logic puzzles about spotting the hidden rule, each with four levels that get properly hard.|It's a remake of a 90s kids' game, so it looks young and starts easy.
+Detective Grimoire|2014|ios|iOS · also PC · point-and-click detective mystery|The Case of the Golden Idol:1|0|Question everyone about a murder in a swamp, then put the detective's thoughts together into conclusions.|You gave Crow Country a 4. Same team, but this one is a light, funny mystery.
+Unboxing the Cryptic Killer|2023|ios|iOS · also PC, Mac · two-player co-op puzzle|Portal 2:1|0|Two detectives, one sinister puzzle box. You solve it by describing to each other what you see.|It only works with a second person, and you each need a copy.
+Cube Escape: Paradox|2018|ios|iOS · also PC, Mac · escape-room puzzle|Gorogoa:1|0|A detective wakes up in a strange room and has to solve his way out. It ties into a short film.|It's the tenth in its series, so start with the Cube Escape Collection. It's also creepy.
+Cube Escape Collection|2020|ios|iOS · also PC, Mac · escape-room puzzle anthology|Gorogoa:1|0|Nine small escape rooms that add up to one odd mystery, inspired by Twin Peaks.|They began as free browser games, so they're simpler than the later Rusty Lake ones.
+South Park: The Stick of Truth|2014|switch|Switch · also PC, PS4, Xbox · turn-based comedy RPG|West of Loathing:1|0|You're the new kid in town, and the whole neighborhood is playing at a fantasy war. It looks just like the show.|The jokes are as crude as the show's, and turn-based RPGs have to be great to land with you.
+Borderlands 2|2012|switch|Switch · in the Legendary Collection · also PC, PS, Xbox · looter shooter RPG|Hades:1|0|Four classes, endless strange guns and a very funny villain. It's at its best in co-op.|It's from 2012, and it drags when you play alone.
+Rusty Lake Paradise|2018|ios|iOS · also PC, Mac · dark puzzle adventure|Gorogoa:1|0|A family island is hit by the ten plagues of Egypt, and each plague brings its own set of puzzles.|It's macabre.
+No Case Should Remain Unsolved|2024|switch|Switch · also PC, Mac · deduction|The Case of the Golden Idol:1|0|You rebuild a missing-child case from scattered memories: who said what, and in which order. Everyone lied.|It's nearly all reading, and it's short.
+CloverPit|2025|switch|Switch · also PC · slot-machine roguelike|Balatro:1|0|Balatro's rule-breaking applied to a slot machine: stack charms until the odds get silly, and pay your debt or fall.|A lot depends on luck.
+The Mermaid Mask|2026|switch|Switch · also PC, Mac · deduction point-and-click|The Rise of the Golden Idol:1|0|A locked-room murder on a strange submarine, with clues you turn over in your hands and a fully voiced cast.|There's a lot of talking. You gave Crow Country a 4: same team, very different game.
+DOOM|2016|switch|Switch · also PC, PS4, Xbox · FPS|Neon White:1|0|The one that made shooters fast again: no hiding, just keep moving and keep shooting.|DOOM Eternal ranks higher here, and it looks softer on Switch.
+HoloCure - Save the Fans!|2023|other|PC · survival action roguelike|Vampire Survivors:1|0|A free fan game that builds on Vampire Survivors, with lots of characters and builds to try.|You gave Vampire Survivors a 5, and the whole cast is VTubers.
+Black Myth: Wukong|2024|other|PC, PS5, Xbox · action RPG|Hades II:1|0|A gorgeous trip through Journey to the West, built around one big boss fight after another.|It's close to a soulslike, and you gave Dark Souls a 4.
+Picross Touch|2016|ios|iOS · also PC, Mac · picross logic puzzle|Baba Is You:1|0|Free, with no ads: picture-logic puzzles that never need a guess.|It's plain to look at, and it's nothing but picross.
+Samsara Room|2020|ios|iOS · also PC, Mac · escape-room puzzle|Gorogoa:1|0|One room that keeps turning into something else as you solve it. It's free, and a good first taste of Rusty Lake.|It's short and very odd.
 """)
 
 # Wikipedia pages, checked December 26, 2026. "Sanabi" and "How to Fish" there are old films, so those two have none.
@@ -85,6 +101,8 @@ _W = {"Portal": "Portal (video game)", "PEAK": "Peak (video game)", "PRAGMATA": 
  "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors": "Vampire Crawlers", "Resident Evil 4 Gold Edition": "Resident Evil 4 (2023 video game)", "Resident Evil 2": "Resident Evil 2 (2019 video game)",
  "Dispatch": "Dispatch (video game)", "DOOM Eternal": "Doom Eternal", "Mark of the Ninja: Remastered": "Mark of the Ninja", "Besiege": "Besiege (video game)", "Castle Crashers Remastered": "Castle Crashers",
  "Plants vs. Zombies": "Plants vs. Zombies (video game)", "Teardown": "Teardown (video game)", "Your Only Move Is HUSTLE": "Your Only Move Is Hustle", "Schedule I": "Schedule I (video game)",
- "Sid Meier's Civilization V": "Civilization V", "Phasmophobia": "Phasmophobia (video game)"}
-_NONE = {"A Dance of Fire and Ice", "SANABI", "TCG Card Shop Simulator", "The Mr. Rabbit Magic Show", "Underground Blossom", "MONOMOON", "Sephiria", "How to Fish", "The Message from Deep Space", "Database Detective: Minor Crimes Division"}
+ "Sid Meier's Civilization V": "Civilization V", "Phasmophobia": "Phasmophobia (video game)", "DOOM": "Doom (2016 video game)", "HoloCure - Save the Fans!": "HoloCure – Save the Fans!",
+ "The Mermaid Mask": "Detective Grimoire", "Cube Escape Collection": "Cube Escape", "Samsara Room": "Cube Escape"}
+_NONE = {"A Dance of Fire and Ice", "SANABI", "TCG Card Shop Simulator", "The Mr. Rabbit Magic Show", "Underground Blossom", "MONOMOON", "Sephiria", "How to Fish", "The Message from Deep Space", "Database Detective: Minor Crimes Division",
+ "Unboxing the Cryptic Killer", "Cube Escape: Paradox", "Picross Touch"}
 WIKI = {g["t"]: None if g["t"] in _NONE else _W.get(g["t"], g["t"]) for g in GAMES}

@@ -61,16 +61,16 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 883710,Resident Evil 2,2019,96,163547,,switch,6.85,blind judge,on the site
 3950130,Database Detective: Minor Crimes Division,2026,97,1371,,other,6.85,blind judge,on the site
 8930,Sid Meier's Civilization V,2010,95,128778,,other,6.84,blind judge,on the site
-213670,South Park™: The Stick of Truth™,2014,97,62127,,switch,6.83,blind judge,below the top 50
-1696770,The Mermaid Mask,2026,99,3546,,switch,6.82,blind judge,below the top 50
+213670,South Park™: The Stick of Truth™,2014,97,62127,,switch,6.83,blind judge,on the site
+1696770,The Mermaid Mask,2026,99,3546,,switch,6.82,blind judge,on the site
 739630,Phasmophobia,2020,94,690330,,other,6.81,blind judge,on the site
 2702170,Strange Jigsaws,2025,99,4872,,other,6.8,blind judge,on the site
-2676840,No Case Should Remain Unsolved,2024,97,10762,,switch,6.79,blind judge,below the top 50
-3314790,CloverPit,2025,90,25859,,switch,6.79,blind judge,below the top 50
+2676840,No Case Should Remain Unsolved,2024,97,10762,,switch,6.79,blind judge,on the site
+3314790,CloverPit,2025,90,25859,,switch,6.79,blind judge,on the site
 8870,BioShock Infinite: Legacy Edition,2013,90,110787,94,switch,6.78,blind judge,below the top 50
-49520,Borderlands 2,2012,90,216647,89,other,6.78,blind judge,below the top 50
+49520,Borderlands 2,2012,90,216647,89,switch,6.78,blind judge,on the site
 1782210,Crab Game,2021,91,150772,,other,6.78,blind judge,on the site
-379720,DOOM,2016,95,157084,85,switch,6.77,blind judge,below the top 50
+379720,DOOM,2016,95,157084,85,switch,6.77,blind judge,on the site
 2239150,Thronefall,2024,95,23614,,switch,6.77,blind judge,below the top 50
 2218750,Halls of Torment,2024,95,31275,,ios,6.77,blind judge,on the site
 362890,Black Mesa,2020,94,137033,84,other,6.76,blind judge,below the top 50
@@ -82,7 +82,7 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 508440,Totally Accurate Battle Simulator,2021,98,146397,,switch,6.74,blind judge,below the top 50
 319630,Life is Strange - Episode 1,2015,95,177880,,switch,6.73,blind judge,below the top 50
 1588550,Cairn,2026,94,22568,,switch,6.73,blind judge,below the top 50
-2420510,HoloCure - Save the Fans!,2023,99,41080,,other,6.73,blind judge,below the top 50
+2420510,HoloCure - Save the Fans!,2023,99,41080,,other,6.73,blind judge,on the site
 4115450,Phantom Blade Zero,2026,95,162468,88,other,6.72,blind judge,below the top 50
 391220,Rise of the Tomb Raider™,2016,92,130736,86,switch,6.72,blind judge,below the top 50
 1062090,Timberborn,2026,96,40915,85,other,6.72,blind judge,below the top 50
@@ -105,7 +105,7 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 4428890,"20 More, Somehow Even Smaller, Mazes",2026,99,3428,,other,6.67,blind judge,below the top 50
 1625450,Muck,2021,93,185567,,other,6.67,blind judge,below the top 50
 1366540,Dyson Sphere Program,2021,96,84458,,other,6.67,blind judge,below the top 50
-2358720,Black Myth: Wukong,2024,93,887355,,other,6.66,blind judge,below the top 50
+2358720,Black Myth: Wukong,2024,93,887355,,other,6.66,blind judge,on the site
 1604030,V Rising,2024,90,111550,,other,6.66,blind judge,below the top 50
 892970,Valheim,2026,94,504815,89,switch,6.66,blind judge,below the top 50
 208650,Batman™: Arkham Knight,2015,92,113921,,switch,6.65,blind judge,below the top 50
@@ -159,7 +159,7 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 3636770,Servant of the Lake,2026,97,9422,79,other,6.48,blind judge,below the top 50
 304930,Unturned,2017,90,565906,,switch,6.46,blind judge,below the top 50
 582010,Monster Hunter: World,2018,92,324785,88,other,6.45,blind judge,below the top 50
-909080,Cube Escape: Paradox,2018,95,12530,,ios,6.45,blind judge,below the top 50
+909080,Cube Escape: Paradox,2018,95,12530,,ios,6.45,blind judge,on the site
 3897800,Poker Night at the Inventory,2026,96,11420,,switch,6.45,blind judge,below the top 50
 238460,BattleBlock Theater®,2014,97,56134,85,other,6.45,blind judge,below the top 50
 3195790,White Knuckle,2025,98,16855,,other,6.45,blind judge,below the top 50
@@ -251,7 +251,7 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 2929250,over the hill,2026,95,9755,,other,6.35,Steam tags,screened out: too low to reach the top 50
 1532200,Mars First Logistics,2025,94,3623,,other,6.35,Steam tags,screened out: too low to reach the top 50
 2679460,Metaphor: ReFantazio,2024,92,26200,92,switch,6.34,blind judge,below the top 50
-1281800,Samsara Room,2020,95,10420,,ios,6.34,blind judge,below the top 50
+1281800,Samsara Room,2020,95,10420,,ios,6.34,blind judge,on the site
 201810,Wolfenstein: The New Order,2014,90,47375,,other,6.34,Steam tags,screened out: too low to reach the top 50
 1629520,A Little to the Left,2022,92,17668,75,switch,6.34,blind judge,below the top 50
 2273430,BlazBlue Entropy Effect,2024,94,31354,83,switch,6.34,blind judge,below the top 50
@@ -310,7 +310,7 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 274190,Broforce,2015,96,49748,83,switch,6.29,blind judge,below the top 50
 1922560,Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition,2022,91,46903,,other,6.29,Steam tags,screened out: too low to reach the top 50
 752590,A Plague Tale: Innocence,2019,92,65435,,other,6.29,Steam tags,screened out: too low to reach the top 50
-1292940,Cube Escape Collection,2020,97,7832,,ios,6.29,blind judge,below the top 50
+1292940,Cube Escape Collection,2020,97,7832,,ios,6.29,blind judge,on the site
 3101040,Magical Girl Witch Trials,2025,99,31616,,other,6.29,blind judge,below the top 50
 4450800,Idols of Ash,2026,97,3969,,other,6.29,Steam tags,screened out: too low to reach the top 50
 2488370,Cash Cleaner Simulator,2025,91,7617,,other,6.29,Steam tags,screened out: too low to reach the top 50
@@ -502,7 +502,7 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 2589500,Whisper of the House,2025,96,5696,,switch,6.14,blind judge,below the top 50
 2364580,Titanium Court,2026,94,1375,85,switch,6.14,blind judge,below the top 50
 370360,TIS-100,2015,97,3410,,other,6.14,Steam tags,screened out: too low to reach the top 50
-744190,Rusty Lake Paradise,2018,93,7425,,ios,6.14,blind judge,below the top 50
+744190,Rusty Lake Paradise,2018,93,7425,,ios,6.14,blind judge,on the site
 500,Left 4 Dead,2008,95,59161,,other,6.14,Steam tags,screened out: too low to reach the top 50
 1147550,Not For Broadcast,2022,94,10431,,other,6.14,Steam tags,screened out: too low to reach the top 50
 552100,Brick Rigs,2023,95,55108,,other,6.14,blind judge,below the top 50
@@ -626,7 +626,7 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 1535560,Farmer Against Potatoes Idle,2024,94,8336,,other,6.04,Steam tags,screened out: too low to reach the top 50
 1978590,Anger Foot,2024,93,3778,,other,6.04,Steam tags,screened out: too low to reach the top 50
 3151270,One Turn Kill,2026,95,1622,,switch,6.04,blind judge,below the top 50
-397430,Zoombinis,2015,94,1146,,ios,6.04,blind judge,below the top 50
+397430,Zoombinis,2015,94,1146,,ios,6.04,blind judge,on the site
 3376480,Delivery & Beyond,2026,92,2684,,other,6.04,Steam tags,screened out: too low to reach the top 50
 1016920,Unrailed!,2020,94,13894,77,switch,6.04,blind judge,below the top 50
 575640,Zup! 3,2017,90,5345,,other,6.04,Steam tags,screened out: too low to reach the top 50
@@ -690,7 +690,7 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 3399950,Your Mother,2025,93,8727,,other,6.01,Steam tags,screened out: too low to reach the top 50
 3503440,Astro Prospector,2025,94,3351,,other,6.0,Steam tags,screened out: too low to reach the top 50
 321480,Sigils of Elohim,2014,90,1214,,other,6.0,Steam tags,screened out: too low to reach the top 50
-272600,Detective Grimoire,2014,95,2344,,ios,6.0,blind judge,below the top 50
+272600,Detective Grimoire,2014,95,2344,,ios,6.0,blind judge,on the site
 2704110,Aliya: Timelink,2024,96,8754,,other,6.0,Steam tags,screened out: too low to reach the top 50
 610360,Zup! Zero,2017,92,2581,,other,6.0,Steam tags,screened out: too low to reach the top 50
 2600140,"Please, Touch The Artwork 2",2024,98,6413,87,switch,6.0,blind judge,below the top 50
@@ -746,7 +746,7 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 55230,Saints Row: The Third,2011,94,49116,,other,5.98,Steam tags,screened out: too low to reach the top 50
 758990,Ancient Warfare 3,2024,95,2691,,other,5.98,Steam tags,screened out: too low to reach the top 50
 42960,Victoria II,2010,92,17388,,other,5.98,Steam tags,screened out: too low to reach the top 50
-2069040,Unboxing the Cryptic Killer,2023,91,2436,,ios,5.98,blind judge,below the top 50
+2069040,Unboxing the Cryptic Killer,2023,91,2436,,ios,5.98,blind judge,on the site
 1944430,Amnesia: The Bunker,2023,94,10985,,other,5.97,Steam tags,screened out: too low to reach the top 50
 1162750,Songs of Syx,2020,94,9446,,other,5.97,Steam tags,screened out: too low to reach the top 50
 3259780,FINAL FANTASY RESONANCE,2026,96,9244,,switch,5.97,blind judge,below the top 50
@@ -968,7 +968,7 @@ steam_id,title,year,steam_pct,reviews,critic,list,score,judged,result
 591420,Zup! 4,2017,90,2958,,other,5.85,Steam tags,screened out: too low to reach the top 50
 4502710,Stonewards,2026,94,1091,,other,5.85,Steam tags,screened out: too low to reach the top 50
 2001070,Heart of the Machine,2026,92,2195,,other,5.85,Steam tags,screened out: too low to reach the top 50
-476460,Picross Touch,2016,94,1859,,ios,5.85,blind judge,below the top 50
+476460,Picross Touch,2016,94,1859,,ios,5.85,blind judge,on the site
 756800,Contraband Police,2023,95,25421,77,other,5.85,blind judge,below the top 50
 2971610,HOLE,2024,94,3941,,other,5.85,Steam tags,screened out: too low to reach the top 50
 1227650,Bang-On Balls: Chronicles,2023,95,4369,86,switch,5.85,blind judge,below the top 50

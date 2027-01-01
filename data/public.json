@@ -3944,6 +3944,136 @@
 "critic": 96,
 "imdb_z": 1.79,
 "pop": 1.5
+},
+"Zoombinis": {
+"steam": [
+94,
+1146,
+397430
+],
+"pop": 0
+},
+"Detective Grimoire": {
+"steam": [
+95,
+2344,
+272600
+],
+"pop": 0
+},
+"Unboxing the Cryptic Killer": {
+"steam": [
+91,
+2436,
+2069040
+],
+"pop": 0
+},
+"Cube Escape: Paradox": {
+"steam": [
+95,
+12530,
+909080
+],
+"pop": 0
+},
+"Cube Escape Collection": {
+"steam": [
+97,
+7832,
+1292940
+],
+"pop": 0
+},
+"South Park: The Stick of Truth": {
+"steam": [
+97,
+62127,
+213670
+],
+"pop": 0.17
+},
+"Borderlands 2": {
+"critic": 89,
+"steam": [
+90,
+216647,
+49520
+],
+"pop": 0.94
+},
+"Rusty Lake Paradise": {
+"steam": [
+93,
+7425,
+744190
+],
+"pop": 0
+},
+"No Case Should Remain Unsolved": {
+"steam": [
+97,
+10762,
+2676840
+],
+"pop": -0.33
+},
+"CloverPit": {
+"steam": [
+90,
+25859,
+3314790
+],
+"pop": 0.44
+},
+"The Mermaid Mask": {
+"steam": [
+99,
+3546,
+1696770
+],
+"pop": -0.57
+},
+"DOOM": {
+"critic": 85,
+"steam": [
+95,
+157084,
+379720
+],
+"pop": 0.87
+},
+"HoloCure - Save the Fans!": {
+"steam": [
+99,
+41080,
+2420510
+],
+"pop": 0.43
+},
+"Black Myth: Wukong": {
+"steam": [
+93,
+887355,
+2358720
+],
+"pop": 1.5
+},
+"Picross Touch": {
+"steam": [
+94,
+1859,
+476460
+],
+"pop": 0
+},
+"Samsara Room": {
+"steam": [
+95,
+10420,
+1281800
+],
+"pop": 0
 }
 },
 "movies": {

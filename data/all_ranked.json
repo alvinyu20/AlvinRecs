@@ -4472,6 +4472,54 @@
 "group": "Worth a look"
 },
 {
+"t": "South Park: The Stick of Truth",
+"y": 2014,
+"plat": "switch",
+"tag": "Switch · also PC, PS4, Xbox · turn-based comedy RPG",
+"why": "You're the new kid in town, and the whole neighborhood is playing at a fantasy war. It looks just like the show.",
+"risk": "The jokes are as crude as the show's, and turn-based RPGs have to be great to land with you.",
+"pred": 6.9,
+"exact": 6.91,
+"lo": 4.8,
+"hi": 9.0,
+"p8": 40,
+"q": 6.9,
+"fit": 0.0,
+"pub": {
+"steam": [
+97,
+62127,
+213670
+],
+"pop": 0.17
+},
+"judged": true,
+"comps": [
+{
+"t": "West of Loathing",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Undertale",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Bug Fables",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Deltarune",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Denshattack!",
 "y": 2026,
 "plat": "switch",
@@ -4568,6 +4616,55 @@
 {
 "t": "Soma",
 "s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Borderlands 2",
+"y": 2012,
+"plat": "switch",
+"tag": "Switch · in the Legendary Collection · also PC, PS, Xbox · looter shooter RPG",
+"why": "Four classes, endless strange guns and a very funny villain. It's at its best in co-op.",
+"risk": "It's from 2012, and it drags when you play alone.",
+"pred": 6.9,
+"exact": 6.891,
+"lo": 4.7,
+"hi": 8.9,
+"p8": 39,
+"q": 7.1,
+"fit": -0.2,
+"pub": {
+"critic": 89,
+"steam": [
+90,
+216647,
+49520
+],
+"pop": 0.94
+},
+"judged": true,
+"comps": [
+{
+"t": "Hades",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Neon White",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Skyrim",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Streets of Rogue",
+"s": 6,
 "cat": "games"
 }
 ],
@@ -4906,6 +5003,59 @@
 "group": "Worth a look"
 },
 {
+"t": "No Case Should Remain Unsolved",
+"y": 2024,
+"plat": "switch",
+"tag": "Switch · also PC, Mac · deduction",
+"why": "You rebuild a missing-child case from scattered memories: who said what, and in which order. Everyone lied.",
+"risk": "It's nearly all reading, and it's short.",
+"pred": 6.9,
+"exact": 6.863,
+"lo": 4.7,
+"hi": 8.9,
+"p8": 39,
+"q": 6.5,
+"fit": 0.4,
+"pub": {
+"steam": [
+97,
+10762,
+2676840
+],
+"pop": -0.33
+},
+"judged": true,
+"comps": [
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "The Rise of the Golden Idol",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Storyteller",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Strange Antiquities",
 "y": 2025,
 "plat": "switch",
@@ -4960,7 +5110,113 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
+},
+{
+"t": "CloverPit",
+"y": 2025,
+"plat": "switch",
+"tag": "Switch · also iOS, PC · slot-machine roguelike",
+"why": "Balatro's rule-breaking applied to a slot machine: stack charms until the odds get silly, and pay your debt or fall.",
+"risk": "A lot depends on luck.",
+"pred": 6.9,
+"exact": 6.853,
+"lo": 4.7,
+"hi": 8.9,
+"p8": 37,
+"q": 6.8,
+"fit": 0.1,
+"pub": {
+"steam": [
+90,
+25859,
+3314790
+],
+"pop": 0.44
+},
+"judged": true,
+"comps": [
+{
+"t": "Balatro",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Inscryption",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Ball x Pit",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Papers Please",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Binding of Isaac: Rebirth",
+"s": 10,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "The Mermaid Mask",
+"y": 2026,
+"plat": "switch",
+"tag": "Switch · also PC, Mac · deduction point-and-click",
+"why": "A locked-room murder on a strange submarine, with clues you turn over in your hands and a fully voiced cast.",
+"risk": "There's a lot of talking. You gave Crow Country a 4: same team, very different game.",
+"pred": 6.9,
+"exact": 6.851,
+"lo": 4.7,
+"hi": 8.9,
+"p8": 37,
+"q": 6.5,
+"fit": 0.4,
+"pub": {
+"steam": [
+99,
+3546,
+1696770
+],
+"pop": -0.57
+},
+"judged": true,
+"comps": [
+{
+"t": "The Rise of the Golden Idol",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Unavowed",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Overboard!",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
 },
 {
 "t": "Framed",
@@ -5010,7 +5266,7 @@
 ],
 "dupe": [],
 "home": "ios",
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Ghost Trick: Phantom Detective",
@@ -5065,7 +5321,56 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
+},
+{
+"t": "DOOM",
+"y": 2016,
+"plat": "switch",
+"tag": "Switch · also PC, PS4, Xbox · FPS",
+"why": "The one that made shooters fast again: no hiding, just keep moving and keep shooting.",
+"risk": "DOOM Eternal ranks higher here, and it looks softer on Switch.",
+"pred": 6.8,
+"exact": 6.828,
+"lo": 4.7,
+"hi": 8.9,
+"p8": 37,
+"q": 7.0,
+"fit": -0.2,
+"pub": {
+"critic": 85,
+"steam": [
+95,
+157084,
+379720
+],
+"pop": 0.87
+},
+"judged": true,
+"comps": [
+{
+"t": "Metroid Prime Remastered",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Neon White",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Hotline Miami",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Hades",
+"s": 10,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
 },
 {
 "t": "Subnautica",
@@ -7029,7 +7334,7 @@
 "Monument Valley"
 ],
 "home": "ios",
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Return to Monkey Island",
@@ -7343,7 +7648,7 @@
 "Monument Valley"
 ],
 "home": "ios",
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Holedown",
@@ -7442,7 +7747,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Super Meat Boy",
@@ -7705,7 +8010,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "ElecHead",
@@ -7759,7 +8064,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Super Mario RPG",
@@ -8017,7 +8322,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Danganronpa: Trigger Happy Havoc",
@@ -12983,6 +13288,112 @@
 "group": "Worth a look"
 },
 {
+"t": "Zoombinis",
+"y": 2015,
+"plat": "ios",
+"tag": "iOS · also PC, Mac · logic puzzle",
+"why": "Twelve logic puzzles about spotting the hidden rule, each with four levels that get properly hard.",
+"risk": "It's a remake of a 90s kids' game, so it looks young and starts easy.",
+"pred": 7.0,
+"exact": 6.975,
+"lo": 4.8,
+"hi": 9.0,
+"p8": 40,
+"q": 6.6,
+"fit": 0.4,
+"pub": {
+"steam": [
+94,
+1146,
+397430
+],
+"pop": 0
+},
+"judged": true,
+"comps": [
+{
+"t": "Is This Seat Taken?",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Storyteller",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Papers Please",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Chants of Sennaar",
+"s": 8,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Detective Grimoire",
+"y": 2014,
+"plat": "ios",
+"tag": "iOS · also PC · point-and-click detective mystery",
+"why": "Question everyone about a murder in a swamp, then put the detective's thoughts together into conclusions.",
+"risk": "You gave Crow Country a 4. Same team, but this one is a light, funny mystery.",
+"pred": 7.0,
+"exact": 6.972,
+"lo": 4.8,
+"hi": 9.0,
+"p8": 40,
+"q": 6.7,
+"fit": 0.3,
+"pub": {
+"steam": [
+95,
+2344,
+272600
+],
+"pop": 0
+},
+"judged": true,
+"comps": [
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "The Rise of the Golden Idol",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Unavowed",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Overboard!",
+"s": 6,
+"cat": "games"
+},
+{
+"t": "Strange Horticulture",
+"s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Nubby's Number Factory",
 "y": 2025,
 "plat": "ios",
@@ -13029,6 +13440,59 @@
 {
 "t": "Vampire Survivors",
 "s": 5,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Unboxing the Cryptic Killer",
+"y": 2023,
+"plat": "ios",
+"tag": "iOS · also PC, Mac · two-player co-op puzzle",
+"why": "Two detectives, one sinister puzzle box. You solve it by describing to each other what you see.",
+"risk": "It only works with a second person, and you each need a copy.",
+"pred": 6.9,
+"exact": 6.933,
+"lo": 4.8,
+"hi": 9.0,
+"p8": 40,
+"q": 6.5,
+"fit": 0.4,
+"pub": {
+"steam": [
+91,
+2436,
+2069040
+],
+"pop": 0
+},
+"judged": true,
+"comps": [
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Portal 2",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "The Rise of the Golden Idol",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Chants of Sennaar",
+"s": 8,
 "cat": "games"
 }
 ],
@@ -13087,6 +13551,112 @@
 ],
 "dupe": [],
 "home": "switch",
+"group": "Worth a look"
+},
+{
+"t": "Cube Escape: Paradox",
+"y": 2018,
+"plat": "ios",
+"tag": "iOS · also PC, Mac · escape-room puzzle",
+"why": "A detective wakes up in a strange room and has to solve his way out. It ties into a short film.",
+"risk": "It's the tenth in its series, so start with the Cube Escape Collection. It's also creepy.",
+"pred": 6.9,
+"exact": 6.919,
+"lo": 4.8,
+"hi": 9.0,
+"p8": 40,
+"q": 6.7,
+"fit": 0.2,
+"pub": {
+"steam": [
+95,
+12530,
+909080
+],
+"pop": 0
+},
+"judged": true,
+"comps": [
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Gorogoa",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Inscryption",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Superliminal",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Oxenfree",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Cube Escape Collection",
+"y": 2020,
+"plat": "ios",
+"tag": "iOS · also PC, Mac · escape-room puzzle anthology",
+"why": "Nine small escape rooms that add up to one odd mystery, inspired by Twin Peaks.",
+"risk": "They began as free browser games, so they're simpler than the later Rusty Lake ones.",
+"pred": 6.9,
+"exact": 6.912,
+"lo": 4.8,
+"hi": 9.0,
+"p8": 40,
+"q": 6.8,
+"fit": 0.1,
+"pub": {
+"steam": [
+97,
+7832,
+1292940
+],
+"pop": 0
+},
+"judged": true,
+"comps": [
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Gorogoa",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Crow Country",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Strange Horticulture",
+"s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
 "group": "Worth a look"
 },
 {
@@ -13242,6 +13812,59 @@
 "group": "Worth a look"
 },
 {
+"t": "Rusty Lake Paradise",
+"y": 2018,
+"plat": "ios",
+"tag": "iOS · also PC, Mac · dark puzzle adventure",
+"why": "A family island is hit by the ten plagues of Egypt, and each plague brings its own set of puzzles.",
+"risk": "It's macabre.",
+"pred": 6.9,
+"exact": 6.879,
+"lo": 4.7,
+"hi": 8.9,
+"p8": 39,
+"q": 6.6,
+"fit": 0.3,
+"pub": {
+"steam": [
+93,
+7425,
+744190
+],
+"pop": 0
+},
+"judged": true,
+"comps": [
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Gorogoa",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Strange Horticulture",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "The Case of the Golden Idol",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Little Nightmares",
+"s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
 "t": "Minishoot' Adventures",
 "y": 2024,
 "plat": "switch",
@@ -13342,6 +13965,60 @@
 {
 "t": "Spelunky 2",
 "s": 7,
+"cat": "games"
+}
+],
+"dupe": [],
+"home": "switch",
+"group": "Worth a look"
+},
+{
+"t": "CloverPit",
+"y": 2025,
+"plat": "switch",
+"tag": "iOS · also Switch, PC · slot-machine roguelike",
+"why": "Balatro's rule-breaking applied to a slot machine: stack charms until the odds get silly, and pay your debt or fall.",
+"risk": "A lot depends on luck.",
+"pred": 6.9,
+"exact": 6.853,
+"lo": 4.7,
+"hi": 8.9,
+"p8": 37,
+"q": 6.8,
+"fit": 0.1,
+"pub": {
+"steam": [
+90,
+25859,
+3314790
+],
+"pop": 0.44
+},
+"judged": true,
+"comps": [
+{
+"t": "Balatro",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Inscryption",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Ball x Pit",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Papers Please",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Binding of Isaac: Rebirth",
+"s": 10,
 "cat": "games"
 }
 ],
@@ -13873,7 +14550,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Prince of Persia: The Lost Crown",
@@ -13929,7 +14606,113 @@
 ],
 "dupe": [],
 "home": "switch",
-"group": "Worth a look"
+"group": "Below top 50"
+},
+{
+"t": "Picross Touch",
+"y": 2016,
+"plat": "ios",
+"tag": "iOS · also PC, Mac · picross logic puzzle",
+"why": "Free, with no ads: picture-logic puzzles that never need a guess.",
+"risk": "It's plain to look at, and it's nothing but picross.",
+"pred": 6.8,
+"exact": 6.778,
+"lo": 4.6,
+"hi": 8.8,
+"p8": 36,
+"q": 6.6,
+"fit": 0.2,
+"pub": {
+"steam": [
+94,
+1859,
+476460
+],
+"pop": 0
+},
+"judged": true,
+"comps": [
+{
+"t": "Is This Seat Taken?",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Baba Is You",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Dorfromantik",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Return of the Obra Dinn",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Unpacking",
+"s": 5,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
+"t": "Samsara Room",
+"y": 2020,
+"plat": "ios",
+"tag": "iOS · also PC, Mac · escape-room puzzle",
+"why": "One room that keeps turning into something else as you solve it. It's free, and a good first taste of Rusty Lake.",
+"risk": "It's short and very odd.",
+"pred": 6.8,
+"exact": 6.776,
+"lo": 4.6,
+"hi": 8.8,
+"p8": 36,
+"q": 6.7,
+"fit": 0.1,
+"pub": {
+"steam": [
+95,
+10420,
+1281800
+],
+"pop": 0
+},
+"judged": true,
+"comps": [
+{
+"t": "Gorogoa",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Lorelei and the Laser Eyes",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Superliminal",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Animal Well",
+"s": 8,
+"cat": "games"
+},
+{
+"t": "Cocoon",
+"s": 4,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
 },
 {
 "t": "Card Crawl Adventure",
@@ -13982,7 +14765,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Desktop Dungeons",
@@ -14035,7 +14818,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Marvel Snap",
@@ -14090,7 +14873,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Meteorfall: Krumit's Tale",
@@ -14143,7 +14926,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Lara Croft GO",
@@ -14198,7 +14981,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Threes!",
@@ -15534,7 +16317,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Hyper Light Drifter",
@@ -16026,7 +16809,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Danganronpa: Trigger Happy Havoc",
@@ -17383,7 +18166,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "XCOM 2 Collection",
@@ -17438,7 +18221,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Sea of Stars",
@@ -17815,7 +18598,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Mekorama",
@@ -17913,7 +18696,7 @@
 ],
 "dupe": [],
 "home": "switch",
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Old Man's Journey",
@@ -20580,6 +21363,107 @@
 "group": "Worth a look"
 },
 {
+"t": "HoloCure - Save the Fans!",
+"y": 2023,
+"plat": "other",
+"tag": "PC · survival action roguelike",
+"why": "A free fan game that builds on Vampire Survivors, with lots of characters and builds to try.",
+"risk": "You gave Vampire Survivors a 5, and the whole cast is VTubers.",
+"pred": 6.8,
+"exact": 6.811,
+"lo": 4.7,
+"hi": 8.9,
+"p8": 37,
+"q": 7.1,
+"fit": -0.3,
+"pub": {
+"steam": [
+99,
+41080,
+2420510
+],
+"pop": 0.43
+},
+"judged": true,
+"comps": [
+{
+"t": "Vampire Survivors",
+"s": 5,
+"cat": "games"
+},
+{
+"t": "Ball x Pit",
+"s": 7,
+"cat": "games"
+},
+{
+"t": "Binding of Isaac: Rebirth",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Hades",
+"s": 10,
+"cat": "games"
+},
+{
+"t": "Downwell",
+"s": 6,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Worth a look"
+},
+{
+"t": "Black Myth: Wukong",
+"y": 2024,
+"plat": "other",
+"tag": "PC, PS5, Xbox · action RPG",
+"why": "A gorgeous trip through Journey to the West, built around one big boss fight after another.",
+"risk": "It's close to a soulslike, and you gave Dark Souls a 4.",
+"pred": 6.8,
+"exact": 6.808,
+"lo": 4.7,
+"hi": 8.9,
+"p8": 37,
+"q": 7.6,
+"fit": -0.8,
+"pub": {
+"steam": [
+93,
+887355,
+2358720
+],
+"pop": 1.5
+},
+"judged": true,
+"comps": [
+{
+"t": "Dark Souls Remastered",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "The Witcher 3",
+"s": 4,
+"cat": "games"
+},
+{
+"t": "Hades II",
+"s": 9,
+"cat": "games"
+},
+{
+"t": "Zelda: Ocarina of Time 2026 remake",
+"s": 10,
+"cat": "games"
+}
+],
+"dupe": [],
+"group": "Below top 50"
+},
+{
 "t": "Red Dead Redemption 2",
 "y": 2018,
 "plat": "other",
@@ -20631,7 +21515,7 @@
 }
 ],
 "dupe": [],
-"group": "Worth a look"
+"group": "Below top 50"
 },
 {
 "t": "Uncharted: The Lost Legacy",
@@ -22392,7 +23276,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "A Way Out",
@@ -22581,7 +23465,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "Sackboy: A Big Adventure",
@@ -22691,7 +23575,7 @@
 }
 ],
 "dupe": [],
-"group": "Below top 50"
+"group": "Wildcard"
 },
 {
 "t": "Resogun",
@@ -22794,7 +23678,7 @@
 }
 ],
 "dupe": [],
-"group": "Wildcard"
+"group": "Below top 50"
 },
 {
 "t": "ZeroRanger",

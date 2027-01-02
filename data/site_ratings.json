@@ -8,5 +8,20 @@
 {"rk": "games", "t": "Super Smash Bros. Ultimate", "v": 8, "at": "2026-12-26", "y": 2018},
 {"rk": "games", "t": "The Room", "v": 7, "at": "2026-12-26", "y": 2012},
 {"rk": "games", "t": "The Room Three", "v": 8, "at": "2026-12-26", "y": 2015},
-{"rk": "games", "t": "The Room Two", "v": 7, "at": "2026-12-26", "y": 2013}
+{"rk": "games", "t": "The Room Two", "v": 7, "at": "2026-12-26", "y": 2013},
+{"rk": "board", "t": "Champions of Midgard", "v": 5, "at": "2026-12-30", "y": 2015, "id": "172287", "bgg": 172287},
+{"rk": "board", "t": "Draftosaurus", "v": 6, "at": "2026-12-30", "y": 2019, "id": "264055", "bgg": 264055},
+{"rk": "board", "t": "Faraway", "v": 7, "at": "2026-12-30", "y": 2023, "id": "385761", "bgg": 385761},
+{"rk": "board", "t": "Slay the Spire: The Board Game", "v": 9, "at": "2026-12-30", "y": 2024, "id": "338960", "bgg": 338960},
+{"rk": "board", "t": "The Guild of Merchant Explorers", "v": 7, "at": "2026-12-30", "y": 2022, "id": "350933", "bgg": 350933},
+{"rk": "games", "t": "Disco Elysium", "v": 4, "at": "2026-12-30", "y": 2019, "id": "tt11177022"},
+{"rk": "games", "t": "Framed", "v": 6, "at": "2026-12-30", "y": 2014},
+{"rk": "games", "t": "Her Story", "v": 6, "at": "2026-12-30", "y": 2015},
+{"rk": "games", "t": "Mini Metro", "v": 7, "at": "2026-12-30", "y": 2015},
+{"rk": "games", "t": "Old Man's Journey", "v": 5, "at": "2026-12-30", "y": 2017},
+{"rk": "games", "t": "Plague Inc.", "v": 6, "at": "2026-12-30", "y": 2012},
+{"rk": "games", "t": "Plants vs. Zombies", "v": 6, "at": "2026-12-30", "y": 2009},
+{"rk": "games", "t": "Reigns", "v": 5, "at": "2026-12-30", "y": 2016},
+{"rk": "games", "t": "The Battle of Polytopia", "v": 8, "at": "2026-12-30", "y": 2016},
+{"rk": "tv", "t": "Avatar: The Last Airbender", "v": 9, "at": "2026-12-30", "y": 2005}
 ]
